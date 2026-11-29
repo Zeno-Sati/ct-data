@@ -7641,10 +7641,6 @@
         {
           "clip": "59",
           "line": 2
-        },
-        {
-          "clip": "62",
-          "line": 0
         }
       ],
       "kind": "常用词",
@@ -8153,181 +8149,6 @@
             "tone": 3
           },
           "vowelKey": "aa"
-        }
-      ]
-    },
-    {
-      "thai": "พระ",
-      "roman": "phrá",
-      "zh": "僧人",
-      "en": "monk",
-      "title": "部分饿鬼能接收功德",
-      "no": 62,
-      "titleEn": "Hungry Ghosts Don't Know When You Dedicate Merit to Them",
-      "count": 36,
-      "examples": [
-        {
-          "clip": "62",
-          "line": 0
-        },
-        {
-          "clip": "59",
-          "line": 0
-        }
-      ],
-      "kind": "常用词",
-      "detail": {
-        "meaning": "指僧人、出家的比丘，也用来称佛像、佛陀等受人恭敬的对象。放在名字或称号前面表示尊敬，例如「พระพุทธเจ้า」就是佛陀。",
-        "compare": [
-          {
-            "thai": "ภิกษุ",
-            "roman": "phík-sù",
-            "zh": "比丘",
-            "diff": "ภิกษุ是受了具足戒的男性出家人这一正式称呼，พระ则是日常口语里对僧人、佛像的通称，用得更宽。",
-            "say": true
-          }
-        ],
-        "senses": [
-          {
-            "zh": "僧人",
-            "use": "指出家的比丘、法师，如 พระ สงฆ์、พระ ภิกษุ"
-          },
-          {
-            "zh": "佛像",
-            "use": "指供奉的佛像或圣像，如 ไหว้ พระ 礼佛、พระ พุทธรูป"
-          },
-          {
-            "zh": "佛陀",
-            "use": "作尊称放在佛、法、圣者名前，如 พระ พุทธเจ้า 佛陀"
-          }
-        ],
-        "en": {
-          "meaning": "พระ (phrá) is a respectful word for a Buddhist monk, and it is also used for Buddha images and for the Buddha himself. It is placed before the name or title of a revered person or object to show respect. In everyday Thai it is the common general word for a monk.",
-          "senses": [
-            {
-              "en": "monk",
-              "use": "Refers to an ordained Buddhist monk, as in พระสงฆ์ or พระภิกษุ."
-            },
-            {
-              "en": "Buddha image",
-              "use": "Refers to a venerated Buddha statue or sacred image, as in ไหว้พระ (to pay respects to a Buddha image) or พระพุทธรูป."
-            },
-            {
-              "en": "the Buddha",
-              "use": "Used as an honorific before the names of the Buddha, the Dhamma, or noble ones, as in พระพุทธเจ้า."
-            }
-          ],
-          "compare": [
-            {
-              "thai": "ภิกษุ",
-              "en": "fully ordained monk",
-              "diff": "ภิกษุ is the formal term for a man who has taken full ordination, while พระ is the broader everyday word that also covers Buddha images and the Buddha."
-            }
-          ]
-        }
-      },
-      "parts": [
-        {
-          "thai": "พระ",
-          "say": "พระ",
-          "roman": "phrá",
-          "initial": "พร",
-          "vowel": "◌ะ",
-          "note": "พร是复辅音，ร 夹在中间轻读",
-          "sound": {
-            "initial": "phr",
-            "vowel": "a",
-            "final": "",
-            "tone": 4
-          },
-          "noteEn": "พร is a consonant cluster. The ร in the middle is said very lightly.",
-          "vowelKey": "a"
-        }
-      ]
-    },
-    {
-      "thai": "ไม่ รู้ เรื่อง",
-      "roman": "mâi rúu rûueang",
-      "zh": "不知道",
-      "en": "have no idea",
-      "title": "部分饿鬼能接收功德",
-      "no": 62,
-      "titleEn": "Hungry Ghosts Don't Know When You Dedicate Merit to Them",
-      "count": 3,
-      "examples": [
-        {
-          "clip": "62",
-          "line": 2
-        }
-      ]
-    },
-    {
-      "thai": "รับ ส่วน บุญ",
-      "roman": "ráp sùan bun",
-      "zh": "接收功德",
-      "en": "receive merit",
-      "title": "部分饿鬼能接收功德",
-      "no": 62,
-      "titleEn": "Hungry Ghosts Don't Know When You Dedicate Merit to Them",
-      "count": 3,
-      "examples": [
-        {
-          "clip": "62",
-          "line": 2
-        }
-      ],
-      "parts": [
-        {
-          "thai": "รับ",
-          "say": "รับ",
-          "roman": "ráp",
-          "initial": "ร",
-          "vowel": "◌ั◌",
-          "final": "บ",
-          "note": "尾音 บ 读成 p",
-          "sound": {
-            "initial": "r",
-            "vowel": "a",
-            "final": "p",
-            "tone": 4
-          },
-          "noteEn": "As a final sound, บ reads p.",
-          "vowelKey": "a"
-        },
-        {
-          "thai": "ส่วน",
-          "say": "ส่วน",
-          "roman": "sùan",
-          "initial": "ส",
-          "vowel": "◌ว◌",
-          "final": "น",
-          "mark": "่",
-          "note": "ว 在这里是元音的一部分，读 ua",
-          "sound": {
-            "initial": "s",
-            "vowel": "ua",
-            "final": "n",
-            "tone": 2
-          },
-          "noteEn": "Here ว is part of the vowel and reads ua.",
-          "vowelKey": "ua"
-        },
-        {
-          "thai": "บุญ",
-          "say": "บุญ",
-          "roman": "bun",
-          "initial": "บ",
-          "vowel": "◌ุ",
-          "final": "ญ",
-          "note": "尾音 ญ 读成 n",
-          "sound": {
-            "initial": "b",
-            "vowel": "u",
-            "final": "n",
-            "tone": 1
-          },
-          "noteEn": "Final ญ reads n",
-          "vowelKey": "u"
         }
       ]
     },
@@ -10923,6 +10744,247 @@
             "tone": 2
           },
           "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "พระ",
+      "roman": "phrá",
+      "zh": "僧人",
+      "en": "",
+      "title": "其他",
+      "titleEn": "Other",
+      "count": 36,
+      "examples": [
+        {
+          "clip": "59",
+          "line": 0
+        },
+        {
+          "clip": "61",
+          "line": 2
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指僧人、出家的比丘，也用来称佛像、佛陀等受人恭敬的对象。放在名字或称号前面表示尊敬，例如「พระพุทธเจ้า」就是佛陀。",
+        "compare": [
+          {
+            "thai": "ภิกษุ",
+            "roman": "phík-sù",
+            "zh": "比丘",
+            "diff": "ภิกษุ是受了具足戒的男性出家人这一正式称呼，พระ则是日常口语里对僧人、佛像的通称，用得更宽。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "僧人",
+            "use": "指出家的比丘、法师，如 พระ สงฆ์、พระ ภิกษุ"
+          },
+          {
+            "zh": "佛像",
+            "use": "指供奉的佛像或圣像，如 ไหว้ พระ 礼佛、พระ พุทธรูป"
+          },
+          {
+            "zh": "佛陀",
+            "use": "作尊称放在佛、法、圣者名前，如 พระ พุทธเจ้า 佛陀"
+          }
+        ],
+        "en": {
+          "meaning": "พระ (phrá) is a respectful word for a Buddhist monk, and it is also used for Buddha images and for the Buddha himself. It is placed before the name or title of a revered person or object to show respect. In everyday Thai it is the common general word for a monk.",
+          "senses": [
+            {
+              "en": "monk",
+              "use": "Refers to an ordained Buddhist monk, as in พระสงฆ์ or พระภิกษุ."
+            },
+            {
+              "en": "Buddha image",
+              "use": "Refers to a venerated Buddha statue or sacred image, as in ไหว้พระ (to pay respects to a Buddha image) or พระพุทธรูป."
+            },
+            {
+              "en": "the Buddha",
+              "use": "Used as an honorific before the names of the Buddha, the Dhamma, or noble ones, as in พระพุทธเจ้า."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ภิกษุ",
+              "en": "fully ordained monk",
+              "diff": "ภิกษุ is the formal term for a man who has taken full ordination, while พระ is the broader everyday word that also covers Buddha images and the Buddha."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "พระ",
+          "say": "พระ",
+          "roman": "phrá",
+          "initial": "พร",
+          "vowel": "◌ะ",
+          "note": "พร是复辅音，ร 夹在中间轻读",
+          "sound": {
+            "initial": "phr",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "พร is a consonant cluster. The ร in the middle is said very lightly.",
+          "vowelKey": "a"
+        }
+      ]
+    },
+    {
+      "thai": "ไม่ รู้ เรื่อง",
+      "roman": "mâi rúu rûueang",
+      "zh": "不知道",
+      "en": "",
+      "title": "其他",
+      "titleEn": "Other",
+      "count": 3,
+      "examples": [],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "字面是“不知道这件事”，意思是对某事毫无所知、没有感觉、没察觉到。也可以说对方“收不到、没接收到”某个消息或东西，常放在动词后面作补充，如“给他也不知道”。",
+        "compare": [
+          {
+            "thai": "ไม่ รู้",
+            "roman": "mâi rúu",
+            "zh": "不知道",
+            "diff": "ไม่รู้ 是一般的“不知道”，ไม่รู้เรื่อง 强调对整件事完全没有察觉、没有领会。",
+            "say": true
+          },
+          {
+            "thai": "ไม่ เข้าใจ",
+            "roman": "mâi khâo-jai",
+            "zh": "不明白",
+            "diff": "ไม่เข้าใจ 是听了、看了却想不通；ไม่รู้เรื่อง 可以是根本没接触到、没感觉到。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "Literally \"not knowing the matter\". It means having no awareness of something, not noticing it, or not receiving it at all. It often comes after a verb to say that something was given or done but the person never got it or felt it.",
+          "senses": [
+            {
+              "en": "unaware",
+              "use": "Means having no knowledge or sense of something that is happening, as in ให้ก็ไม่รู้เรื่อง (\"even if given, he doesn't know\")."
+            },
+            {
+              "en": "not receiving",
+              "use": "Means a message, merit or other thing does not reach the person, so it is not received."
+            },
+            {
+              "en": "not understanding",
+              "use": "Means failing to follow or make sense of what is said or explained, as in พูดไม่รู้เรื่อง (\"can't be understood\")."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ไม่ รู้",
+              "en": "don't know",
+              "diff": "ไม่รู้ is the general \"don't know\", while ไม่รู้เรื่อง stresses having no awareness or grasp of the whole matter."
+            },
+            {
+              "thai": "ไม่ เข้าใจ",
+              "en": "don't understand",
+              "diff": "ไม่เข้าใจ means you heard or saw it but cannot make sense of it, while ไม่รู้เรื่อง can mean it never reached you or you never felt it."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "thai": "รับ ส่วน บุญ",
+      "roman": "ráp sùan bun",
+      "zh": "接收功德",
+      "en": "",
+      "title": "其他",
+      "titleEn": "Other",
+      "count": 3,
+      "examples": [],
+      "kind": "法义词",
+      "detail": {
+        "pali": "pattidāna-anumodanā",
+        "meaning": "接收别人回向过来的功德，并随喜。是指亡者或其他众生接收到活着的人所做的善行功德。只有某些能够知道、能够随喜的众生才接收得到。",
+        "compare": [
+          {
+            "thai": "แผ่ ส่วน บุญ",
+            "roman": "phàe sùan bun",
+            "zh": "回向功德",
+            "diff": "แผ่ส่วนบุญ 是做功德的人把功德分出去；รับส่วนบุญ 是对方接收到。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "It means to receive the merit that another person dedicates to you and to rejoice in it. It is used for the dead or other beings who receive the good deeds done by the living. Only beings who are able to know of it and rejoice can receive it.",
+          "senses": [
+            {
+              "en": "receive merit",
+              "use": "Means a being receives merit shared by others, as in เปรตบางชนิดรับส่วนบุญได้ (\"some kinds of hungry ghosts can receive merit\")."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "แผ่ ส่วน บุญ",
+              "en": "share merit",
+              "diff": "แผ่ส่วนบุญ is the giver's act of sharing out merit, while รับส่วนบุญ is the other being's act of receiving it."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "รับ",
+          "say": "รับ",
+          "roman": "ráp",
+          "initial": "ร",
+          "vowel": "◌ั◌",
+          "final": "บ",
+          "note": "尾音 บ 读成 p",
+          "sound": {
+            "initial": "r",
+            "vowel": "a",
+            "final": "p",
+            "tone": 4
+          },
+          "noteEn": "As a final sound, บ reads p.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ส่วน",
+          "say": "ส่วน",
+          "roman": "sùan",
+          "initial": "ส",
+          "vowel": "◌ว◌",
+          "final": "น",
+          "mark": "่",
+          "note": "ว 在这里是元音的一部分，读 ua",
+          "sound": {
+            "initial": "s",
+            "vowel": "ua",
+            "final": "n",
+            "tone": 2
+          },
+          "noteEn": "Here ว is part of the vowel and reads ua.",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "บุญ",
+          "say": "บุญ",
+          "roman": "bun",
+          "initial": "บ",
+          "vowel": "◌ุ",
+          "final": "ญ",
+          "note": "尾音 ญ 读成 n",
+          "sound": {
+            "initial": "b",
+            "vowel": "u",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Final ญ reads n",
+          "vowelKey": "u"
         }
       ]
     },
@@ -27103,10 +27165,6 @@
         {
           "clip": "45",
           "line": 2
-        },
-        {
-          "clip": "62",
-          "line": 0
         }
       ],
       "detail": {
@@ -30346,9 +30404,9 @@
       "สัตว์ ทั้ง หลาย": 3,
       "อะไร อย่าง เงี้": 3,
       "ผิดชอบชั่วดี": 12,
-      "ไม่ รู้ เรื่อง": 9,
       "ครู บา อาจารย์": 24,
       "ความ แช่ม ชื่น": 3,
+      "ไม่ รู้ เรื่อง": 9,
       "กิเลสคนอื่น": 6,
       "กิเลสตัวเอง": 6,
       "หลวง ปู่ มั่น": 9,
@@ -30361,8 +30419,8 @@
       "เคลื่อนไหว": 6,
       "แผ่ ส่วน บุญ": 12,
       "คิด ถึง บ้าน": 3,
-      "รับ ส่วน บุญ": 9,
       "ที่ แท้ จริง": 3,
+      "รับ ส่วน บุญ": 9,
       "เพลิด เพลิน": 2,
       "อย่าง เนี้ย": 16,
       "รู้สึกตัว": 48,
@@ -30664,9 +30722,9 @@
       "สงบ": 3,
       "ป่า": 5,
       "หิว": 3,
-      "พระ": 36,
       "จิต": 112,
       "ขาด": 9,
+      "พระ": 36,
       "ไม่": 102,
       "เรา": 173,
       "ที่": 134,
@@ -63449,934 +63507,6 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 14:08–14:26"
-    },
-    "62": {
-      "v": 1,
-      "no": 62,
-      "audio": "原话/062.mp3",
-      "length": 23.22,
-      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 14:26–14:49",
-      "lines": [
-        {
-          "text": "依然还觉得自己是僧人，到处走，想找路出森林，",
-          "from": 0.0,
-          "to": 6.05,
-          "thai": "เป็น พระ นะ ยัง รู้ สึก ว่า ตัว เอง เป็น พระ เที่ยว เดิน อยาก หา ทาง ออก จาก ป่า อะไร ก็ เดิน ๆ ไป",
-          "beats": [
-            {
-              "text": "เป็น",
-              "at": 0.0
-            },
-            {
-              "text": "พระ",
-              "at": 0.2,
-              "zh": "僧人"
-            },
-            {
-              "text": "นะ",
-              "at": 0.4
-            },
-            {
-              "text": "ยัง",
-              "at": 0.6,
-              "zh": "依然"
-            },
-            {
-              "text": "รู้",
-              "at": 1.46,
-              "zh": "觉得"
-            },
-            {
-              "text": "สึก",
-              "at": 2.0
-            },
-            {
-              "text": "ว่า",
-              "at": 2.22
-            },
-            {
-              "text": "ตัว",
-              "at": 2.42,
-              "zh": "自己"
-            },
-            {
-              "text": "เอง",
-              "at": 2.56
-            },
-            {
-              "text": "เป็น",
-              "at": 2.7
-            },
-            {
-              "text": "พระ",
-              "at": 3.06
-            },
-            {
-              "text": "เที่ยว",
-              "at": 3.42,
-              "zh": "到处走"
-            },
-            {
-              "text": "เดิน",
-              "at": 4.4,
-              "zh": "走"
-            },
-            {
-              "text": "อยาก",
-              "at": 4.94,
-              "zh": "想"
-            },
-            {
-              "text": "หา",
-              "at": 5.4,
-              "zh": "找"
-            },
-            {
-              "text": "ทาง",
-              "at": 5.6,
-              "zh": "路"
-            },
-            {
-              "text": "ออก",
-              "at": 5.86,
-              "zh": "出"
-            },
-            {
-              "text": "จาก",
-              "at": 6.06
-            },
-            {
-              "text": "ป่า",
-              "at": 6.26,
-              "zh": "森林"
-            },
-            {
-              "text": "อะไร",
-              "at": 6.59
-            },
-            {
-              "text": "ก็",
-              "at": 6.92
-            },
-            {
-              "text": "เดิน",
-              "at": 7.02,
-              "zh": "一直走"
-            },
-            {
-              "text": "ๆ",
-              "at": 7.26
-            },
-            {
-              "text": "ไป",
-              "at": 7.52,
-              "zh": "走"
-            }
-          ],
-          "en": "You still feel you're a monk, wandering around, trying to find a way out of the forest,",
-          "words": [
-            {
-              "n": 1,
-              "zh": "是",
-              "en": "be"
-            },
-            {
-              "n": 1,
-              "zh": "僧人",
-              "en": "monk"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）",
-              "en": "(particle)"
-            },
-            {
-              "n": 1,
-              "zh": "依然",
-              "en": "still"
-            },
-            {
-              "n": 2,
-              "zh": "觉得",
-              "en": "feel"
-            },
-            {
-              "n": 1,
-              "zh": "（引出所觉得的内容）",
-              "en": "that"
-            },
-            {
-              "n": 2,
-              "zh": "自己",
-              "en": "oneself"
-            },
-            {
-              "n": 1,
-              "zh": "是",
-              "en": "be"
-            },
-            {
-              "n": 1,
-              "zh": "僧人",
-              "en": "monk"
-            },
-            {
-              "n": 1,
-              "zh": "到处",
-              "en": "wander"
-            },
-            {
-              "n": 1,
-              "zh": "走",
-              "en": "walk"
-            },
-            {
-              "n": 1,
-              "zh": "想",
-              "en": "want"
-            },
-            {
-              "n": 1,
-              "zh": "找",
-              "en": "find"
-            },
-            {
-              "n": 1,
-              "zh": "路",
-              "en": "way"
-            },
-            {
-              "n": 2,
-              "zh": "走出",
-              "en": "out of"
-            },
-            {
-              "n": 1,
-              "zh": "森林",
-              "en": "forest"
-            },
-            {
-              "n": 2,
-              "zh": "反正（不管怎样）",
-              "en": "anyway"
-            },
-            {
-              "n": 1,
-              "zh": "走",
-              "en": "walk"
-            },
-            {
-              "n": 1,
-              "zh": "（重复，表一直走）",
-              "en": "(repeats)"
-            },
-            {
-              "n": 1,
-              "zh": "下去",
-              "en": "on"
-            }
-          ]
-        },
-        {
-          "text": "就这么一直走",
-          "from": 6.05,
-          "to": 7.7,
-          "thai": "เป็น พระ นะ ยัง รู้ สึก ว่า ตัว เอง เป็น พระ เที่ยว เดิน อยาก หา ทาง ออก จาก ป่า อะไร ก็ เดิน ๆ ไป",
-          "beats": [
-            {
-              "text": "เป็น",
-              "at": 0.0
-            },
-            {
-              "text": "พระ",
-              "at": 0.2,
-              "zh": "僧人"
-            },
-            {
-              "text": "นะ",
-              "at": 0.4
-            },
-            {
-              "text": "ยัง",
-              "at": 0.6,
-              "zh": "依然"
-            },
-            {
-              "text": "รู้",
-              "at": 1.46,
-              "zh": "觉得"
-            },
-            {
-              "text": "สึก",
-              "at": 2.0
-            },
-            {
-              "text": "ว่า",
-              "at": 2.22
-            },
-            {
-              "text": "ตัว",
-              "at": 2.42,
-              "zh": "自己"
-            },
-            {
-              "text": "เอง",
-              "at": 2.56
-            },
-            {
-              "text": "เป็น",
-              "at": 2.7
-            },
-            {
-              "text": "พระ",
-              "at": 3.06
-            },
-            {
-              "text": "เที่ยว",
-              "at": 3.42,
-              "zh": "到处走"
-            },
-            {
-              "text": "เดิน",
-              "at": 4.4,
-              "zh": "走"
-            },
-            {
-              "text": "อยาก",
-              "at": 4.94,
-              "zh": "想"
-            },
-            {
-              "text": "หา",
-              "at": 5.4,
-              "zh": "找"
-            },
-            {
-              "text": "ทาง",
-              "at": 5.6,
-              "zh": "路"
-            },
-            {
-              "text": "ออก",
-              "at": 5.86,
-              "zh": "出"
-            },
-            {
-              "text": "จาก",
-              "at": 6.06
-            },
-            {
-              "text": "ป่า",
-              "at": 6.26,
-              "zh": "森林"
-            },
-            {
-              "text": "อะไร",
-              "at": 6.59
-            },
-            {
-              "text": "ก็",
-              "at": 6.92
-            },
-            {
-              "text": "เดิน",
-              "at": 7.02,
-              "zh": "一直走"
-            },
-            {
-              "text": "ๆ",
-              "at": 7.26
-            },
-            {
-              "text": "ไป",
-              "at": 7.52,
-              "zh": "走"
-            }
-          ],
-          "en": "just walking on and on.",
-          "words": [
-            {
-              "n": 1,
-              "zh": "是",
-              "en": "be"
-            },
-            {
-              "n": 1,
-              "zh": "僧人",
-              "en": "monk"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）",
-              "en": "(particle)"
-            },
-            {
-              "n": 1,
-              "zh": "依然",
-              "en": "still"
-            },
-            {
-              "n": 2,
-              "zh": "觉得",
-              "en": "feel"
-            },
-            {
-              "n": 1,
-              "zh": "（引出所觉得的内容）",
-              "en": "that"
-            },
-            {
-              "n": 2,
-              "zh": "自己",
-              "en": "oneself"
-            },
-            {
-              "n": 1,
-              "zh": "是",
-              "en": "be"
-            },
-            {
-              "n": 1,
-              "zh": "僧人",
-              "en": "monk"
-            },
-            {
-              "n": 1,
-              "zh": "到处",
-              "en": "wander"
-            },
-            {
-              "n": 1,
-              "zh": "走",
-              "en": "walk"
-            },
-            {
-              "n": 1,
-              "zh": "想",
-              "en": "want"
-            },
-            {
-              "n": 1,
-              "zh": "找",
-              "en": "find"
-            },
-            {
-              "n": 1,
-              "zh": "路",
-              "en": "way"
-            },
-            {
-              "n": 2,
-              "zh": "走出",
-              "en": "out of"
-            },
-            {
-              "n": 1,
-              "zh": "森林",
-              "en": "forest"
-            },
-            {
-              "n": 2,
-              "zh": "反正（不管怎样）",
-              "en": "anyway"
-            },
-            {
-              "n": 1,
-              "zh": "走",
-              "en": "walk"
-            },
-            {
-              "n": 1,
-              "zh": "（重复，表一直走）",
-              "en": "(repeats)"
-            },
-            {
-              "n": 1,
-              "zh": "下去",
-              "en": "on"
-            }
-          ]
-        },
-        {
-          "text": "谁回向功德给他，他都不知道，接收不到，",
-          "from": 9.32,
-          "to": 13.99,
-          "thai": "ใคร แผ่ ส่วน บุญ ให้ ก็ ไม่ รู้ เรื่อง นะ ไม่ รู้ เรื่อง เปรต ไม่ ใช่ ทุก ชนิด รับ ส่วน บุญ ได้ นะ",
-          "beats": [
-            {
-              "text": "ใคร",
-              "at": 9.32,
-              "zh": "谁"
-            },
-            {
-              "text": "แผ่",
-              "at": 9.46,
-              "zh": "回向"
-            },
-            {
-              "text": "ส่วน",
-              "at": 9.86
-            },
-            {
-              "text": "บุญ",
-              "at": 10.12,
-              "zh": "功德"
-            },
-            {
-              "text": "ให้",
-              "at": 10.34
-            },
-            {
-              "text": "ก็",
-              "at": 10.58
-            },
-            {
-              "text": "ไม่",
-              "at": 10.7,
-              "zh": "不"
-            },
-            {
-              "text": "รู้",
-              "at": 10.9,
-              "zh": "知道"
-            },
-            {
-              "text": "เรื่อง",
-              "at": 11.06
-            },
-            {
-              "text": "นะ",
-              "at": 11.35
-            },
-            {
-              "text": "ไม่",
-              "at": 11.65,
-              "zh": "不"
-            },
-            {
-              "text": "รู้",
-              "at": 11.94,
-              "zh": "知道"
-            },
-            {
-              "text": "เรื่อง",
-              "at": 12.23
-            },
-            {
-              "text": "เปรต",
-              "at": 12.53,
-              "zh": "饿鬼"
-            },
-            {
-              "text": "ไม่",
-              "at": 12.82,
-              "zh": "不是"
-            },
-            {
-              "text": "ใช่",
-              "at": 15.48
-            },
-            {
-              "text": "ทุก",
-              "at": 15.58,
-              "zh": "每一种"
-            },
-            {
-              "text": "ชนิด",
-              "at": 15.72
-            },
-            {
-              "text": "รับ",
-              "at": 16.22,
-              "zh": "接收"
-            },
-            {
-              "text": "ส่วน",
-              "at": 16.9
-            },
-            {
-              "text": "บุญ",
-              "at": 17.16,
-              "zh": "功德"
-            },
-            {
-              "text": "ได้",
-              "at": 17.32
-            },
-            {
-              "text": "นะ",
-              "at": 17.6
-            }
-          ],
-          "en": "No matter who dedicates merit to them, they don't know about it. They can't receive it.",
-          "words": [
-            {
-              "n": 1,
-              "zh": "谁",
-              "en": "whoever"
-            },
-            {
-              "n": 3,
-              "zh": "回向功德",
-              "en": "dedicate merit"
-            },
-            {
-              "n": 1,
-              "zh": "给",
-              "en": "for"
-            },
-            {
-              "n": 1,
-              "zh": "都",
-              "en": "still"
-            },
-            {
-              "n": 3,
-              "zh": "不知道",
-              "en": "not know about it"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）",
-              "en": "(particle)"
-            },
-            {
-              "n": 3,
-              "zh": "不知道",
-              "en": "not know about it"
-            },
-            {
-              "n": 1,
-              "zh": "饿鬼",
-              "en": "hungry ghosts"
-            },
-            {
-              "n": 2,
-              "zh": "不是",
-              "en": "not"
-            },
-            {
-              "n": 1,
-              "zh": "每",
-              "en": "every"
-            },
-            {
-              "n": 1,
-              "zh": "种",
-              "en": "kind"
-            },
-            {
-              "n": 3,
-              "zh": "接收功德",
-              "en": "receive merit"
-            },
-            {
-              "n": 1,
-              "zh": "能",
-              "en": "can"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）",
-              "en": "(particle)"
-            }
-          ]
-        },
-        {
-          "text": "并不是每一种饿鬼都能接收功德，",
-          "from": 13.99,
-          "to": 17.68,
-          "thai": "ใคร แผ่ ส่วน บุญ ให้ ก็ ไม่ รู้ เรื่อง นะ ไม่ รู้ เรื่อง เปรต ไม่ ใช่ ทุก ชนิด รับ ส่วน บุญ ได้ นะ",
-          "beats": [
-            {
-              "text": "ใคร",
-              "at": 9.32,
-              "zh": "谁"
-            },
-            {
-              "text": "แผ่",
-              "at": 9.46,
-              "zh": "回向"
-            },
-            {
-              "text": "ส่วน",
-              "at": 9.86
-            },
-            {
-              "text": "บุญ",
-              "at": 10.12,
-              "zh": "功德"
-            },
-            {
-              "text": "ให้",
-              "at": 10.34
-            },
-            {
-              "text": "ก็",
-              "at": 10.58
-            },
-            {
-              "text": "ไม่",
-              "at": 10.7,
-              "zh": "不"
-            },
-            {
-              "text": "รู้",
-              "at": 10.9,
-              "zh": "知道"
-            },
-            {
-              "text": "เรื่อง",
-              "at": 11.06
-            },
-            {
-              "text": "นะ",
-              "at": 11.35
-            },
-            {
-              "text": "ไม่",
-              "at": 11.65,
-              "zh": "不"
-            },
-            {
-              "text": "รู้",
-              "at": 11.94,
-              "zh": "知道"
-            },
-            {
-              "text": "เรื่อง",
-              "at": 12.23
-            },
-            {
-              "text": "เปรต",
-              "at": 12.53,
-              "zh": "饿鬼"
-            },
-            {
-              "text": "ไม่",
-              "at": 12.82,
-              "zh": "不是"
-            },
-            {
-              "text": "ใช่",
-              "at": 15.48
-            },
-            {
-              "text": "ทุก",
-              "at": 15.58,
-              "zh": "每一种"
-            },
-            {
-              "text": "ชนิด",
-              "at": 15.72
-            },
-            {
-              "text": "รับ",
-              "at": 16.22,
-              "zh": "接收"
-            },
-            {
-              "text": "ส่วน",
-              "at": 16.9
-            },
-            {
-              "text": "บุญ",
-              "at": 17.16,
-              "zh": "功德"
-            },
-            {
-              "text": "ได้",
-              "at": 17.32
-            },
-            {
-              "text": "นะ",
-              "at": 17.6
-            }
-          ],
-          "en": "Not every kind of hungry ghost can receive merit.",
-          "words": [
-            {
-              "n": 1,
-              "zh": "谁",
-              "en": "whoever"
-            },
-            {
-              "n": 3,
-              "zh": "回向功德",
-              "en": "dedicate merit"
-            },
-            {
-              "n": 1,
-              "zh": "给",
-              "en": "for"
-            },
-            {
-              "n": 1,
-              "zh": "都",
-              "en": "still"
-            },
-            {
-              "n": 3,
-              "zh": "不知道",
-              "en": "not know about it"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）",
-              "en": "(particle)"
-            },
-            {
-              "n": 3,
-              "zh": "不知道",
-              "en": "not know about it"
-            },
-            {
-              "n": 1,
-              "zh": "饿鬼",
-              "en": "hungry ghosts"
-            },
-            {
-              "n": 2,
-              "zh": "不是",
-              "en": "not"
-            },
-            {
-              "n": 1,
-              "zh": "每",
-              "en": "every"
-            },
-            {
-              "n": 1,
-              "zh": "种",
-              "en": "kind"
-            },
-            {
-              "n": 3,
-              "zh": "接收功德",
-              "en": "receive merit"
-            },
-            {
-              "n": 1,
-              "zh": "能",
-              "en": "can"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）",
-              "en": "(particle)"
-            }
-          ]
-        },
-        {
-          "text": "只有一部分种类的饿鬼才能接收功德",
-          "from": 19.7,
-          "to": 22.68,
-          "thai": "มี เปรต บาง ชนิด เท่านั้น น่ะ ที่ รับ ส่วน บุญ ได้",
-          "beats": [
-            {
-              "text": "มี",
-              "at": 19.7
-            },
-            {
-              "text": "เปรต",
-              "at": 20.0,
-              "zh": "饿鬼"
-            },
-            {
-              "text": "บาง",
-              "at": 20.28,
-              "zh": "一部分"
-            },
-            {
-              "text": "ชนิด",
-              "at": 20.5,
-              "zh": "种类"
-            },
-            {
-              "text": "เท่านั้น",
-              "at": 20.86,
-              "zh": "才"
-            },
-            {
-              "text": "น่ะ",
-              "at": 21.03
-            },
-            {
-              "text": "ที่",
-              "at": 21.2
-            },
-            {
-              "text": "รับ",
-              "at": 21.6,
-              "zh": "接收"
-            },
-            {
-              "text": "ส่วน",
-              "at": 21.9
-            },
-            {
-              "text": "บุญ",
-              "at": 22.14,
-              "zh": "功德"
-            },
-            {
-              "text": "ได้",
-              "at": 22.36,
-              "zh": "能"
-            }
-          ],
-          "en": "Only some kinds of hungry ghosts can receive merit.",
-          "words": [
-            {
-              "n": 1,
-              "zh": "有",
-              "en": "there are"
-            },
-            {
-              "n": 1,
-              "zh": "饿鬼",
-              "en": "hungry ghosts"
-            },
-            {
-              "n": 1,
-              "zh": "一部分",
-              "en": "some"
-            },
-            {
-              "n": 1,
-              "zh": "种类",
-              "en": "kind"
-            },
-            {
-              "n": 1,
-              "zh": "只有",
-              "en": "only"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）",
-              "en": "(particle)"
-            },
-            {
-              "n": 1,
-              "zh": "（的，引出修饰）",
-              "en": "that"
-            },
-            {
-              "n": 3,
-              "zh": "接收功德",
-              "en": "receive merit"
-            },
-            {
-              "n": 1,
-              "zh": "能",
-              "en": "can"
-            }
-          ]
-        }
-      ],
-      "splitChecked": true,
-      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 14:26–14:49"
     }
   },
   "spans": [
@@ -64384,103 +63514,890 @@
       "thai": "ใช้ไม่ได้",
       "roman": "chái-mâi-dâai",
       "zh": "不行",
-      "en": "won't work"
+      "en": "won't work",
+      "parts": [
+        {
+          "thai": "ใช้",
+          "say": "ใช้",
+          "roman": "chái",
+          "initial": "ช",
+          "vowel": "ใ◌",
+          "mark": "้",
+          "note": "ใ 写在前面却在后面读",
+          "sound": {
+            "initial": "ch",
+            "vowel": "a",
+            "final": "y",
+            "tone": 4
+          },
+          "noteEn": "ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ไม่",
+          "say": "ไม่",
+          "roman": "mâi",
+          "initial": "ม",
+          "vowel": "ไ◌",
+          "mark": "่",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面却在后面读，这里读长音 aai",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it; here it reads as a long aai",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "กลายเป็น",
       "roman": "klaai-pen",
       "zh": "变成",
-      "en": "become"
+      "en": "become",
+      "parts": [
+        {
+          "thai": "กลาย",
+          "say": "กลาย",
+          "roman": "klaai",
+          "initial": "กล",
+          "vowel": "◌า",
+          "final": "ย",
+          "note": "ย 作尾音读 i",
+          "sound": {
+            "initial": "kl",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "Final ย reads i.",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "เป็น",
+          "say": "เป็น",
+          "roman": "pen",
+          "initial": "ป",
+          "vowel": "เ◌็",
+          "final": "น",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "e",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "e"
+        }
+      ]
     },
     {
       "thai": "มากขึ้น",
       "roman": "mâak-khûen",
       "zh": "更厉害",
-      "en": "more and more"
+      "en": "more and more",
+      "parts": [
+        {
+          "thai": "มาก",
+          "say": "มาก",
+          "roman": "mâak",
+          "initial": "ม",
+          "vowel": "◌า",
+          "final": "ก",
+          "note": "ก 作尾音读 k",
+          "sound": {
+            "initial": "m",
+            "vowel": "aa",
+            "final": "k",
+            "tone": 3
+          },
+          "noteEn": "ก as a final reads k",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ขึ้น",
+          "say": "ขึ้น",
+          "roman": "khûen",
+          "initial": "ข",
+          "vowel": "◌ึ",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "kh",
+            "vowel": "ue",
+            "final": "n",
+            "tone": 3
+          },
+          "vowelKey": "ue"
+        }
+      ]
     },
     {
       "thai": "ทำให้ได้",
       "roman": "tham-hâi-dâai",
       "zh": "要做到",
-      "en": "make sure to"
+      "en": "make sure to",
+      "parts": [
+        {
+          "thai": "ทำ",
+          "say": "ทำ",
+          "roman": "tham",
+          "initial": "ท",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am，自带 m 尾音",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "ำ reads am and has its own m ending",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "ให้",
+          "say": "ให้",
+          "roman": "hâi",
+          "initial": "ห",
+          "vowel": "ใ◌",
+          "mark": "้",
+          "note": "ใ 写在前面却在后面读",
+          "sound": {
+            "initial": "h",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面却在后面读，这里读长音 aai",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it; here it reads as a long aai",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "สำคัญที่สุด",
       "roman": "sǎm-khan-thîi-sùt",
       "zh": "最重要",
-      "en": "most important"
+      "en": "most important",
+      "parts": [
+        {
+          "thai": "สำ",
+          "say": "สำ",
+          "roman": "sǎm",
+          "initial": "ส",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am，自带 m 尾音",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "m",
+            "tone": 5
+          },
+          "noteEn": "ำ reads am and has its own m ending",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "คัญ",
+          "say": "คัญ",
+          "roman": "khan",
+          "initial": "ค",
+          "vowel": "◌ั◌",
+          "final": "ญ",
+          "note": "ญ 作尾音读 n",
+          "sound": {
+            "initial": "kh",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "ญ as a final reads n",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "สุด",
+          "say": "สุด",
+          "roman": "sùt",
+          "initial": "ส",
+          "vowel": "◌ุ",
+          "final": "ด",
+          "note": "ด 作尾音读 t",
+          "sound": {
+            "initial": "s",
+            "vowel": "u",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "u"
+        }
+      ]
     },
     {
       "thai": "ของตัวเอง",
       "roman": "khǎwng-tua-eeng",
       "zh": "自己的",
-      "en": "one's own"
+      "en": "one's own",
+      "parts": [
+        {
+          "thai": "ของ",
+          "say": "ของ",
+          "roman": "khǎwng",
+          "initial": "ข",
+          "vowel": "◌อ",
+          "final": "ง",
+          "note": "อ 在这里是元音，读 aw",
+          "sound": {
+            "initial": "kh",
+            "vowel": "aaw",
+            "final": "ng",
+            "tone": 5
+          },
+          "noteEn": "Here อ is a vowel and reads aw",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "ตัว",
+          "say": "ตัว",
+          "roman": "tua",
+          "initial": "ต",
+          "vowel": "◌ัว",
+          "note": "ว 是元音的一部分",
+          "sound": {
+            "initial": "t",
+            "vowel": "ua",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "ว is part of the vowel",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "เอง",
+          "say": "เอง",
+          "roman": "eeng",
+          "initial": "อ",
+          "vowel": "เ◌",
+          "final": "ง",
+          "note": "เ 写在前面却在后面读；อ 作声母不发音",
+          "sound": {
+            "initial": "",
+            "vowel": "ee",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the consonant but read after it; อ as an initial is silent",
+          "vowelKey": "ee"
+        }
+      ]
     },
     {
       "thai": "ทำให้มาก",
       "roman": "tham-hâi-mâak",
       "zh": "多多地做",
-      "en": "do a lot"
+      "en": "do a lot",
+      "parts": [
+        {
+          "thai": "ทำ",
+          "say": "ทำ",
+          "roman": "tham",
+          "initial": "ท",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am，自带 m 尾音",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "ำ reads am and has its own m ending",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "ให้",
+          "say": "ให้",
+          "roman": "hâi",
+          "initial": "ห",
+          "vowel": "ใ◌",
+          "mark": "้",
+          "note": "ใ 写在前面却在后面读",
+          "sound": {
+            "initial": "h",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "มาก",
+          "say": "มาก",
+          "roman": "mâak",
+          "initial": "ม",
+          "vowel": "◌า",
+          "final": "ก",
+          "note": "ก 作尾音读 k",
+          "sound": {
+            "initial": "m",
+            "vowel": "aa",
+            "final": "k",
+            "tone": 3
+          },
+          "noteEn": "ก as a final reads k",
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "ไม่ใช่ว่า",
       "roman": "mâi-châi-wâa",
       "zh": "并不是说",
-      "en": "it's not that"
+      "en": "it's not that",
+      "parts": [
+        {
+          "thai": "ไม่",
+          "say": "ไม่",
+          "roman": "mâi",
+          "initial": "ม",
+          "vowel": "ไ◌",
+          "mark": "่",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ใช่",
+          "say": "ใช่",
+          "roman": "châi",
+          "initial": "ช",
+          "vowel": "ใ◌",
+          "mark": "่",
+          "note": "ใ 写在前面却在后面读",
+          "sound": {
+            "initial": "ch",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ว่า",
+          "say": "ว่า",
+          "roman": "wâa",
+          "initial": "ว",
+          "vowel": "◌า",
+          "mark": "่",
+          "sound": {
+            "initial": "w",
+            "vowel": "aa",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "อยากได้",
       "roman": "yàak-dâai",
       "zh": "想要",
-      "en": "want"
+      "en": "want",
+      "parts": [
+        {
+          "thai": "อยาก",
+          "say": "อยาก",
+          "roman": "yàak",
+          "initial": "อย",
+          "vowel": "◌า",
+          "final": "ก",
+          "note": "อ 不发音，只管声调",
+          "sound": {
+            "initial": "y",
+            "vowel": "aa",
+            "final": "k",
+            "tone": 2
+          },
+          "noteEn": "อ is silent; it only sets the tone",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "ไปที่",
       "roman": "pai-thîi",
       "zh": "朝向",
-      "en": "toward"
+      "en": "toward",
+      "parts": [
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        }
+      ]
     },
     {
       "thai": "การที่จะ",
       "roman": "kaan-thîi-jà",
       "zh": "要去",
-      "en": "in order to"
+      "en": "in order to",
+      "parts": [
+        {
+          "thai": "การ",
+          "say": "การ",
+          "roman": "kaan",
+          "initial": "ก",
+          "vowel": "◌า",
+          "final": "ร",
+          "note": "ร 作尾音读 n",
+          "sound": {
+            "initial": "k",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "ร as a final consonant reads n",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "จะ",
+          "say": "จะ",
+          "roman": "jà",
+          "initial": "จ",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "j",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        }
+      ]
     },
     {
       "thai": "ที่อื่น",
       "roman": "thîi-ùuen",
       "zh": "别处",
-      "en": "somewhere else"
+      "en": "somewhere else",
+      "parts": [
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "อื่น",
+          "say": "อื่น",
+          "roman": "ùuen",
+          "initial": "อ",
+          "vowel": "◌ื",
+          "final": "น",
+          "mark": "่",
+          "sound": {
+            "initial": "",
+            "vowel": "uue",
+            "final": "n",
+            "tone": 2
+          },
+          "vowelKey": "uue"
+        }
+      ]
     },
     {
       "thai": "ย่อหย่อนไป",
       "roman": "yâw-yàwn-pai",
       "zh": "太松懈",
-      "en": "too lax"
+      "en": "too lax",
+      "parts": [
+        {
+          "thai": "ย่อ",
+          "say": "ย่อ",
+          "roman": "yâw",
+          "initial": "ย",
+          "vowel": "◌อ",
+          "mark": "่",
+          "note": "อ 在这里是元音 aw",
+          "sound": {
+            "initial": "y",
+            "vowel": "aaw",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "Here อ is the vowel aw",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "หย่อน",
+          "say": "หย่อน",
+          "roman": "yàwn",
+          "initial": "หย",
+          "vowel": "◌อ",
+          "final": "น",
+          "mark": "่",
+          "note": "ห 不发音，只管声调",
+          "sound": {
+            "initial": "y",
+            "vowel": "aaw",
+            "final": "n",
+            "tone": 2
+          },
+          "noteEn": "ห is silent and only controls the tone",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "คำนึง",
       "roman": "kham-nueng",
       "zh": "一个词",
-      "en": "one word"
+      "en": "one word",
+      "parts": [
+        {
+          "thai": "คำ",
+          "say": "คำ",
+          "roman": "kham",
+          "initial": "ค",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am，自带 m 尾音",
+          "sound": {
+            "initial": "kh",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "ำ reads am and has its own m ending",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "นึง",
+          "say": "นึง",
+          "roman": "nueng",
+          "initial": "น",
+          "vowel": "◌ึ",
+          "final": "ง",
+          "sound": {
+            "initial": "n",
+            "vowel": "ue",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "ue"
+        }
+      ]
     },
     {
       "thai": "อยู่กับ",
       "roman": "yùu-kàp",
       "zh": "和…在一起",
-      "en": "stay with"
+      "en": "stay with",
+      "parts": [
+        {
+          "thai": "อยู่",
+          "say": "อยู่",
+          "roman": "yùu",
+          "initial": "อย",
+          "vowel": "◌ู",
+          "mark": "่",
+          "note": "อ 不发音，只管声调",
+          "sound": {
+            "initial": "y",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is silent; it only sets the tone",
+          "vowelKey": "uu"
+        },
+        {
+          "thai": "กับ",
+          "say": "กับ",
+          "roman": "kàp",
+          "initial": "ก",
+          "vowel": "◌ั◌",
+          "final": "บ",
+          "note": "บ 作尾音读 p",
+          "sound": {
+            "initial": "k",
+            "vowel": "a",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "บ as a final reads p",
+          "vowelKey": "a"
+        }
+      ]
     },
     {
       "thai": "เนื้อกับตัว",
       "roman": "núea-kàp-tua",
       "zh": "自己（身与己）",
-      "en": "oneself"
+      "en": "oneself",
+      "parts": [
+        {
+          "thai": "เนื้อ",
+          "say": "เนื้อ",
+          "roman": "núea",
+          "initial": "น",
+          "vowel": "เ◌ือ",
+          "mark": "้",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "n",
+            "vowel": "uea",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "uea"
+        },
+        {
+          "thai": "กับ",
+          "say": "กับ",
+          "roman": "kàp",
+          "initial": "ก",
+          "vowel": "◌ั◌",
+          "final": "บ",
+          "note": "บ 作尾音读 p",
+          "sound": {
+            "initial": "k",
+            "vowel": "a",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "บ as a final reads p",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ตัว",
+          "say": "ตัว",
+          "roman": "tua",
+          "initial": "ต",
+          "vowel": "◌ัว",
+          "note": "ว 是元音的一部分",
+          "sound": {
+            "initial": "t",
+            "vowel": "ua",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "ว is part of the vowel",
+          "vowelKey": "ua"
+        }
+      ]
     },
     {
       "thai": "ลืมเนื้อลืมตัว",
       "roman": "luuem-núea-luuem-tua",
       "zh": "忘记自己",
-      "en": "forget oneself"
+      "en": "forget oneself",
+      "parts": [
+        {
+          "thai": "ลืม",
+          "say": "ลืม",
+          "roman": "luuem",
+          "initial": "ล",
+          "vowel": "◌ื",
+          "final": "ม",
+          "sound": {
+            "initial": "l",
+            "vowel": "uue",
+            "final": "m",
+            "tone": 1
+          },
+          "vowelKey": "uue"
+        },
+        {
+          "thai": "เนื้อ",
+          "say": "เนื้อ",
+          "roman": "núea",
+          "initial": "น",
+          "vowel": "เ◌ือ",
+          "mark": "้",
+          "note": "เ 写在前面，在 น 后面读；อ 是元音的一部分",
+          "sound": {
+            "initial": "n",
+            "vowel": "uea",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "เ is written before the consonant but read after น; อ is part of the vowel",
+          "vowelKey": "uea"
+        },
+        {
+          "thai": "ลืม",
+          "say": "ลืม",
+          "roman": "luuem",
+          "initial": "ล",
+          "vowel": "◌ื",
+          "final": "ม",
+          "sound": {
+            "initial": "l",
+            "vowel": "uue",
+            "final": "m",
+            "tone": 1
+          },
+          "vowelKey": "uue"
+        },
+        {
+          "thai": "ตัว",
+          "say": "ตัว",
+          "roman": "tua",
+          "initial": "ต",
+          "vowel": "◌ัว",
+          "note": "ว 是元音的一部分，不是尾音",
+          "sound": {
+            "initial": "t",
+            "vowel": "ua",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "ว is part of the vowel, not a final consonant",
+          "vowelKey": "ua"
+        }
+      ]
     },
     {
       "thai": "ให้มากๆ",
@@ -64498,19 +64415,123 @@
       "thai": "หายโกรธ",
       "roman": "hǎai-kròot",
       "zh": "生气消失",
-      "en": "anger gone"
+      "en": "anger gone",
+      "parts": [
+        {
+          "thai": "หาย",
+          "say": "หาย",
+          "roman": "hǎai",
+          "initial": "ห",
+          "vowel": "◌า",
+          "final": "ย",
+          "note": "ย 作尾音读 i",
+          "sound": {
+            "initial": "h",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 5
+          },
+          "noteEn": "Final ย reads i.",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "โกรธ",
+          "say": "โกรธ",
+          "roman": "kròot",
+          "initial": "กร",
+          "vowel": "โ◌",
+          "final": "ธ",
+          "note": "โ 写在前面，在 กร 后面读；ธ 作尾音读 t",
+          "sound": {
+            "initial": "kr",
+            "vowel": "oo",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "โ is written before the consonants but read after กร; ธ as a final reads t",
+          "vowelKey": "oo"
+        }
+      ]
     },
     {
       "thai": "ที่จะ",
       "roman": "thîi-jà",
       "zh": "于去",
-      "en": "to"
+      "en": "to",
+      "parts": [
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "จะ",
+          "say": "จะ",
+          "roman": "jà",
+          "initial": "จ",
+          "vowel": "◌ะ",
+          "note": "จ 读 j",
+          "sound": {
+            "initial": "j",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "จ reads as j",
+          "vowelKey": "a"
+        }
+      ]
     },
     {
       "thai": "ตายไป",
       "roman": "taai-pai",
       "zh": "死去",
-      "en": "die"
+      "en": "die",
+      "parts": [
+        {
+          "thai": "ตาย",
+          "say": "ตาย",
+          "roman": "taai",
+          "initial": "ต",
+          "vowel": "◌า",
+          "final": "ย",
+          "note": "ย 作尾音读 i",
+          "sound": {
+            "initial": "t",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "Final ย reads i.",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面，在 ป 后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after ป",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "ทั้ง4",
@@ -64522,55 +64543,499 @@
       "thai": "คิดว่า",
       "roman": "khít-wâa",
       "zh": "认为",
-      "en": "think that"
+      "en": "think that",
+      "parts": [
+        {
+          "thai": "คิด",
+          "say": "คิด",
+          "roman": "khít",
+          "initial": "ค",
+          "vowel": "◌ิ",
+          "final": "ด",
+          "note": "ด 作尾音读 t",
+          "sound": {
+            "initial": "kh",
+            "vowel": "i",
+            "final": "t",
+            "tone": 4
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "i"
+        },
+        {
+          "thai": "ว่า",
+          "say": "ว่า",
+          "roman": "wâa",
+          "initial": "ว",
+          "vowel": "◌า",
+          "mark": "่",
+          "sound": {
+            "initial": "w",
+            "vowel": "aa",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "ดีที่สุด",
       "roman": "dii-thîi-sùt",
       "zh": "最好",
-      "en": "the best"
+      "en": "the best",
+      "parts": [
+        {
+          "thai": "ดี",
+          "say": "ดี",
+          "roman": "dii",
+          "initial": "ด",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "d",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "สุด",
+          "say": "สุด",
+          "roman": "sùt",
+          "initial": "ส",
+          "vowel": "◌ุ",
+          "final": "ด",
+          "note": "ด 作尾音读 t",
+          "sound": {
+            "initial": "s",
+            "vowel": "u",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "u"
+        }
+      ]
     },
     {
       "thai": "แย่ที่สุด",
       "roman": "yâe-thîi-sùt",
       "zh": "最糟",
-      "en": "the worst"
+      "en": "the worst",
+      "parts": [
+        {
+          "thai": "แย่",
+          "say": "แย่",
+          "roman": "yâe",
+          "initial": "ย",
+          "vowel": "แ◌",
+          "mark": "่",
+          "note": "แ 写在前面，在辅音后面读",
+          "sound": {
+            "initial": "y",
+            "vowel": "aae",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "แ is written before the consonant but read after it",
+          "vowelKey": "aae"
+        },
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "สุด",
+          "say": "สุด",
+          "roman": "sùt",
+          "initial": "ส",
+          "vowel": "◌ุ",
+          "final": "ด",
+          "note": "ด 作尾音读 t",
+          "sound": {
+            "initial": "s",
+            "vowel": "u",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "u"
+        }
+      ]
     },
     {
       "thai": "ไปเกิด",
       "roman": "pai-kòet",
       "zh": "去投生",
-      "en": "go be born"
+      "en": "go be born",
+      "parts": [
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面，在辅音后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "เกิด",
+          "say": "เกิด",
+          "roman": "kòet",
+          "initial": "ก",
+          "vowel": "เ◌ิ",
+          "final": "ด",
+          "note": "เ 写在前面，在辅音后面读；ด 作尾音读 t",
+          "sound": {
+            "initial": "k",
+            "vowel": "ooe",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "เ is written before the consonant but read after it; ด as a final reads t",
+          "vowelKey": "ooe"
+        }
+      ]
     },
     {
       "thai": "แต่ละอย่างนั้น",
       "roman": "tàe-lá-yàang-nán",
       "zh": "每一种",
-      "en": "each kind"
+      "en": "each kind",
+      "parts": [
+        {
+          "thai": "แต่",
+          "say": "แต่",
+          "roman": "tàe",
+          "initial": "ต",
+          "vowel": "แ◌",
+          "mark": "่",
+          "note": "แ 写在前面，在辅音后面读",
+          "sound": {
+            "initial": "t",
+            "vowel": "aae",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "แ is written before the consonant but read after it",
+          "vowelKey": "aae"
+        },
+        {
+          "thai": "ละ",
+          "say": "ละ",
+          "roman": "lá",
+          "initial": "ล",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "l",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "อย่าง",
+          "say": "อย่าง",
+          "roman": "yàang",
+          "initial": "อย",
+          "vowel": "◌า",
+          "final": "ง",
+          "mark": "่",
+          "note": "อ 不发音，只带 ย 的声调",
+          "sound": {
+            "initial": "y",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 2
+          },
+          "noteEn": "อ is silent and only carries the tone for ย",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "นั้น",
+          "say": "นั้น",
+          "roman": "nán",
+          "initial": "น",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "n",
+            "tone": 4
+          },
+          "vowelKey": "a"
+        }
+      ]
     },
     {
       "thai": "ร้ายแรงที่สุด",
       "roman": "ráai-raeng-thîi-sùt",
       "zh": "最严重",
-      "en": "the most severe"
+      "en": "the most severe",
+      "parts": [
+        {
+          "thai": "ร้าย",
+          "say": "ร้าย",
+          "roman": "ráai",
+          "initial": "ร",
+          "vowel": "◌า",
+          "final": "ย",
+          "mark": "้",
+          "note": "ย 作尾音读 i",
+          "sound": {
+            "initial": "r",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 4
+          },
+          "noteEn": "Final ย reads i.",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "แรง",
+          "say": "แรง",
+          "roman": "raeng",
+          "initial": "ร",
+          "vowel": "แ◌",
+          "final": "ง",
+          "note": "แ 写在前面，在辅音后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "aae",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "แ is written before the consonant but read after it",
+          "vowelKey": "aae"
+        },
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "สุด",
+          "say": "สุด",
+          "roman": "sùt",
+          "initial": "ส",
+          "vowel": "◌ุ",
+          "final": "ด",
+          "note": "ด 作尾音读 t",
+          "sound": {
+            "initial": "s",
+            "vowel": "u",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "u"
+        }
+      ]
     },
     {
       "thai": "ยากที่สุด",
       "roman": "yâak-thîi-sùt",
       "zh": "最难",
-      "en": "the hardest"
+      "en": "the hardest",
+      "parts": [
+        {
+          "thai": "ยาก",
+          "say": "ยาก",
+          "roman": "yâak",
+          "initial": "ย",
+          "vowel": "◌า",
+          "final": "ก",
+          "note": "ก 作尾音读 k",
+          "sound": {
+            "initial": "y",
+            "vowel": "aa",
+            "final": "k",
+            "tone": 3
+          },
+          "noteEn": "ก as a final reads k",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "สุด",
+          "say": "สุด",
+          "roman": "sùt",
+          "initial": "ส",
+          "vowel": "◌ุ",
+          "final": "ด",
+          "note": "ด 作尾音读 t",
+          "sound": {
+            "initial": "s",
+            "vowel": "u",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "u"
+        }
+      ]
     },
     {
       "thai": "องค์หนึ่ง",
       "roman": "ong-nùeng",
       "zh": "一位",
-      "en": "one (monk)"
+      "en": "one (monk)",
+      "parts": [
+        {
+          "thai": "องค์",
+          "say": "อง",
+          "roman": "ong",
+          "initial": "อ",
+          "final": "ง",
+          "silent": "ค์",
+          "note": "隐藏元音 o；ค์ 不发音",
+          "sound": {
+            "initial": "",
+            "vowel": "o",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o; ค์ is silent",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "หนึ่ง",
+          "say": "หนึ่ง",
+          "roman": "nùeng",
+          "initial": "หน",
+          "vowel": "◌ึ",
+          "final": "ง",
+          "mark": "่",
+          "note": "ห 不发音，只改声调",
+          "sound": {
+            "initial": "n",
+            "vowel": "ue",
+            "final": "ng",
+            "tone": 2
+          },
+          "noteEn": "ห is silent and only changes the tone",
+          "vowelKey": "ue"
+        }
+      ]
     },
     {
       "thai": "จำไม่ได้",
       "roman": "jam-mâi-dâai",
       "zh": "记不得",
-      "en": "cannot remember"
+      "en": "cannot remember",
+      "parts": [
+        {
+          "thai": "จำ",
+          "say": "จำ",
+          "roman": "jam",
+          "initial": "จ",
+          "vowel": "◌ำ",
+          "note": "◌ำ 读 am",
+          "sound": {
+            "initial": "j",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "◌ำ is read am",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "ไม่",
+          "say": "ไม่",
+          "roman": "mâi",
+          "initial": "ม",
+          "vowel": "ไ◌",
+          "mark": "่",
+          "note": "ไ 写在前面，在辅音后面读",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面，在辅音后面读；这里读长音",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it; here it is read long",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "ถูกเปล่า",
@@ -64582,127 +65047,1103 @@
       "thai": "อ่านเจอ",
       "roman": "àan-joe",
       "zh": "读到",
-      "en": "read, came across"
+      "en": "read, came across",
+      "parts": [
+        {
+          "thai": "อ่าน",
+          "say": "อ่าน",
+          "roman": "àan",
+          "initial": "อ",
+          "vowel": "◌า",
+          "final": "น",
+          "mark": "่",
+          "sound": {
+            "initial": "",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 2
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "เจอ",
+          "say": "เจอ",
+          "roman": "joe",
+          "initial": "จ",
+          "vowel": "เ◌อ",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "j",
+            "vowel": "ooe",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "ooe"
+        }
+      ]
     },
     {
       "thai": "ของเรา",
       "roman": "khǎwng-rao",
       "zh": "我们的",
-      "en": "our"
+      "en": "our",
+      "parts": [
+        {
+          "thai": "ของ",
+          "say": "ของ",
+          "roman": "khǎwng",
+          "initial": "ข",
+          "vowel": "◌อ",
+          "final": "ง",
+          "sound": {
+            "initial": "kh",
+            "vowel": "aaw",
+            "final": "ng",
+            "tone": 5
+          },
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "เรา",
+          "say": "เรา",
+          "roman": "rao",
+          "initial": "ร",
+          "vowel": "เ◌า",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "a",
+            "final": "w",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "ao"
+        }
+      ]
     },
     {
       "thai": "อันอื่น",
       "roman": "an-ùuen",
       "zh": "别的",
-      "en": "other ones"
+      "en": "other ones",
+      "parts": [
+        {
+          "thai": "อัน",
+          "say": "อัน",
+          "roman": "an",
+          "initial": "อ",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "อื่น",
+          "say": "อื่น",
+          "roman": "ùuen",
+          "initial": "อ",
+          "vowel": "◌ื",
+          "final": "น",
+          "mark": "่",
+          "sound": {
+            "initial": "",
+            "vowel": "uue",
+            "final": "n",
+            "tone": 2
+          },
+          "vowelKey": "uue"
+        }
+      ]
     },
     {
       "thai": "ไปเกิดเป็น",
       "roman": "pai-kòet-pen",
       "zh": "去投生为",
-      "en": "be reborn as"
+      "en": "be reborn as",
+      "parts": [
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "เกิด",
+          "say": "เกิด",
+          "roman": "kòet",
+          "initial": "ก",
+          "vowel": "เ◌ิ",
+          "final": "ด",
+          "note": "เ 写在前面却在后面读；ด 尾音读 t",
+          "sound": {
+            "initial": "k",
+            "vowel": "ooe",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "เ is written before the consonant but read after it; ด as a final reads t",
+          "vowelKey": "ooe"
+        },
+        {
+          "thai": "เป็น",
+          "say": "เป็น",
+          "roman": "pen",
+          "initial": "ป",
+          "vowel": "เ◌็◌",
+          "final": "น",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "e",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "e"
+        }
+      ]
     },
     {
       "thai": "หมาฝรั่ง",
       "roman": "mǎa-fà-ràng",
       "zh": "西方人的狗",
-      "en": "Westerner's dog"
+      "en": "Westerner's dog",
+      "parts": [
+        {
+          "thai": "หมา",
+          "say": "หมา",
+          "roman": "mǎa",
+          "initial": "หม",
+          "vowel": "◌า",
+          "note": "ห 不发音，只管声调",
+          "sound": {
+            "initial": "m",
+            "vowel": "aa",
+            "final": "",
+            "tone": 5
+          },
+          "noteEn": "ห is silent and only controls the tone",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ฝ",
+          "say": "ฝะ",
+          "roman": "fà",
+          "initial": "ฝ",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "f",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "รั่ง",
+          "say": "หรั่ง",
+          "roman": "ràng",
+          "initial": "ร",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "mark": "่",
+          "note": "读法特别，按 หรั่ง 读低调",
+          "sound": {
+            "initial": "r",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 2
+          },
+          "noteEn": "Irregular reading; read it as หรั่ง, with a low tone",
+          "vowelKey": "a"
+        }
+      ]
     },
     {
       "thai": "ไม่ได้ดีอะไร",
       "roman": "mâi-dâai-dii-à-rai",
       "zh": "没什么好的",
-      "en": "nothing good"
+      "en": "nothing good",
+      "parts": [
+        {
+          "thai": "ไม่",
+          "say": "ไม่",
+          "roman": "mâi",
+          "initial": "ม",
+          "vowel": "ไ◌",
+          "mark": "่",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面却在后面读；读长音 aai",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it; it reads as a long aai",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ดี",
+          "say": "ดี",
+          "roman": "dii",
+          "initial": "ด",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "d",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "อะ",
+          "say": "อะ",
+          "roman": "à",
+          "initial": "อ",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ไร",
+          "say": "ไร",
+          "roman": "rai",
+          "initial": "ร",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "ไม่มีทาง",
       "roman": "mâi-mii-thaang",
       "zh": "不可能",
-      "en": "no way"
+      "en": "no way",
+      "parts": [
+        {
+          "thai": "ไม่",
+          "say": "ไม่",
+          "roman": "mâi",
+          "initial": "ม",
+          "vowel": "ไ◌",
+          "mark": "่",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "มี",
+          "say": "มี",
+          "roman": "mii",
+          "initial": "ม",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "m",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "ทาง",
+          "say": "ทาง",
+          "roman": "thaang",
+          "initial": "ท",
+          "vowel": "◌า",
+          "final": "ง",
+          "sound": {
+            "initial": "th",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "ขึ้นได้",
       "roman": "khûen-dâai",
       "zh": "能够提高",
-      "en": "can improve"
+      "en": "can improve",
+      "parts": [
+        {
+          "thai": "ขึ้น",
+          "say": "ขึ้น",
+          "roman": "khûen",
+          "initial": "ข",
+          "vowel": "◌ึ",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "kh",
+            "vowel": "ue",
+            "final": "n",
+            "tone": 3
+          },
+          "vowelKey": "ue"
+        },
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面却在后面读；读长音 aai",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it; it reads as a long aai",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "ตัวเดียว",
       "roman": "tua-diao",
       "zh": "只一条",
-      "en": "only one"
+      "en": "only one",
+      "parts": [
+        {
+          "thai": "ตัว",
+          "say": "ตัว",
+          "roman": "tua",
+          "initial": "ต",
+          "vowel": "◌ัว",
+          "note": "ว 是元音的一部分",
+          "sound": {
+            "initial": "t",
+            "vowel": "ua",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "ว is part of the vowel",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "เดียว",
+          "say": "เดียว",
+          "roman": "diao",
+          "initial": "ด",
+          "vowel": "เ◌ีย",
+          "final": "ว",
+          "note": "เ 写在前面却在后面读；ว 尾音读 o",
+          "sound": {
+            "initial": "d",
+            "vowel": "ia",
+            "final": "w",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the consonant but read after it; ว as a final reads o",
+          "vowelKey": "ia"
+        }
+      ]
     },
     {
       "thai": "เลี้ยงไว้",
       "roman": "líang-wái",
       "zh": "养着",
-      "en": "keep raising"
+      "en": "keep raising",
+      "parts": [
+        {
+          "thai": "เลี้ยง",
+          "say": "เลี้ยง",
+          "roman": "líang",
+          "initial": "ล",
+          "vowel": "เ◌ีย",
+          "final": "ง",
+          "mark": "้",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "l",
+            "vowel": "ia",
+            "final": "ng",
+            "tone": 4
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "ia"
+        },
+        {
+          "thai": "ไว้",
+          "say": "ไว้",
+          "roman": "wái",
+          "initial": "ว",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "w",
+            "vowel": "a",
+            "final": "y",
+            "tone": 4
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "ไปเก็บมา",
       "roman": "pai-kèp-maa",
       "zh": "去捡回来",
-      "en": "went and picked up"
+      "en": "went and picked up",
+      "parts": [
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "เก็บ",
+          "say": "เก็บ",
+          "roman": "kèp",
+          "initial": "ก",
+          "vowel": "เ◌็",
+          "final": "บ",
+          "note": "เ 写在前面却在后面读；บ 尾音读 p",
+          "sound": {
+            "initial": "k",
+            "vowel": "e",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "เ is written before the consonant but read after it; บ as a final reads p",
+          "vowelKey": "e"
+        },
+        {
+          "thai": "มา",
+          "say": "มา",
+          "roman": "maa",
+          "initial": "ม",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "m",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "สมัยนั้น",
       "roman": "sà-mǎi-nán",
       "zh": "那时候",
-      "en": "at that time"
+      "en": "at that time",
+      "parts": [
+        {
+          "thai": "ส",
+          "say": "สะ",
+          "roman": "sà",
+          "initial": "ส",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "มัย",
+          "say": "หมัย",
+          "roman": "mǎi",
+          "initial": "ม",
+          "vowel": "◌ัย",
+          "note": "跟着前面的 ส 读升调；ย 是元音的一部分",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "y",
+            "tone": 5
+          },
+          "noteEn": "Takes the rising tone from the ส in front; ย is part of the vowel",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "นั้น",
+          "say": "นั้น",
+          "roman": "nán",
+          "initial": "น",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "n",
+            "tone": 4
+          },
+          "vowelKey": "a"
+        }
+      ]
     },
     {
       "thai": "เรียนอยู่",
       "roman": "rian-yùu",
       "zh": "在读书",
-      "en": "be studying"
+      "en": "be studying",
+      "parts": [
+        {
+          "thai": "เรียน",
+          "say": "เรียน",
+          "roman": "rian",
+          "initial": "ร",
+          "vowel": "เ◌ีย",
+          "final": "น",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "ia",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "ia"
+        },
+        {
+          "thai": "อยู่",
+          "say": "อยู่",
+          "roman": "yùu",
+          "initial": "อย",
+          "vowel": "◌ู",
+          "mark": "่",
+          "note": "อ 只带声调，不发音",
+          "sound": {
+            "initial": "y",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is silent and only carries the tone",
+          "vowelKey": "uu"
+        }
+      ]
     },
     {
       "thai": "อย่างมีสติ",
       "roman": "yàang-mii-sà-tì",
       "zh": "带着觉性",
-      "en": "with mindfulness"
+      "en": "with mindfulness",
+      "parts": [
+        {
+          "thai": "อย่าง",
+          "say": "อย่าง",
+          "roman": "yàang",
+          "initial": "อย",
+          "vowel": "◌า",
+          "final": "ง",
+          "mark": "่",
+          "note": "อ 只带声调，不发音",
+          "sound": {
+            "initial": "y",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 2
+          },
+          "noteEn": "อ is silent and only carries the tone",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "มี",
+          "say": "มี",
+          "roman": "mii",
+          "initial": "ม",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "m",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "ส",
+          "say": "สะ",
+          "roman": "sà",
+          "initial": "ส",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ติ",
+          "say": "ติ",
+          "roman": "tì",
+          "initial": "ต",
+          "vowel": "◌ิ",
+          "sound": {
+            "initial": "t",
+            "vowel": "i",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "i"
+        }
+      ]
     },
     {
       "thai": "ไปตาย",
       "roman": "pai-taai",
       "zh": "死去",
-      "en": "die off"
+      "en": "die off",
+      "parts": [
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ตาย",
+          "say": "ตาย",
+          "roman": "taai",
+          "initial": "ต",
+          "vowel": "◌า",
+          "final": "ย",
+          "note": "ย 尾音读 i",
+          "sound": {
+            "initial": "t",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ย as a final reads i",
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "อยู่ท่ามกลาง",
       "roman": "yùu-thâam-klaang",
       "zh": "在…当中",
-      "en": "among"
+      "en": "among",
+      "parts": [
+        {
+          "thai": "อยู่",
+          "say": "อยู่",
+          "roman": "yùu",
+          "initial": "อย",
+          "vowel": "◌ู",
+          "mark": "่",
+          "note": "อ 只带声调，不发音",
+          "sound": {
+            "initial": "y",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is silent and only carries the tone",
+          "vowelKey": "uu"
+        },
+        {
+          "thai": "ท่าม",
+          "say": "ท่าม",
+          "roman": "thâam",
+          "initial": "ท",
+          "vowel": "◌า",
+          "final": "ม",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "aa",
+            "final": "m",
+            "tone": 3
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "กลาง",
+          "say": "กลาง",
+          "roman": "klaang",
+          "initial": "กล",
+          "vowel": "◌า",
+          "final": "ง",
+          "sound": {
+            "initial": "kl",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "คนแปลกหน้า",
       "roman": "khon-plàek-nâa",
       "zh": "陌生人",
-      "en": "strangers"
+      "en": "strangers",
+      "parts": [
+        {
+          "thai": "คน",
+          "say": "คน",
+          "roman": "khon",
+          "initial": "ค",
+          "final": "น",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "kh",
+            "vowel": "o",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "แปลก",
+          "say": "แปลก",
+          "roman": "plàek",
+          "initial": "ปล",
+          "vowel": "แ◌",
+          "final": "ก",
+          "note": "แ 写在前面，在后面读；ปล 是复辅音",
+          "sound": {
+            "initial": "pl",
+            "vowel": "aae",
+            "final": "k",
+            "tone": 2
+          },
+          "noteEn": "แ is written before the consonant but read after it; ปล is a consonant cluster",
+          "vowelKey": "aae"
+        },
+        {
+          "thai": "หน้า",
+          "say": "หน้า",
+          "roman": "nâa",
+          "initial": "หน",
+          "vowel": "◌า",
+          "mark": "้",
+          "note": "ห 不发音，只抬高声调",
+          "sound": {
+            "initial": "n",
+            "vowel": "aa",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "ห is silent and only raises the tone",
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "อะไรอย่าเงี้ย",
       "roman": "à-rai-yàa-ngía",
       "zh": "之类的",
-      "en": "or the like"
+      "en": "or the like",
+      "parts": [
+        {
+          "thai": "อะ",
+          "say": "อะ",
+          "roman": "à",
+          "initial": "อ",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ไร",
+          "say": "ไร",
+          "roman": "rai",
+          "initial": "ร",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面，在后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "อย่า",
+          "say": "อย่า",
+          "roman": "yàa",
+          "initial": "อย",
+          "vowel": "◌า",
+          "mark": "่",
+          "note": "อ 不发音，只让 ย 读低声调的 yàa",
+          "sound": {
+            "initial": "y",
+            "vowel": "aa",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is silent and only makes ย read with the low tone, yàa",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "เงี้ย",
+          "say": "เงี้ย",
+          "roman": "ngía",
+          "initial": "ง",
+          "vowel": "เ◌ีย",
+          "mark": "้",
+          "note": "เ 写在前面，在后面读；ย 是元音的一部分",
+          "sound": {
+            "initial": "ng",
+            "vowel": "ia",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "เ is written before the consonant but read after it; ย is part of the vowel",
+          "vowelKey": "ia"
+        }
+      ]
     },
     {
       "thai": "เอาไปวาง",
       "roman": "ao-pai-waang",
       "zh": "拿去放",
-      "en": "take and place"
+      "en": "take and place",
+      "parts": [
+        {
+          "thai": "เอา",
+          "say": "เอา",
+          "roman": "ao",
+          "initial": "อ",
+          "vowel": "เ◌า",
+          "note": "เ 写在前面，在后面读；อ 是声母，不发音只占位",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "w",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the consonant but read after it; อ is the initial, silent, just a placeholder",
+          "vowelKey": "ao"
+        },
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面，在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "วาง",
+          "say": "วาง",
+          "roman": "waang",
+          "initial": "ว",
+          "vowel": "◌า",
+          "final": "ง",
+          "sound": {
+            "initial": "w",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "ได้กลิ่น",
       "roman": "dâai-klìn",
       "zh": "闻到",
-      "en": "smell"
+      "en": "smell",
+      "parts": [
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面，在后面读",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "กลิ่น",
+          "say": "กลิ่น",
+          "roman": "klìn",
+          "initial": "กล",
+          "vowel": "◌ิ",
+          "final": "น",
+          "mark": "่",
+          "note": "กล 是复辅音",
+          "sound": {
+            "initial": "kl",
+            "vowel": "i",
+            "final": "n",
+            "tone": 2
+          },
+          "noteEn": "กล is a consonant cluster",
+          "vowelKey": "i"
+        }
+      ]
     },
     {
       "thai": "เกิดขึ้นได้",
       "roman": "kòet-khûen-dâai",
       "zh": "能生起",
-      "en": "can arise"
+      "en": "can arise",
+      "parts": [
+        {
+          "thai": "เกิด",
+          "say": "เกิด",
+          "roman": "kòet",
+          "initial": "ก",
+          "vowel": "เ◌ิ",
+          "final": "ด",
+          "note": "เ 写在前面，在后面读；尾音 ด 读 t",
+          "sound": {
+            "initial": "k",
+            "vowel": "ooe",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "เ is written before the consonant but read after it; the final ด reads t",
+          "vowelKey": "ooe"
+        },
+        {
+          "thai": "ขึ้น",
+          "say": "ขึ้น",
+          "roman": "khûen",
+          "initial": "ข",
+          "vowel": "◌ึ",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "kh",
+            "vowel": "ue",
+            "final": "n",
+            "tone": 3
+          },
+          "vowelKey": "ue"
+        },
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面，在后面读",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "สอนไม่ได้",
@@ -64726,67 +66167,381 @@
       "thai": "แรง",
       "roman": "raeng",
       "zh": "强",
-      "en": "strong"
+      "en": "strong",
+      "parts": [
+        {
+          "thai": "แรง",
+          "say": "แรง",
+          "roman": "raeng",
+          "initial": "ร",
+          "vowel": "แ◌",
+          "final": "ง",
+          "note": "แ写在前面，在ร后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "aae",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "แ is written before the consonant but read after ร",
+          "vowelKey": "aae"
+        }
+      ]
     },
     {
       "thai": "ฟัง",
       "roman": "fang",
       "zh": "听",
-      "en": "listen"
+      "en": "listen",
+      "parts": [
+        {
+          "thai": "ฟัง",
+          "say": "ฟัง",
+          "roman": "fang",
+          "initial": "ฟ",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "sound": {
+            "initial": "f",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        }
+      ]
     },
     {
       "thai": "บาง",
       "roman": "baang",
       "zh": "某些",
-      "en": "some"
+      "en": "some",
+      "parts": [
+        {
+          "thai": "บาง",
+          "say": "บาง",
+          "roman": "baang",
+          "initial": "บ",
+          "vowel": "◌า",
+          "final": "ง",
+          "sound": {
+            "initial": "b",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "ชนิด",
       "roman": "chá-nít",
       "zh": "种类",
-      "en": "kind"
+      "en": "kind",
+      "parts": [
+        {
+          "thai": "ช",
+          "say": "ชะ",
+          "roman": "chá",
+          "initial": "ช",
+          "note": "隐藏的元音 a",
+          "sound": {
+            "initial": "ch",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "นิด",
+          "say": "นิด",
+          "roman": "nít",
+          "initial": "น",
+          "vowel": "◌ิ",
+          "final": "ด",
+          "note": "ด作尾音读 t",
+          "sound": {
+            "initial": "n",
+            "vowel": "i",
+            "final": "t",
+            "tone": 4
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "i"
+        }
+      ]
     },
     {
       "thai": "ทำอะไร",
       "roman": "tham-à-rai",
       "zh": "做各样",
-      "en": "do whatever"
+      "en": "do whatever",
+      "parts": [
+        {
+          "thai": "ทำ",
+          "say": "ทำ",
+          "roman": "tham",
+          "initial": "ท",
+          "vowel": "◌ำ",
+          "note": "ำ读 am",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "ำ reads am",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "อะ",
+          "say": "อะ",
+          "roman": "à",
+          "initial": "อ",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ไร",
+          "say": "ไร",
+          "roman": "rai",
+          "initial": "ร",
+          "vowel": "ไ◌",
+          "note": "ไ写在前面，在ร后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after ร",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "ไหว้",
       "roman": "wâi",
       "zh": "礼拜",
-      "en": "pay respects"
+      "en": "pay respects",
+      "parts": [
+        {
+          "thai": "ไหว้",
+          "say": "ไหว้",
+          "roman": "wâi",
+          "initial": "หว",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ห不发音，只带声调；ไ写在前面，在后面读",
+          "sound": {
+            "initial": "w",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ห is silent and only carries the tone; ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "สวดมนต์",
       "roman": "sùat-mon",
       "zh": "诵经",
-      "en": "chant"
+      "en": "chant",
+      "parts": [
+        {
+          "thai": "สวด",
+          "say": "สวด",
+          "roman": "sùat",
+          "initial": "ส",
+          "vowel": "◌ว◌",
+          "final": "ด",
+          "note": "ว当元音 ua；ด作尾音读 t",
+          "sound": {
+            "initial": "s",
+            "vowel": "ua",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ว acts as the vowel ua; ด as a final reads t",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "มนต์",
+          "say": "มน",
+          "roman": "mon",
+          "initial": "ม",
+          "final": "น",
+          "silent": "ต์",
+          "note": "隐藏的元音 o；ต์不发音",
+          "sound": {
+            "initial": "m",
+            "vowel": "o",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o; ต์ is silent",
+          "vowelKey": "o"
+        }
+      ]
     },
     {
       "thai": "ทุกวัน",
       "roman": "thúk-wan",
       "zh": "每天",
-      "en": "every day"
+      "en": "every day",
+      "parts": [
+        {
+          "thai": "ทุก",
+          "say": "ทุก",
+          "roman": "thúk",
+          "initial": "ท",
+          "vowel": "◌ุ",
+          "final": "ก",
+          "note": "ก作尾音读 k",
+          "sound": {
+            "initial": "th",
+            "vowel": "u",
+            "final": "k",
+            "tone": 4
+          },
+          "noteEn": "ก as a final reads k",
+          "vowelKey": "u"
+        },
+        {
+          "thai": "วัน",
+          "say": "วัน",
+          "roman": "wan",
+          "initial": "ว",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "sound": {
+            "initial": "w",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        }
+      ]
     },
     {
       "thai": "สู่",
       "roman": "sùu",
       "zh": "到",
-      "en": "to"
+      "en": "to",
+      "parts": [
+        {
+          "thai": "สู่",
+          "say": "สู่",
+          "roman": "sùu",
+          "initial": "ส",
+          "vowel": "◌ู",
+          "mark": "่",
+          "sound": {
+            "initial": "s",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "uu"
+        }
+      ]
     },
     {
       "thai": "ภพภูมิ",
       "roman": "phóp-phuum",
       "zh": "生存界",
-      "en": "realm"
+      "en": "realm",
+      "parts": [
+        {
+          "thai": "ภพ",
+          "say": "ภพ",
+          "roman": "phóp",
+          "initial": "ภ",
+          "final": "พ",
+          "note": "隐藏元音 o；พ 尾音读 p",
+          "sound": {
+            "initial": "ph",
+            "vowel": "o",
+            "final": "p",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel o; final พ reads p",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "ภูมิ",
+          "say": "ภูม",
+          "roman": "phuum",
+          "initial": "ภ",
+          "vowel": "◌ู",
+          "final": "ม",
+          "silent": "ิ",
+          "note": "ิ 不发音",
+          "sound": {
+            "initial": "ph",
+            "vowel": "uu",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "ิ is not pronounced as a separate sound",
+          "vowelKey": "uu"
+        }
+      ]
     },
     {
       "thai": "เรียนเรื่อง",
       "roman": "rian-rûeang",
       "zh": "说到",
-      "en": "speaking of"
+      "en": "speaking of",
+      "parts": [
+        {
+          "thai": "เรียน",
+          "say": "เรียน",
+          "roman": "rian",
+          "initial": "ร",
+          "vowel": "เ◌ีย",
+          "final": "น",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "ia",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "ia"
+        },
+        {
+          "thai": "เรื่อง",
+          "say": "เรื่อง",
+          "roman": "rûeang",
+          "initial": "ร",
+          "vowel": "เ◌ือ",
+          "final": "ง",
+          "mark": "่",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "uea",
+            "final": "ng",
+            "tone": 3
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "uea"
+        }
+      ]
     },
     {
       "thai": "ดีๆ",
@@ -64798,19 +66553,140 @@
       "thai": "แหละ",
       "roman": "làe",
       "zh": "（语气，强调）",
-      "en": "(emphasis)"
+      "en": "(emphasis)",
+      "parts": [
+        {
+          "thai": "แหละ",
+          "say": "แหละ",
+          "roman": "làe",
+          "initial": "หล",
+          "vowel": "แ◌ะ",
+          "note": "ห 不单独读，只提升声调；แ 写在前面却在后面读",
+          "sound": {
+            "initial": "l",
+            "vowel": "ae",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "ห is silent and only raises the tone; แ is written before the consonant but read after it",
+          "vowelKey": "ae"
+        }
+      ]
     },
     {
       "thai": "ตั้งอกตั้งใจ",
       "roman": "tâng-òk-tâng-jai",
       "zh": "用心",
-      "en": "dedicate heart"
+      "en": "dedicate heart",
+      "parts": [
+        {
+          "thai": "ตั้ง",
+          "say": "ตั้ง",
+          "roman": "tâng",
+          "initial": "ต",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "mark": "้",
+          "sound": {
+            "initial": "t",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 3
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "อก",
+          "say": "อก",
+          "roman": "òk",
+          "initial": "อ",
+          "final": "ก",
+          "note": "隐藏元音 o；ก 尾音读 k",
+          "sound": {
+            "initial": "",
+            "vowel": "o",
+            "final": "k",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel o; final ก reads k",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "ตั้ง",
+          "say": "ตั้ง",
+          "roman": "tâng",
+          "initial": "ต",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "mark": "้",
+          "sound": {
+            "initial": "t",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 3
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ใจ",
+          "say": "ใจ",
+          "roman": "jai",
+          "initial": "จ",
+          "vowel": "ใ◌",
+          "note": "ใ 写在前面却在后面读",
+          "sound": {
+            "initial": "j",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "หิวข้าว",
       "roman": "hǐu-khâao",
       "zh": "饿",
-      "en": "hungry"
+      "en": "hungry",
+      "parts": [
+        {
+          "thai": "หิว",
+          "say": "หิว",
+          "roman": "hǐu",
+          "initial": "ห",
+          "vowel": "◌ิ",
+          "final": "ว",
+          "note": "尾音 ว 读成 u",
+          "sound": {
+            "initial": "h",
+            "vowel": "i",
+            "final": "w",
+            "tone": 5
+          },
+          "noteEn": "Final ว is read u",
+          "vowelKey": "i"
+        },
+        {
+          "thai": "ข้าว",
+          "say": "ข้าว",
+          "roman": "khâao",
+          "initial": "ข",
+          "vowel": "◌า",
+          "final": "ว",
+          "mark": "้",
+          "note": "尾音 ว 读成 o",
+          "sound": {
+            "initial": "kh",
+            "vowel": "aa",
+            "final": "w",
+            "tone": 3
+          },
+          "noteEn": "Final ว is read o",
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "เดินเดินๆ",
@@ -64822,79 +66698,303 @@
       "thai": "ดวง",
       "roman": "duang",
       "zh": "（颗，量词）",
-      "en": "(classifier)"
+      "en": "(classifier)",
+      "parts": [
+        {
+          "thai": "ดวง",
+          "say": "ดวง",
+          "roman": "duang",
+          "initial": "ด",
+          "vowel": "◌ว◌",
+          "final": "ง",
+          "note": "ว 是元音 ua 的一部分",
+          "sound": {
+            "initial": "d",
+            "vowel": "ua",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "ว is part of the vowel ua",
+          "vowelKey": "ua"
+        }
+      ]
     },
     {
       "thai": "เท่านั้นเอง",
       "roman": "thâo-nán-eeng",
       "zh": "只（强调）",
-      "en": "only"
+      "en": "only",
+      "parts": [
+        {
+          "thai": "เท่า",
+          "say": "เท่า",
+          "roman": "thâo",
+          "initial": "ท",
+          "vowel": "เ◌า",
+          "mark": "่",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "w",
+            "tone": 3
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "ao"
+        },
+        {
+          "thai": "นั้น",
+          "say": "นั้น",
+          "roman": "nán",
+          "initial": "น",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "n",
+            "tone": 4
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "เอง",
+          "say": "เอง",
+          "roman": "eeng",
+          "initial": "อ",
+          "vowel": "เ◌",
+          "final": "ง",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "",
+            "vowel": "ee",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "ee"
+        }
+      ]
     },
     {
       "thai": "งดงาม",
       "roman": "ngót-ngaam",
       "zh": "美貌",
-      "en": "beautiful"
+      "en": "beautiful",
+      "parts": [
+        {
+          "thai": "งด",
+          "say": "งด",
+          "roman": "ngót",
+          "initial": "ง",
+          "final": "ด",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "ng",
+            "vowel": "o",
+            "final": "t",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "งาม",
+          "say": "งาม",
+          "roman": "ngaam",
+          "initial": "ง",
+          "vowel": "◌า",
+          "final": "ม",
+          "sound": {
+            "initial": "ng",
+            "vowel": "aa",
+            "final": "m",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "เพราะว่า",
       "roman": "phráw-wâa",
       "zh": "因为",
-      "en": "because"
+      "en": "because",
+      "parts": [
+        {
+          "thai": "เพราะ",
+          "say": "เพราะ",
+          "roman": "phráw",
+          "initial": "พร",
+          "vowel": "เ◌าะ",
+          "note": "เ 写在前面却在后面读，พร 是复辅音",
+          "sound": {
+            "initial": "phr",
+            "vowel": "aw",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "เ is written before the consonant but read after it; พร is a consonant cluster",
+          "vowelKey": "aw"
+        },
+        {
+          "thai": "ว่า",
+          "say": "ว่า",
+          "roman": "wâa",
+          "initial": "ว",
+          "vowel": "◌า",
+          "mark": "่",
+          "sound": {
+            "initial": "w",
+            "vowel": "aa",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "เกิดมา",
       "roman": "kòet-maa",
       "zh": "出生",
-      "en": "be born"
+      "en": "be born",
+      "parts": [
+        {
+          "thai": "เกิด",
+          "say": "เกิด",
+          "roman": "kòet",
+          "initial": "ก",
+          "vowel": "เ◌ิ",
+          "final": "ด",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "k",
+            "vowel": "ooe",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "ooe"
+        },
+        {
+          "thai": "มา",
+          "say": "มา",
+          "roman": "maa",
+          "initial": "ม",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "m",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "หน้าตา",
       "roman": "nâa-taa",
       "zh": "面孔",
-      "en": "face"
+      "en": "face",
+      "parts": [
+        {
+          "thai": "หน้า",
+          "say": "หน้า",
+          "roman": "nâa",
+          "initial": "หน",
+          "vowel": "◌า",
+          "mark": "้",
+          "note": "ห 不发音，只决定声调",
+          "sound": {
+            "initial": "n",
+            "vowel": "aa",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "ห is silent and only sets the tone",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ตา",
+          "say": "ตา",
+          "roman": "taa",
+          "initial": "ต",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "t",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
     },
     {
       "thai": "เชื่อ",
       "roman": "chûea",
       "zh": "相信",
-      "en": "believe"
+      "en": "believe",
+      "parts": [
+        {
+          "thai": "เชื่อ",
+          "say": "เชื่อ",
+          "roman": "chûea",
+          "initial": "ช",
+          "vowel": "เ◌ือ",
+          "mark": "่",
+          "note": "เ 写在前面却在后面读，อ 是元音的一部分",
+          "sound": {
+            "initial": "ch",
+            "vowel": "uea",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "เ is written first but read after the consonant. อ is part of the vowel.",
+          "vowelKey": "uea"
+        }
+      ]
     },
     {
       "thai": "ผลักดัน",
       "roman": "phlàk-dan",
       "zh": "推动",
-      "en": "push"
-    },
-    {
-      "thai": "เที่ยว",
-      "roman": "thîiao",
-      "zh": "到处",
-      "en": "wander"
-    },
-    {
-      "thai": "หา",
-      "roman": "hǎa",
-      "zh": "找",
-      "en": "find"
-    },
-    {
-      "thai": "ออกจาก",
-      "roman": "àawk-jàak",
-      "zh": "走出",
-      "en": "out of"
-    },
-    {
-      "thai": "อะไรก็",
-      "roman": "à-rai-kâw",
-      "zh": "反正（不管怎样）",
-      "en": "anyway"
-    },
-    {
-      "thai": "เท่านั้น",
-      "roman": "thâo-nán",
-      "zh": "只有",
-      "en": "only"
+      "en": "push",
+      "parts": [
+        {
+          "thai": "ผลัก",
+          "say": "ผลัก",
+          "roman": "phlàk",
+          "initial": "ผล",
+          "vowel": "◌ั◌",
+          "final": "ก",
+          "sound": {
+            "initial": "phl",
+            "vowel": "a",
+            "final": "k",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ดัน",
+          "say": "ดัน",
+          "roman": "dan",
+          "initial": "ด",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "sound": {
+            "initial": "d",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        }
+      ]
     }
   ],
   "files": [
@@ -67203,8 +69303,16 @@
       4556
     ],
     [
+      "读音/ไม่ รู้.mp3",
+      3788
+    ],
+    [
       "读音/ไม่ สบาย.mp3",
       4268
+    ],
+    [
+      "读音/ไม่ เข้าใจ.mp3",
+      4460
     ],
     [
       "读音/ไม่ ได้.mp3",
@@ -68007,6 +70115,10 @@
       3020
     ],
     [
+      "读音/拆读/งด.mp3",
+      1676
+    ],
+    [
       "读音/拆读/งั้น.mp3",
       2636
     ],
@@ -68079,6 +70191,10 @@
       2636
     ],
     [
+      "读音/拆读/ชะ.mp3",
+      2156
+    ],
+    [
       "读音/拆读/ชั่ว.mp3",
       2924
     ],
@@ -68117,6 +70233,14 @@
     [
       "读音/拆读/ฒะ.mp3",
       2060
+    ],
+    [
+      "读音/拆读/ดวง.mp3",
+      3020
+    ],
+    [
+      "读音/拆读/ดัน.mp3",
+      2828
     ],
     [
       "读音/拆读/ดาน.mp3",
@@ -68407,6 +70531,10 @@
       2828
     ],
     [
+      "读音/拆读/ผลัก.mp3",
+      1676
+    ],
+    [
       "读音/拆读/ผิด.mp3",
       1484
     ],
@@ -68477,6 +70605,10 @@
     [
       "读音/拆读/พ่อ.mp3",
       2732
+    ],
+    [
+      "读音/拆读/ฟัง.mp3",
+      2540
     ],
     [
       "读音/拆读/ฟุ้ง.mp3",
@@ -68759,6 +70891,10 @@
       1580
     ],
     [
+      "读音/拆读/สู่.mp3",
+      2828
+    ],
+    [
       "读音/拆读/สู้.mp3",
       2924
     ],
@@ -68831,6 +70967,10 @@
       2348
     ],
     [
+      "读音/拆读/หรั่ง.mp3",
+      2732
+    ],
+    [
       "读音/拆读/หรือ.mp3",
       2732
     ],
@@ -68873,6 +71013,10 @@
     [
       "读音/拆读/ฬา.mp3",
       2924
+    ],
+    [
+      "读音/拆读/อก.mp3",
+      1292
     ],
     [
       "读音/拆读/อง.mp3",
@@ -69005,6 +71149,10 @@
     [
       "读音/拆读/เฉย.mp3",
       3020
+    ],
+    [
+      "读音/拆读/เชื่อ.mp3",
+      2924
     ],
     [
       "读音/拆读/เด.mp3",
@@ -69227,7 +71375,15 @@
       2732
     ],
     [
+      "读音/拆读/แหละ.mp3",
+      1772
+    ],
+    [
       "读音/拆读/โกรด.mp3",
+      2444
+    ],
+    [
+      "读音/拆读/โกรธ.mp3",
       2444
     ],
     [
