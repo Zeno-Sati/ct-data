@@ -8258,6 +8258,10 @@
         {
           "clip": "62",
           "line": 2
+        },
+        {
+          "clip": "63",
+          "line": 2
         }
       ],
       "kind": "常用词",
@@ -8436,7 +8440,7 @@
       "zh": "不停地",
       "en": "searching",
       "title": "生起觉性去善道",
-      "no": 62,
+      "no": 63,
       "titleEn": "Only a Hungry Mind Can't Receive Merit: Mindfulness Arises, Then a Happy Realm",
       "count": 2,
       "examples": []
@@ -8447,10 +8451,15 @@
       "zh": "经过",
       "en": "pass by",
       "title": "生起觉性去善道",
-      "no": 62,
+      "no": 63,
       "titleEn": "Only a Hungry Mind Can't Receive Merit: Mindfulness Arises, Then a Happy Realm",
       "count": 4,
-      "examples": [],
+      "examples": [
+        {
+          "clip": "63",
+          "line": 0
+        }
+      ],
       "kind": "常用词",
       "detail": {
         "meaning": "指从某处经过、通过，或者时间、事情过去了。也可以指通过考试、关卡，或经历过某件事。",
@@ -10487,6 +10496,10 @@
       "examples": [
         {
           "clip": "53",
+          "line": 0
+        },
+        {
+          "clip": "63",
           "line": 0
         }
       ],
@@ -13349,6 +13362,10 @@
         {
           "clip": "40",
           "line": 1
+        },
+        {
+          "clip": "63",
+          "line": 0
         }
       ],
       "detail": {
@@ -25518,6 +25535,10 @@
         {
           "clip": "39",
           "line": 2
+        },
+        {
+          "clip": "63",
+          "line": 4
         }
       ],
       "detail": {
@@ -64581,6 +64602,965 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 14:26–14:49"
+    },
+    "63": {
+      "v": 1,
+      "no": 63,
+      "audio": "原话/063.mp3",
+      "length": 23.86,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 14:51–15:15",
+      "lines": [
+        {
+          "text": "后来高僧大德刚好经过那一带时说：“哦，",
+          "from": 1.04,
+          "to": 4.33,
+          "thai": "ต่อ มา พอ ครู บา อาจารย์ ท่าน ผ่าน ไป แถว นั้น อีก ท่าน บอก อ๋อ หาย ไป ละ",
+          "beats": [
+            {
+              "text": "ต่อ",
+              "at": 1.04
+            },
+            {
+              "text": "มา",
+              "at": 1.5,
+              "zh": "后来"
+            },
+            {
+              "text": "พอ",
+              "at": 1.66,
+              "zh": "刚好"
+            },
+            {
+              "text": "ครู",
+              "at": 2.08,
+              "zh": "高僧"
+            },
+            {
+              "text": "บา",
+              "at": 2.36
+            },
+            {
+              "text": "อาจารย์",
+              "at": 2.36,
+              "zh": "大德"
+            },
+            {
+              "text": "ท่าน",
+              "at": 2.8
+            },
+            {
+              "text": "ผ่าน",
+              "at": 2.94,
+              "zh": "经过"
+            },
+            {
+              "text": "ไป",
+              "at": 3.24
+            },
+            {
+              "text": "แถว",
+              "at": 3.38,
+              "zh": "那一带"
+            },
+            {
+              "text": "นั้น",
+              "at": 3.6,
+              "zh": "那一带"
+            },
+            {
+              "text": "อีก",
+              "at": 3.8
+            },
+            {
+              "text": "ท่าน",
+              "at": 4.06
+            },
+            {
+              "text": "บอก",
+              "at": 4.26,
+              "zh": "说"
+            },
+            {
+              "text": "อ๋อ",
+              "at": 4.44,
+              "zh": "哦"
+            },
+            {
+              "text": "หาย",
+              "at": 4.62,
+              "zh": "不见了"
+            },
+            {
+              "text": "ไป",
+              "at": 4.84,
+              "zh": "不见了"
+            },
+            {
+              "text": "ละ",
+              "at": 4.93
+            }
+          ],
+          "en": "Later, when the revered teacher passed by that area again, he said, \"Oh,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "后来",
+              "en": "later"
+            },
+            {
+              "n": 1,
+              "zh": "刚好",
+              "en": "when"
+            },
+            {
+              "n": 3,
+              "zh": "高僧大德",
+              "en": "revered teachers"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he/they (honorific)"
+            },
+            {
+              "n": 2,
+              "zh": "经过",
+              "en": "pass by"
+            },
+            {
+              "n": 2,
+              "zh": "那一带",
+              "en": "area there"
+            },
+            {
+              "n": 1,
+              "zh": "又",
+              "en": "again"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he (honorific)"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "say"
+            },
+            {
+              "n": 1,
+              "zh": "哦",
+              "en": "oh"
+            },
+            {
+              "n": 2,
+              "zh": "不见了",
+              "en": "disappear"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "他不见了",
+          "from": 4.33,
+          "to": 5.02,
+          "thai": "ต่อ มา พอ ครู บา อาจารย์ ท่าน ผ่าน ไป แถว นั้น อีก ท่าน บอก อ๋อ หาย ไป ละ",
+          "beats": [
+            {
+              "text": "ต่อ",
+              "at": 1.04
+            },
+            {
+              "text": "มา",
+              "at": 1.5,
+              "zh": "后来"
+            },
+            {
+              "text": "พอ",
+              "at": 1.66,
+              "zh": "刚好"
+            },
+            {
+              "text": "ครู",
+              "at": 2.08,
+              "zh": "高僧"
+            },
+            {
+              "text": "บา",
+              "at": 2.36
+            },
+            {
+              "text": "อาจารย์",
+              "at": 2.36,
+              "zh": "大德"
+            },
+            {
+              "text": "ท่าน",
+              "at": 2.8
+            },
+            {
+              "text": "ผ่าน",
+              "at": 2.94,
+              "zh": "经过"
+            },
+            {
+              "text": "ไป",
+              "at": 3.24
+            },
+            {
+              "text": "แถว",
+              "at": 3.38,
+              "zh": "那一带"
+            },
+            {
+              "text": "นั้น",
+              "at": 3.6,
+              "zh": "那一带"
+            },
+            {
+              "text": "อีก",
+              "at": 3.8
+            },
+            {
+              "text": "ท่าน",
+              "at": 4.06
+            },
+            {
+              "text": "บอก",
+              "at": 4.26,
+              "zh": "说"
+            },
+            {
+              "text": "อ๋อ",
+              "at": 4.44,
+              "zh": "哦"
+            },
+            {
+              "text": "หาย",
+              "at": 4.62,
+              "zh": "不见了"
+            },
+            {
+              "text": "ไป",
+              "at": 4.84,
+              "zh": "不见了"
+            },
+            {
+              "text": "ละ",
+              "at": 4.93
+            }
+          ],
+          "en": "he's gone.",
+          "words": [
+            {
+              "n": 2,
+              "zh": "后来",
+              "en": "later"
+            },
+            {
+              "n": 1,
+              "zh": "刚好",
+              "en": "when"
+            },
+            {
+              "n": 3,
+              "zh": "高僧大德",
+              "en": "revered teachers"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he/they (honorific)"
+            },
+            {
+              "n": 2,
+              "zh": "经过",
+              "en": "pass by"
+            },
+            {
+              "n": 2,
+              "zh": "那一带",
+              "en": "area there"
+            },
+            {
+              "n": 1,
+              "zh": "又",
+              "en": "again"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he (honorific)"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "say"
+            },
+            {
+              "n": 1,
+              "zh": "哦",
+              "en": "oh"
+            },
+            {
+              "n": 2,
+              "zh": "不见了",
+              "en": "disappear"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "最近给他做功德回向，他根本收不到，",
+          "from": 5.54,
+          "to": 8.65,
+          "thai": "ที แรก แผ่ ส่วน บุญ ให้ ไม่ รู้ เรื่อง เลย จิต มัน มี แต่ ความ หิว โหย แสวง หา อาหาร",
+          "beats": [
+            {
+              "text": "ที",
+              "at": 5.54,
+              "zh": "最近"
+            },
+            {
+              "text": "แรก",
+              "at": 5.84
+            },
+            {
+              "text": "แผ่",
+              "at": 6.04
+            },
+            {
+              "text": "ส่วน",
+              "at": 6.26
+            },
+            {
+              "text": "บุญ",
+              "at": 6.46,
+              "zh": "功德"
+            },
+            {
+              "text": "ให้",
+              "at": 6.62,
+              "zh": "回向"
+            },
+            {
+              "text": "ไม่",
+              "at": 6.88,
+              "zh": "根本"
+            },
+            {
+              "text": "รู้",
+              "at": 7.42,
+              "zh": "收不到"
+            },
+            {
+              "text": "เรื่อง",
+              "at": 7.54
+            },
+            {
+              "text": "เลย",
+              "at": 7.72,
+              "zh": "根本"
+            },
+            {
+              "text": "จิต",
+              "at": 9.0,
+              "zh": "心里"
+            },
+            {
+              "text": "มัน",
+              "at": 9.34
+            },
+            {
+              "text": "มี",
+              "at": 9.52,
+              "zh": "有"
+            },
+            {
+              "text": "แต่",
+              "at": 9.68,
+              "zh": "只是"
+            },
+            {
+              "text": "ความ",
+              "at": 9.94
+            },
+            {
+              "text": "หิว",
+              "at": 10.28,
+              "zh": "饥饿"
+            },
+            {
+              "text": "โหย",
+              "at": 10.78,
+              "zh": "饥饿"
+            },
+            {
+              "text": "แสวง",
+              "at": 11.22,
+              "zh": "寻找"
+            },
+            {
+              "text": "หา",
+              "at": 11.74,
+              "zh": "寻找"
+            },
+            {
+              "text": "อาหาร",
+              "at": 12.02,
+              "zh": "食物"
+            }
+          ],
+          "en": "Recently, when I dedicated merit to him, he couldn't receive it at all,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "起初",
+              "en": "at first"
+            },
+            {
+              "n": 3,
+              "zh": "功德回向",
+              "en": "dedicate merit"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "give"
+            },
+            {
+              "n": 3,
+              "zh": "不知情",
+              "en": "not understand"
+            },
+            {
+              "n": 1,
+              "zh": "完全",
+              "en": "at all"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "只有",
+              "en": "only has"
+            },
+            {
+              "n": 1,
+              "zh": "（把动作变成名词）",
+              "en": "(makes a noun)"
+            },
+            {
+              "n": 2,
+              "zh": "饥饿",
+              "en": "hungry"
+            },
+            {
+              "n": 2,
+              "zh": "寻找",
+              "en": "search for"
+            },
+            {
+              "n": 1,
+              "zh": "食物",
+              "en": "food"
+            }
+          ]
+        },
+        {
+          "text": "因为心里有的只是饥饿，不停地在寻找食物，”",
+          "from": 8.65,
+          "to": 12.5,
+          "thai": "ที แรก แผ่ ส่วน บุญ ให้ ไม่ รู้ เรื่อง เลย จิต มัน มี แต่ ความ หิว โหย แสวง หา อาหาร",
+          "beats": [
+            {
+              "text": "ที",
+              "at": 5.54,
+              "zh": "最近"
+            },
+            {
+              "text": "แรก",
+              "at": 5.84
+            },
+            {
+              "text": "แผ่",
+              "at": 6.04
+            },
+            {
+              "text": "ส่วน",
+              "at": 6.26
+            },
+            {
+              "text": "บุญ",
+              "at": 6.46,
+              "zh": "功德"
+            },
+            {
+              "text": "ให้",
+              "at": 6.62,
+              "zh": "回向"
+            },
+            {
+              "text": "ไม่",
+              "at": 6.88,
+              "zh": "根本"
+            },
+            {
+              "text": "รู้",
+              "at": 7.42,
+              "zh": "收不到"
+            },
+            {
+              "text": "เรื่อง",
+              "at": 7.54
+            },
+            {
+              "text": "เลย",
+              "at": 7.72,
+              "zh": "根本"
+            },
+            {
+              "text": "จิต",
+              "at": 9.0,
+              "zh": "心里"
+            },
+            {
+              "text": "มัน",
+              "at": 9.34
+            },
+            {
+              "text": "มี",
+              "at": 9.52,
+              "zh": "有"
+            },
+            {
+              "text": "แต่",
+              "at": 9.68,
+              "zh": "只是"
+            },
+            {
+              "text": "ความ",
+              "at": 9.94
+            },
+            {
+              "text": "หิว",
+              "at": 10.28,
+              "zh": "饥饿"
+            },
+            {
+              "text": "โหย",
+              "at": 10.78,
+              "zh": "饥饿"
+            },
+            {
+              "text": "แสวง",
+              "at": 11.22,
+              "zh": "寻找"
+            },
+            {
+              "text": "หา",
+              "at": 11.74,
+              "zh": "寻找"
+            },
+            {
+              "text": "อาหาร",
+              "at": 12.02,
+              "zh": "食物"
+            }
+          ],
+          "en": "because his mind held only hunger, constantly searching for food.\"",
+          "words": [
+            {
+              "n": 2,
+              "zh": "起初",
+              "en": "at first"
+            },
+            {
+              "n": 3,
+              "zh": "功德回向",
+              "en": "dedicate merit"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "give"
+            },
+            {
+              "n": 3,
+              "zh": "不知情",
+              "en": "not understand"
+            },
+            {
+              "n": 1,
+              "zh": "完全",
+              "en": "at all"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "只有",
+              "en": "only has"
+            },
+            {
+              "n": 1,
+              "zh": "（把动作变成名词）",
+              "en": "(makes a noun)"
+            },
+            {
+              "n": 2,
+              "zh": "饥饿",
+              "en": "hungry"
+            },
+            {
+              "n": 2,
+              "zh": "寻找",
+              "en": "search for"
+            },
+            {
+              "n": 1,
+              "zh": "食物",
+              "en": "food"
+            }
+          ]
+        },
+        {
+          "text": "但是后面再经过的时候，就没有看到了",
+          "from": 15.54,
+          "to": 17.82,
+          "thai": "แต่ ว่า พอ ท่าน บอก ผ่าน ไป ที หลัง นะ ก็ ไม่ เจอ ละ นะ",
+          "en": "But when he passed by again later, he didn't see him anymore.",
+          "words": [
+            {
+              "n": 2,
+              "zh": "但是",
+              "en": "but"
+            },
+            {
+              "n": 1,
+              "zh": "一……就",
+              "en": "when"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he (honorific)"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "say"
+            },
+            {
+              "n": 2,
+              "zh": "经过",
+              "en": "pass by"
+            },
+            {
+              "n": 2,
+              "zh": "后来",
+              "en": "later time"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 2,
+              "zh": "没遇到",
+              "en": "not meet"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "他去到了善道了，因为生起了觉性，",
+          "from": 17.88,
+          "to": 22.04,
+          "thai": "ไป สู่ ภพ ภูมิ ที่ ดี คือ จะ เกิด สติ มี สติ ขึ้น มา ได้ นะ",
+          "beats": [
+            {
+              "text": "ไป",
+              "at": 17.88,
+              "zh": "去到"
+            },
+            {
+              "text": "สู่",
+              "at": 19.2
+            },
+            {
+              "text": "ภพ",
+              "at": 19.49,
+              "zh": "善道"
+            },
+            {
+              "text": "ภูมิ",
+              "at": 19.78,
+              "zh": "善道"
+            },
+            {
+              "text": "ที่",
+              "at": 20.12
+            },
+            {
+              "text": "ดี",
+              "at": 20.32
+            },
+            {
+              "text": "คือ",
+              "at": 20.56
+            },
+            {
+              "text": "จะ",
+              "at": 21.05
+            },
+            {
+              "text": "เกิด",
+              "at": 21.54,
+              "zh": "生起"
+            },
+            {
+              "text": "สติ",
+              "at": 21.76,
+              "zh": "觉性"
+            },
+            {
+              "text": "มี",
+              "at": 22.2
+            },
+            {
+              "text": "สติ",
+              "at": 22.56,
+              "zh": "觉性"
+            },
+            {
+              "text": "ขึ้น",
+              "at": 23.0,
+              "zh": "生起"
+            },
+            {
+              "text": "มา",
+              "at": 23.26
+            },
+            {
+              "text": "ได้",
+              "at": 23.28,
+              "zh": "能够"
+            },
+            {
+              "text": "นะ",
+              "at": 23.57
+            }
+          ],
+          "en": "He had gone to a happy realm, because mindfulness had arisen,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "去到",
+              "en": "go to"
+            },
+            {
+              "n": 4,
+              "zh": "善道",
+              "en": "good realm"
+            },
+            {
+              "n": 1,
+              "zh": "就是",
+              "en": "that is"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 2,
+              "zh": "生起觉性",
+              "en": "mindfulness arises"
+            },
+            {
+              "n": 4,
+              "zh": "生起觉性",
+              "en": "have mindfulness arise"
+            },
+            {
+              "n": 1,
+              "zh": "能够",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "能够生起觉性了",
+          "from": 22.04,
+          "to": 23.86,
+          "thai": "ไป สู่ ภพ ภูมิ ที่ ดี คือ จะ เกิด สติ มี สติ ขึ้น มา ได้ นะ",
+          "beats": [
+            {
+              "text": "ไป",
+              "at": 17.88,
+              "zh": "去到"
+            },
+            {
+              "text": "สู่",
+              "at": 19.2
+            },
+            {
+              "text": "ภพ",
+              "at": 19.49,
+              "zh": "善道"
+            },
+            {
+              "text": "ภูมิ",
+              "at": 19.78,
+              "zh": "善道"
+            },
+            {
+              "text": "ที่",
+              "at": 20.12
+            },
+            {
+              "text": "ดี",
+              "at": 20.32
+            },
+            {
+              "text": "คือ",
+              "at": 20.56
+            },
+            {
+              "text": "จะ",
+              "at": 21.05
+            },
+            {
+              "text": "เกิด",
+              "at": 21.54,
+              "zh": "生起"
+            },
+            {
+              "text": "สติ",
+              "at": 21.76,
+              "zh": "觉性"
+            },
+            {
+              "text": "มี",
+              "at": 22.2
+            },
+            {
+              "text": "สติ",
+              "at": 22.56,
+              "zh": "觉性"
+            },
+            {
+              "text": "ขึ้น",
+              "at": 23.0,
+              "zh": "生起"
+            },
+            {
+              "text": "มา",
+              "at": 23.26
+            },
+            {
+              "text": "ได้",
+              "at": 23.28,
+              "zh": "能够"
+            },
+            {
+              "text": "นะ",
+              "at": 23.57
+            }
+          ],
+          "en": "mindfulness was able to arise.",
+          "words": [
+            {
+              "n": 2,
+              "zh": "去到",
+              "en": "go to"
+            },
+            {
+              "n": 4,
+              "zh": "善道",
+              "en": "good realm"
+            },
+            {
+              "n": 1,
+              "zh": "就是",
+              "en": "that is"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 2,
+              "zh": "生起觉性",
+              "en": "mindfulness arises"
+            },
+            {
+              "n": 4,
+              "zh": "生起觉性",
+              "en": "have mindfulness arise"
+            },
+            {
+              "n": 1,
+              "zh": "能够",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 14:51–15:15"
     }
   },
   "spans": [
@@ -69299,6 +70279,728 @@
           "vowelKey": "a"
         }
       ]
+    },
+    {
+      "thai": "ต่อมา",
+      "roman": "tòo-maa",
+      "zh": "后来",
+      "en": "later",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 0
+        },
+        {
+          "clip": "63",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "thai": "ผ่านไป",
+      "roman": "phàan-pai",
+      "zh": "经过",
+      "en": "pass by",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 0
+        },
+        {
+          "clip": "63",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ผ่าน",
+          "say": "ผ่าน",
+          "roman": "phàan",
+          "initial": "ผ",
+          "vowel": "◌า",
+          "final": "น",
+          "mark": "่",
+          "sound": {
+            "initial": "ph",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 2
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ]
+    },
+    {
+      "thai": "แถวนั้น",
+      "roman": "thǎeo-nán",
+      "zh": "那一带",
+      "en": "area there",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 0
+        },
+        {
+          "clip": "63",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "แถว",
+          "say": "แถว",
+          "roman": "thǎeo",
+          "initial": "ถ",
+          "vowel": "แ◌",
+          "final": "ว",
+          "note": "แ 写在前面却在后面读；ว 作尾音读 o",
+          "sound": {
+            "initial": "th",
+            "vowel": "aae",
+            "final": "w",
+            "tone": 5
+          },
+          "noteEn": "แ is written before the consonant but read after it; ว as a final reads o.",
+          "vowelKey": "aae"
+        },
+        {
+          "thai": "นั้น",
+          "say": "นั้น",
+          "roman": "nán",
+          "initial": "น",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "n",
+            "tone": 4
+          },
+          "vowelKey": "a"
+        }
+      ]
+    },
+    {
+      "thai": "อ๋อ",
+      "roman": "ǒo",
+      "zh": "哦",
+      "en": "oh",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 0
+        },
+        {
+          "clip": "63",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "thai": "หายไป",
+      "roman": "hǎai-pai",
+      "zh": "不见了",
+      "en": "disappear",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 0
+        },
+        {
+          "clip": "63",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "หาย",
+          "say": "หาย",
+          "roman": "hǎai",
+          "initial": "ห",
+          "vowel": "◌า",
+          "final": "ย",
+          "note": "ย 作尾音读 i",
+          "sound": {
+            "initial": "h",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 5
+          },
+          "noteEn": "Final ย reads i.",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ]
+    },
+    {
+      "thai": "ทีแรก",
+      "roman": "thii-râek",
+      "zh": "起初",
+      "en": "at first",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 2
+        },
+        {
+          "clip": "63",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ที",
+          "say": "ที",
+          "roman": "thii",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "แรก",
+          "say": "แรก",
+          "roman": "râek",
+          "initial": "ร",
+          "vowel": "แ◌",
+          "final": "ก",
+          "note": "แ 写在前面却在后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "aae",
+            "final": "k",
+            "tone": 3
+          },
+          "noteEn": "แ is written before the consonant but read after it.",
+          "vowelKey": "aae"
+        }
+      ]
+    },
+    {
+      "thai": "หิวโหย",
+      "roman": "hǐu-hǒoi",
+      "zh": "饥饿",
+      "en": "hungry",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 2
+        },
+        {
+          "clip": "63",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "หิว",
+          "say": "หิว",
+          "roman": "hǐu",
+          "initial": "ห",
+          "vowel": "◌ิ",
+          "final": "ว",
+          "note": "ว 作尾音读 u",
+          "sound": {
+            "initial": "h",
+            "vowel": "i",
+            "final": "w",
+            "tone": 5
+          },
+          "noteEn": "As a final consonant, ว is read u.",
+          "vowelKey": "i"
+        },
+        {
+          "thai": "โหย",
+          "say": "โหย",
+          "roman": "hǒoi",
+          "initial": "ห",
+          "vowel": "โ◌",
+          "final": "ย",
+          "note": "โ 写在前面却在后面读；ย 作尾音读 i",
+          "sound": {
+            "initial": "h",
+            "vowel": "oo",
+            "final": "y",
+            "tone": 5
+          },
+          "noteEn": "โ is written before the consonant but read after it; ย as a final reads i.",
+          "vowelKey": "oo"
+        }
+      ]
+    },
+    {
+      "thai": "แต่ว่า",
+      "roman": "tàe-wâa",
+      "zh": "但是",
+      "en": "but",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "แต่",
+          "say": "แต่",
+          "roman": "tàe",
+          "initial": "ต",
+          "vowel": "แ◌",
+          "mark": "่",
+          "note": "แ 写在前面却在后面读",
+          "sound": {
+            "initial": "t",
+            "vowel": "aae",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "แ is written before the consonant but read after it.",
+          "vowelKey": "aae"
+        },
+        {
+          "thai": "ว่า",
+          "say": "ว่า",
+          "roman": "wâa",
+          "initial": "ว",
+          "vowel": "◌า",
+          "mark": "่",
+          "sound": {
+            "initial": "w",
+            "vowel": "aa",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "ทีหลัง",
+      "roman": "thii-lǎng",
+      "zh": "后来",
+      "en": "later time",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ที",
+          "say": "ที",
+          "roman": "thii",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "หลัง",
+          "say": "หลัง",
+          "roman": "lǎng",
+          "initial": "หล",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "note": "ห不发音，只负责把声调带成升调",
+          "sound": {
+            "initial": "l",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 5
+          },
+          "noteEn": "ห is silent; it only turns the tone into a rising tone.",
+          "vowelKey": "a"
+        }
+      ]
+    },
+    {
+      "thai": "ไม่เจอ",
+      "roman": "mâi-joe",
+      "zh": "没遇到",
+      "en": "not meet",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ไม่",
+          "say": "ไม่",
+          "roman": "mâi",
+          "initial": "ม",
+          "vowel": "ไ◌",
+          "mark": "่",
+          "note": "ไ写在前面却在后面读",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "เจอ",
+          "say": "เจอ",
+          "roman": "joe",
+          "initial": "จ",
+          "vowel": "เ◌อ",
+          "note": "เ写在前面却在后面读，อ是元音的一部分",
+          "sound": {
+            "initial": "j",
+            "vowel": "ooe",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the consonant but read after it; อ is part of the vowel.",
+          "vowelKey": "ooe"
+        }
+      ]
+    },
+    {
+      "thai": "ไปสู่",
+      "roman": "pai-sùu",
+      "zh": "去到",
+      "en": "go to",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 5
+        },
+        {
+          "clip": "63",
+          "line": 6
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "สู่",
+          "say": "สู่",
+          "roman": "sùu",
+          "initial": "ส",
+          "vowel": "◌ู",
+          "mark": "่",
+          "sound": {
+            "initial": "s",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "uu"
+        }
+      ]
+    },
+    {
+      "thai": "ภพภูมิที่ดี",
+      "roman": "phóp-phuum-thîi-dii",
+      "zh": "善道",
+      "en": "good realm",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 5
+        },
+        {
+          "clip": "63",
+          "line": 6
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ภพ",
+          "say": "ภพ",
+          "roman": "phóp",
+          "initial": "ภ",
+          "final": "พ",
+          "note": "隐藏元音o；พ作尾音读p",
+          "sound": {
+            "initial": "ph",
+            "vowel": "o",
+            "final": "p",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel o; พ as a final reads p.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "ภูมิ",
+          "say": "ภูม",
+          "roman": "phuum",
+          "initial": "ภ",
+          "vowel": "◌ู",
+          "final": "ม",
+          "silent": "ิ",
+          "note": "ม上的ิ不发音",
+          "sound": {
+            "initial": "ph",
+            "vowel": "uu",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "The ิ on ม is not pronounced.",
+          "vowelKey": "uu"
+        },
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "ดี",
+          "say": "ดี",
+          "roman": "dii",
+          "initial": "ด",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "d",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        }
+      ]
+    },
+    {
+      "thai": "เกิดสติ",
+      "roman": "kòet-sà-tì",
+      "zh": "生起觉性",
+      "en": "mindfulness arises",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 5
+        },
+        {
+          "clip": "63",
+          "line": 6
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เกิด",
+          "say": "เกิด",
+          "roman": "kòet",
+          "initial": "ก",
+          "vowel": "เ◌ิ",
+          "final": "ด",
+          "note": "เ写在前面却在后面读；ด作尾音读t",
+          "sound": {
+            "initial": "k",
+            "vowel": "ooe",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "เ is written before the consonant but read after it; ด as a final reads t.",
+          "vowelKey": "ooe"
+        },
+        {
+          "thai": "ส",
+          "say": "สะ",
+          "roman": "sà",
+          "initial": "ส",
+          "note": "隐藏元音a",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ติ",
+          "say": "ติ",
+          "roman": "tì",
+          "initial": "ต",
+          "vowel": "◌ิ",
+          "sound": {
+            "initial": "t",
+            "vowel": "i",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "i"
+        }
+      ]
+    },
+    {
+      "thai": "มีสติขึ้นมา",
+      "roman": "mii-sà-tì-khûen-maa",
+      "zh": "生起觉性",
+      "en": "have mindfulness arise",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "63",
+          "line": 5
+        },
+        {
+          "clip": "63",
+          "line": 6
+        }
+      ],
+      "parts": [
+        {
+          "thai": "มี",
+          "say": "มี",
+          "roman": "mii",
+          "initial": "ม",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "m",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "ส",
+          "say": "สะ",
+          "roman": "sà",
+          "initial": "ส",
+          "note": "隐藏元音a",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ติ",
+          "say": "ติ",
+          "roman": "tì",
+          "initial": "ต",
+          "vowel": "◌ิ",
+          "sound": {
+            "initial": "t",
+            "vowel": "i",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "i"
+        },
+        {
+          "thai": "ขึ้น",
+          "say": "ขึ้น",
+          "roman": "khûen",
+          "initial": "ข",
+          "vowel": "◌ึ",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "kh",
+            "vowel": "ue",
+            "final": "n",
+            "tone": 3
+          },
+          "vowelKey": "ue"
+        },
+        {
+          "thai": "มา",
+          "say": "มา",
+          "roman": "maa",
+          "initial": "ม",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "m",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
     }
   ],
   "files": [
@@ -69469,6 +71171,10 @@
     [
       "原话/062.mp3",
       203726
+    ],
+    [
+      "原话/063.mp3",
+      213746
     ],
     [
       "读音/กรรม.mp3",
@@ -69967,6 +71673,10 @@
       3788
     ],
     [
+      "读音/ต่อมา.mp3",
+      4076
+    ],
+    [
       "读音/ต้นทุน.mp3",
       3596
     ],
@@ -70085,6 +71795,14 @@
     [
       "读音/ทิฐิมานะ.mp3",
       5516
+    ],
+    [
+      "读音/ทีหลัง.mp3",
+      3980
+    ],
+    [
+      "读音/ทีแรก.mp3",
+      4076
     ],
     [
       "读音/ที่ นั้น.mp3",
@@ -70407,6 +72125,10 @@
       4172
     ],
     [
+      "读音/ภพภูมิที่ดี.mp3",
+      5900
+    ],
+    [
       "读音/ภาวนา.mp3",
       4460
     ],
@@ -70457,6 +72179,10 @@
     [
       "读音/มี.mp3",
       2732
+    ],
+    [
+      "读音/มีสติขึ้นมา.mp3",
+      6188
     ],
     [
       "读音/ยก.mp3",
@@ -70879,12 +72605,20 @@
       6476
     ],
     [
+      "读音/หายไป.mp3",
+      4172
+    ],
+    [
       "读音/หิว.mp3",
       2540
     ],
     [
       "读音/หิวข้าว.mp3",
       3980
+    ],
+    [
+      "读音/หิวโหย.mp3",
+      4172
     ],
     [
       "读音/ห่วง.mp3",
@@ -71047,6 +72781,10 @@
       4364
     ],
     [
+      "读音/อ๋อ.mp3",
+      2636
+    ],
+    [
       "读音/เกิด.mp3",
       2156
     ],
@@ -71061,6 +72799,10 @@
     [
       "读音/เกิดมา.mp3",
       4172
+    ],
+    [
+      "读音/เกิดสติ.mp3",
+      3308
     ],
     [
       "读音/เกิน ไป.mp3",
@@ -71407,6 +73149,14 @@
       5036
     ],
     [
+      "读音/แต่ว่า.mp3",
+      3980
+    ],
+    [
+      "读音/แถวนั้น.mp3",
+      3884
+    ],
+    [
       "读音/แบบ.mp3",
       2444
     ],
@@ -71591,6 +73341,10 @@
       3404
     ],
     [
+      "读音/ไปสู่.mp3",
+      3500
+    ],
+    [
       "读音/ไปเกิด.mp3",
       3116
     ],
@@ -71645,6 +73399,10 @@
     [
       "读音/ไม่มีทาง.mp3",
       4748
+    ],
+    [
+      "读音/ไม่เจอ.mp3",
+      3788
     ],
     [
       "读音/ไม่ใช่.mp3",
@@ -73319,6 +75077,10 @@
       3116
     ],
     [
+      "读音/拆读/หลัง.mp3",
+      2924
+    ],
+    [
       "读音/拆读/หลาย.mp3",
       3116
     ],
@@ -73659,6 +75421,10 @@
       2444
     ],
     [
+      "读音/拆读/แถว.mp3",
+      2924
+    ],
+    [
       "读音/拆读/แท้.mp3",
       2828
     ],
@@ -73761,6 +75527,10 @@
     [
       "读音/拆读/โลภ.mp3",
       2444
+    ],
+    [
+      "读音/拆读/โหย.mp3",
+      3116
     ],
     [
       "读音/拆读/โอ.mp3",
