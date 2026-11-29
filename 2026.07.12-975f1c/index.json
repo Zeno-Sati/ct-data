@@ -63515,6 +63515,17 @@
       "roman": "chái-mâi-dâai",
       "zh": "不行",
       "en": "won't work",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "1",
+          "line": 0
+        },
+        {
+          "clip": "1",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "ใช้",
@@ -63574,6 +63585,17 @@
       "roman": "klaai-pen",
       "zh": "变成",
       "en": "become",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "1",
+          "line": 0
+        },
+        {
+          "clip": "1",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "กลาย",
@@ -63616,6 +63638,17 @@
       "roman": "mâak-khûen",
       "zh": "更厉害",
       "en": "more and more",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "1",
+          "line": 2
+        },
+        {
+          "clip": "1",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "มาก",
@@ -63657,6 +63690,17 @@
       "roman": "tham-hâi-dâai",
       "zh": "要做到",
       "en": "make sure to",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "3",
+          "line": 0
+        },
+        {
+          "clip": "3",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "ทำ",
@@ -63715,6 +63759,17 @@
       "roman": "sǎm-khan-thîi-sùt",
       "zh": "最重要",
       "en": "most important",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "3",
+          "line": 2
+        },
+        {
+          "clip": "3",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "สำ",
@@ -63788,6 +63843,17 @@
       "roman": "khǎwng-tua-eeng",
       "zh": "自己的",
       "en": "one's own",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "6",
+          "line": 3
+        },
+        {
+          "clip": "6",
+          "line": 4
+        }
+      ],
       "parts": [
         {
           "thai": "ของ",
@@ -63846,6 +63912,17 @@
       "roman": "tham-hâi-mâak",
       "zh": "多多地做",
       "en": "do a lot",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "9",
+          "line": 3
+        },
+        {
+          "clip": "9",
+          "line": 4
+        }
+      ],
       "parts": [
         {
           "thai": "ทำ",
@@ -63904,6 +63981,17 @@
       "roman": "mâi-châi-wâa",
       "zh": "并不是说",
       "en": "it's not that",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "10",
+          "line": 3
+        },
+        {
+          "clip": "10",
+          "line": 4
+        }
+      ],
       "parts": [
         {
           "thai": "ไม่",
@@ -63961,6 +64049,17 @@
       "roman": "yàak-dâai",
       "zh": "想要",
       "en": "want",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "12",
+          "line": 0
+        },
+        {
+          "clip": "60",
+          "line": 0
+        }
+      ],
       "parts": [
         {
           "thai": "อยาก",
@@ -64003,6 +64102,13 @@
       "roman": "pai-thîi",
       "zh": "朝向",
       "en": "toward",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "12",
+          "line": 0
+        }
+      ],
       "parts": [
         {
           "thai": "ไป",
@@ -64042,6 +64148,17 @@
       "roman": "kaan-thîi-jà",
       "zh": "要去",
       "en": "in order to",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "12",
+          "line": 1
+        },
+        {
+          "clip": "12",
+          "line": 2
+        }
+      ],
       "parts": [
         {
           "thai": "การ",
@@ -64096,6 +64213,17 @@
       "roman": "thîi-ùuen",
       "zh": "别处",
       "en": "somewhere else",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "23",
+          "line": 2
+        },
+        {
+          "clip": "23",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ที่",
@@ -64135,6 +64263,17 @@
       "roman": "yâw-yàwn-pai",
       "zh": "太松懈",
       "en": "too lax",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "26",
+          "line": 2
+        },
+        {
+          "clip": "26",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ย่อ",
@@ -64194,6 +64333,17 @@
       "roman": "kham-nueng",
       "zh": "一个词",
       "en": "one word",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "27",
+          "line": 0
+        },
+        {
+          "clip": "27",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "คำ",
@@ -64233,6 +64383,17 @@
       "roman": "yùu-kàp",
       "zh": "和…在一起",
       "en": "stay with",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "27",
+          "line": 0
+        },
+        {
+          "clip": "27",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "อยู่",
@@ -64275,6 +64436,17 @@
       "roman": "núea-kàp-tua",
       "zh": "自己（身与己）",
       "en": "oneself",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "27",
+          "line": 0
+        },
+        {
+          "clip": "27",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "เนื้อ",
@@ -64333,6 +64505,17 @@
       "roman": "luuem-núea-luuem-tua",
       "zh": "忘记自己",
       "en": "forget oneself",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "27",
+          "line": 0
+        },
+        {
+          "clip": "27",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "ลืม",
@@ -64403,13 +64586,35 @@
       "thai": "ให้มากๆ",
       "roman": "hâi-mâak-mâak",
       "zh": "多多地",
-      "en": "a lot"
+      "en": "a lot",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "28",
+          "line": 0
+        },
+        {
+          "clip": "28",
+          "line": 1
+        }
+      ]
     },
     {
       "thai": "หายโลภ",
       "roman": "hǎai-lôop",
       "zh": "贪消失",
       "en": "greed gone",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "30",
+          "line": 0
+        },
+        {
+          "clip": "30",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "หาย",
@@ -64445,6 +64650,17 @@
       "roman": "hǎai-kròot",
       "zh": "生气消失",
       "en": "anger gone",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "30",
+          "line": 0
+        },
+        {
+          "clip": "30",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "หาย",
@@ -64487,6 +64703,17 @@
       "roman": "thîi-jà",
       "zh": "于去",
       "en": "to",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "33",
+          "line": 2
+        },
+        {
+          "clip": "33",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ที่",
@@ -64526,6 +64753,17 @@
       "roman": "taai-pai",
       "zh": "死去",
       "en": "die",
+      "count": 7,
+      "examples": [
+        {
+          "clip": "34",
+          "line": 2
+        },
+        {
+          "clip": "34",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ตาย",
@@ -64566,13 +64804,35 @@
       "thai": "ทั้ง4",
       "roman": "tháng",
       "zh": "全部四个",
-      "en": "all four"
+      "en": "all four",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "36",
+          "line": 0
+        },
+        {
+          "clip": "36",
+          "line": 1
+        }
+      ]
     },
     {
       "thai": "คิดว่า",
       "roman": "khít-wâa",
       "zh": "认为",
       "en": "think that",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "36",
+          "line": 2
+        },
+        {
+          "clip": "36",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "คิด",
@@ -64613,6 +64873,17 @@
       "roman": "dii-thîi-sùt",
       "zh": "最好",
       "en": "the best",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "36",
+          "line": 2
+        },
+        {
+          "clip": "36",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ดี",
@@ -64667,6 +64938,17 @@
       "roman": "yâe-thîi-sùt",
       "zh": "最糟",
       "en": "the worst",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "36",
+          "line": 2
+        },
+        {
+          "clip": "36",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "แย่",
@@ -64724,6 +65006,17 @@
       "roman": "pai-kòet",
       "zh": "去投生",
       "en": "go be born",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "37",
+          "line": 0
+        },
+        {
+          "clip": "37",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "ไป",
@@ -64765,6 +65058,17 @@
       "roman": "tàe-lá-yàang-nán",
       "zh": "每一种",
       "en": "each kind",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "37",
+          "line": 0
+        },
+        {
+          "clip": "37",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "แต่",
@@ -64838,6 +65142,17 @@
       "roman": "ráai-raeng-thîi-sùt",
       "zh": "最严重",
       "en": "the most severe",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "37",
+          "line": 2
+        },
+        {
+          "clip": "37",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ร้าย",
@@ -64913,6 +65228,17 @@
       "roman": "yâak-thîi-sùt",
       "zh": "最难",
       "en": "the hardest",
+      "count": 6,
+      "examples": [
+        {
+          "clip": "37",
+          "line": 2
+        },
+        {
+          "clip": "37",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ยาก",
@@ -64970,6 +65296,17 @@
       "roman": "ong-nùeng",
       "zh": "一位",
       "en": "one (monk)",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "39",
+          "line": 2
+        },
+        {
+          "clip": "39",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "องค์",
@@ -65013,6 +65350,17 @@
       "roman": "jam-mâi-dâai",
       "zh": "记不得",
       "en": "cannot remember",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "39",
+          "line": 2
+        },
+        {
+          "clip": "39",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "จำ",
@@ -65071,6 +65419,17 @@
       "roman": "thùuk-plàao",
       "zh": "对不对",
       "en": "right or not",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "39",
+          "line": 2
+        },
+        {
+          "clip": "39",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ถูก",
@@ -65113,6 +65472,17 @@
       "roman": "àan-joe",
       "zh": "读到",
       "en": "read, came across",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "39",
+          "line": 2
+        },
+        {
+          "clip": "39",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "อ่าน",
@@ -65153,6 +65523,17 @@
       "roman": "khǎwng-rao",
       "zh": "我们的",
       "en": "our",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "40",
+          "line": 1
+        },
+        {
+          "clip": "40",
+          "line": 2
+        }
+      ],
       "parts": [
         {
           "thai": "ของ",
@@ -65192,6 +65573,13 @@
       "roman": "an-ùuen",
       "zh": "别的",
       "en": "other ones",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "42",
+          "line": 0
+        }
+      ],
       "parts": [
         {
           "thai": "อัน",
@@ -65231,6 +65619,17 @@
       "roman": "pai-kòet-pen",
       "zh": "去投生为",
       "en": "be reborn as",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "45",
+          "line": 0
+        },
+        {
+          "clip": "45",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "ไป",
@@ -65289,6 +65688,17 @@
       "roman": "mǎa-fà-ràng",
       "zh": "西方人的狗",
       "en": "Westerner's dog",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "45",
+          "line": 0
+        },
+        {
+          "clip": "45",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "หมา",
@@ -65346,6 +65756,17 @@
       "roman": "mâi-dâai-dii-à-rai",
       "zh": "没什么好的",
       "en": "nothing good",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "45",
+          "line": 0
+        },
+        {
+          "clip": "45",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "ไม่",
@@ -65432,6 +65853,13 @@
       "roman": "mâi-mii-thaang",
       "zh": "不可能",
       "en": "no way",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "45",
+          "line": 2
+        }
+      ],
       "parts": [
         {
           "thai": "ไม่",
@@ -65486,6 +65914,17 @@
       "roman": "khûen-dâai",
       "zh": "能够提高",
       "en": "can improve",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "46",
+          "line": 0
+        },
+        {
+          "clip": "46",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "ขึ้น",
@@ -65527,6 +65966,17 @@
       "roman": "tua-diao",
       "zh": "只一条",
       "en": "only one",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "46",
+          "line": 0
+        },
+        {
+          "clip": "46",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "ตัว",
@@ -65568,6 +66018,17 @@
       "roman": "líang-wái",
       "zh": "养着",
       "en": "keep raising",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "46",
+          "line": 0
+        },
+        {
+          "clip": "46",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "เลี้ยง",
@@ -65611,6 +66072,17 @@
       "roman": "pai-kèp-maa",
       "zh": "去捡回来",
       "en": "went and picked up",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "46",
+          "line": 0
+        },
+        {
+          "clip": "46",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "ไป",
@@ -65666,6 +66138,17 @@
       "roman": "sà-mǎi-nán",
       "zh": "那时候",
       "en": "at that time",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "46",
+          "line": 0
+        },
+        {
+          "clip": "46",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "ส",
@@ -65721,6 +66204,17 @@
       "roman": "rian-yùu",
       "zh": "在读书",
       "en": "be studying",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "46",
+          "line": 0
+        },
+        {
+          "clip": "46",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "เรียน",
@@ -65763,6 +66257,17 @@
       "roman": "yàang-mii-sà-tì",
       "zh": "带着觉性",
       "en": "with mindfulness",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "52",
+          "line": 0
+        },
+        {
+          "clip": "52",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "อย่าง",
@@ -65832,6 +66337,17 @@
       "roman": "pai-taai",
       "zh": "死去",
       "en": "die off",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "54",
+          "line": 2
+        },
+        {
+          "clip": "54",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ไป",
@@ -65873,6 +66389,17 @@
       "roman": "yùu-thâam-klaang",
       "zh": "在…当中",
       "en": "among",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "54",
+          "line": 2
+        },
+        {
+          "clip": "54",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "อยู่",
@@ -65929,6 +66456,17 @@
       "roman": "khon-plàek-nâa",
       "zh": "陌生人",
       "en": "strangers",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "54",
+          "line": 2
+        },
+        {
+          "clip": "54",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "คน",
@@ -65987,6 +66525,17 @@
       "roman": "à-rai-yàa-ngía",
       "zh": "之类的",
       "en": "or the like",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "55",
+          "line": 0
+        },
+        {
+          "clip": "55",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "อะ",
@@ -66059,6 +66608,17 @@
       "roman": "ao-pai-waang",
       "zh": "拿去放",
       "en": "take and place",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "55",
+          "line": 2
+        },
+        {
+          "clip": "55",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "เอา",
@@ -66114,6 +66674,17 @@
       "roman": "dâai-klìn",
       "zh": "闻到",
       "en": "smell",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "55",
+          "line": 2
+        },
+        {
+          "clip": "55",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ได้",
@@ -66157,6 +66728,13 @@
       "roman": "kòet-khûen-dâai",
       "zh": "能生起",
       "en": "can arise",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "56",
+          "line": 2
+        }
+      ],
       "parts": [
         {
           "thai": "เกิด",
@@ -66215,6 +66793,17 @@
       "roman": "sǎawn-mâi-dâai",
       "zh": "教不了",
       "en": "can't teach",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "57",
+          "line": 0
+        },
+        {
+          "clip": "57",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "สอน",
@@ -66274,6 +66863,17 @@
       "roman": "jâo",
       "zh": "（满是）",
       "en": "full of",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "57",
+          "line": 1
+        },
+        {
+          "clip": "57",
+          "line": 2
+        }
+      ],
       "parts": [
         {
           "thai": "เจ้า",
@@ -66299,6 +66899,17 @@
       "roman": "thít-thì-maa-ná",
       "zh": "邪见我慢",
       "en": "wrong views, conceit",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "57",
+          "line": 1
+        },
+        {
+          "clip": "57",
+          "line": 2
+        }
+      ],
       "parts": [
         {
           "thai": "ทิ",
@@ -66367,6 +66978,17 @@
       "roman": "raeng",
       "zh": "强",
       "en": "strong",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "57",
+          "line": 1
+        },
+        {
+          "clip": "57",
+          "line": 2
+        }
+      ],
       "parts": [
         {
           "thai": "แรง",
@@ -66392,6 +67014,17 @@
       "roman": "fang",
       "zh": "听",
       "en": "listen",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "57",
+          "line": 1
+        },
+        {
+          "clip": "57",
+          "line": 2
+        }
+      ],
       "parts": [
         {
           "thai": "ฟัง",
@@ -66415,6 +67048,13 @@
       "roman": "baang",
       "zh": "某些",
       "en": "some",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "57",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "บาง",
@@ -66438,6 +67078,13 @@
       "roman": "chá-nít",
       "zh": "种类",
       "en": "kind",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "57",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ช",
@@ -66478,6 +67125,17 @@
       "roman": "tham-à-rai",
       "zh": "做各样",
       "en": "do whatever",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "58",
+          "line": 3
+        },
+        {
+          "clip": "58",
+          "line": 4
+        }
+      ],
       "parts": [
         {
           "thai": "ทำ",
@@ -66532,6 +67190,17 @@
       "roman": "wâi",
       "zh": "礼拜",
       "en": "pay respects",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "58",
+          "line": 3
+        },
+        {
+          "clip": "58",
+          "line": 4
+        }
+      ],
       "parts": [
         {
           "thai": "ไหว้",
@@ -66557,6 +67226,17 @@
       "roman": "sùat-mon",
       "zh": "诵经",
       "en": "chant",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "58",
+          "line": 3
+        },
+        {
+          "clip": "58",
+          "line": 4
+        }
+      ],
       "parts": [
         {
           "thai": "สวด",
@@ -66599,6 +67279,17 @@
       "roman": "thúk-wan",
       "zh": "每天",
       "en": "every day",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "58",
+          "line": 3
+        },
+        {
+          "clip": "58",
+          "line": 4
+        }
+      ],
       "parts": [
         {
           "thai": "ทุก",
@@ -66639,6 +67330,13 @@
       "roman": "sùu",
       "zh": "到",
       "en": "to",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "58",
+          "line": 5
+        }
+      ],
       "parts": [
         {
           "thai": "สู่",
@@ -66662,6 +67360,13 @@
       "roman": "phóp-phuum",
       "zh": "生存界",
       "en": "realm",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "58",
+          "line": 5
+        }
+      ],
       "parts": [
         {
           "thai": "ภพ",
@@ -66704,6 +67409,17 @@
       "roman": "rian-rûeang",
       "zh": "说到",
       "en": "speaking of",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "59",
+          "line": 0
+        },
+        {
+          "clip": "59",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "เรียน",
@@ -66746,13 +67462,35 @@
       "thai": "ดีๆ",
       "roman": "dii-dii",
       "zh": "好",
-      "en": "good"
+      "en": "good",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "59",
+          "line": 0
+        },
+        {
+          "clip": "59",
+          "line": 1
+        }
+      ]
     },
     {
       "thai": "แหละ",
       "roman": "làe",
       "zh": "（语气，强调）",
       "en": "(emphasis)",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "59",
+          "line": 0
+        },
+        {
+          "clip": "59",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "แหละ",
@@ -66777,6 +67515,17 @@
       "roman": "tâng-òk-tâng-jai",
       "zh": "用心",
       "en": "dedicate heart",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "59",
+          "line": 2
+        },
+        {
+          "clip": "59",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ตั้ง",
@@ -66849,6 +67598,17 @@
       "roman": "hǐu-khâao",
       "zh": "饿",
       "en": "hungry",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "59",
+          "line": 2
+        },
+        {
+          "clip": "59",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "หิว",
@@ -66891,13 +67651,31 @@
       "thai": "เดินเดินๆ",
       "roman": "doen-doen-doen",
       "zh": "走着走着",
-      "en": "walk walk"
+      "en": "walk walk",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "59",
+          "line": 2
+        },
+        {
+          "clip": "59",
+          "line": 3
+        }
+      ]
     },
     {
       "thai": "ดวง",
       "roman": "duang",
       "zh": "（颗，量词）",
       "en": "(classifier)",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "60",
+          "line": 0
+        }
+      ],
       "parts": [
         {
           "thai": "ดวง",
@@ -66923,6 +67701,13 @@
       "roman": "thâo-nán-eeng",
       "zh": "只（强调）",
       "en": "only",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "60",
+          "line": 0
+        }
+      ],
       "parts": [
         {
           "thai": "เท่า",
@@ -66981,6 +67766,13 @@
       "roman": "ngót-ngaam",
       "zh": "美貌",
       "en": "beautiful",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "60",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "งด",
@@ -67020,6 +67812,13 @@
       "roman": "phráw-wâa",
       "zh": "因为",
       "en": "because",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "60",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "เพราะ",
@@ -67059,6 +67858,17 @@
       "roman": "kòet-maa",
       "zh": "出生",
       "en": "be born",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "61",
+          "line": 0
+        },
+        {
+          "clip": "61",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "เกิด",
@@ -67098,6 +67908,17 @@
       "roman": "nâa-taa",
       "zh": "面孔",
       "en": "face",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "61",
+          "line": 0
+        },
+        {
+          "clip": "61",
+          "line": 1
+        }
+      ],
       "parts": [
         {
           "thai": "หน้า",
@@ -67137,6 +67958,17 @@
       "roman": "chûea",
       "zh": "相信",
       "en": "believe",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "61",
+          "line": 2
+        },
+        {
+          "clip": "61",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "เชื่อ",
@@ -67162,6 +67994,17 @@
       "roman": "phlàk-dan",
       "zh": "推动",
       "en": "push",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "61",
+          "line": 2
+        },
+        {
+          "clip": "61",
+          "line": 3
+        }
+      ],
       "parts": [
         {
           "thai": "ผลัก",
