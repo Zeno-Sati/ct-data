@@ -7878,6 +7878,10 @@
         {
           "clip": "60",
           "line": 3
+        },
+        {
+          "clip": "61",
+          "line": 0
         }
       ],
       "kind": "法义词",
@@ -7950,14 +7954,89 @@
       "thai": "สวย งาม",
       "roman": "sǔai-ngaam",
       "zh": "漂亮",
-      "en": "",
+      "en": "beautiful",
       "title": "持戒好来生相貌美",
       "no": 61,
+      "titleEn": "Keep the Precepts Well, Be Reborn Beautiful",
       "count": 1,
-      "examples": [
+      "examples": [],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "形容样子漂亮、好看、美丽，多指外貌、形体或景象。由「สวย」和「งาม」两个近义词连起来，语气比单说一个字更完整、更庄重一些。",
+        "compare": [
+          {
+            "thai": "สวย",
+            "roman": "sǔai",
+            "zh": "漂亮",
+            "diff": "日常口语最常用，多说人或物外表好看；สวยงาม 是两字连用，更书面、更饱满。",
+            "say": true
+          },
+          {
+            "thai": "งดงาม",
+            "roman": "ngót-ngaam",
+            "zh": "端丽、华美",
+            "diff": "比 สวยงาม 更文雅、更庄严，常形容非常出众的美。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "Means beautiful or good-looking, usually about a person's appearance, body, or a scene. It joins two near-synonyms, which makes it sound fuller and a little more formal than either word alone. In the talk it describes how lovely a being looks.",
+          "senses": [
+            {
+              "en": "beautiful",
+              "use": "Describes an attractive appearance, as in เปรตที่สวยงาม (a beautiful hungry ghost)."
+            },
+            {
+              "en": "lovely, fine",
+              "use": "Describes a scene, object, or thing that is pleasing to look at."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "สวย",
+              "en": "pretty, beautiful",
+              "diff": "It is the everyday spoken word for good-looking, while สวยงาม is the fuller, more written-sounding form."
+            },
+            {
+              "thai": "งดงาม",
+              "en": "splendid, exquisitely beautiful",
+              "diff": "It is more refined and stately, and is used for outstanding beauty."
+            }
+          ]
+        }
+      },
+      "parts": [
         {
-          "clip": "61",
-          "line": 2
+          "thai": "สวย",
+          "say": "สวย",
+          "roman": "sǔai",
+          "initial": "ส",
+          "vowel": "◌ว◌",
+          "final": "ย",
+          "note": "ว是元音的一部分，不是声母",
+          "sound": {
+            "initial": "s",
+            "vowel": "ua",
+            "final": "y",
+            "tone": 5
+          },
+          "noteEn": "ว is part of the vowel here, not the initial consonant.",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "งาม",
+          "say": "งาม",
+          "roman": "ngaam",
+          "initial": "ง",
+          "vowel": "◌า",
+          "final": "ม",
+          "sound": {
+            "initial": "ng",
+            "vowel": "aa",
+            "final": "m",
+            "tone": 1
+          },
+          "vowelKey": "aa"
         }
       ]
     },
@@ -7965,14 +8044,93 @@
       "thai": "รูป ร่าง",
       "roman": "rûup-râang",
       "zh": "身形",
-      "en": "",
+      "en": "body shape",
       "title": "持戒好来生相貌美",
       "no": 61,
+      "titleEn": "Keep the Precepts Well, Be Reborn Beautiful",
       "count": 4,
       "examples": [
         {
           "clip": "61",
           "line": 0
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指人或物的身形、体态、形貌，包括身材高矮胖瘦和整体的样子。可以说一个人长得什么样的身体，也可以指事物的形状。",
+        "compare": [
+          {
+            "thai": "หน้าตา",
+            "roman": "nâa-taa",
+            "zh": "长相、面孔",
+            "diff": "หน้าตา 只指脸部的样子；รูปร่าง 指整个身形体态。",
+            "say": true
+          },
+          {
+            "thai": "ร่างกาย",
+            "roman": "râang-kaai",
+            "zh": "身体",
+            "diff": "ร่างกาย 指身体本身（躯体）；รูปร่าง 指身体呈现出来的形态、样子。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "Means the shape or build of a body, including how tall, thin, or heavy someone is and the overall look of the figure. It can also mean the shape of a thing. In the talk it describes the body a being is born with as a result of keeping the precepts.",
+          "senses": [
+            {
+              "en": "body shape",
+              "use": "Describes a person's build and overall figure, as in ได้รูปร่างที่ดี (get a good figure)."
+            },
+            {
+              "en": "form, shape",
+              "use": "Describes the outward shape or form of a thing."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "หน้าตา",
+              "en": "face, looks",
+              "diff": "It refers only to how the face looks, while รูปร่าง covers the whole body's shape."
+            },
+            {
+              "thai": "ร่างกาย",
+              "en": "body",
+              "diff": "It means the physical body itself, while รูปร่าง means the shape or appearance the body has."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "รูป",
+          "say": "รูป",
+          "roman": "rûup",
+          "initial": "ร",
+          "vowel": "◌ู",
+          "final": "ป",
+          "sound": {
+            "initial": "r",
+            "vowel": "uu",
+            "final": "p",
+            "tone": 3
+          },
+          "vowelKey": "uu"
+        },
+        {
+          "thai": "ร่าง",
+          "say": "ร่าง",
+          "roman": "râang",
+          "initial": "ร",
+          "vowel": "◌า",
+          "final": "ง",
+          "mark": "่",
+          "sound": {
+            "initial": "r",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 3
+          },
+          "vowelKey": "aa"
         }
       ]
     },
@@ -61638,24 +61796,14 @@
           "en": "Hungry, wanting food, you die with this mind.",
           "words": [
             {
-              "n": 1,
-              "zh": "饿",
-              "en": "hungry"
+              "n": 2,
+              "zh": "饿（想吃饭）",
+              "en": "hungry for food"
             },
             {
-              "n": 1,
-              "zh": "饭",
-              "en": "rice/food"
-            },
-            {
-              "n": 1,
-              "zh": "想",
+              "n": 2,
+              "zh": "想要",
               "en": "want"
-            },
-            {
-              "n": 1,
-              "zh": "要",
-              "en": "get"
             },
             {
               "n": 1,
@@ -61663,14 +61811,9 @@
               "en": "food"
             },
             {
-              "n": 1,
-              "zh": "死",
+              "n": 2,
+              "zh": "死去",
               "en": "die"
-            },
-            {
-              "n": 1,
-              "zh": "去",
-              "en": "go"
             },
             {
               "n": 1,
@@ -61684,7 +61827,7 @@
             },
             {
               "n": 1,
-              "zh": "（颗，心的量词）",
+              "zh": "（颗，量词）",
               "en": "(classifier)"
             },
             {
@@ -61693,14 +61836,9 @@
               "en": "this"
             },
             {
-              "n": 1,
-              "zh": "只",
+              "n": 2,
+              "zh": "只（强调）",
               "en": "only"
-            },
-            {
-              "n": 1,
-              "zh": "（语气，强调）",
-              "en": "(emphasis)"
             }
           ]
         },
@@ -62124,7 +62262,7 @@
             },
             {
               "n": 1,
-              "zh": "（引出修饰，相当于“的”）",
+              "zh": "（的，引出修饰）",
               "en": "that"
             },
             {
@@ -62135,7 +62273,7 @@
             {
               "n": 2,
               "zh": "身形",
-              "en": "form"
+              "en": "body shape"
             },
             {
               "n": 2,
@@ -62158,18 +62296,13 @@
               "en": "because"
             },
             {
-              "n": 1,
-              "zh": "持",
-              "en": "hold"
+              "n": 2,
+              "zh": "持戒",
+              "en": "keep precepts"
             },
             {
               "n": 1,
-              "zh": "戒",
-              "en": "precepts"
-            },
-            {
-              "n": 1,
-              "zh": "好",
+              "zh": "好（持得好）",
               "en": "well"
             }
           ]
@@ -62193,23 +62326,28 @@
           "beats": [
             {
               "text": "ถ้า",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "如果"
             },
             {
               "text": "เรา",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "我们"
             },
             {
               "text": "ถือ",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "持"
             },
             {
               "text": "ศีล",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "戒"
             },
             {
               "text": "ดี",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "很好"
             },
             {
               "text": "นะ",
@@ -62217,11 +62355,13 @@
             },
             {
               "text": "เรา",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "我们"
             },
             {
               "text": "เกิด",
-              "at": 0.48
+              "at": 0.48,
+              "zh": "出生"
             },
             {
               "text": "มา",
@@ -62229,19 +62369,23 @@
             },
             {
               "text": "จะ",
-              "at": 1.06
+              "at": 1.06,
+              "zh": "会"
             },
             {
               "text": "ได้",
-              "at": 1.36
+              "at": 1.36,
+              "zh": "获得"
             },
             {
               "text": "รูป",
-              "at": 1.68
+              "at": 1.68,
+              "zh": "身形"
             },
             {
               "text": "ร่าง",
-              "at": 1.88
+              "at": 1.88,
+              "zh": "身形"
             },
             {
               "text": "ที่",
@@ -62249,15 +62393,18 @@
             },
             {
               "text": "ดี",
-              "at": 2.34
+              "at": 2.34,
+              "zh": "漂亮"
             },
             {
               "text": "หน้า",
-              "at": 2.62
+              "at": 2.62,
+              "zh": "面孔"
             },
             {
               "text": "ตา",
-              "at": 2.9
+              "at": 2.9,
+              "zh": "面孔"
             },
             {
               "text": "ที่",
@@ -62266,6 +62413,84 @@
             {
               "text": "ดี",
               "at": 3.32
+            }
+          ],
+          "en": "If you keep the precepts well,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 2,
+              "zh": "持戒",
+              "en": "keep precepts"
+            },
+            {
+              "n": 1,
+              "zh": "好（持得好）",
+              "en": "well"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 2,
+              "zh": "出生",
+              "en": "be born"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "得到",
+              "en": "get"
+            },
+            {
+              "n": 2,
+              "zh": "身形",
+              "en": "body shape"
+            },
+            {
+              "n": 1,
+              "zh": "（引出形容）",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "好看",
+              "en": "good-looking"
+            },
+            {
+              "n": 2,
+              "zh": "面孔",
+              "en": "face"
+            },
+            {
+              "n": 1,
+              "zh": "（引出形容）",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "好看",
+              "en": "good-looking"
             }
           ]
         },
@@ -62277,23 +62502,28 @@
           "beats": [
             {
               "text": "ถ้า",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "如果"
             },
             {
               "text": "เรา",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "我们"
             },
             {
               "text": "ถือ",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "持"
             },
             {
               "text": "ศีล",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "戒"
             },
             {
               "text": "ดี",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "很好"
             },
             {
               "text": "นะ",
@@ -62301,11 +62531,13 @@
             },
             {
               "text": "เรา",
-              "at": 0.0
+              "at": 0.0,
+              "zh": "我们"
             },
             {
               "text": "เกิด",
-              "at": 0.48
+              "at": 0.48,
+              "zh": "出生"
             },
             {
               "text": "มา",
@@ -62313,19 +62545,23 @@
             },
             {
               "text": "จะ",
-              "at": 1.06
+              "at": 1.06,
+              "zh": "会"
             },
             {
               "text": "ได้",
-              "at": 1.36
+              "at": 1.36,
+              "zh": "获得"
             },
             {
               "text": "รูป",
-              "at": 1.68
+              "at": 1.68,
+              "zh": "身形"
             },
             {
               "text": "ร่าง",
-              "at": 1.88
+              "at": 1.88,
+              "zh": "身形"
             },
             {
               "text": "ที่",
@@ -62333,15 +62569,18 @@
             },
             {
               "text": "ดี",
-              "at": 2.34
+              "at": 2.34,
+              "zh": "漂亮"
             },
             {
               "text": "หน้า",
-              "at": 2.62
+              "at": 2.62,
+              "zh": "面孔"
             },
             {
               "text": "ตา",
-              "at": 2.9
+              "at": 2.9,
+              "zh": "面孔"
             },
             {
               "text": "ที่",
@@ -62350,6 +62589,84 @@
             {
               "text": "ดี",
               "at": 3.32
+            }
+          ],
+          "en": "when you're reborn, you'll have a beautiful face and body.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 2,
+              "zh": "持戒",
+              "en": "keep precepts"
+            },
+            {
+              "n": 1,
+              "zh": "好（持得好）",
+              "en": "well"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 2,
+              "zh": "出生",
+              "en": "be born"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "得到",
+              "en": "get"
+            },
+            {
+              "n": 2,
+              "zh": "身形",
+              "en": "body shape"
+            },
+            {
+              "n": 1,
+              "zh": "（引出形容）",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "好看",
+              "en": "good-looking"
+            },
+            {
+              "n": 2,
+              "zh": "面孔",
+              "en": "face"
+            },
+            {
+              "n": 1,
+              "zh": "（引出形容）",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "好看",
+              "en": "good-looking"
             }
           ]
         },
@@ -62365,15 +62682,18 @@
             },
             {
               "text": "พระ",
-              "at": 5.28
+              "at": 5.28,
+              "zh": "僧人"
             },
             {
               "text": "องค์",
-              "at": 5.6
+              "at": 5.6,
+              "zh": "位"
             },
             {
               "text": "นี้",
-              "at": 5.98
+              "at": 5.98,
+              "zh": "这"
             },
             {
               "text": "ก็",
@@ -62381,19 +62701,23 @@
             },
             {
               "text": "ถือ",
-              "at": 6.54
+              "at": 6.54,
+              "zh": "持"
             },
             {
               "text": "ศีล",
-              "at": 6.82
+              "at": 6.82,
+              "zh": "戒"
             },
             {
               "text": "ดี",
-              "at": 7.06
+              "at": 7.06,
+              "zh": "很好"
             },
             {
               "text": "ตาย",
-              "at": 8.38
+              "at": 8.38,
+              "zh": "死"
             },
             {
               "text": "ไป",
@@ -62401,7 +62725,8 @@
             },
             {
               "text": "ด้วย",
-              "at": 8.84
+              "at": 8.84,
+              "zh": "带着"
             },
             {
               "text": "จิต",
@@ -62417,7 +62742,8 @@
             },
             {
               "text": "โลภะ",
-              "at": 10.76
+              "at": 10.76,
+              "zh": "贪心"
             },
             {
               "text": "เชื่อ",
@@ -62449,15 +62775,18 @@
             },
             {
               "text": "เกิด",
-              "at": 14.36
+              "at": 14.36,
+              "zh": "投生"
             },
             {
               "text": "เป็น",
-              "at": 14.68
+              "at": 14.68,
+              "zh": "为"
             },
             {
               "text": "เปรต",
-              "at": 14.96
+              "at": 14.96,
+              "zh": "饿鬼"
             },
             {
               "text": "นะ",
@@ -62465,11 +62794,13 @@
             },
             {
               "text": "เป็น",
-              "at": 15.46
+              "at": 15.46,
+              "zh": "是"
             },
             {
               "text": "เปรต",
-              "at": 15.66
+              "at": 15.66,
+              "zh": "饿鬼"
             },
             {
               "text": "ที่",
@@ -62477,11 +62808,151 @@
             },
             {
               "text": "สวย",
-              "at": 16.68
+              "at": 16.68,
+              "zh": "美丽"
             },
             {
               "text": "งาม",
-              "at": 17.06
+              "at": 17.06,
+              "zh": "美丽"
+            }
+          ],
+          "en": "This monk kept the precepts well, but he died with greed in his mind,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "（语气，这个呀）",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            },
+            {
+              "n": 1,
+              "zh": "位",
+              "en": "(classifier)"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "also"
+            },
+            {
+              "n": 2,
+              "zh": "持戒",
+              "en": "keep precepts"
+            },
+            {
+              "n": 1,
+              "zh": "好",
+              "en": "well"
+            },
+            {
+              "n": 2,
+              "zh": "死去",
+              "en": "die away"
+            },
+            {
+              "n": 1,
+              "zh": "带着",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 1,
+              "zh": "贪",
+              "en": "greed"
+            },
+            {
+              "n": 1,
+              "zh": "相信",
+              "en": "believe"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "推动",
+              "en": "push"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "得",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "投生",
+              "en": "be born"
+            },
+            {
+              "n": 1,
+              "zh": "成为",
+              "en": "as"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "漂亮",
+              "en": "beautiful"
             }
           ]
         },
@@ -62497,15 +62968,18 @@
             },
             {
               "text": "พระ",
-              "at": 5.28
+              "at": 5.28,
+              "zh": "僧人"
             },
             {
               "text": "องค์",
-              "at": 5.6
+              "at": 5.6,
+              "zh": "位"
             },
             {
               "text": "นี้",
-              "at": 5.98
+              "at": 5.98,
+              "zh": "这"
             },
             {
               "text": "ก็",
@@ -62513,19 +62987,23 @@
             },
             {
               "text": "ถือ",
-              "at": 6.54
+              "at": 6.54,
+              "zh": "持"
             },
             {
               "text": "ศีล",
-              "at": 6.82
+              "at": 6.82,
+              "zh": "戒"
             },
             {
               "text": "ดี",
-              "at": 7.06
+              "at": 7.06,
+              "zh": "很好"
             },
             {
               "text": "ตาย",
-              "at": 8.38
+              "at": 8.38,
+              "zh": "死"
             },
             {
               "text": "ไป",
@@ -62533,7 +63011,8 @@
             },
             {
               "text": "ด้วย",
-              "at": 8.84
+              "at": 8.84,
+              "zh": "带着"
             },
             {
               "text": "จิต",
@@ -62549,7 +63028,8 @@
             },
             {
               "text": "โลภะ",
-              "at": 10.76
+              "at": 10.76,
+              "zh": "贪心"
             },
             {
               "text": "เชื่อ",
@@ -62581,15 +63061,18 @@
             },
             {
               "text": "เกิด",
-              "at": 14.36
+              "at": 14.36,
+              "zh": "投生"
             },
             {
               "text": "เป็น",
-              "at": 14.68
+              "at": 14.68,
+              "zh": "为"
             },
             {
               "text": "เปรต",
-              "at": 14.96
+              "at": 14.96,
+              "zh": "饿鬼"
             },
             {
               "text": "นะ",
@@ -62597,11 +63080,13 @@
             },
             {
               "text": "เป็น",
-              "at": 15.46
+              "at": 15.46,
+              "zh": "是"
             },
             {
               "text": "เปรต",
-              "at": 15.66
+              "at": 15.66,
+              "zh": "饿鬼"
             },
             {
               "text": "ที่",
@@ -62609,11 +63094,151 @@
             },
             {
               "text": "สวย",
-              "at": 16.68
+              "at": 16.68,
+              "zh": "美丽"
             },
             {
               "text": "งาม",
-              "at": 17.06
+              "at": 17.06,
+              "zh": "美丽"
+            }
+          ],
+          "en": "so he was born as a hungry ghost, but a very beautiful one.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "（语气，这个呀）",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            },
+            {
+              "n": 1,
+              "zh": "位",
+              "en": "(classifier)"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "also"
+            },
+            {
+              "n": 2,
+              "zh": "持戒",
+              "en": "keep precepts"
+            },
+            {
+              "n": 1,
+              "zh": "好",
+              "en": "well"
+            },
+            {
+              "n": 2,
+              "zh": "死去",
+              "en": "die away"
+            },
+            {
+              "n": 1,
+              "zh": "带着",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 1,
+              "zh": "贪",
+              "en": "greed"
+            },
+            {
+              "n": 1,
+              "zh": "相信",
+              "en": "believe"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "推动",
+              "en": "push"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "得",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "投生",
+              "en": "be born"
+            },
+            {
+              "n": 1,
+              "zh": "成为",
+              "en": "as"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "漂亮",
+              "en": "beautiful"
             }
           ]
         }
@@ -63014,6 +63639,10 @@
     [
       "读音/ฆราวาส.mp3",
       4556
+    ],
+    [
+      "读音/งดงาม.mp3",
+      4268
     ],
     [
       "读音/งั้น.mp3",
@@ -63828,6 +64457,10 @@
       4460
     ],
     [
+      "读音/สวย.mp3",
+      3308
+    ],
+    [
       "读音/สวรรค์.mp3",
       3884
     ],
@@ -63914,6 +64547,10 @@
     [
       "读音/หน่อย.mp3",
       2636
+    ],
+    [
+      "读音/หน้าตา.mp3",
+      4364
     ],
     [
       "读音/หมด.mp3",
@@ -65368,6 +66005,10 @@
       2636
     ],
     [
+      "读音/拆读/งาม.mp3",
+      3020
+    ],
+    [
       "读音/拆读/งำ.mp3",
       2636
     ],
@@ -65956,6 +66597,10 @@
       3116
     ],
     [
+      "读音/拆读/รูป.mp3",
+      2444
+    ],
+    [
       "读音/拆读/รู้.mp3",
       2732
     ],
@@ -66062,6 +66707,10 @@
     [
       "读音/拆读/สวด.mp3",
       2444
+    ],
+    [
+      "读音/拆读/สวย.mp3",
+      3308
     ],
     [
       "读音/拆读/สะ.mp3",
