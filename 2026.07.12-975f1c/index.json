@@ -8431,6 +8431,109 @@
       ]
     },
     {
+      "thai": "แสวง หา",
+      "roman": "sà-wǎeng-hǎa",
+      "zh": "不停地",
+      "en": "searching",
+      "title": "生起觉性去善道",
+      "no": 62,
+      "titleEn": "Only a Hungry Mind Can't Receive Merit: Mindfulness Arises, Then a Happy Realm",
+      "count": 2,
+      "examples": []
+    },
+    {
+      "thai": "ผ่าน",
+      "roman": "phàan",
+      "zh": "经过",
+      "en": "pass by",
+      "title": "生起觉性去善道",
+      "no": 62,
+      "titleEn": "Only a Hungry Mind Can't Receive Merit: Mindfulness Arises, Then a Happy Realm",
+      "count": 4,
+      "examples": [],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指从某处经过、通过，或者时间、事情过去了。也可以指通过考试、关卡，或经历过某件事。",
+        "compare": [
+          {
+            "thai": "ผ่านไป",
+            "roman": "phàan pai",
+            "zh": "过去、经过",
+            "diff": "ผ่านไป 强调经过之后离开、远去；ผ่าน 单用时可指经过、通过，意思更宽。",
+            "say": true
+          },
+          {
+            "thai": "ข้าม",
+            "roman": "khâam",
+            "zh": "跨过、越过",
+            "diff": "ข้าม 是从一边跨到另一边或跳过去；ผ่าน 是顺着走过、经过，不一定要跨越什么。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "经过",
+            "use": "从某处旁边或其中走过、路过，如 ผ่านไป（经过）"
+          },
+          {
+            "zh": "通过",
+            "use": "考试、关卡、审核等顺利过关，如 สอบผ่าน"
+          },
+          {
+            "zh": "经历",
+            "use": "亲身经受过某事或某段时间，如 ผ่านมา（走过来、经历过）"
+          }
+        ],
+        "en": {
+          "meaning": "ผ่าน (phàan) means to go past or through a place, or for time or events to pass. It is also used for getting through a test, checkpoint or stage successfully, and for having gone through an experience. In this talk it describes someone passing by a certain area.",
+          "senses": [
+            {
+              "en": "pass by",
+              "use": "Moving past or through a place without stopping, as in ผ่านไปแถวนั้น (passing by that area)."
+            },
+            {
+              "en": "pass (a test)",
+              "use": "Getting through an exam, checkpoint or review successfully, as in สอบผ่าน."
+            },
+            {
+              "en": "go through",
+              "use": "Having personally experienced something or some period of time, as in ผ่านมา (have been through it)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ผ่านไป",
+              "en": "pass away, go past",
+              "diff": "ผ่านไป stresses moving past and going away or time elapsing, while ผ่าน on its own is broader and also covers passing a test or going through an experience."
+            },
+            {
+              "thai": "ข้าม",
+              "en": "cross over, skip",
+              "diff": "ข้าม means going from one side to the other or leaping over something, while ผ่าน means moving past or through without needing to cross anything."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ผ่าน",
+          "say": "ผ่าน",
+          "roman": "phàan",
+          "initial": "ผ",
+          "vowel": "◌า",
+          "final": "น",
+          "mark": "่",
+          "sound": {
+            "initial": "ph",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 2
+          },
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
       "thai": "ความรู้สึกตัว",
       "roman": "khwaam-rúu-sùek-tua",
       "zh": "觉知自己（名词）",
@@ -30562,6 +30665,7 @@
       "พิสดาร": 1,
       "ถือ ศีล": 12,
       "สวย งาม": 2,
+      "แสวง หา": 4,
       "หมาป่า": 2,
       "รู้ สึก": 64,
       "แล้ว ก็": 42,
@@ -30693,6 +30797,7 @@
       "มานะ": 4,
       "เกเร": 1,
       "อยาก": 21,
+      "ผ่าน": 4,
       "เห็น": 36,
       "สบาย": 7,
       "แล้ว": 93,
@@ -69494,6 +69599,10 @@
       3980
     ],
     [
+      "读音/ข้าม.mp3",
+      3020
+    ],
+    [
       "读音/ข้าว.mp3",
       2924
     ],
@@ -70200,6 +70309,14 @@
     [
       "读音/ผู้ ใหญ่.mp3",
       3500
+    ],
+    [
+      "读音/ผ่าน.mp3",
+      2924
+    ],
+    [
+      "读音/ผ่านไป.mp3",
+      4364
     ],
     [
       "读音/ผ้า.mp3",
@@ -71352,6 +71469,10 @@
     [
       "读音/แล้ว.mp3",
       2732
+    ],
+    [
+      "读音/แสวง หา.mp3",
+      5132
     ],
     [
       "读音/แหละ.mp3",
@@ -72752,6 +72873,10 @@
     [
       "读音/拆读/ผู้.mp3",
       2636
+    ],
+    [
+      "读音/拆读/ผ่าน.mp3",
+      2924
     ],
     [
       "读音/拆读/ผ้า.mp3",
