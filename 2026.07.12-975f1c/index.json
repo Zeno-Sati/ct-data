@@ -64409,7 +64409,36 @@
       "thai": "หายโลภ",
       "roman": "hǎai-lôop",
       "zh": "贪消失",
-      "en": "greed gone"
+      "en": "greed gone",
+      "parts": [
+        {
+          "thai": "หาย",
+          "say": "หาย",
+          "roman": "hǎai",
+          "initial": "ห",
+          "vowel": "◌า",
+          "final": "ย",
+          "note": "ย 作尾音读 i",
+          "sound": {
+            "initial": "h",
+            "vowel": "aa",
+            "final": "",
+            "tone": 5
+          },
+          "noteEn": "Final ย reads i.",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "โลภ",
+          "say": "โลภ",
+          "roman": "lôop",
+          "initial": "ล",
+          "vowel": "โ◌",
+          "final": "ภ",
+          "note": "โ 写在前面，在 ล 后面读；ภ 作尾音读 p",
+          "noteEn": "โ is written before the consonants but read after ล; ภ as a final reads p"
+        }
+      ]
     },
     {
       "thai": "หายโกรธ",
@@ -65041,7 +65070,43 @@
       "thai": "ถูกเปล่า",
       "roman": "thùuk-plàao",
       "zh": "对不对",
-      "en": "right or not"
+      "en": "right or not",
+      "parts": [
+        {
+          "thai": "ถูก",
+          "say": "ถูก",
+          "roman": "thùuk",
+          "initial": "ถ",
+          "vowel": "◌ู",
+          "final": "ก",
+          "note": "ก 作尾音读 k",
+          "sound": {
+            "initial": "th",
+            "vowel": "uu",
+            "final": "k",
+            "tone": 2
+          },
+          "noteEn": "ก as a final reads k",
+          "vowelKey": "uu"
+        },
+        {
+          "thai": "เปล่า",
+          "say": "เปล่า",
+          "roman": "plàao",
+          "initial": "ปล",
+          "vowel": "เ◌า",
+          "mark": "่",
+          "note": "เ 写在前面，在辅音后面读",
+          "sound": {
+            "initial": "pl",
+            "vowel": "a",
+            "final": "w",
+            "tone": 2
+          },
+          "noteEn": "เ is written first but read after the consonant.",
+          "vowelKey": "ao"
+        }
+      ]
     },
     {
       "thai": "อ่านเจอ",
@@ -66149,19 +66214,153 @@
       "thai": "สอนไม่ได้",
       "roman": "sǎawn-mâi-dâai",
       "zh": "教不了",
-      "en": "can't teach"
+      "en": "can't teach",
+      "parts": [
+        {
+          "thai": "สอน",
+          "say": "สอน",
+          "roman": "sǎawn",
+          "initial": "ส",
+          "vowel": "◌อ",
+          "final": "น",
+          "note": "อ 是元音，读 aaw",
+          "sound": {
+            "initial": "s",
+            "vowel": "aaw",
+            "final": "n",
+            "tone": 5
+          },
+          "noteEn": "อ is a vowel here, read aaw",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "ไม่",
+          "say": "ไม่",
+          "roman": "mâi",
+          "initial": "ม",
+          "vowel": "ไ◌",
+          "mark": "่",
+          "note": "ไ 写在前面，在后面读",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面，在后面读",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        }
+      ]
     },
     {
       "thai": "เจ้า",
       "roman": "jâo",
       "zh": "（满是）",
-      "en": "full of"
+      "en": "full of",
+      "parts": [
+        {
+          "thai": "เจ้า",
+          "say": "เจ้า",
+          "roman": "jâo",
+          "initial": "จ",
+          "vowel": "เ◌า",
+          "mark": "้",
+          "note": "เ 写在前面，在后面读",
+          "sound": {
+            "initial": "j",
+            "vowel": "aa",
+            "final": "w",
+            "tone": 3
+          },
+          "noteEn": "เ is written before the consonant but read after it",
+          "vowelKey": "ao"
+        }
+      ]
     },
     {
       "thai": "ทิฐิมานะ",
       "roman": "thít-thì-maa-ná",
       "zh": "邪见我慢",
-      "en": "wrong views, conceit"
+      "en": "wrong views, conceit",
+      "parts": [
+        {
+          "thai": "ทิ",
+          "say": "ทิ",
+          "roman": "thít",
+          "initial": "ท",
+          "vowel": "◌ิ",
+          "note": "ฐ 也给这个音节收尾，读 t",
+          "sound": {
+            "initial": "th",
+            "vowel": "i",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "ฐ also ends this syllable, and it reads t.",
+          "vowelKey": "i"
+        },
+        {
+          "thai": "ฐิ",
+          "say": "ฐิ",
+          "roman": "thì",
+          "initial": "ฐ",
+          "vowel": "◌ิ",
+          "note": "ฐ 读 th",
+          "sound": {
+            "initial": "th",
+            "vowel": "i",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "ฐ reads th.",
+          "vowelKey": "i"
+        },
+        {
+          "thai": "มา",
+          "say": "มา",
+          "roman": "maa",
+          "initial": "ม",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "m",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "นะ",
+          "say": "นะ",
+          "roman": "ná",
+          "initial": "น",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "vowelKey": "a"
+        }
+      ]
     },
     {
       "thai": "แรง",
@@ -70231,6 +70430,10 @@
       3212
     ],
     [
+      "读音/拆读/ฐิ.mp3",
+      1580
+    ],
+    [
       "读音/拆读/ฒะ.mp3",
       2060
     ],
@@ -70345,6 +70548,10 @@
     [
       "读音/拆读/ทำ.mp3",
       2540
+    ],
+    [
+      "读音/拆读/ทิ.mp3",
+      1772
     ],
     [
       "读音/拆读/ทิด.mp3",
@@ -70852,6 +71059,10 @@
     ],
     [
       "读音/拆读/สวย.mp3",
+      3308
+    ],
+    [
+      "读音/拆读/สอน.mp3",
       3308
     ],
     [
