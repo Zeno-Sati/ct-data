@@ -4371,7 +4371,7 @@
       "here": "后悔",
       "no": 44,
       "titleEn": "Hell Beings Feel Regret Too",
-      "count": 86,
+      "count": 83,
       "examples": [
         {
           "clip": "44",
@@ -4472,7 +4472,7 @@
       "title": "祈愿投生为狗很困难",
       "no": 45,
       "titleEn": "Wishing to Be Born a Dog Is Hard",
-      "count": 10,
+      "count": 7,
       "examples": [
         {
           "clip": "51",
@@ -7641,6 +7641,10 @@
         {
           "clip": "59",
           "line": 2
+        },
+        {
+          "clip": "62",
+          "line": 0
         }
       ],
       "kind": "常用词",
@@ -7897,6 +7901,12 @@
             "say": true
           }
         ],
+        "senses": [
+          {
+            "zh": "持戒",
+            "use": "受持、遵守戒律，如 ถือศีล 5 持五戒"
+          }
+        ],
         "en": {
           "meaning": "ถือศีล means to take up and keep the precepts, such as the five precepts, by not killing, stealing and so on. ถือ literally means to hold or carry, and ศีล means precepts, so the phrase means holding the precepts firmly and not breaking them.",
           "senses": [
@@ -8143,6 +8153,181 @@
             "tone": 3
           },
           "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "พระ",
+      "roman": "phrá",
+      "zh": "僧人",
+      "en": "monk",
+      "title": "部分饿鬼能接收功德",
+      "no": 62,
+      "titleEn": "Hungry Ghosts Don't Know When You Dedicate Merit to Them",
+      "count": 36,
+      "examples": [
+        {
+          "clip": "62",
+          "line": 0
+        },
+        {
+          "clip": "59",
+          "line": 0
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指僧人、出家的比丘，也用来称佛像、佛陀等受人恭敬的对象。放在名字或称号前面表示尊敬，例如「พระพุทธเจ้า」就是佛陀。",
+        "compare": [
+          {
+            "thai": "ภิกษุ",
+            "roman": "phík-sù",
+            "zh": "比丘",
+            "diff": "ภิกษุ是受了具足戒的男性出家人这一正式称呼，พระ则是日常口语里对僧人、佛像的通称，用得更宽。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "僧人",
+            "use": "指出家的比丘、法师，如 พระ สงฆ์、พระ ภิกษุ"
+          },
+          {
+            "zh": "佛像",
+            "use": "指供奉的佛像或圣像，如 ไหว้ พระ 礼佛、พระ พุทธรูป"
+          },
+          {
+            "zh": "佛陀",
+            "use": "作尊称放在佛、法、圣者名前，如 พระ พุทธเจ้า 佛陀"
+          }
+        ],
+        "en": {
+          "meaning": "พระ (phrá) is a respectful word for a Buddhist monk, and it is also used for Buddha images and for the Buddha himself. It is placed before the name or title of a revered person or object to show respect. In everyday Thai it is the common general word for a monk.",
+          "senses": [
+            {
+              "en": "monk",
+              "use": "Refers to an ordained Buddhist monk, as in พระสงฆ์ or พระภิกษุ."
+            },
+            {
+              "en": "Buddha image",
+              "use": "Refers to a venerated Buddha statue or sacred image, as in ไหว้พระ (to pay respects to a Buddha image) or พระพุทธรูป."
+            },
+            {
+              "en": "the Buddha",
+              "use": "Used as an honorific before the names of the Buddha, the Dhamma, or noble ones, as in พระพุทธเจ้า."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ภิกษุ",
+              "en": "fully ordained monk",
+              "diff": "ภิกษุ is the formal term for a man who has taken full ordination, while พระ is the broader everyday word that also covers Buddha images and the Buddha."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "พระ",
+          "say": "พระ",
+          "roman": "phrá",
+          "initial": "พร",
+          "vowel": "◌ะ",
+          "note": "พร是复辅音，ร 夹在中间轻读",
+          "sound": {
+            "initial": "phr",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "พร is a consonant cluster. The ร in the middle is said very lightly.",
+          "vowelKey": "a"
+        }
+      ]
+    },
+    {
+      "thai": "ไม่ รู้ เรื่อง",
+      "roman": "mâi rúu rûueang",
+      "zh": "不知道",
+      "en": "have no idea",
+      "title": "部分饿鬼能接收功德",
+      "no": 62,
+      "titleEn": "Hungry Ghosts Don't Know When You Dedicate Merit to Them",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "62",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "thai": "รับ ส่วน บุญ",
+      "roman": "ráp sùan bun",
+      "zh": "接收功德",
+      "en": "receive merit",
+      "title": "部分饿鬼能接收功德",
+      "no": 62,
+      "titleEn": "Hungry Ghosts Don't Know When You Dedicate Merit to Them",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "62",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "รับ",
+          "say": "รับ",
+          "roman": "ráp",
+          "initial": "ร",
+          "vowel": "◌ั◌",
+          "final": "บ",
+          "note": "尾音 บ 读成 p",
+          "sound": {
+            "initial": "r",
+            "vowel": "a",
+            "final": "p",
+            "tone": 4
+          },
+          "noteEn": "As a final sound, บ reads p.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ส่วน",
+          "say": "ส่วน",
+          "roman": "sùan",
+          "initial": "ส",
+          "vowel": "◌ว◌",
+          "final": "น",
+          "mark": "่",
+          "note": "ว 在这里是元音的一部分，读 ua",
+          "sound": {
+            "initial": "s",
+            "vowel": "ua",
+            "final": "n",
+            "tone": 2
+          },
+          "noteEn": "Here ว is part of the vowel and reads ua.",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "บุญ",
+          "say": "บุญ",
+          "roman": "bun",
+          "initial": "บ",
+          "vowel": "◌ุ",
+          "final": "ญ",
+          "note": "尾音 ญ 读成 n",
+          "sound": {
+            "initial": "b",
+            "vowel": "u",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Final ญ reads n",
+          "vowelKey": "u"
         }
       ]
     },
@@ -26918,6 +27103,10 @@
         {
           "clip": "45",
           "line": 2
+        },
+        {
+          "clip": "62",
+          "line": 0
         }
       ],
       "detail": {
@@ -30157,6 +30346,7 @@
       "สัตว์ ทั้ง หลาย": 3,
       "อะไร อย่าง เงี้": 3,
       "ผิดชอบชั่วดี": 12,
+      "ไม่ รู้ เรื่อง": 9,
       "ครู บา อาจารย์": 24,
       "ความ แช่ม ชื่น": 3,
       "กิเลสคนอื่น": 6,
@@ -30171,6 +30361,7 @@
       "เคลื่อนไหว": 6,
       "แผ่ ส่วน บุญ": 12,
       "คิด ถึง บ้าน": 3,
+      "รับ ส่วน บุญ": 9,
       "ที่ แท้ จริง": 3,
       "เพลิด เพลิน": 2,
       "อย่าง เนี้ย": 16,
@@ -30282,7 +30473,7 @@
       "เลี้ยง": 5,
       "พยายาม": 13,
       "ต่อ ยอด": 6,
-      "เรื่อง": 18,
+      "เรื่อง": 15,
       "คน อื่น": 8,
       "เคร่ง ๆ": 4,
       "ผิด ชอบ": 0,
@@ -30465,17 +30656,18 @@
       "นรก": 1,
       "ติด": 10,
       "โทษ": 2,
-      "รู้": 86,
-      "บุญ": 10,
+      "รู้": 83,
+      "บุญ": 7,
       "หมา": 16,
       "แมว": 5,
       "ทาน": 0,
       "สงบ": 3,
       "ป่า": 5,
       "หิว": 3,
+      "พระ": 36,
       "จิต": 112,
       "ขาด": 9,
-      "ไม่": 105,
+      "ไม่": 102,
       "เรา": 173,
       "ที่": 134,
       "ได้": 89,
@@ -63257,6 +63449,934 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 14:08–14:26"
+    },
+    "62": {
+      "v": 1,
+      "no": 62,
+      "audio": "原话/062.mp3",
+      "length": 23.22,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 14:26–14:49",
+      "lines": [
+        {
+          "text": "依然还觉得自己是僧人，到处走，想找路出森林，",
+          "from": 0.0,
+          "to": 6.05,
+          "thai": "เป็น พระ นะ ยัง รู้ สึก ว่า ตัว เอง เป็น พระ เที่ยว เดิน อยาก หา ทาง ออก จาก ป่า อะไร ก็ เดิน ๆ ไป",
+          "beats": [
+            {
+              "text": "เป็น",
+              "at": 0.0
+            },
+            {
+              "text": "พระ",
+              "at": 0.2,
+              "zh": "僧人"
+            },
+            {
+              "text": "นะ",
+              "at": 0.4
+            },
+            {
+              "text": "ยัง",
+              "at": 0.6,
+              "zh": "依然"
+            },
+            {
+              "text": "รู้",
+              "at": 1.46,
+              "zh": "觉得"
+            },
+            {
+              "text": "สึก",
+              "at": 2.0
+            },
+            {
+              "text": "ว่า",
+              "at": 2.22
+            },
+            {
+              "text": "ตัว",
+              "at": 2.42,
+              "zh": "自己"
+            },
+            {
+              "text": "เอง",
+              "at": 2.56
+            },
+            {
+              "text": "เป็น",
+              "at": 2.7
+            },
+            {
+              "text": "พระ",
+              "at": 3.06
+            },
+            {
+              "text": "เที่ยว",
+              "at": 3.42,
+              "zh": "到处走"
+            },
+            {
+              "text": "เดิน",
+              "at": 4.4,
+              "zh": "走"
+            },
+            {
+              "text": "อยาก",
+              "at": 4.94,
+              "zh": "想"
+            },
+            {
+              "text": "หา",
+              "at": 5.4,
+              "zh": "找"
+            },
+            {
+              "text": "ทาง",
+              "at": 5.6,
+              "zh": "路"
+            },
+            {
+              "text": "ออก",
+              "at": 5.86,
+              "zh": "出"
+            },
+            {
+              "text": "จาก",
+              "at": 6.06
+            },
+            {
+              "text": "ป่า",
+              "at": 6.26,
+              "zh": "森林"
+            },
+            {
+              "text": "อะไร",
+              "at": 6.59
+            },
+            {
+              "text": "ก็",
+              "at": 6.92
+            },
+            {
+              "text": "เดิน",
+              "at": 7.02,
+              "zh": "一直走"
+            },
+            {
+              "text": "ๆ",
+              "at": 7.26
+            },
+            {
+              "text": "ไป",
+              "at": 7.52,
+              "zh": "走"
+            }
+          ],
+          "en": "You still feel you're a monk, wandering around, trying to find a way out of the forest,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "依然",
+              "en": "still"
+            },
+            {
+              "n": 2,
+              "zh": "觉得",
+              "en": "feel"
+            },
+            {
+              "n": 1,
+              "zh": "（引出所觉得的内容）",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "自己",
+              "en": "oneself"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            },
+            {
+              "n": 1,
+              "zh": "到处",
+              "en": "wander"
+            },
+            {
+              "n": 1,
+              "zh": "走",
+              "en": "walk"
+            },
+            {
+              "n": 1,
+              "zh": "想",
+              "en": "want"
+            },
+            {
+              "n": 1,
+              "zh": "找",
+              "en": "find"
+            },
+            {
+              "n": 1,
+              "zh": "路",
+              "en": "way"
+            },
+            {
+              "n": 2,
+              "zh": "走出",
+              "en": "out of"
+            },
+            {
+              "n": 1,
+              "zh": "森林",
+              "en": "forest"
+            },
+            {
+              "n": 2,
+              "zh": "反正（不管怎样）",
+              "en": "anyway"
+            },
+            {
+              "n": 1,
+              "zh": "走",
+              "en": "walk"
+            },
+            {
+              "n": 1,
+              "zh": "（重复，表一直走）",
+              "en": "(repeats)"
+            },
+            {
+              "n": 1,
+              "zh": "下去",
+              "en": "on"
+            }
+          ]
+        },
+        {
+          "text": "就这么一直走",
+          "from": 6.05,
+          "to": 7.7,
+          "thai": "เป็น พระ นะ ยัง รู้ สึก ว่า ตัว เอง เป็น พระ เที่ยว เดิน อยาก หา ทาง ออก จาก ป่า อะไร ก็ เดิน ๆ ไป",
+          "beats": [
+            {
+              "text": "เป็น",
+              "at": 0.0
+            },
+            {
+              "text": "พระ",
+              "at": 0.2,
+              "zh": "僧人"
+            },
+            {
+              "text": "นะ",
+              "at": 0.4
+            },
+            {
+              "text": "ยัง",
+              "at": 0.6,
+              "zh": "依然"
+            },
+            {
+              "text": "รู้",
+              "at": 1.46,
+              "zh": "觉得"
+            },
+            {
+              "text": "สึก",
+              "at": 2.0
+            },
+            {
+              "text": "ว่า",
+              "at": 2.22
+            },
+            {
+              "text": "ตัว",
+              "at": 2.42,
+              "zh": "自己"
+            },
+            {
+              "text": "เอง",
+              "at": 2.56
+            },
+            {
+              "text": "เป็น",
+              "at": 2.7
+            },
+            {
+              "text": "พระ",
+              "at": 3.06
+            },
+            {
+              "text": "เที่ยว",
+              "at": 3.42,
+              "zh": "到处走"
+            },
+            {
+              "text": "เดิน",
+              "at": 4.4,
+              "zh": "走"
+            },
+            {
+              "text": "อยาก",
+              "at": 4.94,
+              "zh": "想"
+            },
+            {
+              "text": "หา",
+              "at": 5.4,
+              "zh": "找"
+            },
+            {
+              "text": "ทาง",
+              "at": 5.6,
+              "zh": "路"
+            },
+            {
+              "text": "ออก",
+              "at": 5.86,
+              "zh": "出"
+            },
+            {
+              "text": "จาก",
+              "at": 6.06
+            },
+            {
+              "text": "ป่า",
+              "at": 6.26,
+              "zh": "森林"
+            },
+            {
+              "text": "อะไร",
+              "at": 6.59
+            },
+            {
+              "text": "ก็",
+              "at": 6.92
+            },
+            {
+              "text": "เดิน",
+              "at": 7.02,
+              "zh": "一直走"
+            },
+            {
+              "text": "ๆ",
+              "at": 7.26
+            },
+            {
+              "text": "ไป",
+              "at": 7.52,
+              "zh": "走"
+            }
+          ],
+          "en": "just walking on and on.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "依然",
+              "en": "still"
+            },
+            {
+              "n": 2,
+              "zh": "觉得",
+              "en": "feel"
+            },
+            {
+              "n": 1,
+              "zh": "（引出所觉得的内容）",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "自己",
+              "en": "oneself"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            },
+            {
+              "n": 1,
+              "zh": "到处",
+              "en": "wander"
+            },
+            {
+              "n": 1,
+              "zh": "走",
+              "en": "walk"
+            },
+            {
+              "n": 1,
+              "zh": "想",
+              "en": "want"
+            },
+            {
+              "n": 1,
+              "zh": "找",
+              "en": "find"
+            },
+            {
+              "n": 1,
+              "zh": "路",
+              "en": "way"
+            },
+            {
+              "n": 2,
+              "zh": "走出",
+              "en": "out of"
+            },
+            {
+              "n": 1,
+              "zh": "森林",
+              "en": "forest"
+            },
+            {
+              "n": 2,
+              "zh": "反正（不管怎样）",
+              "en": "anyway"
+            },
+            {
+              "n": 1,
+              "zh": "走",
+              "en": "walk"
+            },
+            {
+              "n": 1,
+              "zh": "（重复，表一直走）",
+              "en": "(repeats)"
+            },
+            {
+              "n": 1,
+              "zh": "下去",
+              "en": "on"
+            }
+          ]
+        },
+        {
+          "text": "谁回向功德给他，他都不知道，接收不到，",
+          "from": 9.32,
+          "to": 13.99,
+          "thai": "ใคร แผ่ ส่วน บุญ ให้ ก็ ไม่ รู้ เรื่อง นะ ไม่ รู้ เรื่อง เปรต ไม่ ใช่ ทุก ชนิด รับ ส่วน บุญ ได้ นะ",
+          "beats": [
+            {
+              "text": "ใคร",
+              "at": 9.32,
+              "zh": "谁"
+            },
+            {
+              "text": "แผ่",
+              "at": 9.46,
+              "zh": "回向"
+            },
+            {
+              "text": "ส่วน",
+              "at": 9.86
+            },
+            {
+              "text": "บุญ",
+              "at": 10.12,
+              "zh": "功德"
+            },
+            {
+              "text": "ให้",
+              "at": 10.34
+            },
+            {
+              "text": "ก็",
+              "at": 10.58
+            },
+            {
+              "text": "ไม่",
+              "at": 10.7,
+              "zh": "不"
+            },
+            {
+              "text": "รู้",
+              "at": 10.9,
+              "zh": "知道"
+            },
+            {
+              "text": "เรื่อง",
+              "at": 11.06
+            },
+            {
+              "text": "นะ",
+              "at": 11.35
+            },
+            {
+              "text": "ไม่",
+              "at": 11.65,
+              "zh": "不"
+            },
+            {
+              "text": "รู้",
+              "at": 11.94,
+              "zh": "知道"
+            },
+            {
+              "text": "เรื่อง",
+              "at": 12.23
+            },
+            {
+              "text": "เปรต",
+              "at": 12.53,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "ไม่",
+              "at": 12.82,
+              "zh": "不是"
+            },
+            {
+              "text": "ใช่",
+              "at": 15.48
+            },
+            {
+              "text": "ทุก",
+              "at": 15.58,
+              "zh": "每一种"
+            },
+            {
+              "text": "ชนิด",
+              "at": 15.72
+            },
+            {
+              "text": "รับ",
+              "at": 16.22,
+              "zh": "接收"
+            },
+            {
+              "text": "ส่วน",
+              "at": 16.9
+            },
+            {
+              "text": "บุญ",
+              "at": 17.16,
+              "zh": "功德"
+            },
+            {
+              "text": "ได้",
+              "at": 17.32
+            },
+            {
+              "text": "นะ",
+              "at": 17.6
+            }
+          ],
+          "en": "No matter who dedicates merit to them, they don't know about it. They can't receive it.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "谁",
+              "en": "whoever"
+            },
+            {
+              "n": 3,
+              "zh": "回向功德",
+              "en": "dedicate merit"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "for"
+            },
+            {
+              "n": 1,
+              "zh": "都",
+              "en": "still"
+            },
+            {
+              "n": 3,
+              "zh": "不知道",
+              "en": "not know about it"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 3,
+              "zh": "不知道",
+              "en": "not know about it"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 2,
+              "zh": "不是",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "每",
+              "en": "every"
+            },
+            {
+              "n": 1,
+              "zh": "种",
+              "en": "kind"
+            },
+            {
+              "n": 3,
+              "zh": "接收功德",
+              "en": "receive merit"
+            },
+            {
+              "n": 1,
+              "zh": "能",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "并不是每一种饿鬼都能接收功德，",
+          "from": 13.99,
+          "to": 17.68,
+          "thai": "ใคร แผ่ ส่วน บุญ ให้ ก็ ไม่ รู้ เรื่อง นะ ไม่ รู้ เรื่อง เปรต ไม่ ใช่ ทุก ชนิด รับ ส่วน บุญ ได้ นะ",
+          "beats": [
+            {
+              "text": "ใคร",
+              "at": 9.32,
+              "zh": "谁"
+            },
+            {
+              "text": "แผ่",
+              "at": 9.46,
+              "zh": "回向"
+            },
+            {
+              "text": "ส่วน",
+              "at": 9.86
+            },
+            {
+              "text": "บุญ",
+              "at": 10.12,
+              "zh": "功德"
+            },
+            {
+              "text": "ให้",
+              "at": 10.34
+            },
+            {
+              "text": "ก็",
+              "at": 10.58
+            },
+            {
+              "text": "ไม่",
+              "at": 10.7,
+              "zh": "不"
+            },
+            {
+              "text": "รู้",
+              "at": 10.9,
+              "zh": "知道"
+            },
+            {
+              "text": "เรื่อง",
+              "at": 11.06
+            },
+            {
+              "text": "นะ",
+              "at": 11.35
+            },
+            {
+              "text": "ไม่",
+              "at": 11.65,
+              "zh": "不"
+            },
+            {
+              "text": "รู้",
+              "at": 11.94,
+              "zh": "知道"
+            },
+            {
+              "text": "เรื่อง",
+              "at": 12.23
+            },
+            {
+              "text": "เปรต",
+              "at": 12.53,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "ไม่",
+              "at": 12.82,
+              "zh": "不是"
+            },
+            {
+              "text": "ใช่",
+              "at": 15.48
+            },
+            {
+              "text": "ทุก",
+              "at": 15.58,
+              "zh": "每一种"
+            },
+            {
+              "text": "ชนิด",
+              "at": 15.72
+            },
+            {
+              "text": "รับ",
+              "at": 16.22,
+              "zh": "接收"
+            },
+            {
+              "text": "ส่วน",
+              "at": 16.9
+            },
+            {
+              "text": "บุญ",
+              "at": 17.16,
+              "zh": "功德"
+            },
+            {
+              "text": "ได้",
+              "at": 17.32
+            },
+            {
+              "text": "นะ",
+              "at": 17.6
+            }
+          ],
+          "en": "Not every kind of hungry ghost can receive merit.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "谁",
+              "en": "whoever"
+            },
+            {
+              "n": 3,
+              "zh": "回向功德",
+              "en": "dedicate merit"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "for"
+            },
+            {
+              "n": 1,
+              "zh": "都",
+              "en": "still"
+            },
+            {
+              "n": 3,
+              "zh": "不知道",
+              "en": "not know about it"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 3,
+              "zh": "不知道",
+              "en": "not know about it"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 2,
+              "zh": "不是",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "每",
+              "en": "every"
+            },
+            {
+              "n": 1,
+              "zh": "种",
+              "en": "kind"
+            },
+            {
+              "n": 3,
+              "zh": "接收功德",
+              "en": "receive merit"
+            },
+            {
+              "n": 1,
+              "zh": "能",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "只有一部分种类的饿鬼才能接收功德",
+          "from": 19.7,
+          "to": 22.68,
+          "thai": "มี เปรต บาง ชนิด เท่านั้น น่ะ ที่ รับ ส่วน บุญ ได้",
+          "beats": [
+            {
+              "text": "มี",
+              "at": 19.7
+            },
+            {
+              "text": "เปรต",
+              "at": 20.0,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "บาง",
+              "at": 20.28,
+              "zh": "一部分"
+            },
+            {
+              "text": "ชนิด",
+              "at": 20.5,
+              "zh": "种类"
+            },
+            {
+              "text": "เท่านั้น",
+              "at": 20.86,
+              "zh": "才"
+            },
+            {
+              "text": "น่ะ",
+              "at": 21.03
+            },
+            {
+              "text": "ที่",
+              "at": 21.2
+            },
+            {
+              "text": "รับ",
+              "at": 21.6,
+              "zh": "接收"
+            },
+            {
+              "text": "ส่วน",
+              "at": 21.9
+            },
+            {
+              "text": "บุญ",
+              "at": 22.14,
+              "zh": "功德"
+            },
+            {
+              "text": "ได้",
+              "at": 22.36,
+              "zh": "能"
+            }
+          ],
+          "en": "Only some kinds of hungry ghosts can receive merit.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "there are"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "一部分",
+              "en": "some"
+            },
+            {
+              "n": 1,
+              "zh": "种类",
+              "en": "kind"
+            },
+            {
+              "n": 1,
+              "zh": "只有",
+              "en": "only"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（的，引出修饰）",
+              "en": "that"
+            },
+            {
+              "n": 3,
+              "zh": "接收功德",
+              "en": "receive merit"
+            },
+            {
+              "n": 1,
+              "zh": "能",
+              "en": "can"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 14:26–14:49"
     }
   },
   "spans": [
@@ -63639,12 +64759,6 @@
       "en": "pay respects"
     },
     {
-      "thai": "พระ",
-      "roman": "phrá",
-      "zh": "佛",
-      "en": "Buddha"
-    },
-    {
       "thai": "สวดมนต์",
       "roman": "sùat-mon",
       "zh": "诵经",
@@ -63751,6 +64865,36 @@
       "roman": "phlàk-dan",
       "zh": "推动",
       "en": "push"
+    },
+    {
+      "thai": "เที่ยว",
+      "roman": "thîiao",
+      "zh": "到处",
+      "en": "wander"
+    },
+    {
+      "thai": "หา",
+      "roman": "hǎa",
+      "zh": "找",
+      "en": "find"
+    },
+    {
+      "thai": "ออกจาก",
+      "roman": "àawk-jàak",
+      "zh": "走出",
+      "en": "out of"
+    },
+    {
+      "thai": "อะไรก็",
+      "roman": "à-rai-kâw",
+      "zh": "反正（不管怎样）",
+      "en": "anyway"
+    },
+    {
+      "thai": "เท่านั้น",
+      "roman": "thâo-nán",
+      "zh": "只有",
+      "en": "only"
     }
   ],
   "files": [
@@ -63917,6 +65061,10 @@
     [
       "原话/061.mp3",
       156027
+    ],
+    [
+      "原话/062.mp3",
+      203726
     ],
     [
       "读音/กรรม.mp3",
@@ -64851,6 +65999,10 @@
       4940
     ],
     [
+      "读音/ภิกษุ.mp3",
+      2636
+    ],
+    [
       "读音/มนุษย์.mp3",
       2540
     ],
@@ -64941,6 +66093,10 @@
     [
       "读音/รักใคร่.mp3",
       3884
+    ],
+    [
+      "读音/รับ ส่วน บุญ.mp3",
+      4844
     ],
     [
       "读音/รุนแรง.mp3",
@@ -65275,6 +66431,10 @@
       3116
     ],
     [
+      "读音/หา.mp3",
+      3020
+    ],
+    [
       "读音/หาก.mp3",
       2252
     ],
@@ -65395,6 +66555,10 @@
       3980
     ],
     [
+      "读音/ออกจาก.mp3",
+      3692
+    ],
+    [
       "读音/อะไร อย่าง เงี้.mp3",
       4844
     ],
@@ -65405,6 +66569,10 @@
     [
       "读音/อะไร.mp3",
       3500
+    ],
+    [
+      "读音/อะไรก็.mp3",
+      3884
     ],
     [
       "读音/อะไรอย่าเงี้ย.mp3",
@@ -65587,11 +66755,19 @@
       2828
     ],
     [
+      "读音/เที่ยว.mp3",
+      2732
+    ],
+    [
       "读音/เท่า กัน.mp3",
       3692
     ],
     [
       "读音/เท่า ไหร่.mp3",
+      3596
+    ],
+    [
+      "读音/เท่านั้น.mp3",
       3596
     ],
     [
@@ -66021,6 +67197,10 @@
     [
       "读音/ไม่ มี.mp3",
       3692
+    ],
+    [
+      "读音/ไม่ รู้ เรื่อง.mp3",
+      4556
     ],
     [
       "读音/ไม่ สบาย.mp3",
@@ -67408,6 +68588,10 @@
     ],
     [
       "读音/拆读/รัด.mp3",
+      1868
+    ],
+    [
+      "读音/拆读/รับ.mp3",
       1868
     ],
     [
