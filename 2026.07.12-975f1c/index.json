@@ -115,32 +115,26 @@
         "cells": [
           {
             "thai": "ขับรถ",
-            "roman": "khàp-rót",
+            "roman": "kàp-rót",
             "zh": "开车",
             "say": true
           },
           {
             "thai": "ต้อง",
             "roman": "tâwng",
-            "zh": "要",
+            "zh": "得",
             "say": true
           },
           {
             "thai": "มีสติ",
             "roman": "mii-sà-tì",
-            "zh": "专心",
-            "say": true
-          },
-          {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "哦",
+            "zh": "留神",
             "say": true
           }
         ],
-        "zh": "开车要专心哦。",
-        "en": "Stay focused when you drive.",
-        "audio": "71c3f490d450"
+        "zh": "开车得留神。",
+        "en": "You have to stay alert when you drive.",
+        "audio": "f48c9cd0744a"
       }
     },
     {
@@ -252,7 +246,32 @@
           "noteEn": "ว is part of the vowel",
           "vowelKey": "ua"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "คุณยาย",
+            "roman": "khun-yaai",
+            "zh": "外婆",
+            "say": true
+          },
+          {
+            "thai": "รู้สึกตัว",
+            "roman": "rúu-sùek-tua",
+            "zh": "醒过来",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（已经了）",
+            "say": true
+          }
+        ],
+        "zh": "外婆醒过来了。",
+        "en": "Grandma has come to.",
+        "audio": "a0063ae18b8a"
+      }
     },
     {
       "thai": "สม่ำเสมอ",
@@ -365,27 +384,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "เขา",
-            "roman": "khǎo",
-            "zh": "他",
+            "thai": "กิน",
+            "roman": "kin",
+            "zh": "吃",
             "say": true
           },
           {
-            "thai": "ออกกำลังกาย",
-            "roman": "àwk-kam-lang-kaai",
-            "zh": "运动",
+            "thai": "ยา",
+            "roman": "yaa",
+            "zh": "药",
             "say": true
           },
           {
             "thai": "สม่ำเสมอ",
             "roman": "sà-màm-sà-mǒe",
-            "zh": "持续不断",
+            "zh": "规律地",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（提醒语气）",
             "say": true
           }
         ],
-        "zh": "他坚持运动。",
-        "en": "He exercises regularly.",
-        "audio": "51576a7ce46d"
+        "zh": "药要规律地吃，别断了啊",
+        "en": "Take your medicine regularly, okay?",
+        "audio": "ed6a94667b13"
       }
     },
     {
@@ -574,39 +599,27 @@
       "daily": {
         "cells": [
           {
-            "thai": "ต้นทุน",
-            "roman": "tôn-thun",
-            "zh": "本钱",
+            "thai": "ขาย",
+            "roman": "khǎai",
+            "zh": "卖",
             "say": true
           },
           {
-            "thai": "ร้าน",
-            "roman": "ráan",
-            "zh": "店",
+            "thai": "ราคาต้นทุน",
+            "roman": "raa-khaa-tôn-thun",
+            "zh": "成本价",
             "say": true
           },
           {
-            "thai": "นี้",
-            "roman": "níi",
-            "zh": "这",
-            "say": true
-          },
-          {
-            "thai": "สูง",
-            "roman": "sǔung",
-            "zh": "高",
-            "say": true
-          },
-          {
-            "thai": "มาก",
-            "roman": "mâak",
-            "zh": "很",
+            "thai": "เลย",
+            "roman": "loei",
+            "zh": "（语气，就这样吧）",
             "say": true
           }
         ],
-        "zh": "这家店的成本很高。",
-        "en": "This shop's costs are very high.",
-        "audio": "f29dfbe1c1dc"
+        "zh": "就按成本价卖给你吧",
+        "en": "I'll just sell it to you at cost.",
+        "audio": "d8537a639fc4"
       }
     },
     {
@@ -720,39 +733,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
             "say": true
           },
           {
-            "thai": "ไม่มี",
-            "roman": "mâi-mii",
-            "zh": "没有",
+            "thai": "ไปวัด",
+            "roman": "pai-wát",
+            "zh": "去寺里",
             "say": true
           },
           {
-            "thai": "สมาธิ",
-            "roman": "sà-maa-thí",
-            "zh": "专注",
+            "thai": "นั่งสมาธิ",
+            "roman": "nâng-sà-maa-thí",
+            "zh": "打坐",
             "say": true
           },
           {
-            "thai": "อ่าน",
-            "roman": "àan",
-            "zh": "读",
-            "say": true
-          },
-          {
-            "thai": "หนังสือ",
-            "roman": "nǎng-sǔue",
-            "zh": "书",
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "（一起）",
             "say": true
           }
         ],
-        "zh": "我静不下心来看书。",
-        "en": "I can't focus on reading.",
-        "audio": "6e293d958106"
+        "zh": "明天去寺里打坐吧。",
+        "en": "Let's go to the temple and meditate tomorrow.",
+        "audio": "8f4672068174"
       }
     },
     {
@@ -832,7 +839,38 @@
           },
           "vowelKey": "a"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "นั่งสมาธิ",
+            "roman": "nâng-sà-maa-thí",
+            "zh": "坐禅",
+            "say": true
+          },
+          {
+            "thai": "ให้",
+            "roman": "hâi",
+            "zh": "让",
+            "say": true
+          },
+          {
+            "thai": "ใจ",
+            "roman": "jai",
+            "zh": "心",
+            "say": true
+          },
+          {
+            "thai": "ตั้งมั่น",
+            "roman": "tâng-mân",
+            "zh": "安定",
+            "say": true
+          }
+        ],
+        "zh": "坐禅，让心定下来",
+        "en": "Sit in meditation so the mind becomes steady.",
+        "audio": "cfcf4a77fc39"
+      }
     },
     {
       "thai": "ปฏิบัติ",
@@ -940,7 +978,38 @@
           "noteEn": "ต as a final reads t; ิ is silent",
           "vowelKey": "a"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เสาร์นี้",
+            "roman": "sǎo-níi",
+            "zh": "这周六",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "ปฏิบัติธรรม",
+            "roman": "pà-tì-bàt-tham",
+            "zh": "修行",
+            "say": true
+          },
+          {
+            "thai": "ที่วัด",
+            "roman": "thîi-wát",
+            "zh": "在寺里",
+            "say": true
+          }
+        ],
+        "zh": "这周六去寺里修行。",
+        "en": "This Saturday I'm going to the temple for a meditation retreat.",
+        "audio": "830a9b820390"
+      }
     },
     {
       "thai": "จุดตั้งต้น",
@@ -1595,15 +1664,15 @@
       "daily": {
         "cells": [
           {
-            "thai": "ขอโทษ",
-            "roman": "khǎw-thôot",
-            "zh": "对不起",
+            "thai": "ขับรถ",
+            "roman": "kàp-rót",
+            "zh": "开车",
             "say": true
           },
           {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
+            "thai": "อย่า",
+            "roman": "yàa",
+            "zh": "别",
             "say": true
           },
           {
@@ -1613,21 +1682,15 @@
             "say": true
           },
           {
-            "thai": "ไป",
-            "roman": "pai",
-            "zh": "（了）",
-            "say": true
-          },
-          {
-            "thai": "หน่อย",
-            "roman": "nòi",
-            "zh": "一点",
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（语气词，提醒）",
             "say": true
           }
         ],
-        "zh": "对不起，我刚才走神了。",
-        "en": "Sorry, my mind drifted off.",
-        "audio": "04ff20e82a3d"
+        "zh": "开车别走神啊。",
+        "en": "Don't zone out when you drive.",
+        "audio": "b40530d16a2e"
       }
     },
     {
@@ -1821,6 +1884,12 @@
             "say": true
           },
           {
+            "thai": "เส้น",
+            "roman": "sên",
+            "zh": "根（量词）",
+            "say": true
+          },
+          {
             "thai": "นี้",
             "roman": "níi",
             "zh": "这",
@@ -1833,15 +1902,15 @@
             "say": true
           },
           {
-            "thai": "เกินไป",
-            "roman": "koen-pai",
-            "zh": "太",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "（太…了）",
             "say": true
           }
         ],
         "zh": "这根绳子太紧了。",
         "en": "This rope is too tight.",
-        "audio": "662f49e9ed14"
+        "audio": "f1c737a01414"
       }
     },
     {
@@ -1927,7 +1996,44 @@
           "noteEn": "ว is part of the vowel ◌ัว, not a final consonant",
           "vowelKey": "ua"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ลูก",
+            "roman": "lûuk",
+            "zh": "孩子",
+            "say": true
+          },
+          {
+            "thai": "ตัวร้อน",
+            "roman": "tua-ráwn",
+            "zh": "发烧",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "หาหมอ",
+            "roman": "hǎa-mǎw",
+            "zh": "看病",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "（一起，提议）",
+            "say": true
+          }
+        ],
+        "zh": "孩子发烧了，我们去看医生吧。",
+        "en": "The child has a fever, let's go see a doctor.",
+        "audio": "1196dc4aaae3"
+      }
     },
     {
       "thai": "ร่างกาย",
@@ -2260,38 +2366,7 @@
           },
           "vowelKey": "i"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ลูก",
-            "roman": "lûuk",
-            "zh": "孩子",
-            "say": true
-          },
-          {
-            "thai": "หยุดนิ่ง",
-            "roman": "yùt-nîng",
-            "zh": "停住不动",
-            "say": true
-          },
-          {
-            "thai": "ก่อน",
-            "roman": "kàwn",
-            "zh": "先",
-            "say": true
-          },
-          {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（语气词，缓和语气）",
-            "say": true
-          }
-        ],
-        "zh": "孩子，先停住别动哦。",
-        "en": "Hold still for a moment, sweetie.",
-        "audio": "b744457941b4"
-      }
+      ]
     },
     {
       "thai": "ความสุข",
@@ -2503,32 +2578,7 @@
           },
           "vowelKey": "ue"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "อุบัติเหตุ",
-            "roman": "ù-bàt-tì-hèet",
-            "zh": "事故",
-            "say": true
-          },
-          {
-            "thai": "เกิดขึ้น",
-            "roman": "kòet-khûen",
-            "zh": "发生",
-            "say": true
-          },
-          {
-            "thai": "เมื่อวาน",
-            "roman": "mûea-waan",
-            "zh": "昨天",
-            "say": true
-          }
-        ],
-        "zh": "事故是昨天发生的。",
-        "en": "The accident happened yesterday.",
-        "audio": "24ba892d3d50"
-      }
+      ]
     },
     {
       "thai": "ความทุกข์",
@@ -3273,33 +3323,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "เด็ก",
-            "roman": "dèk",
-            "zh": "孩子",
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
             "say": true
           },
           {
-            "thai": "ดู",
-            "roman": "duu",
-            "zh": "看",
-            "say": true
-          },
-          {
-            "thai": "การ์ตูน",
-            "roman": "kaa-tuun",
-            "zh": "动画",
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听法",
             "say": true
           },
           {
             "thai": "เพลิน",
             "roman": "phloen",
-            "zh": "入迷",
+            "zh": "听得入迷",
+            "say": true
+          },
+          {
+            "thai": "เลย",
+            "roman": "loei",
+            "zh": "（加强语气）",
             "say": true
           }
         ],
-        "zh": "孩子看动画看入迷了。",
-        "en": "The kids are lost in their cartoons.",
-        "audio": "024b88cb2b96"
+        "zh": "妈妈听法听得可入迷了",
+        "en": "Mom gets completely absorbed listening to the Dhamma talk.",
+        "audio": "906f1a3e40e1"
       }
     },
     {
@@ -3494,27 +3544,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "ผลสอบ",
-            "roman": "phǒn-sàwp",
-            "zh": "考试结果",
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
             "say": true
           },
           {
-            "thai": "ออก",
-            "roman": "àwk",
-            "zh": "出来",
+            "thai": "ซื้อ",
+            "roman": "séuea",
+            "zh": "买",
             "say": true
           },
           {
-            "thai": "แล้ว",
-            "roman": "láeo",
-            "zh": "了",
+            "thai": "ผลไม้",
+            "roman": "phǒn-lá-máai",
+            "zh": "水果",
+            "say": true
+          },
+          {
+            "thai": "ไปวัด",
+            "roman": "pai wát",
+            "zh": "去寺里",
             "say": true
           }
         ],
-        "zh": "考试结果出来了。",
-        "en": "The exam results are out.",
-        "audio": "05cb7e35eafc"
+        "zh": "妈妈买水果带去寺里",
+        "en": "Mom buys fruit to take to the temple.",
+        "audio": "3c0054aba94d"
       }
     },
     {
@@ -3747,38 +3803,7 @@
           "noteEn": "ิ is not pronounced as a separate sound",
           "vowelKey": "uu"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ขอให้",
-            "roman": "khǎw-hâi",
-            "zh": "愿（祝愿）",
-            "say": true
-          },
-          {
-            "thai": "พ้น",
-            "roman": "phón",
-            "zh": "脱离",
-            "say": true
-          },
-          {
-            "thai": "จาก",
-            "roman": "jàak",
-            "zh": "（从）",
-            "say": true
-          },
-          {
-            "thai": "อบายภูมิ",
-            "roman": "à-baai-yá-phuum",
-            "zh": "恶道",
-            "say": true
-          }
-        ],
-        "zh": "愿你远离恶道。",
-        "en": "May you be free from the lower realms.",
-        "audio": "e8e82df1038c"
-      }
+      ]
     },
     {
       "thai": "นรก",
@@ -3870,27 +3895,21 @@
       "daily": {
         "cells": [
           {
-            "thai": "รถติด",
-            "roman": "rót-tìt",
-            "zh": "堵车",
+            "thai": "พระ",
+            "roman": "phrá",
+            "zh": "师父",
             "say": true
           },
           {
-            "thai": "แบบ",
-            "roman": "bàep",
-            "zh": "样",
+            "thai": "สอน",
+            "roman": "sǎwn",
+            "zh": "讲",
             "say": true
           },
           {
-            "thai": "นี้",
-            "roman": "níi",
-            "zh": "这",
-            "say": true
-          },
-          {
-            "thai": "เหมือน",
-            "roman": "mǔean",
-            "zh": "像",
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "（引出内容）",
             "say": true
           },
           {
@@ -3898,11 +3917,23 @@
             "roman": "ná-rók",
             "zh": "地狱",
             "say": true
+          },
+          {
+            "thai": "และ",
+            "roman": "láe",
+            "zh": "和",
+            "say": true
+          },
+          {
+            "thai": "สวรรค์",
+            "roman": "sà-wǎn",
+            "zh": "天界",
+            "say": true
           }
         ],
-        "zh": "堵成这样，简直是地狱。",
-        "en": "Traffic like this is hell.",
-        "audio": "fe6bcaf031be"
+        "zh": "师父讲地狱和天界的事。",
+        "en": "The monk teaches about hell and heaven.",
+        "audio": "4cdd8e1baea6"
       }
     },
     {
@@ -3983,27 +4014,21 @@
       "daily": {
         "cells": [
           {
-            "thai": "ยาย",
-            "roman": "yaai",
-            "zh": "奶奶",
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
             "say": true
           },
           {
-            "thai": "เล่า",
-            "roman": "lâo",
-            "zh": "讲",
+            "thai": "ทำบุญ",
+            "roman": "tham-bun",
+            "zh": "做功德",
             "say": true
           },
           {
-            "thai": "เรื่อง",
-            "roman": "rûeang",
-            "zh": "故事",
-            "say": true
-          },
-          {
-            "thai": "เปรต",
-            "roman": "prèet",
-            "zh": "饿鬼",
+            "thai": "อุทิศ",
+            "roman": "ù-thít",
+            "zh": "回向",
             "say": true
           },
           {
@@ -4013,21 +4038,15 @@
             "say": true
           },
           {
-            "thai": "หลาน",
-            "roman": "lǎan",
-            "zh": "孙子",
-            "say": true
-          },
-          {
-            "thai": "ฟัง",
-            "roman": "fang",
-            "zh": "听",
+            "thai": "เปรต",
+            "roman": "prèet",
+            "zh": "饿鬼",
             "say": true
           }
         ],
-        "zh": "奶奶给孙子讲饿鬼的故事。",
-        "en": "Grandma tells her grandchild stories about hungry ghosts.",
-        "audio": "3b9fe1a2b683"
+        "zh": "今天做功德，把福报回向给饿鬼。",
+        "en": "Today we make merit and dedicate it to the hungry ghosts.",
+        "audio": "5682ead882d3"
       }
     },
     {
@@ -4238,7 +4257,44 @@
           },
           "vowelKey": "a"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "พระ",
+            "roman": "phrá",
+            "zh": "师父",
+            "say": true
+          },
+          {
+            "thai": "สอน",
+            "roman": "sǎwn",
+            "zh": "讲",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "（引出内容）",
+            "say": true
+          },
+          {
+            "thai": "โมหะ",
+            "roman": "moo-hà",
+            "zh": "愚痴",
+            "say": true
+          }
+        ],
+        "zh": "今天师父讲愚痴的事。",
+        "en": "Today the monk teaches about delusion.",
+        "audio": "87f46b298685"
+      }
     },
     {
       "thai": "สัตว์",
@@ -4663,33 +4719,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "ลูก",
-            "roman": "lûuk",
-            "zh": "孩子",
+            "thai": "ขอ",
+            "roman": "khǎw",
+            "zh": "请让我",
             "say": true
           },
           {
-            "thai": "ติด",
-            "roman": "tìt",
-            "zh": "离不开",
+            "thai": "ติดรถ",
+            "roman": "tìt-rót",
+            "zh": "搭车",
             "say": true
           },
           {
-            "thai": "มือถือ",
-            "roman": "mue-thǔue",
-            "zh": "手机",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
-            "thai": "ทั้งวัน",
-            "roman": "tháng-wan",
-            "zh": "整天",
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ด้วย",
+            "roman": "dûai",
+            "zh": "（一起）",
             "say": true
           }
         ],
-        "zh": "孩子整天离不开手机。",
-        "en": "My kid is glued to the phone all day.",
-        "audio": "e09ed0a2c5a7"
+        "zh": "能让我搭你的车去寺里吗？",
+        "en": "May I hitch a ride to the temple with you?",
+        "audio": "f6fd8c248145"
       }
     },
     {
@@ -4902,39 +4964,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "บุหรี่",
-            "roman": "bù-rìi",
-            "zh": "香烟",
+            "thai": "ขอโทษ",
+            "roman": "khǎw-thôot",
+            "zh": "请问",
             "say": true
           },
           {
-            "thai": "มี",
-            "roman": "mii",
-            "zh": "有",
+            "thai": "ครับ",
+            "roman": "khráp",
+            "zh": "（男性客气语）",
             "say": true
           },
           {
-            "thai": "โทษ",
-            "roman": "thôot",
-            "zh": "害处",
+            "thai": "ตลาด",
+            "roman": "tà-làat",
+            "zh": "市场",
             "say": true
           },
           {
-            "thai": "ต่อ",
-            "roman": "tàw",
-            "zh": "对",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
-            "thai": "สุขภาพ",
-            "roman": "sùk-khà-phâap",
-            "zh": "健康",
+            "thai": "ทางไหน",
+            "roman": "thaang-nǎi",
+            "zh": "哪条路",
             "say": true
           }
         ],
-        "zh": "吸烟有害健康。",
-        "en": "Cigarettes harm your health.",
-        "audio": "22d68b9bc7a3"
+        "zh": "请问，去市场怎么走？",
+        "en": "Excuse me, which way to the market?",
+        "audio": "a31508724604"
       }
     },
     {
@@ -5173,33 +5235,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "เด็ก",
-            "roman": "dèk",
+            "thai": "ลูก",
+            "roman": "lûuk",
             "zh": "孩子",
             "say": true
           },
           {
-            "thai": "ต้อง",
-            "roman": "tâwng",
-            "zh": "要",
+            "thai": "โต",
+            "roman": "too",
+            "zh": "长大",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（表已经）",
             "say": true
           },
           {
             "thai": "รู้",
             "roman": "rúu",
-            "zh": "懂",
+            "zh": "懂得",
             "say": true
           },
           {
             "thai": "ผิดชอบชั่วดี",
             "roman": "phìt-châwp-chûa-dii",
-            "zh": "是非对错",
+            "zh": "好坏对错",
             "say": true
           }
         ],
-        "zh": "孩子要懂得是非对错。",
-        "en": "Children need to know right from wrong.",
-        "audio": "3c1aad9f1b5a"
+        "zh": "孩子大了，分得清好坏了。",
+        "en": "The child has grown up and knows right from wrong.",
+        "audio": "061adb70d1da"
       }
     },
     {
@@ -5402,38 +5470,7 @@
           "noteEn": "ำ reads am",
           "vowelKey": "am"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เขา",
-            "roman": "khǎo",
-            "zh": "他",
-            "say": true
-          },
-          {
-            "thai": "ถูก",
-            "roman": "thùuk",
-            "zh": "（被）",
-            "say": true
-          },
-          {
-            "thai": "แม่",
-            "roman": "mâe",
-            "zh": "妈妈",
-            "say": true
-          },
-          {
-            "thai": "ครอบงำ",
-            "roman": "khrâwp-ngam",
-            "zh": "控制",
-            "say": true
-          }
-        ],
-        "zh": "他被妈妈控制着。",
-        "en": "He is dominated by his mother.",
-        "audio": "d5190b766f96"
-      }
+      ]
     },
     {
       "thai": "สำนึก",
@@ -5526,38 +5563,7 @@
           },
           "vowelKey": "ue"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เขา",
-            "roman": "khǎo",
-            "zh": "他",
-            "say": true
-          },
-          {
-            "thai": "สำนึก",
-            "roman": "sǎm-núek",
-            "zh": "悔悟",
-            "say": true
-          },
-          {
-            "thai": "ผิด",
-            "roman": "phìt",
-            "zh": "错",
-            "say": true
-          },
-          {
-            "thai": "แล้ว",
-            "roman": "láeo",
-            "zh": "了",
-            "say": true
-          }
-        ],
-        "zh": "他已经知错了。",
-        "en": "He has realized his mistake.",
-        "audio": "787d33c498bd"
-      }
+      ]
     },
     {
       "thai": "รู้",
@@ -5955,27 +5961,21 @@
       "daily": {
         "cells": [
           {
-            "thai": "ก่อน",
-            "roman": "kàwn",
-            "zh": "之前",
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
             "say": true
           },
           {
-            "thai": "เป่า",
-            "roman": "pào",
-            "zh": "吹",
+            "thai": "ไหว้พระ",
+            "roman": "wâi-phrá",
+            "zh": "拜佛",
             "say": true
           },
           {
-            "thai": "เทียน",
-            "roman": "thian",
-            "zh": "蜡烛",
-            "say": true
-          },
-          {
-            "thai": "ต้อง",
-            "roman": "tâwng",
-            "zh": "要",
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "之后",
             "say": true
           },
           {
@@ -5985,9 +5985,9 @@
             "say": true
           }
         ],
-        "zh": "吹蜡烛前要许个愿。",
-        "en": "Make a wish before you blow out the candles.",
-        "audio": "57a0805882ad"
+        "zh": "妈妈拜完佛，许了个愿。",
+        "en": "Mom paid respects to the Buddha, then made a wish.",
+        "audio": "27856eb4f1d4"
       }
     },
     {
@@ -6103,39 +6103,45 @@
       "daily": {
         "cells": [
           {
-            "thai": "เมือง",
-            "roman": "mueang",
-            "zh": "城市",
+            "thai": "หมอ",
+            "roman": "mǎw",
+            "zh": "医生",
             "say": true
           },
           {
-            "thai": "นี้",
-            "roman": "níi",
-            "zh": "这",
+            "thai": "บอก",
+            "roman": "bàwk",
+            "zh": "说",
             "say": true
           },
           {
-            "thai": "พัฒนา",
-            "roman": "phát-thá-naa",
-            "zh": "发展",
+            "thai": "ว่า",
+            "roman": "wâa",
+            "zh": "（引出内容）",
             "say": true
           },
           {
-            "thai": "เร็ว",
-            "roman": "reo",
-            "zh": "快",
+            "thai": "ลูก",
+            "roman": "lûuk",
+            "zh": "孩子",
             "say": true
           },
           {
-            "thai": "มาก",
-            "roman": "mâak",
-            "zh": "很",
+            "thai": "พัฒนาการ",
+            "roman": "phát-thá-naa-kaan",
+            "zh": "发育",
+            "say": true
+          },
+          {
+            "thai": "ดี",
+            "roman": "dii",
+            "zh": "挺好",
             "say": true
           }
         ],
-        "zh": "这座城市发展得很快。",
-        "en": "This city is developing fast.",
-        "audio": "a5554b75647d"
+        "zh": "医生说孩子发育得挺好。",
+        "en": "The doctor says the child is developing well.",
+        "audio": "e6319ae65355"
       }
     },
     {
@@ -6247,44 +6253,7 @@
           "noteEn": "ใ is written before the consonant but read after it.",
           "vowelKey": "ai"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ดนตรี",
-            "roman": "don-trii",
-            "zh": "音乐",
-            "say": true
-          },
-          {
-            "thai": "ช่วย",
-            "roman": "chûai",
-            "zh": "帮助",
-            "say": true
-          },
-          {
-            "thai": "ให้",
-            "roman": "hâi",
-            "zh": "让",
-            "say": true
-          },
-          {
-            "thai": "จิตใจ",
-            "roman": "jìt-jai",
-            "zh": "心",
-            "say": true
-          },
-          {
-            "thai": "สบาย",
-            "roman": "sà-baai",
-            "zh": "舒服",
-            "say": true
-          }
-        ],
-        "zh": "音乐让人心情舒畅。",
-        "en": "Music puts the mind at ease.",
-        "audio": "1e9b80891e30"
-      }
+      ]
     },
     {
       "thai": "หมา",
@@ -6370,33 +6339,27 @@
       "daily": {
         "cells": [
           {
+            "thai": "ให้อาหาร",
+            "roman": "hâi-aa-hǎan",
+            "zh": "喂",
+            "say": true
+          },
+          {
             "thai": "หมา",
             "roman": "mǎa",
             "zh": "狗",
             "say": true
           },
           {
-            "thai": "ข้างบ้าน",
-            "roman": "khâang-bâan",
-            "zh": "隔壁",
-            "say": true
-          },
-          {
-            "thai": "เห่า",
-            "roman": "hào",
-            "zh": "叫",
-            "say": true
-          },
-          {
-            "thai": "ทั้งคืน",
-            "roman": "tháng-khuen",
-            "zh": "整夜",
+            "thai": "หรือยัง",
+            "roman": "rǔe-yang",
+            "zh": "了没有",
             "say": true
           }
         ],
-        "zh": "隔壁的狗叫了一整夜。",
-        "en": "The neighbor's dog barked all night.",
-        "audio": "4bb2383744b3"
+        "zh": "喂狗了没有？",
+        "en": "Have you fed the dog yet?",
+        "audio": "5426fb07a415"
       }
     },
     {
@@ -6569,33 +6532,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "แมว",
-            "roman": "maeo",
-            "zh": "猫",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
-            "thai": "นอน",
-            "roman": "nawn",
-            "zh": "睡",
+            "thai": "ซื้อ",
+            "roman": "súue",
+            "zh": "买",
             "say": true
           },
           {
-            "thai": "บน",
-            "roman": "bon",
-            "zh": "在…上",
+            "thai": "อาหารแมว",
+            "roman": "aa-hǎan-maeo",
+            "zh": "猫粮",
             "say": true
           },
           {
-            "thai": "โซฟา",
-            "roman": "soo-faa",
-            "zh": "沙发",
+            "thai": "กัน",
+            "roman": "gan",
+            "zh": "（一起，邀请）",
             "say": true
           }
         ],
-        "zh": "猫睡在沙发上。",
-        "en": "The cat is sleeping on the sofa.",
-        "audio": "e42ab77854cf"
+        "zh": "一起去买猫粮吧。",
+        "en": "Let's go buy cat food.",
+        "audio": "4cdef4a42a6f"
       }
     },
     {
@@ -7002,39 +6965,27 @@
       "daily": {
         "cells": [
           {
-            "thai": "มี",
-            "roman": "mii",
-            "zh": "有",
-            "say": true
-          },
-          {
-            "thai": "คน",
-            "roman": "khon",
-            "zh": "人",
+            "thai": "ระวัง",
+            "roman": "rá-wang",
+            "zh": "小心",
             "say": true
           },
           {
             "thai": "ขโมย",
             "roman": "khà-mooi",
-            "zh": "偷",
+            "zh": "小偷",
             "say": true
           },
           {
-            "thai": "จักรยาน",
-            "roman": "jàk-krà-yaan",
-            "zh": "自行车",
-            "say": true
-          },
-          {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（提醒语气）",
             "say": true
           }
         ],
-        "zh": "有人偷了我的自行车。",
-        "en": "Someone stole my bike.",
-        "audio": "1396a46f4bfc"
+        "zh": "小心有小偷啊",
+        "en": "Watch out for thieves, okay?",
+        "audio": "5b12081cc045"
       }
     },
     {
@@ -7112,32 +7063,7 @@
           "noteEn": "ย as a final reads i",
           "vowelKey": "aa"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "อย่า",
-            "roman": "yàa",
-            "zh": "别",
-            "say": true
-          },
-          {
-            "thai": "ทำ ร้าย",
-            "roman": "tham-ráai",
-            "zh": "伤害",
-            "say": true
-          },
-          {
-            "thai": "ตัวเอง",
-            "roman": "tua-eeng",
-            "zh": "自己",
-            "say": true
-          }
-        ],
-        "zh": "别伤害自己。",
-        "en": "Don't hurt yourself.",
-        "audio": "2376694f23b7"
-      }
+      ]
     },
     {
       "thai": "พลาด",
@@ -7464,45 +7390,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "ขอให้",
-            "roman": "khǎw-hâi",
-            "zh": "愿（祝愿）",
-            "say": true
-          },
-          {
-            "thai": "เจอกัน",
-            "roman": "joe-kan",
-            "zh": "相遇",
-            "say": true
-          },
-          {
-            "thai": "ทุก",
-            "roman": "thúk",
-            "zh": "每",
+            "thai": "พี่",
+            "roman": "phîi",
+            "zh": "哥",
             "say": true
           },
           {
             "thai": "ภพ",
             "roman": "phóp",
-            "zh": "一世",
+            "zh": "（人名）",
             "say": true
           },
           {
-            "thai": "ทุก",
-            "roman": "thúk",
-            "zh": "每",
+            "thai": "อยู่",
+            "roman": "yùu",
+            "zh": "在",
             "say": true
           },
           {
-            "thai": "ชาติ",
-            "roman": "châat",
-            "zh": "一生",
+            "thai": "บ้าน",
+            "roman": "bâan",
+            "zh": "家",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
             "say": true
           }
         ],
-        "zh": "愿我们生生世世都相遇。",
-        "en": "May we meet again in every lifetime.",
-        "audio": "4f3d3686b96c"
+        "zh": "帕哥在家吗？",
+        "en": "Is Phi Phop at home?",
+        "audio": "278d999e8660"
       }
     },
     {
@@ -7586,33 +7506,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "ระวัง",
-            "roman": "rá-wang",
-            "zh": "小心",
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
             "say": true
           },
           {
-            "thai": "กรรม",
-            "roman": "kam",
-            "zh": "业",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
-            "thai": "ตามทัน",
-            "roman": "taam-than",
-            "zh": "追上",
+            "thai": "นั่งกรรมฐาน",
+            "roman": "nâng-kam-má-thǎan",
+            "zh": "打坐",
             "say": true
           },
           {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "哦",
+            "thai": "ที่",
+            "roman": "thîi",
+            "zh": "（在）",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
             "say": true
           }
         ],
-        "zh": "小心有报应哦。",
-        "en": "Careful, karma will catch up with you.",
-        "audio": "d84b764b8525"
+        "zh": "明天去寺里打坐。",
+        "en": "Tomorrow I'm going to the temple to meditate.",
+        "audio": "773109bb3d71"
       }
     },
     {
@@ -7849,33 +7775,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "วันนี้",
-            "roman": "wan-níi",
-            "zh": "今天",
-            "say": true
-          },
-          {
-            "thai": "หน้า",
-            "roman": "nâa",
-            "zh": "脸",
+            "thai": "ทอง",
+            "roman": "thawng",
+            "zh": "金子",
             "say": true
           },
           {
             "thai": "หมอง",
             "roman": "mǎwng",
-            "zh": "晦暗",
+            "zh": "发乌",
             "say": true
           },
           {
-            "thai": "จัง",
-            "roman": "jang",
-            "zh": "真",
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（了）",
+            "say": true
+          },
+          {
+            "thai": "เอาไป",
+            "roman": "ao-pai",
+            "zh": "拿去",
+            "say": true
+          },
+          {
+            "thai": "ขัด",
+            "roman": "khàt",
+            "zh": "擦亮",
             "say": true
           }
         ],
-        "zh": "你今天脸色好暗淡。",
-        "en": "You look gloomy today.",
-        "audio": "70f10ac15d99"
+        "zh": "金子发乌了，拿去擦亮",
+        "en": "The gold has gone dull; take it to be polished.",
+        "audio": "7c362eeb1a52"
       }
     },
     {
@@ -7942,38 +7874,7 @@
           "noteEn": "ร is silent; เ is written before but read after",
           "vowelKey": "ao"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ทำไม",
-            "roman": "tham-mai",
-            "zh": "为什么",
-            "say": true
-          },
-          {
-            "thai": "ดู",
-            "roman": "duu",
-            "zh": "看起来",
-            "say": true
-          },
-          {
-            "thai": "เศร้า",
-            "roman": "sâo",
-            "zh": "伤心",
-            "say": true
-          },
-          {
-            "thai": "จัง",
-            "roman": "jang",
-            "zh": "真",
-            "say": true
-          }
-        ],
-        "zh": "怎么看起来这么难过？",
-        "en": "Why do you look so sad?",
-        "audio": "b8809c9e27f5"
-      }
+      ]
     },
     {
       "thai": "ไม่ สบาย",
@@ -8343,56 +8244,7 @@
           "noteEn": "Final ย reads i, so it is baai",
           "vowelKey": "aa"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "แม่",
-            "roman": "mâe",
-            "zh": "妈妈",
-            "say": true
-          },
-          {
-            "thai": "ใช้",
-            "roman": "chái",
-            "zh": "用",
-            "say": true
-          },
-          {
-            "thai": "อุบาย",
-            "roman": "ù-baai",
-            "zh": "办法",
-            "say": true
-          },
-          {
-            "thai": "ให้",
-            "roman": "hâi",
-            "zh": "让",
-            "say": true
-          },
-          {
-            "thai": "ลูก",
-            "roman": "lûuk",
-            "zh": "孩子",
-            "say": true
-          },
-          {
-            "thai": "กิน",
-            "roman": "kin",
-            "zh": "吃",
-            "say": true
-          },
-          {
-            "thai": "ผัก",
-            "roman": "phàk",
-            "zh": "蔬菜",
-            "say": true
-          }
-        ],
-        "zh": "妈妈想办法让孩子吃蔬菜。",
-        "en": "Mom uses a trick to get the kids to eat vegetables.",
-        "audio": "0fa54f290322"
-      }
+      ]
     },
     {
       "thai": "กลิ่น",
@@ -8576,31 +8428,31 @@
         "cells": [
           {
             "thai": "พี่น้อง",
-            "roman": "phîi-náwng",
+            "roman": "phîi-nóng",
             "zh": "兄弟姐妹",
             "say": true
           },
           {
             "thai": "รักใคร่",
             "roman": "rák-khrâi",
-            "zh": "相爱",
+            "zh": "感情好",
             "say": true
           },
           {
             "thai": "กัน",
             "roman": "kan",
-            "zh": "互相",
+            "zh": "（互相）",
             "say": true
           },
           {
             "thai": "ดี",
             "roman": "dii",
-            "zh": "好",
+            "zh": "很好",
             "say": true
           }
         ],
         "zh": "兄弟姐妹感情很好。",
-        "en": "The siblings love each other dearly.",
+        "en": "The siblings are close and get along well.",
         "audio": "24a89e6b7dee"
       }
     },
@@ -8824,9 +8676,15 @@
       "daily": {
         "cells": [
           {
-            "thai": "ขอ",
-            "roman": "khǎw",
-            "zh": "请求",
+            "thai": "ถ้า",
+            "roman": "thâa",
+            "zh": "如果",
+            "say": true
+          },
+          {
+            "thai": "มี",
+            "roman": "mii",
+            "zh": "有",
             "say": true
           },
           {
@@ -8836,21 +8694,33 @@
             "say": true
           },
           {
-            "thai": "อีก",
-            "roman": "ìik",
-            "zh": "再",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
-            "thai": "ครั้ง",
-            "roman": "khráng",
-            "zh": "次",
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ด้วยกัน",
+            "roman": "dûai-kan",
+            "zh": "一起",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（语气，商量）",
             "say": true
           }
         ],
-        "zh": "再给我一次机会。",
-        "en": "Give me one more chance.",
-        "audio": "08fa1e20ac6f"
+        "zh": "有机会一起去寺里吧。",
+        "en": "If we get the chance, let's go to the temple together.",
+        "audio": "7c09dd28458f"
       }
     },
     {
@@ -8946,32 +8816,7 @@
           "noteEn": "ฐ reads th.",
           "vowelKey": "i"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เขา",
-            "roman": "khǎo",
-            "zh": "他",
-            "say": true
-          },
-          {
-            "thai": "ทิฐิ",
-            "roman": "thít-thì",
-            "zh": "固执",
-            "say": true
-          },
-          {
-            "thai": "สูง",
-            "roman": "sǔung",
-            "zh": "高",
-            "say": true
-          }
-        ],
-        "zh": "他很固执。",
-        "en": "He is very stubborn.",
-        "audio": "65098df269a5"
-      }
+      ]
     },
     {
       "thai": "มานะ",
@@ -9068,44 +8913,7 @@
           },
           "vowelKey": "a"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เขา",
-            "roman": "khǎo",
-            "zh": "他",
-            "say": true
-          },
-          {
-            "thai": "มานะ",
-            "roman": "maa-ná",
-            "zh": "努力",
-            "say": true
-          },
-          {
-            "thai": "เรียน",
-            "roman": "rian",
-            "zh": "读书",
-            "say": true
-          },
-          {
-            "thai": "จน",
-            "roman": "jon",
-            "zh": "直到",
-            "say": true
-          },
-          {
-            "thai": "จบ",
-            "roman": "jòp",
-            "zh": "毕业",
-            "say": true
-          }
-        ],
-        "zh": "他努力读书一直到毕业。",
-        "en": "He studied hard all the way to graduation.",
-        "audio": "fd9028e9c7a2"
-      }
+      ]
     },
     {
       "thai": "อสุรกาย",
@@ -9209,38 +9017,7 @@
           "noteEn": "Final ย reads i.",
           "vowelKey": "aa"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "หนัง",
-            "roman": "nǎng",
-            "zh": "电影",
-            "say": true
-          },
-          {
-            "thai": "เรื่องนี้",
-            "roman": "rûueang-níi",
-            "zh": "这部",
-            "say": true
-          },
-          {
-            "thai": "มี",
-            "roman": "mii",
-            "zh": "有",
-            "say": true
-          },
-          {
-            "thai": "อสุรกาย",
-            "roman": "à-sù-rá-kaai",
-            "zh": "怪物",
-            "say": true
-          }
-        ],
-        "zh": "这部电影里有怪物。",
-        "en": "This movie has a monster in it.",
-        "audio": "17acfbdadc4e"
-      }
+      ]
     },
     {
       "thai": "เกเร",
@@ -9334,44 +9111,7 @@
           },
           "vowelKey": "ee"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เด็ก",
-            "roman": "dèk",
-            "zh": "孩子",
-            "say": true
-          },
-          {
-            "thai": "คน",
-            "roman": "khon",
-            "zh": "个",
-            "say": true
-          },
-          {
-            "thai": "นี้",
-            "roman": "níi",
-            "zh": "这",
-            "say": true
-          },
-          {
-            "thai": "เกเร",
-            "roman": "kee-ree",
-            "zh": "调皮",
-            "say": true
-          },
-          {
-            "thai": "มาก",
-            "roman": "mâak",
-            "zh": "很",
-            "say": true
-          }
-        ],
-        "zh": "这孩子很调皮。",
-        "en": "This kid is very naughty.",
-        "audio": "956ca56c4695"
-      }
+      ]
     },
     {
       "thai": "ไหว้ พระ สวด มนต์",
@@ -9505,33 +9245,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "ยาย",
-            "roman": "yaai",
+            "thai": "ย่า",
+            "roman": "yâa",
             "zh": "奶奶",
             "say": true
           },
           {
-            "thai": "ไหว้ พระ สวด มนต์",
-            "roman": "wâi phrá sùat mon",
-            "zh": "礼佛诵经",
+            "thai": "ไหว้พระ",
+            "roman": "wâi-phrá",
+            "zh": "拜佛",
             "say": true
           },
           {
-            "thai": "ทุก",
-            "roman": "thúk",
-            "zh": "每",
+            "thai": "สวดมนต์",
+            "roman": "sùat-mon",
+            "zh": "念经",
             "say": true
           },
           {
-            "thai": "คืน",
-            "roman": "khuen",
-            "zh": "晚",
+            "thai": "ทุกเช้า",
+            "roman": "thúk-cháo",
+            "zh": "每天早上",
             "say": true
           }
         ],
-        "zh": "奶奶每晚都礼佛诵经。",
-        "en": "Grandma bows to the Buddha and chants every night.",
-        "audio": "3a309f6f0a09"
+        "zh": "奶奶每天早上拜佛念经。",
+        "en": "Grandma pays respects to the Buddha and chants every morning.",
+        "audio": "98f762d7fc04"
       }
     },
     {
@@ -9645,6 +9385,24 @@
       "daily": {
         "cells": [
           {
+            "thai": "ทำบุญ",
+            "roman": "tham-bun",
+            "zh": "做功德",
+            "say": true
+          },
+          {
+            "thai": "ให้",
+            "roman": "hâi",
+            "zh": "给",
+            "say": true
+          },
+          {
+            "thai": "ย่า",
+            "roman": "yâa",
+            "zh": "奶奶",
+            "say": true
+          },
+          {
             "thai": "ขอให้",
             "roman": "khǎw-hâi",
             "zh": "愿",
@@ -9653,12 +9411,6 @@
           {
             "thai": "ไป",
             "roman": "pai",
-            "zh": "去",
-            "say": true
-          },
-          {
-            "thai": "สู่",
-            "roman": "sùu",
             "zh": "往",
             "say": true
           },
@@ -9669,9 +9421,9 @@
             "say": true
           }
         ],
-        "zh": "愿往生善道。",
-        "en": "May they go to a good rebirth.",
-        "audio": "66598843f1db"
+        "zh": "给奶奶做功德，愿她往生善道。",
+        "en": "Making merit for Grandma; may she be reborn in a good realm.",
+        "audio": "48b23a6f32ba"
       }
     },
     {
@@ -9806,7 +9558,50 @@
           "noteEn": "เ is written before but read after the consonant; ด as a final reads t",
           "vowelKey": "ooe"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ฟังเทศน์",
+            "roman": "fang-thêet",
+            "zh": "听开示",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "（引出内容）",
+            "say": true
+          },
+          {
+            "thai": "เวียน",
+            "roman": "wian",
+            "zh": "转",
+            "say": true
+          },
+          {
+            "thai": "ว่าย",
+            "roman": "wâai",
+            "zh": "游",
+            "say": true
+          },
+          {
+            "thai": "ตาย",
+            "roman": "taai",
+            "zh": "死",
+            "say": true
+          },
+          {
+            "thai": "เกิด",
+            "roman": "kòet",
+            "zh": "生",
+            "say": true
+          }
+        ],
+        "zh": "听师父讲轮回。",
+        "en": "Listening to a talk about the cycle of birth and death.",
+        "audio": "f54ce03f0af6"
+      }
     },
     {
       "thai": "พิสดาร",
@@ -9929,38 +9724,7 @@
           "noteEn": "ร as a final reads n",
           "vowelKey": "aa"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เรื่อง",
-            "roman": "rûeang",
-            "zh": "事情",
-            "say": true
-          },
-          {
-            "thai": "นี้",
-            "roman": "níi",
-            "zh": "这",
-            "say": true
-          },
-          {
-            "thai": "พิสดาร",
-            "roman": "phít-sà-daan",
-            "zh": "离奇",
-            "say": true
-          },
-          {
-            "thai": "มาก",
-            "roman": "mâak",
-            "zh": "很",
-            "say": true
-          }
-        ],
-        "zh": "这件事很离奇。",
-        "en": "This story is very strange.",
-        "audio": "048ecf743665"
-      }
+      ]
     },
     {
       "thai": "ป่า",
@@ -10057,39 +9821,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "บ้าน",
-            "roman": "bâan",
-            "zh": "家",
+            "thai": "วันเสาร์",
+            "roman": "wan-sǎo",
+            "zh": "周六",
             "say": true
           },
           {
-            "thai": "ยาย",
-            "roman": "yaai",
-            "zh": "奶奶",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
-            "thai": "อยู่",
-            "roman": "yùu",
-            "zh": "在",
+            "thai": "วัดป่า",
+            "roman": "wát-pàa",
+            "zh": "森林寺院",
             "say": true
           },
           {
-            "thai": "ใกล้",
-            "roman": "klâi",
-            "zh": "近",
-            "say": true
-          },
-          {
-            "thai": "ป่า",
-            "roman": "pàa",
-            "zh": "森林",
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "（一起，邀请）",
             "say": true
           }
         ],
-        "zh": "奶奶家在森林旁边。",
-        "en": "Grandma's house is near the forest.",
-        "audio": "748f2290048b"
+        "zh": "周六一起去森林寺院吧。",
+        "en": "Let's go to the forest monastery on Saturday.",
+        "audio": "97dc3d55e397"
       }
     },
     {
@@ -10396,21 +10154,27 @@
             "say": true
           },
           {
-            "thai": "ยาย",
-            "roman": "yaai",
+            "thai": "ย่า",
+            "roman": "yâa",
             "zh": "奶奶",
             "say": true
           },
           {
-            "thai": "ถือ ศีล",
+            "thai": "ถือศีล",
             "roman": "thǔue sǐin",
             "zh": "持戒",
             "say": true
+          },
+          {
+            "thai": "แปด",
+            "roman": "pàet",
+            "zh": "八条",
+            "say": true
           }
         ],
-        "zh": "佛日那天奶奶持戒。",
-        "en": "On holy days Grandma keeps the precepts.",
-        "audio": "b65d2eda7740"
+        "zh": "佛日那天，奶奶会持八戒。",
+        "en": "On Buddhist holy days, Grandma keeps the eight precepts.",
+        "audio": "f025fd5c7da3"
       }
     },
     {
@@ -10632,32 +10396,7 @@
           },
           "vowelKey": "aa"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เขา",
-            "roman": "khǎo",
-            "zh": "他",
-            "say": true
-          },
-          {
-            "thai": "รูป ร่าง",
-            "roman": "rûup-râang",
-            "zh": "身材",
-            "say": true
-          },
-          {
-            "thai": "สูง",
-            "roman": "sǔung",
-            "zh": "高",
-            "say": true
-          }
-        ],
-        "zh": "他个子高。",
-        "en": "He is tall.",
-        "audio": "c039ac569dc3"
-      }
+      ]
     },
     {
       "thai": "พระ",
@@ -10750,21 +10489,21 @@
       "daily": {
         "cells": [
           {
-            "thai": "พรุ่งนี้",
-            "roman": "phrûng-níi",
-            "zh": "明天",
+            "thai": "พรุ่งนี้เช้า",
+            "roman": "phrûng-níi-cháo",
+            "zh": "明天早上",
             "say": true
           },
           {
-            "thai": "เช้า",
-            "roman": "cháao",
-            "zh": "早上",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
             "thai": "ใส่บาตร",
             "roman": "sài-bàat",
-            "zh": "供僧",
+            "zh": "布施食物",
             "say": true
           },
           {
@@ -10774,9 +10513,9 @@
             "say": true
           }
         ],
-        "zh": "明天早上给师父供僧。",
-        "en": "Tomorrow morning I'll offer food to the monks.",
-        "audio": "a572d97e6a9f"
+        "zh": "明天早上去给僧人布施食物。",
+        "en": "Tomorrow morning I'm going to offer alms food to the monks.",
+        "audio": "3fa208cd159b"
       }
     },
     {
@@ -11033,38 +10772,7 @@
       "no": 63,
       "titleEn": "Only a Hungry Mind Can't Receive Merit: Mindfulness Arises, Then a Happy Realm",
       "count": 2,
-      "examples": [],
-      "daily": {
-        "cells": [
-          {
-            "thai": "วัดนี้",
-            "roman": "wát-níi",
-            "zh": "这座寺",
-            "say": true
-          },
-          {
-            "thai": "ไม่",
-            "roman": "mâi",
-            "zh": "不",
-            "say": true
-          },
-          {
-            "thai": "แสวงหา",
-            "roman": "sà-wǎeng-hǎa",
-            "zh": "谋求",
-            "say": true
-          },
-          {
-            "thai": "กำไร",
-            "roman": "kam-rai",
-            "zh": "利润",
-            "say": true
-          }
-        ],
-        "zh": "这座寺不谋利。",
-        "en": "This temple doesn't seek profit.",
-        "audio": "211b15a67b4f"
-      }
+      "examples": []
     },
     {
       "thai": "ผ่าน",
@@ -11193,6 +10901,276 @@
         "en": "The bus passes in front of the house.",
         "audio": "00062a145c66"
       }
+    },
+    {
+      "thai": "เคย",
+      "roman": "khoei",
+      "zh": "曾经",
+      "en": "have ever",
+      "title": "业是区分众生的工具",
+      "no": 64,
+      "titleEn": "Whatever Kamma You Plant, You Will Receive the Result—Only When Is Uncertain",
+      "count": 18,
+      "examples": [
+        {
+          "clip": "64",
+          "line": 0
+        },
+        {
+          "clip": "39",
+          "line": 4
+        }
+      ],
+      "kind": "原话词",
+      "detail": {
+        "meaning": "曾经",
+        "senses": [
+          {
+            "zh": "曾经",
+            "use": "放在动词前表示以前有过这个经历，如 เคยเห็น 见过"
+          }
+        ],
+        "en": {
+          "meaning": "เคย goes before a verb and shows that someone has done or experienced something before. For example, เคยเห็น means \"have seen before\". It can also mean having done something habitually in the past, like \"used to\".",
+          "senses": [
+            {
+              "en": "ever / have done before",
+              "use": "Before a verb to say one has had that experience, as in เคยฝึกมา \"has trained before\" or เคยอ่านเจอ \"once read it\"."
+            },
+            {
+              "en": "used to",
+              "use": "Before a verb to say one did something habitually in the past, as in เคยทำ \"used to do\"."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "เคย",
+          "say": "เคย",
+          "roman": "khoei",
+          "initial": "ค",
+          "vowel": "เ◌",
+          "final": "ย",
+          "note": "เ写在前面，但在辅音后面读；ย是尾音，不是声母",
+          "sound": {
+            "initial": "kh",
+            "vowel": "ooe",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "เ is written first but read after the consonant. ย is the final, not the initial.",
+          "vowelKey": "ooe"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "คุณ",
+            "roman": "khun",
+            "zh": "你",
+            "say": true
+          },
+          {
+            "thai": "เคย",
+            "roman": "khoei",
+            "zh": "曾经",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัดนี้",
+            "roman": "wát-níi",
+            "zh": "这座寺",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
+            "say": true
+          }
+        ],
+        "zh": "你去过这座寺吗？",
+        "en": "Have you ever been to this temple?",
+        "audio": "33c0212e5677"
+      }
+    },
+    {
+      "thai": "อยู่",
+      "roman": "yùu",
+      "zh": "处于",
+      "en": "be (in)",
+      "title": "业是区分众生的工具",
+      "no": 64,
+      "titleEn": "Whatever Kamma You Plant, You Will Receive the Result—Only When Is Uncertain",
+      "count": 81,
+      "examples": [
+        {
+          "clip": "64",
+          "line": 0
+        }
+      ],
+      "kind": "小词",
+      "detail": {
+        "meaning": "可以当动词表示「在、住」，也可以放在动词后表示动作正在持续。开示里常说「รู้ อยู่」，意思是一直知道着。",
+        "compare": [
+          {
+            "thai": "ยัง",
+            "zh": "还",
+            "diff": "ยัง 放动词前，强调还没结束；อยู่ 放动词后，强调持续",
+            "roman": "yang",
+            "say": true
+          },
+          {
+            "thai": "กำลัง",
+            "zh": "正在",
+            "diff": "กำลัง 放动词前，อยู่ 放动词后，常常可以一起用",
+            "roman": "kam-lang",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "在",
+            "use": "表示处于某处或某状态、正在进行，如 ปฏิบัติ อยู่"
+          },
+          {
+            "zh": "住",
+            "use": "表示居住，如 อยู่ บ้าน（住在家）"
+          }
+        ],
+        "en": {
+          "meaning": "As a verb it means \"to be at\" or \"to live\". After another verb it shows the action is continuing, like \"-ing\". In talks \"รู้อยู่\" means keeping on knowing, continuously.",
+          "senses": [
+            {
+              "en": "be -ing",
+              "use": "After a verb it shows an ongoing action or state, as in \"ปฏิบัติอยู่\" (is practicing)."
+            },
+            {
+              "en": "be at · stay",
+              "use": "Shows being in a place or state, as in \"อยู่กับตัว\" (stay with oneself)."
+            },
+            {
+              "en": "live",
+              "use": "Means to dwell somewhere, as in \"อยู่บ้าน\" (live at home)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ยัง",
+              "en": "still",
+              "diff": "ยัง goes before the verb and stresses that it has not ended, while อยู่ goes after the verb and stresses continuing."
+            },
+            {
+              "thai": "กำลัง",
+              "en": "currently doing",
+              "diff": "กำลัง goes before the verb and อยู่ after it, and the two are often used together."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "อยู่",
+          "say": "อยู่",
+          "roman": "yùu",
+          "initial": "อย",
+          "vowel": "◌ู",
+          "mark": "่",
+          "note": "อ不发音，只用来改变ย的声调",
+          "sound": {
+            "initial": "y",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is silent; it only changes the tone of ย",
+          "vowelKey": "uu"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ฉัน",
+            "roman": "chǎn",
+            "zh": "我",
+            "say": true
+          },
+          {
+            "thai": "อยู่",
+            "roman": "yùu",
+            "zh": "在",
+            "say": true
+          },
+          {
+            "thai": "บ้าน",
+            "roman": "bâan",
+            "zh": "家",
+            "say": true
+          }
+        ],
+        "zh": "我在家。",
+        "en": "I'm at home.",
+        "audio": "56ba330e40a2"
+      }
+    },
+    {
+      "thai": "แวด วง",
+      "roman": "wâet-wong",
+      "zh": "旁边",
+      "en": "circle",
+      "title": "业是区分众生的工具",
+      "no": 64,
+      "titleEn": "Whatever Kamma You Plant, You Will Receive the Result—Only When Is Uncertain",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "64",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "แวด",
+          "say": "แวด",
+          "roman": "wâet",
+          "initial": "ว",
+          "vowel": "แ◌",
+          "final": "ด",
+          "note": "元音写在前面却在后面读；ด 在尾音读 t",
+          "sound": {
+            "initial": "w",
+            "vowel": "aae",
+            "final": "t",
+            "tone": 3
+          },
+          "noteEn": "The vowel is written before the consonant but read after it; ด as a final reads t",
+          "vowelKey": "aae"
+        },
+        {
+          "thai": "วง",
+          "say": "วง",
+          "roman": "wong",
+          "initial": "ว",
+          "final": "ง",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "w",
+            "vowel": "o",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        }
+      ]
     },
     {
       "thai": "ความรู้สึกตัว",
@@ -11544,24 +11522,24 @@
           {
             "thai": "กิเลส",
             "roman": "kì-lèet",
-            "zh": "欲望",
+            "zh": "想要的心",
             "say": true
           },
           {
             "thai": "ขึ้น",
             "roman": "khûen",
-            "zh": "上来",
+            "zh": "起来",
             "say": true
           },
           {
             "thai": "เลย",
             "roman": "loei",
-            "zh": "一下子",
+            "zh": "就",
             "say": true
           }
         ],
-        "zh": "一看到打折，购物欲就上来了。",
-        "en": "See a sale and the craving kicks in.",
+        "zh": "一看到打折就想买。",
+        "en": "The moment I see a sale, I want to buy.",
         "audio": "f5a104897de0"
       }
     },
@@ -11656,39 +11634,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
+            "thai": "ขอให้",
+            "roman": "khǎw-hâi",
+            "zh": "愿",
             "say": true
           },
           {
-            "thai": "ไม่มี",
-            "roman": "mâi-mii",
-            "zh": "没有",
+            "thai": "ลูก",
+            "roman": "lûuk",
+            "zh": "孩子",
+            "say": true
+          },
+          {
+            "thai": "มี",
+            "roman": "mii",
+            "zh": "有",
             "say": true
           },
           {
             "thai": "ปัญญา",
             "roman": "pan-yaa",
-            "zh": "能力",
-            "say": true
-          },
-          {
-            "thai": "ซื้อ",
-            "roman": "súue",
-            "zh": "买",
-            "say": true
-          },
-          {
-            "thai": "รถ",
-            "roman": "rót",
-            "zh": "车",
+            "zh": "智慧",
             "say": true
           }
         ],
-        "zh": "我买不起车。",
-        "en": "I can't afford a car.",
-        "audio": "53ba30562937"
+        "zh": "愿孩子有智慧。",
+        "en": "May my child have wisdom.",
+        "audio": "733bd6ccf1fd"
       }
     },
     {
@@ -11801,20 +11773,26 @@
           },
           {
             "thai": "ชอบ",
-            "roman": "châawp",
+            "roman": "châwp",
             "zh": "喜欢",
             "say": true
           },
           {
             "thai": "ความสงบ",
             "roman": "khwaam-sà-ngòp",
-            "zh": "宁静",
+            "zh": "清静",
+            "say": true
+          },
+          {
+            "thai": "ที่วัด",
+            "roman": "thîi-wát",
+            "zh": "寺里",
             "say": true
           }
         ],
-        "zh": "我喜欢宁静。",
-        "en": "I like peace and quiet.",
-        "audio": "d4e34687378d"
+        "zh": "我喜欢寺里的清静。",
+        "en": "I like the peace and quiet at the temple.",
+        "audio": "5ab1f014a5f7"
       }
     },
     {
@@ -12048,7 +12026,38 @@
           "noteEn": "อ is an empty initial. เ is written before but read after",
           "vowelKey": "ee"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听法",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "讲的是",
+            "say": true
+          },
+          {
+            "thai": "กิเลสตัวเอง",
+            "roman": "kì-lèet tua-eeng",
+            "zh": "自己的烦恼",
+            "say": true
+          }
+        ],
+        "zh": "今天听法，讲的是自己的烦恼。",
+        "en": "Today's Dhamma talk was about our own defilements.",
+        "audio": "8042beb998fe"
+      }
     },
     {
       "thai": "นั่ง สมาธิ เยอะ ๆ",
@@ -12199,21 +12208,27 @@
             "say": true
           },
           {
-            "thai": "นั่ง สมาธิ เยอะ ๆ",
-            "roman": "nâng sà-maa-thí yóe yóe",
-            "zh": "多多打坐",
+            "thai": "นั่งสมาธิ",
+            "roman": "nâng-sà-maa-thí",
+            "zh": "打坐",
+            "say": true
+          },
+          {
+            "thai": "เยอะ ๆ",
+            "roman": "yóe-yóe",
+            "zh": "多多",
             "say": true
           },
           {
             "thai": "นะ",
             "roman": "ná",
-            "zh": "哦",
+            "zh": "（语气，哦）",
             "say": true
           }
         ],
-        "zh": "最近多打打坐吧。",
-        "en": "Meditate a lot these days.",
-        "audio": "520ceea5abb4"
+        "zh": "最近多多打坐哦。",
+        "en": "Meditate a lot these days, okay?",
+        "audio": "706d07faa9db"
       }
     },
     {
@@ -12443,32 +12458,7 @@
           "noteEn": "แ is written before the consonant but read after it; ก as a final reads k.",
           "vowelKey": "aae"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ไม่มี",
-            "roman": "mâi-mii",
-            "zh": "没有",
-            "say": true
-          },
-          {
-            "thai": "ใคร",
-            "roman": "khrai",
-            "zh": "谁",
-            "say": true
-          },
-          {
-            "thai": "เก่งมาตั้งแต่แรก",
-            "roman": "kèng maa tâng-tàe râek",
-            "zh": "一开始就很棒",
-            "say": true
-          }
-        ],
-        "zh": "没有人一开始就很厉害。",
-        "en": "Nobody is good at it from the start.",
-        "audio": "2a1463ce3dcf"
-      }
+      ]
     },
     {
       "thai": "ฝึกมาเยอะ",
@@ -12567,50 +12557,7 @@
           "noteEn": "เ is written first but read after the consonant. เ◌อะ reads oe.",
           "vowelKey": "oe"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เขา",
-            "roman": "khǎo",
-            "zh": "他",
-            "say": true
-          },
-          {
-            "thai": "เล่น",
-            "roman": "lên",
-            "zh": "弹",
-            "say": true
-          },
-          {
-            "thai": "เปียโน",
-            "roman": "pia-noo",
-            "zh": "钢琴",
-            "say": true
-          },
-          {
-            "thai": "เก่ง",
-            "roman": "kèng",
-            "zh": "厉害",
-            "say": true
-          },
-          {
-            "thai": "เพราะ",
-            "roman": "phráw",
-            "zh": "因为",
-            "say": true
-          },
-          {
-            "thai": "ฝึกมาเยอะ",
-            "roman": "fùek maa yóe",
-            "zh": "练得多",
-            "say": true
-          }
-        ],
-        "zh": "他钢琴弹得好，是因为练得多。",
-        "en": "He plays piano well because he's practiced a lot.",
-        "audio": "4d1bd96c1324"
-      }
+      ]
     },
     {
       "thai": "จิตเคลื่อนออกไป",
@@ -13197,27 +13144,33 @@
       "daily": {
         "cells": [
           {
+            "thai": "เมื่อคืน",
+            "roman": "mûea-khuen",
+            "zh": "昨晚",
+            "say": true
+          },
+          {
+            "thai": "นอนหลับ",
+            "roman": "nawn-làp",
+            "zh": "睡",
+            "say": true
+          },
+          {
             "thai": "สบาย",
             "roman": "sà-baai",
             "zh": "舒服",
             "say": true
           },
           {
-            "thai": "ดี",
-            "roman": "dii",
-            "zh": "好",
-            "say": true
-          },
-          {
             "thai": "ไหม",
             "roman": "mǎi",
-            "zh": "吗",
+            "zh": "（吗）",
             "say": true
           }
         ],
-        "zh": "你好吗？",
-        "en": "How are you?",
-        "audio": "633564778a47"
+        "zh": "昨晚睡得舒服吗？",
+        "en": "Did you sleep comfortably last night?",
+        "audio": "75179db3a260"
       }
     },
     {
@@ -13306,39 +13259,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "ยาย",
-            "roman": "yaai",
-            "zh": "奶奶",
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
             "say": true
           },
           {
-            "thai": "ชอบ",
-            "roman": "châwp",
-            "zh": "喜欢",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
-            "thai": "ทำ ทาน",
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ทำทาน",
             "roman": "tham-thaan",
             "zh": "布施",
             "say": true
           },
           {
-            "thai": "ให้",
-            "roman": "hâi",
-            "zh": "给",
-            "say": true
-          },
-          {
-            "thai": "คนจน",
-            "roman": "khon-jon",
-            "zh": "穷人",
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "（一起，语气）",
             "say": true
           }
         ],
-        "zh": "奶奶喜欢布施给穷人。",
-        "en": "Grandma likes giving to the poor.",
-        "audio": "0245ee7259ea"
+        "zh": "明天一起去寺里布施吧",
+        "en": "Let's go make an offering at the temple tomorrow.",
+        "audio": "df97e9cf1542"
       }
     },
     {
@@ -13645,18 +13598,18 @@
           {
             "thai": "กราบ",
             "roman": "kràap",
-            "zh": "礼敬",
+            "zh": "拜见",
             "say": true
           },
           {
             "thai": "ครูบาอาจารย์",
             "roman": "khruu-baa-aa-jaan",
-            "zh": "高僧大德",
+            "zh": "师父",
             "say": true
           }
         ],
-        "zh": "今天去礼敬高僧大德。",
-        "en": "Today we're going to pay respects to the revered teachers.",
+        "zh": "今天去拜见师父",
+        "en": "Today I'm going to pay respects to my teacher (the monk).",
         "audio": "d21cfac45002"
       }
     },
@@ -13959,14 +13912,14 @@
         "cells": [
           {
             "thai": "แผ่เมตตา",
-            "roman": "phàae-mêet-dtaa",
-            "zh": "散播慈心",
+            "roman": "phàe-mêet-taa",
+            "zh": "发慈心",
             "say": true
           },
           {
             "thai": "ให้",
             "roman": "hâi",
-            "zh": "（给，引出对象）",
+            "zh": "（给）",
             "say": true
           },
           {
@@ -13976,8 +13929,8 @@
             "say": true
           }
         ],
-        "zh": "向众生散播慈心。",
-        "en": "Spread loving-kindness to all beings.",
+        "zh": "给众生发慈心",
+        "en": "Share loving-kindness with all living beings.",
         "audio": "afb49dc6e2f1"
       }
     },
@@ -14269,38 +14222,7 @@
           },
           "vowelKey": "aa"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "หมาป่า",
-            "roman": "mǎa-pàa",
-            "zh": "狼",
-            "say": true
-          },
-          {
-            "thai": "หอน",
-            "roman": "hǎwn",
-            "zh": "嚎",
-            "say": true
-          },
-          {
-            "thai": "ตอน",
-            "roman": "tawn",
-            "zh": "在…时候",
-            "say": true
-          },
-          {
-            "thai": "กลางคืน",
-            "roman": "klaang-khuen",
-            "zh": "夜里",
-            "say": true
-          }
-        ],
-        "zh": "狼在夜里嚎叫。",
-        "en": "Wolves howl at night.",
-        "audio": "55821827e543"
-      }
+      ]
     },
     {
       "thai": "ไม่",
@@ -14515,27 +14437,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "ไป",
-            "roman": "pai",
-            "zh": "去",
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไปวัด",
+            "roman": "pai-wát",
+            "zh": "去寺里",
             "say": true
           },
           {
             "thai": "ก็",
             "roman": "kâw",
-            "zh": "就",
+            "zh": "也（表示可以）",
             "say": true
           },
           {
             "thai": "ได้",
             "roman": "dâai",
-            "zh": "可以",
+            "zh": "行",
             "say": true
           }
         ],
-        "zh": "去也行。",
-        "en": "Going is fine too.",
-        "audio": "00fae34c07d9"
+        "zh": "明天去寺里也行",
+        "en": "Going to the temple tomorrow is fine too.",
+        "audio": "fdb87f029303"
       }
     },
     {
@@ -15430,127 +15358,6 @@
       }
     },
     {
-      "thai": "อยู่",
-      "roman": "yùu",
-      "zh": "在",
-      "en": "be at · -ing",
-      "title": "",
-      "kind": "小词",
-      "count": 81,
-      "examples": [
-        {
-          "clip": "9",
-          "line": 2
-        },
-        {
-          "clip": "26",
-          "line": 0
-        }
-      ],
-      "detail": {
-        "meaning": "可以当动词表示「在、住」，也可以放在动词后表示动作正在持续。开示里常说「รู้ อยู่」，意思是一直知道着。",
-        "compare": [
-          {
-            "thai": "ยัง",
-            "zh": "还",
-            "diff": "ยัง 放动词前，强调还没结束；อยู่ 放动词后，强调持续",
-            "roman": "yang",
-            "say": true
-          },
-          {
-            "thai": "กำลัง",
-            "zh": "正在",
-            "diff": "กำลัง 放动词前，อยู่ 放动词后，常常可以一起用",
-            "roman": "kam-lang",
-            "say": true
-          }
-        ],
-        "senses": [
-          {
-            "zh": "在",
-            "use": "表示处于某处或某状态、正在进行，如 ปฏิบัติ อยู่"
-          },
-          {
-            "zh": "住",
-            "use": "表示居住，如 อยู่ บ้าน（住在家）"
-          }
-        ],
-        "en": {
-          "meaning": "As a verb it means \"to be at\" or \"to live\". After another verb it shows the action is continuing, like \"-ing\". In talks \"รู้อยู่\" means keeping on knowing, continuously.",
-          "senses": [
-            {
-              "en": "be -ing",
-              "use": "After a verb it shows an ongoing action or state, as in \"ปฏิบัติอยู่\" (is practicing)."
-            },
-            {
-              "en": "be at · stay",
-              "use": "Shows being in a place or state, as in \"อยู่กับตัว\" (stay with oneself)."
-            },
-            {
-              "en": "live",
-              "use": "Means to dwell somewhere, as in \"อยู่บ้าน\" (live at home)."
-            }
-          ],
-          "compare": [
-            {
-              "thai": "ยัง",
-              "en": "still",
-              "diff": "ยัง goes before the verb and stresses that it has not ended, while อยู่ goes after the verb and stresses continuing."
-            },
-            {
-              "thai": "กำลัง",
-              "en": "currently doing",
-              "diff": "กำลัง goes before the verb and อยู่ after it, and the two are often used together."
-            }
-          ]
-        }
-      },
-      "parts": [
-        {
-          "thai": "อยู่",
-          "say": "อยู่",
-          "roman": "yùu",
-          "initial": "อย",
-          "vowel": "◌ู",
-          "mark": "่",
-          "note": "อ不发音，只用来改变ย的声调",
-          "sound": {
-            "initial": "y",
-            "vowel": "uu",
-            "final": "",
-            "tone": 2
-          },
-          "noteEn": "อ is silent; it only changes the tone of ย",
-          "vowelKey": "uu"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
-            "say": true
-          },
-          {
-            "thai": "อยู่",
-            "roman": "yùu",
-            "zh": "在",
-            "say": true
-          },
-          {
-            "thai": "บ้าน",
-            "roman": "bâan",
-            "zh": "家",
-            "say": true
-          }
-        ],
-        "zh": "我在家。",
-        "en": "I'm at home.",
-        "audio": "56ba330e40a2"
-      }
-    },
-    {
       "thai": "ความ",
       "roman": "khwaam",
       "zh": "名词词头",
@@ -16198,12 +16005,6 @@
             "say": true
           },
           {
-            "thai": "เป็น",
-            "roman": "pen",
-            "zh": "是",
-            "say": true
-          },
-          {
             "thai": "ของ",
             "roman": "khǎwng",
             "zh": "的",
@@ -16216,9 +16017,9 @@
             "say": true
           }
         ],
-        "zh": "这是我的。",
+        "zh": "这是我的",
         "en": "This is mine.",
-        "audio": "23ff5d60b5a1"
+        "audio": "57a0d9d9d5b8"
       }
     },
     {
@@ -16306,6 +16107,12 @@
             "say": true
           },
           {
+            "thai": "ก็",
+            "roman": "kâw",
+            "zh": "就（接后半句）",
+            "say": true
+          },
+          {
             "thai": "ไม่",
             "roman": "mâi",
             "zh": "不",
@@ -16318,9 +16125,9 @@
             "say": true
           }
         ],
-        "zh": "如果下雨就不去。",
+        "zh": "要是下雨就不去了",
         "en": "If it rains, I won't go.",
-        "audio": "c2b0fa81fbb4"
+        "audio": "a652511d5456"
       }
     },
     {
@@ -16397,33 +16204,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "แมว",
-            "roman": "maeo",
-            "zh": "猫",
-            "say": true
-          },
-          {
-            "thai": "อยู่",
-            "roman": "yùu",
-            "zh": "在",
-            "say": true
-          },
-          {
             "thai": "ใน",
             "roman": "nai",
             "zh": "在…里",
             "say": true
           },
           {
-            "thai": "กล่อง",
-            "roman": "klàwng",
-            "zh": "盒子",
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺",
+            "say": true
+          },
+          {
+            "thai": "มี",
+            "roman": "mii",
+            "zh": "有",
+            "say": true
+          },
+          {
+            "thai": "ห้องน้ำ",
+            "roman": "hâwng-náam",
+            "zh": "洗手间",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
             "say": true
           }
         ],
-        "zh": "猫在盒子里。",
-        "en": "The cat is in the box.",
-        "audio": "a199c13fe347"
+        "zh": "寺里有洗手间吗？",
+        "en": "Is there a restroom in the temple?",
+        "audio": "ed672e02713f"
       }
     },
     {
@@ -16886,33 +16699,27 @@
       "daily": {
         "cells": [
           {
-            "thai": "อยาก",
-            "roman": "yàak",
-            "zh": "想",
+            "thai": "ไหว้",
+            "roman": "wâi",
+            "zh": "拜",
             "say": true
           },
           {
-            "thai": "เป็น",
-            "roman": "pen",
-            "zh": "成为",
+            "thai": "อย่างนี้",
+            "roman": "yàang-níi",
+            "zh": "这样",
             "say": true
           },
           {
-            "thai": "อย่าง",
-            "roman": "yàang",
-            "zh": "像",
-            "say": true
-          },
-          {
-            "thai": "แม่",
-            "roman": "mâe",
-            "zh": "妈妈",
+            "thai": "ใช่ไหม",
+            "roman": "châi-mǎi",
+            "zh": "对吗（问句）",
             "say": true
           }
         ],
-        "zh": "想成为像妈妈那样的人。",
-        "en": "I want to be like Mom.",
-        "audio": "fa3d1a3ef2f4"
+        "zh": "这样拜对吗？",
+        "en": "Is it right to pay respects like this?",
+        "audio": "49e301f9af57"
       }
     },
     {
@@ -17927,21 +17734,27 @@
       "daily": {
         "cells": [
           {
-            "thai": "อย่า",
-            "roman": "yàa",
-            "zh": "别",
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-ní",
+            "zh": "明天",
             "say": true
           },
           {
-            "thai": "โกรธ",
-            "roman": "kròot",
-            "zh": "生气",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "gan",
+            "zh": "（一起，表示大家一块儿）",
             "say": true
           },
           {
@@ -17951,9 +17764,9 @@
             "say": true
           }
         ],
-        "zh": "别生我的气嘛。",
-        "en": "Don't be angry with me, okay?",
-        "audio": "686029c2dfeb"
+        "zh": "明天一起去寺里吧。",
+        "en": "Let's go to the temple tomorrow, okay?",
+        "audio": "f036ed60c4ad"
       }
     },
     {
@@ -18114,15 +17927,15 @@
       "daily": {
         "cells": [
           {
-            "thai": "เป็น",
-            "roman": "pen",
-            "zh": "是",
+            "thai": "คุณ",
+            "roman": "khun",
+            "zh": "你",
             "say": true
           },
           {
-            "thai": "อะไร",
-            "roman": "à-rai",
-            "zh": "什么",
+            "thai": "เป็นอะไร",
+            "roman": "pen-à-rai",
+            "zh": "出什么事",
             "say": true
           },
           {
@@ -18132,9 +17945,9 @@
             "say": true
           }
         ],
-        "zh": "你怎么了吗？",
-        "en": "Is something the matter?",
-        "audio": "26a5d93a6813"
+        "zh": "你没事吧？",
+        "en": "Are you alright?",
+        "audio": "250872f1e407"
       }
     },
     {
@@ -18491,33 +18304,27 @@
       "daily": {
         "cells": [
           {
-            "thai": "ร้อน",
-            "roman": "róon",
-            "zh": "热",
+            "thai": "ที่นี่",
+            "roman": "thîi-nîi",
+            "zh": "这儿",
             "say": true
           },
           {
-            "thai": "จะ",
-            "roman": "jà",
-            "zh": "要",
+            "thai": "ราคา",
+            "roman": "raa-khaa",
+            "zh": "价钱",
             "say": true
           },
           {
-            "thai": "ตาย",
-            "roman": "taai",
-            "zh": "死",
-            "say": true
-          },
-          {
-            "thai": "แล้ว",
-            "roman": "láeo",
-            "zh": "（表示已到这个程度）",
+            "thai": "ตายตัว",
+            "roman": "taai-tua",
+            "zh": "固定",
             "say": true
           }
         ],
-        "zh": "热死了。",
-        "en": "It's so hot I could die.",
-        "audio": "cf6cbba449f3"
+        "zh": "这儿不讲价。",
+        "en": "This place has fixed prices.",
+        "audio": "5a4d0b8a4292"
       }
     },
     {
@@ -19376,27 +19183,45 @@
       "daily": {
         "cells": [
           {
-            "thai": "คุณ",
-            "roman": "khun",
-            "zh": "你",
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
             "say": true
           },
           {
-            "thai": "สบายดี",
-            "roman": "sà-baai-dii",
-            "zh": "安好",
+            "thai": "อากาศ",
+            "roman": "aa-gàat",
+            "zh": "天气",
             "say": true
           },
           {
-            "thai": "ไหม",
-            "roman": "mǎi",
-            "zh": "（吗）",
+            "thai": "ดี",
+            "roman": "dii",
+            "zh": "好",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "gan",
+            "zh": "（一起）",
             "say": true
           }
         ],
-        "zh": "你好吗？",
-        "en": "How are you?",
-        "audio": "109da305fe39"
+        "zh": "今天天气好，一起去寺里吧",
+        "en": "The weather is nice today, let's go to the temple.",
+        "audio": "d5df60cf890e"
       }
     },
     {
@@ -19580,104 +19405,6 @@
         "zh": "一路平安哦。",
         "en": "Have a safe trip.",
         "audio": "3e2baf867380"
-      }
-    },
-    {
-      "thai": "เคย",
-      "roman": "khoei",
-      "zh": "曾经",
-      "en": "ever",
-      "title": "",
-      "kind": "原话词",
-      "count": 19,
-      "examples": [
-        {
-          "clip": "6",
-          "line": 1
-        },
-        {
-          "clip": "39",
-          "line": 2
-        }
-      ],
-      "detail": {
-        "meaning": "曾经",
-        "senses": [
-          {
-            "zh": "曾经",
-            "use": "放在动词前表示以前有过这个经历，如 เคยเห็น 见过"
-          }
-        ],
-        "en": {
-          "meaning": "เคย goes before a verb and shows that someone has done or experienced something before. For example, เคยเห็น means \"have seen before\". It can also mean having done something habitually in the past, like \"used to\".",
-          "senses": [
-            {
-              "en": "ever / have done before",
-              "use": "Before a verb to say one has had that experience, as in เคยฝึกมา \"has trained before\" or เคยอ่านเจอ \"once read it\"."
-            },
-            {
-              "en": "used to",
-              "use": "Before a verb to say one did something habitually in the past, as in เคยทำ \"used to do\"."
-            }
-          ],
-          "compare": []
-        }
-      },
-      "parts": [
-        {
-          "thai": "เคย",
-          "say": "เคย",
-          "roman": "khoei",
-          "initial": "ค",
-          "vowel": "เ◌",
-          "final": "ย",
-          "note": "เ写在前面，但在辅音后面读；ย是尾音，不是声母",
-          "sound": {
-            "initial": "kh",
-            "vowel": "ooe",
-            "final": "y",
-            "tone": 1
-          },
-          "noteEn": "เ is written first but read after the consonant. ย is the final, not the initial.",
-          "vowelKey": "ooe"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "คุณ",
-            "roman": "khun",
-            "zh": "你",
-            "say": true
-          },
-          {
-            "thai": "เคย",
-            "roman": "khoei",
-            "zh": "曾经",
-            "say": true
-          },
-          {
-            "thai": "ไป",
-            "roman": "pai",
-            "zh": "去",
-            "say": true
-          },
-          {
-            "thai": "วัดนี้",
-            "roman": "wát-níi",
-            "zh": "这座寺",
-            "say": true
-          },
-          {
-            "thai": "ไหม",
-            "roman": "mǎi",
-            "zh": "（吗）",
-            "say": true
-          }
-        ],
-        "zh": "你去过这座寺吗？",
-        "en": "Have you ever been to this temple?",
-        "audio": "33c0212e5677"
       }
     },
     {
@@ -19957,9 +19684,9 @@
       "daily": {
         "cells": [
           {
-            "thai": "เชิญ",
-            "roman": "choen",
-            "zh": "请",
+            "thai": "พรุ่งนี้",
+            "roman": "prûng-níi",
+            "zh": "明天",
             "say": true
           },
           {
@@ -19969,21 +19696,33 @@
             "say": true
           },
           {
-            "thai": "ก่อน",
-            "roman": "kàwn",
-            "zh": "先",
+            "thai": "รถ",
+            "roman": "rót",
+            "zh": "车",
             "say": true
           },
           {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（语气词，缓和）",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "（一起，表提议）",
             "say": true
           }
         ],
-        "zh": "请先坐吧。",
-        "en": "Please have a seat first.",
-        "audio": "37aaf5ca68f8"
+        "zh": "明天坐车去寺里吧",
+        "en": "Let's take the car to the temple tomorrow.",
+        "audio": "308a8fe486c9"
       }
     },
     {
@@ -20058,8 +19797,8 @@
           },
           {
             "thai": "หรือยัง",
-            "roman": "rǔe-yang",
-            "zh": "（了吗）",
+            "roman": "rǔue-yang",
+            "zh": "了吗",
             "say": true
           }
         ],
@@ -20134,33 +19873,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "ตอนนี้",
-            "roman": "dtawn-níi",
-            "zh": "现在",
+            "thai": "รอ",
+            "roman": "raw",
+            "zh": "等",
             "say": true
           },
           {
             "thai": "จน",
             "roman": "jon",
-            "zh": "穷",
+            "zh": "到",
             "say": true
           },
           {
-            "thai": "มาก",
-            "roman": "mâak",
-            "zh": "很",
+            "thai": "ฝน",
+            "roman": "fǒn",
+            "zh": "雨",
             "say": true
           },
           {
-            "thai": "เลย",
-            "roman": "loei",
-            "zh": "（加强语气）",
+            "thai": "หยุด",
+            "roman": "yùt",
+            "zh": "停",
+            "say": true
+          },
+          {
+            "thai": "ก่อน",
+            "roman": "kàwn",
+            "zh": "（先）",
             "say": true
           }
         ],
-        "zh": "现在穷得很啊。",
-        "en": "I'm really broke right now.",
-        "audio": "623c5c069c55"
+        "zh": "先等雨停了再说",
+        "en": "Let's wait until the rain stops first.",
+        "audio": "aa6060d3e2ff"
       }
     },
     {
@@ -20316,32 +20061,7 @@
           },
           "vowelKey": "uu"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เรียนรู้",
-            "roman": "rian-rúu",
-            "zh": "学习",
-            "say": true
-          },
-          {
-            "thai": "ด้วยกัน",
-            "roman": "dûai-gan",
-            "zh": "一起",
-            "say": true
-          },
-          {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（语气词，提议）",
-            "say": true
-          }
-        ],
-        "zh": "一起学习吧。",
-        "en": "Let's learn together.",
-        "audio": "6f1b0c6bf649"
-      }
+      ]
     },
     {
       "thai": "พอ",
@@ -20671,9 +20391,15 @@
       "daily": {
         "cells": [
           {
-            "thai": "ไม่เจอกัน",
-            "roman": "mâi-joe-kan",
-            "zh": "不见面",
+            "thai": "ต้อง",
+            "roman": "tâwng",
+            "zh": "要",
+            "say": true
+          },
+          {
+            "thai": "รอ",
+            "roman": "raw",
+            "zh": "等",
             "say": true
           },
           {
@@ -20683,15 +20409,15 @@
             "say": true
           },
           {
-            "thai": "เลย",
-            "roman": "loei",
-            "zh": "（加强语气）",
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（疑问）吗",
             "say": true
           }
         ],
-        "zh": "好久不见啊",
-        "en": "Long time no see.",
-        "audio": "ec3c86e7c639"
+        "zh": "要等很久吗？",
+        "en": "Do I have to wait long?",
+        "audio": "ef41a96e60af"
       }
     },
     {
@@ -20756,7 +20482,38 @@
           },
           "vowelKey": "a"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ท่าน",
+            "roman": "thân",
+            "zh": "师父",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "บิณฑบาต",
+            "roman": "bin-thá-bàat",
+            "zh": "化缘",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（已经）",
+            "say": true
+          }
+        ],
+        "zh": "师父去化缘了。",
+        "en": "The monk has already gone out on his alms round.",
+        "audio": "f78a20fc2c93"
+      }
     },
     {
       "thai": "เลี้ยง",
@@ -20935,33 +20692,27 @@
       "daily": {
         "cells": [
           {
-            "thai": "ผม",
-            "roman": "phǒm",
-            "zh": "我（男）",
+            "thai": "ขอ",
+            "roman": "khǎw",
+            "zh": "请",
             "say": true
           },
           {
-            "thai": "ชอบ",
-            "roman": "châwp",
-            "zh": "喜欢",
+            "thai": "สะสมแต้ม",
+            "roman": "sà-sǒm-tâem",
+            "zh": "积分",
             "say": true
           },
           {
-            "thai": "สะสม",
-            "roman": "sà-sǒm",
-            "zh": "收集",
-            "say": true
-          },
-          {
-            "thai": "แสตมป์",
-            "roman": "sà-taem",
-            "zh": "邮票",
+            "thai": "ด้วย",
+            "roman": "dûai",
+            "zh": "（请求语气）",
             "say": true
           }
         ],
-        "zh": "我喜欢集邮",
-        "en": "I like collecting stamps.",
-        "audio": "95838c34e053"
+        "zh": "帮我积个分。",
+        "en": "Please add points to my card.",
+        "audio": "d3002bb92d5a"
       }
     },
     {
@@ -21034,7 +20785,32 @@
           },
           "vowelKey": "ue"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขึ้น",
+            "roman": "khûen",
+            "zh": "上",
+            "say": true
+          },
+          {
+            "thai": "รถเมล์",
+            "roman": "rót-mee",
+            "zh": "公交车",
+            "say": true
+          },
+          {
+            "thai": "ที่ไหน",
+            "roman": "thîi-nǎi",
+            "zh": "在哪儿",
+            "say": true
+          }
+        ],
+        "zh": "在哪儿上公交车？",
+        "en": "Where do I get on the bus?",
+        "audio": "fb9b171180cf"
+      }
     },
     {
       "thai": "พยายาม",
@@ -21124,25 +20900,37 @@
           {
             "thai": "พยายาม",
             "roman": "phá-yaa-yaam",
-            "zh": "努力",
+            "zh": "尽量",
             "say": true
           },
           {
-            "thai": "เข้า",
-            "roman": "khâo",
-            "zh": "（鼓励语气）",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（语气词）",
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ทุก",
+            "roman": "thúk",
+            "zh": "每个",
+            "say": true
+          },
+          {
+            "thai": "วันพระ",
+            "roman": "wan-phrá",
+            "zh": "佛日",
             "say": true
           }
         ],
-        "zh": "加油努力哦",
-        "en": "Keep trying, okay!",
-        "audio": "18650828cd60"
+        "zh": "我尽量每个佛日都去寺里。",
+        "en": "I try to go to the temple on every Buddhist holy day.",
+        "audio": "b34049d1c5c1"
       }
     },
     {
@@ -21218,33 +21006,33 @@
       "daily": {
         "cells": [
           {
+            "thai": "ยา",
+            "roman": "yaa",
+            "zh": "药",
+            "say": true
+          },
+          {
+            "thai": "นี้",
+            "roman": "níi",
+            "zh": "这种",
+            "say": true
+          },
+          {
             "thai": "บางคน",
             "roman": "baang-khon",
             "zh": "有的人",
             "say": true
           },
           {
-            "thai": "ชอบ",
-            "roman": "châwp",
-            "zh": "喜欢",
-            "say": true
-          },
-          {
-            "thai": "กิน",
-            "roman": "kin",
-            "zh": "吃",
-            "say": true
-          },
-          {
-            "thai": "เผ็ด",
-            "roman": "phèt",
-            "zh": "辣",
+            "thai": "แพ้",
+            "roman": "pháe",
+            "zh": "过敏",
             "say": true
           }
         ],
-        "zh": "有的人喜欢吃辣",
-        "en": "Some people like spicy food.",
-        "audio": "4ad241d8120a"
+        "zh": "这种药有的人会过敏。",
+        "en": "Some people are allergic to this medicine.",
+        "audio": "482b21c7bdff"
       }
     },
     {
@@ -21315,27 +21103,33 @@
       "daily": {
         "cells": [
           {
+            "thai": "หมอ",
+            "roman": "mǎw",
+            "zh": "医生",
+            "say": true
+          },
+          {
+            "thai": "คนนี้",
+            "roman": "khon-níi",
+            "zh": "这位",
+            "say": true
+          },
+          {
             "thai": "เก่ง",
             "roman": "kèng",
-            "zh": "厉害",
+            "zh": "医术好",
             "say": true
           },
           {
-            "thai": "มาก",
-            "roman": "mâak",
-            "zh": "很",
-            "say": true
-          },
-          {
-            "thai": "เลย",
-            "roman": "loei",
-            "zh": "（加强语气）",
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
             "say": true
           }
         ],
-        "zh": "真厉害啊",
-        "en": "You're so good!",
-        "audio": "f43992c9bef3"
+        "zh": "这位医生医术好吗？",
+        "en": "Is this doctor good?",
+        "audio": "335a3c8390b9"
       }
     },
     {
@@ -21480,27 +21274,45 @@
       "daily": {
         "cells": [
           {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
             "thai": "ฝึก",
             "roman": "fùek",
             "zh": "练",
             "say": true
           },
           {
-            "thai": "ภาษาไทย",
-            "roman": "phaa-sǎa-thai",
-            "zh": "泰语",
+            "thai": "นั่งสมาธิ",
+            "roman": "nâng-sà-maa-thí",
+            "zh": "打坐",
             "say": true
           },
           {
-            "thai": "ทุกวัน",
-            "roman": "thúk-wan",
-            "zh": "每天",
+            "thai": "ที่",
+            "roman": "thîi",
+            "zh": "（在）",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
             "say": true
           }
         ],
-        "zh": "每天练泰语。",
-        "en": "I practice Thai every day.",
-        "audio": "c965bd8d744a"
+        "zh": "明天去寺里练打坐。",
+        "en": "Tomorrow I'm going to practice sitting meditation at the temple.",
+        "audio": "0dbcd625a309"
       }
     },
     {
@@ -21577,27 +21389,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "ขอ",
-            "roman": "kǎw",
-            "zh": "请给我",
+            "thai": "วิธี",
+            "roman": "wí-thii",
+            "zh": "方法",
             "say": true
           },
           {
-            "thai": "วิธีทำ",
-            "roman": "wí-thii-tham",
-            "zh": "做法",
+            "thai": "กินยา",
+            "roman": "kin-yaa",
+            "zh": "吃药",
             "say": true
           },
           {
-            "thai": "หน่อย",
-            "roman": "nòi",
-            "zh": "（客气，一下）",
+            "thai": "เขียน",
+            "roman": "khǐan",
+            "zh": "写",
+            "say": true
+          },
+          {
+            "thai": "ไว้",
+            "roman": "wái",
+            "zh": "（着，留着）",
+            "say": true
+          },
+          {
+            "thai": "ที่ซอง",
+            "roman": "thîi-sawng",
+            "zh": "在药袋上",
             "say": true
           }
         ],
-        "zh": "请告诉我做法。",
-        "en": "Could you tell me how to make it?",
-        "audio": "8f3a8ad79f46"
+        "zh": "药怎么吃，写在药袋上了。",
+        "en": "How to take the medicine is written on the packet.",
+        "audio": "dcc6277b8985"
       }
     },
     {
@@ -22128,33 +21952,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "เขา",
-            "roman": "khǎo",
-            "zh": "他",
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
             "say": true
           },
           {
-            "thai": "ควบคุม",
-            "roman": "khûap-khum",
-            "zh": "控制",
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听法",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "讲的是",
             "say": true
           },
           {
             "thai": "โทสะ",
             "roman": "thoo-sà",
-            "zh": "怒气",
-            "say": true
-          },
-          {
-            "thai": "ไม่ได้",
-            "roman": "mâi-dâai",
-            "zh": "不了",
+            "zh": "嗔",
             "say": true
           }
         ],
-        "zh": "他控制不住怒气。",
-        "en": "He can't control his temper.",
-        "audio": "bca57ac1ec6c"
+        "zh": "今天听法，讲的是嗔。",
+        "en": "Today's Dhamma talk is about anger (aversion).",
+        "audio": "a37d235e2f53"
       }
     },
     {
@@ -22230,39 +22054,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "แมว",
-            "roman": "maeo",
-            "zh": "猫",
+            "thai": "ให้อาหาร",
+            "roman": "hâi-aa-hǎan",
+            "zh": "喂吃的",
             "say": true
           },
           {
-            "thai": "ไม่",
-            "roman": "mâi",
-            "zh": "不",
+            "thai": "สัตว์อื่น",
+            "roman": "sàt-ùuen",
+            "zh": "别的动物",
             "say": true
           },
           {
-            "thai": "ชอบ",
-            "roman": "châwp",
-            "zh": "喜欢",
+            "thai": "ด้วย",
+            "roman": "dûai",
+            "zh": "也",
             "say": true
           },
           {
-            "thai": "สัตว์",
-            "roman": "sàt",
-            "zh": "动物",
-            "say": true
-          },
-          {
-            "thai": "อื่น",
-            "roman": "ùuen",
-            "zh": "别的",
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（语气词，叮嘱）",
             "say": true
           }
         ],
-        "zh": "猫不喜欢别的动物。",
-        "en": "The cat doesn't like other animals.",
-        "audio": "fdccae332270"
+        "zh": "也给别的动物喂点吃的啊。",
+        "en": "Feed the other animals too, okay?",
+        "audio": "6f57e7c2ee2e"
       }
     },
     {
@@ -22320,7 +22138,38 @@
           "noteEn": "ด as a final reads t",
           "vowelKey": "a"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ฉัน",
+            "roman": "chǎn",
+            "zh": "我",
+            "say": true
+          },
+          {
+            "thai": "โดน",
+            "roman": "doon",
+            "zh": "被",
+            "say": true
+          },
+          {
+            "thai": "ยุง",
+            "roman": "yung",
+            "zh": "蚊子",
+            "say": true
+          },
+          {
+            "thai": "กัด",
+            "roman": "kàt",
+            "zh": "咬",
+            "say": true
+          }
+        ],
+        "zh": "我被蚊子咬了。",
+        "en": "I got bitten by a mosquito.",
+        "audio": "611a87912bf7"
+      }
     },
     {
       "thai": "กำกับ",
@@ -22397,38 +22246,7 @@
           "noteEn": "บ as a final reads p",
           "vowelKey": "a"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ใคร",
-            "roman": "khrai",
-            "zh": "谁",
-            "say": true
-          },
-          {
-            "thai": "เป็น",
-            "roman": "pen",
-            "zh": "是",
-            "say": true
-          },
-          {
-            "thai": "ผู้กำกับ",
-            "roman": "pûu-kam-kàp",
-            "zh": "导演",
-            "say": true
-          },
-          {
-            "thai": "เรื่องนี้",
-            "roman": "rûueang-níi",
-            "zh": "这部",
-            "say": true
-          }
-        ],
-        "zh": "这部片子谁是导演？",
-        "en": "Who is the director of this one?",
-        "audio": "f7576be507d2"
-      }
+      ]
     },
     {
       "thai": "คือ",
@@ -22582,27 +22400,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "สุขสันต์",
-            "roman": "sùk-sǎn",
-            "zh": "快乐",
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
             "say": true
           },
           {
-            "thai": "วันเกิด",
-            "roman": "wan-kòet",
-            "zh": "生日",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（亲切语气）",
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "（一起，邀请）",
             "say": true
           }
         ],
-        "zh": "生日快乐哦！",
-        "en": "Happy birthday!",
-        "audio": "e899639a5e30"
+        "zh": "今天去寺里吧",
+        "en": "Let's go to the temple today.",
+        "audio": "3d65f6ad9506"
       }
     },
     {
@@ -22872,27 +22696,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "ก็",
-            "roman": "kâw",
-            "zh": "（就，语气词）",
+            "thai": "เดิน",
+            "roman": "doen",
+            "zh": "走",
             "say": true
           },
           {
-            "thai": "เรื่อยๆ",
+            "thai": "ตรง",
+            "roman": "trong",
+            "zh": "直",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "（往前去）",
+            "say": true
+          },
+          {
+            "thai": "เรื่อย ๆ",
             "roman": "rûeai-rûeai",
-            "zh": "还行",
-            "say": true
-          },
-          {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（语气词）",
+            "zh": "一直",
             "say": true
           }
         ],
-        "zh": "就那样，还行吧。",
-        "en": "Just so-so, you know.",
-        "audio": "1b246c2247bd"
+        "zh": "一直往前走",
+        "en": "Keep walking straight ahead.",
+        "audio": "2e0c6c9c9366"
       }
     },
     {
@@ -22958,7 +22788,44 @@
           "noteEn": "เ is written before but read after ร. Final ว reads o",
           "vowelKey": "e"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เร็ว",
+            "roman": "reo",
+            "zh": "快",
+            "say": true
+          },
+          {
+            "thai": "หน่อย",
+            "roman": "nòi",
+            "zh": "（一点，缓和语气）",
+            "say": true
+          },
+          {
+            "thai": "เดี๋ยว",
+            "roman": "dǐao",
+            "zh": "马上",
+            "say": true
+          },
+          {
+            "thai": "รถ",
+            "roman": "rót",
+            "zh": "车",
+            "say": true
+          },
+          {
+            "thai": "ออก",
+            "roman": "àwk",
+            "zh": "开",
+            "say": true
+          }
+        ],
+        "zh": "快点，车马上开了",
+        "en": "Hurry up, the bus is about to leave.",
+        "audio": "8380d84169bd"
+      }
     },
     {
       "thai": "ช้า",
@@ -23199,33 +23066,45 @@
       "daily": {
         "cells": [
           {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
-            "say": true
-          },
-          {
             "thai": "ไม่",
             "roman": "mâi",
             "zh": "不",
             "say": true
           },
           {
-            "thai": "โกรธ",
-            "roman": "kròot",
-            "zh": "生气",
+            "thai": "ไกล",
+            "roman": "klai",
+            "zh": "远",
             "say": true
           },
           {
             "thai": "หรอก",
             "roman": "ràwk",
-            "zh": "（语气词，加强否定）",
+            "zh": "（语气词，缓和否定）",
+            "say": true
+          },
+          {
+            "thai": "เดิน",
+            "roman": "doen",
+            "zh": "走",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "（过去）",
+            "say": true
+          },
+          {
+            "thai": "ได้",
+            "roman": "dâai",
+            "zh": "能",
             "say": true
           }
         ],
-        "zh": "我才不生气呢。",
-        "en": "I'm not angry, really.",
-        "audio": "c87ac537cd81"
+        "zh": "不远啦，走过去就行",
+        "en": "It's not far, you can walk there.",
+        "audio": "076e65f3b042"
       }
     },
     {
@@ -23362,27 +23241,45 @@
       "daily": {
         "cells": [
           {
+            "thai": "ยา",
+            "roman": "yaa",
+            "zh": "药",
+            "say": true
+          },
+          {
             "thai": "แต่ละ",
             "roman": "tàe-lá",
             "zh": "每",
             "say": true
           },
           {
-            "thai": "คน",
-            "roman": "khon",
-            "zh": "个人",
+            "thai": "มื้อ",
+            "roman": "múe",
+            "zh": "顿",
             "say": true
           },
           {
-            "thai": "ไม่เหมือนกัน",
-            "roman": "mâi-mǔean-gan",
-            "zh": "不一样",
+            "thai": "กิน",
+            "roman": "kin",
+            "zh": "吃",
+            "say": true
+          },
+          {
+            "thai": "กี่",
+            "roman": "kìi",
+            "zh": "几",
+            "say": true
+          },
+          {
+            "thai": "เม็ด",
+            "roman": "mét",
+            "zh": "粒",
             "say": true
           }
         ],
-        "zh": "每个人都不一样。",
-        "en": "Each person is different.",
-        "audio": "b1e548f6d710"
+        "zh": "这药每顿吃几粒？",
+        "en": "How many pills of this medicine do I take each meal?",
+        "audio": "b7fbe8066666"
       }
     },
     {
@@ -23551,44 +23448,7 @@
           "noteEn": "ด as a final reads t",
           "vowelKey": "aaw"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เขา",
-            "roman": "khǎo",
-            "zh": "他",
-            "say": true
-          },
-          {
-            "thai": "ต่อยอด",
-            "roman": "tàw-yâwt",
-            "zh": "拓展",
-            "say": true
-          },
-          {
-            "thai": "ธุรกิจ",
-            "roman": "thú-rá-kìt",
-            "zh": "生意",
-            "say": true
-          },
-          {
-            "thai": "ของ",
-            "roman": "khǎwng",
-            "zh": "（的）",
-            "say": true
-          },
-          {
-            "thai": "พ่อ",
-            "roman": "phâw",
-            "zh": "爸爸",
-            "say": true
-          }
-        ],
-        "zh": "他在爸爸的生意基础上继续发展。",
-        "en": "He is building on his father's business.",
-        "audio": "b4e85e0a5d85"
-      }
+      ]
     },
     {
       "thai": "หลวง พ่อ",
@@ -23678,13 +23538,13 @@
           {
             "thai": "วัด",
             "roman": "wát",
-            "zh": "寺里",
+            "zh": "寺庙",
             "say": true
           },
           {
             "thai": "หา",
             "roman": "hǎa",
-            "zh": "拜见",
+            "zh": "找，见",
             "say": true
           },
           {
@@ -23694,8 +23554,8 @@
             "say": true
           }
         ],
-        "zh": "明天去寺里拜见隆波。",
-        "en": "Tomorrow I'm going to the temple to see Luang Phor.",
+        "zh": "明天去寺里见隆波。",
+        "en": "Tomorrow I'm going to the temple to see Luang Por.",
         "audio": "672706f31504"
       }
     },
@@ -24070,21 +23930,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "ไม่เป็นไร",
-            "roman": "mâi-pen-rai",
-            "zh": "没关系",
+            "thai": "ขอ",
+            "roman": "khǎw",
+            "zh": "想",
             "say": true
           },
           {
-            "thai": "เรื่องเล็ก",
-            "roman": "rûeang-lék",
-            "zh": "小事",
+            "thai": "ถาม",
+            "roman": "thǎam",
+            "zh": "问",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "事",
+            "say": true
+          },
+          {
+            "thai": "ยา",
+            "roman": "yaa",
+            "zh": "药",
+            "say": true
+          },
+          {
+            "thai": "หน่อย",
+            "roman": "nòi",
+            "zh": "一下",
             "say": true
           }
         ],
-        "zh": "没关系，小事一桩。",
-        "en": "No worries, it's a small matter.",
-        "audio": "cafe2b171769"
+        "zh": "我想问一下药的事。",
+        "en": "I'd like to ask about the medicine.",
+        "audio": "71e759112670"
       }
     },
     {
@@ -24159,27 +24037,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "ไม่ใช่",
-            "roman": "mâi-châi",
-            "zh": "不是",
+            "thai": "ให้",
+            "roman": "hâi",
+            "zh": "让",
             "say": true
           },
           {
             "thai": "คนอื่น",
             "roman": "khon-ùuen",
-            "zh": "外人",
+            "zh": "别人",
             "say": true
           },
           {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（语气词）",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "走",
+            "say": true
+          },
+          {
+            "thai": "ก่อน",
+            "roman": "kàwn",
+            "zh": "先",
             "say": true
           }
         ],
-        "zh": "又不是外人嘛。",
-        "en": "We're not strangers, you know.",
-        "audio": "4277dadbf1f6"
+        "zh": "让别人先走。",
+        "en": "Let the others go first.",
+        "audio": "bb96c995a995"
       }
     },
     {
@@ -24457,7 +24341,32 @@
           "noteEn": "ไ is written before the consonant but read after it.",
           "vowelKey": "ai"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ยังไง",
+            "roman": "yang-ngai",
+            "zh": "怎么走",
+            "say": true
+          }
+        ],
+        "zh": "去寺里怎么走？",
+        "en": "How do I get to the temple?",
+        "audio": "436232e9c995"
+      }
     },
     {
       "thai": "อื่น",
@@ -24781,7 +24690,38 @@
           "noteEn": "เ is written first but read after the consonant. อ is part of the vowel.",
           "vowelKey": "uea"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ไม่",
+            "roman": "mâi",
+            "zh": "不",
+            "say": true
+          },
+          {
+            "thai": "กิน",
+            "roman": "kin",
+            "zh": "吃",
+            "say": true
+          },
+          {
+            "thai": "เนื้อ",
+            "roman": "núea",
+            "zh": "肉",
+            "say": true
+          }
+        ],
+        "zh": "今天不吃肉。",
+        "en": "I'm not eating meat today.",
+        "audio": "802411c45073"
+      }
     },
     {
       "thai": "นอน",
@@ -24948,33 +24888,27 @@
       "daily": {
         "cells": [
           {
-            "thai": "ขอให้",
-            "roman": "khǎw-hâi",
-            "zh": "愿",
+            "thai": "ไข้",
+            "roman": "kâi",
+            "zh": "发烧",
             "say": true
           },
           {
             "thai": "หาย",
             "roman": "hǎai",
-            "zh": "痊愈",
+            "zh": "退",
             "say": true
           },
           {
-            "thai": "ไว ๆ",
-            "roman": "wai-wai",
-            "zh": "快快",
-            "say": true
-          },
-          {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（语气）",
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（已经…了）",
             "say": true
           }
         ],
-        "zh": "愿你早日康复哦。",
-        "en": "Get well soon.",
-        "audio": "3eaaf8fac610"
+        "zh": "烧退了。",
+        "en": "The fever's gone.",
+        "audio": "8ba8607ffc93"
       }
     },
     {
@@ -25055,38 +24989,7 @@
           },
           "vowelKey": "aa"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "วันนี้",
-            "roman": "wan-níi",
-            "zh": "今天",
-            "say": true
-          },
-          {
-            "thai": "ดู",
-            "roman": "duu",
-            "zh": "看起来",
-            "say": true
-          },
-          {
-            "thai": "เบิกบาน",
-            "roman": "bòek-baan",
-            "zh": "开朗",
-            "say": true
-          },
-          {
-            "thai": "จัง",
-            "roman": "jang",
-            "zh": "（加强语气）",
-            "say": true
-          }
-        ],
-        "zh": "你今天看起来好开朗啊。",
-        "en": "You look so cheerful today.",
-        "audio": "d58286b10c70"
-      }
+      ]
     },
     {
       "thai": "เผลอ ๆ",
@@ -25155,44 +25058,7 @@
           "noteEn": "Here it is written as ๆ, which means to say the previous word again.",
           "vowelKey": "ooe"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เผลอๆ",
-            "roman": "phlǒe-phlǒe",
-            "zh": "一不留神",
-            "say": true
-          },
-          {
-            "thai": "ก็",
-            "roman": "kâw",
-            "zh": "（就）",
-            "say": true
-          },
-          {
-            "thai": "หลับ",
-            "roman": "làp",
-            "zh": "睡着",
-            "say": true
-          },
-          {
-            "thai": "ไป",
-            "roman": "pai",
-            "zh": "（下去）",
-            "say": true
-          },
-          {
-            "thai": "เลย",
-            "roman": "loei",
-            "zh": "（了）",
-            "say": true
-          }
-        ],
-        "zh": "一不留神就睡着了。",
-        "en": "I might just doze off before I know it.",
-        "audio": "59db8e4cf232"
-      }
+      ]
     },
     {
       "thai": "ส่วน ใหญ่",
@@ -25494,27 +25360,33 @@
       "daily": {
         "cells": [
           {
+            "thai": "ผม",
+            "roman": "phǒm",
+            "zh": "我",
+            "say": true
+          },
+          {
             "thai": "จำ",
             "roman": "jam",
             "zh": "记得",
             "say": true
           },
           {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
+            "thai": "ทาง",
+            "roman": "thaang",
+            "zh": "路",
             "say": true
           },
           {
-            "thai": "ได้ไหม",
-            "roman": "dâi-mǎi",
-            "zh": "能…吗",
+            "thai": "ไม่ได้",
+            "roman": "mâi-dâai",
+            "zh": "不",
             "say": true
           }
         ],
-        "zh": "还记得我吗？",
-        "en": "Do you remember me?",
-        "audio": "0681d9d7637e"
+        "zh": "我不记得路了。",
+        "en": "I don't remember the way.",
+        "audio": "0e27908129b3"
       }
     },
     {
@@ -25593,39 +25465,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "ชาติหน้า",
-            "roman": "châat-nâa",
-            "zh": "下辈子",
+            "thai": "วันชาติ",
+            "roman": "wan-châat",
+            "zh": "国庆日",
             "say": true
           },
           {
-            "thai": "ขอ",
-            "roman": "khǎw",
-            "zh": "愿",
+            "thai": "ธนาคาร",
+            "roman": "thá-naa-khaan",
+            "zh": "银行",
             "say": true
           },
           {
-            "thai": "เจอกัน",
-            "roman": "joe-gan",
-            "zh": "相见",
+            "thai": "ปิด",
+            "roman": "pìt",
+            "zh": "关门",
             "say": true
           },
           {
-            "thai": "อีก",
-            "roman": "ìik",
-            "zh": "再",
-            "say": true
-          },
-          {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（语气）",
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
             "say": true
           }
         ],
-        "zh": "下辈子再相见吧。",
-        "en": "Let's meet again in the next life.",
-        "audio": "0355d1b5dd9a"
+        "zh": "国庆日银行关门吗？",
+        "en": "Are the banks closed on National Day?",
+        "audio": "d2a681fd837e"
       }
     },
     {
@@ -25691,32 +25557,7 @@
           "noteEn": "บ as a final reads p",
           "vowelKey": "aaw"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
-            "say": true
-          },
-          {
-            "thai": "รับผิดชอบ",
-            "roman": "ráp-phìt-châwp",
-            "zh": "负责",
-            "say": true
-          },
-          {
-            "thai": "เอง",
-            "roman": "eeng",
-            "zh": "自己",
-            "say": true
-          }
-        ],
-        "zh": "我自己来负责。",
-        "en": "I'll take responsibility myself.",
-        "audio": "6d6688424ce8"
-      }
+      ]
     },
     {
       "thai": "ชั่ว ดี",
@@ -26273,33 +26114,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "ไม่",
-            "roman": "mâi",
-            "zh": "不",
+            "thai": "ขา",
+            "roman": "khǎa",
+            "zh": "腿",
+            "say": true
+          },
+          {
+            "thai": "เจ็บ",
+            "roman": "jèp",
+            "zh": "疼",
+            "say": true
+          },
+          {
+            "thai": "เดิน",
+            "roman": "doen",
+            "zh": "走路",
             "say": true
           },
           {
             "thai": "ลำบาก",
             "roman": "lam-bàak",
-            "zh": "麻烦",
-            "say": true
-          },
-          {
-            "thai": "หรอก",
-            "roman": "ràwk",
-            "zh": "（缓和语气）",
-            "say": true
-          },
-          {
-            "thai": "ค่ะ",
-            "roman": "khâ",
-            "zh": "（礼貌语气）",
+            "zh": "费劲",
             "say": true
           }
         ],
-        "zh": "一点也不麻烦的。",
-        "en": "It's no trouble at all.",
-        "audio": "9721f5af0bae"
+        "zh": "腿疼，走路费劲。",
+        "en": "My leg hurts, so it's hard to walk.",
+        "audio": "6ff423785b08"
       }
     },
     {
@@ -26466,21 +26307,9 @@
       "daily": {
         "cells": [
           {
-            "thai": "ลูกสาว",
-            "roman": "lûuk-sǎao",
-            "zh": "女儿",
-            "say": true
-          },
-          {
-            "thai": "เรียน",
-            "roman": "rian",
-            "zh": "读书",
-            "say": true
-          },
-          {
-            "thai": "ที่",
-            "roman": "thîi",
-            "zh": "（在某处）",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
             "say": true
           },
           {
@@ -26488,11 +26317,17 @@
             "roman": "jù-laa",
             "zh": "朱拉",
             "say": true
+          },
+          {
+            "thai": "ทางไหน",
+            "roman": "thaang-nǎi",
+            "zh": "怎么走",
+            "say": true
           }
         ],
-        "zh": "女儿在朱拉隆功大学读书。",
-        "en": "My daughter studies at Chulalongkorn.",
-        "audio": "cceaa8f2a650"
+        "zh": "去朱拉怎么走？",
+        "en": "How do I get to Chula?",
+        "audio": "51e0c7ef2d9b"
       }
     },
     {
@@ -27123,38 +26958,7 @@
           "noteEn": "ย as a final reads i",
           "vowelKey": "aa"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "กลายเป็น",
-            "roman": "klaai-pen",
-            "zh": "变成",
-            "say": true
-          },
-          {
-            "thai": "แบบนี้",
-            "roman": "bàep-níi",
-            "zh": "这样",
-            "say": true
-          },
-          {
-            "thai": "ได้",
-            "roman": "dâai",
-            "zh": "（能够）",
-            "say": true
-          },
-          {
-            "thai": "ยังไง",
-            "roman": "yang-ngai",
-            "zh": "怎么",
-            "say": true
-          }
-        ],
-        "zh": "怎么会变成这样？",
-        "en": "How did it turn out like this?",
-        "audio": "b17b63f4db7b"
-      }
+      ]
     },
     {
       "thai": "จงกรม",
@@ -27813,7 +27617,32 @@
           "noteEn": "ห is silent; it only changes the tone. Final ย reads i",
           "vowelKey": "aaw"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขอ",
+            "roman": "kǎw",
+            "zh": "请给",
+            "say": true
+          },
+          {
+            "thai": "น้ำ",
+            "roman": "náam",
+            "zh": "水",
+            "say": true
+          },
+          {
+            "thai": "หน่อย",
+            "roman": "nòi",
+            "zh": "一点",
+            "say": true
+          }
+        ],
+        "zh": "给我点水",
+        "en": "Could I have a little water, please?",
+        "audio": "846b6b7efb8f"
+      }
     },
     {
       "thai": "ใคร",
@@ -27979,15 +27808,15 @@
       "daily": {
         "cells": [
           {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
             "say": true
           },
           {
-            "thai": "รอ",
-            "roman": "raw",
-            "zh": "等",
+            "thai": "เปิด",
+            "roman": "pòet",
+            "zh": "开门",
             "say": true
           },
           {
@@ -27997,15 +27826,15 @@
             "say": true
           },
           {
-            "thai": "เช้า",
-            "roman": "cháao",
-            "zh": "早上",
+            "thai": "หกโมงเช้า",
+            "roman": "hòk-moong-cháo",
+            "zh": "早上六点",
             "say": true
           }
         ],
-        "zh": "我从早上就在等。",
-        "en": "I've been waiting since morning.",
-        "audio": "1f64d5cee9f0"
+        "zh": "寺里从早上六点开门。",
+        "en": "The temple opens from six in the morning.",
+        "audio": "5564f7f1e496"
       }
     },
     {
@@ -28188,7 +28017,44 @@
           },
           "vowelKey": "a"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "สองอัน",
+            "roman": "sǎawng-an",
+            "zh": "两个",
+            "say": true
+          },
+          {
+            "thai": "นี้",
+            "roman": "níi",
+            "zh": "这",
+            "say": true
+          },
+          {
+            "thai": "ราคา",
+            "roman": "raa-khaa",
+            "zh": "价钱",
+            "say": true
+          },
+          {
+            "thai": "เท่ากัน",
+            "roman": "thâo-kan",
+            "zh": "一样",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（表疑问）",
+            "say": true
+          }
+        ],
+        "zh": "这两个价钱一样吗？",
+        "en": "Are these two the same price?",
+        "audio": "b2e0163dd103"
+      }
     },
     {
       "thai": "ทุน",
@@ -28251,32 +28117,7 @@
           },
           "vowelKey": "u"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ไม่มี",
-            "roman": "mâi-mii",
-            "zh": "没有",
-            "say": true
-          },
-          {
-            "thai": "ทุน",
-            "roman": "thun",
-            "zh": "本钱",
-            "say": true
-          },
-          {
-            "thai": "เปิดร้าน",
-            "roman": "pèrt-ráan",
-            "zh": "开店",
-            "say": true
-          }
-        ],
-        "zh": "没有本钱开店。",
-        "en": "I don't have the capital to open a shop.",
-        "audio": "b1e21d465ecc"
-      }
+      ]
     },
     {
       "thai": "นิด หน่อย",
@@ -28355,7 +28196,32 @@
           "noteEn": "ห is silent and only sets the tone; the final ย reads i",
           "vowelKey": "aaw"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขอ",
+            "roman": "khǎaw",
+            "zh": "要",
+            "say": true
+          },
+          {
+            "thai": "น้ำ",
+            "roman": "náam",
+            "zh": "水",
+            "say": true
+          },
+          {
+            "thai": "นิดหน่อย",
+            "roman": "nít-nòi",
+            "zh": "一点",
+            "say": true
+          }
+        ],
+        "zh": "我要一点水。",
+        "en": "May I have a little water?",
+        "audio": "d45a1669b695"
+      }
     },
     {
       "thai": "เข้า ถึง",
@@ -28635,7 +28501,38 @@
           "noteEn": "เ is written first but read after ร.",
           "vowelKey": "ao"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "คนเรา",
+            "roman": "khon-rao",
+            "zh": "人",
+            "say": true
+          },
+          {
+            "thai": "ต้อง",
+            "roman": "tâwng",
+            "zh": "得",
+            "say": true
+          },
+          {
+            "thai": "กินข้าว",
+            "roman": "kin-khâao",
+            "zh": "吃饭",
+            "say": true
+          },
+          {
+            "thai": "ทุกวัน",
+            "roman": "thúk-wan",
+            "zh": "每天",
+            "say": true
+          }
+        ],
+        "zh": "人每天都得吃饭。",
+        "en": "People have to eat every day.",
+        "audio": "843ff8fcbc52"
+      }
     },
     {
       "thai": "และ",
@@ -28687,7 +28584,44 @@
           "noteEn": "แ is written before the consonant but read after ล.",
           "vowelKey": "ae"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขอให้",
+            "roman": "khǎw-hâi",
+            "zh": "愿",
+            "say": true
+          },
+          {
+            "thai": "สุขภาพ",
+            "roman": "sùk-khà-phâap",
+            "zh": "身体",
+            "say": true
+          },
+          {
+            "thai": "แข็งแรง",
+            "roman": "khǎeng-raeng",
+            "zh": "健康",
+            "say": true
+          },
+          {
+            "thai": "และ",
+            "roman": "láe",
+            "zh": "和",
+            "say": true
+          },
+          {
+            "thai": "มีความสุข",
+            "roman": "mii-khwaam-sùk",
+            "zh": "快乐",
+            "say": true
+          }
+        ],
+        "zh": "愿你身体健康，开开心心。",
+        "en": "May you be healthy and happy.",
+        "audio": "b1b64aeacf78"
+      }
     },
     {
       "thai": "จุด อ่อน",
@@ -28840,7 +28774,50 @@
           "noteEn": "ส as a final reads t",
           "vowelKey": "aa"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ที่นี่",
+            "roman": "thîi-nîi",
+            "zh": "这里",
+            "say": true
+          },
+          {
+            "thai": "ฆราวาส",
+            "roman": "khá-raa-wâat",
+            "zh": "在家人",
+            "say": true
+          },
+          {
+            "thai": "เข้า",
+            "roman": "khâo",
+            "zh": "进",
+            "say": true
+          },
+          {
+            "thai": "ได้",
+            "roman": "dâai",
+            "zh": "能",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
+            "say": true
+          },
+          {
+            "thai": "คะ",
+            "roman": "khá",
+            "zh": "（女性客气语气）",
+            "say": true
+          }
+        ],
+        "zh": "这里在家人能进去吗？",
+        "en": "Can laypeople go in here?",
+        "audio": "43fe3aba922d"
+      }
     },
     {
       "thai": "จริง",
@@ -28914,27 +28891,27 @@
       "daily": {
         "cells": [
           {
-            "thai": "พูด",
-            "roman": "phûut",
-            "zh": "说",
+            "thai": "อันนี้",
+            "roman": "an-níi",
+            "zh": "这个",
             "say": true
           },
           {
-            "thai": "จริง",
-            "roman": "jing",
-            "zh": "真的",
+            "thai": "ของจริง",
+            "roman": "khǎawng-jing",
+            "zh": "真货",
             "say": true
           },
           {
-            "thai": "เหรอ",
-            "roman": "rǒe",
-            "zh": "吗（疑问）",
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
             "say": true
           }
         ],
-        "zh": "你说真的吗？",
-        "en": "Are you serious?",
-        "audio": "22b7a8d7a051"
+        "zh": "这个是真货吗？",
+        "en": "Is this the real thing (genuine)?",
+        "audio": "ea77a5914536"
       }
     },
     {
@@ -29001,9 +28978,15 @@
       "daily": {
         "cells": [
           {
-            "thai": "รถ",
-            "roman": "rót",
-            "zh": "车",
+            "thai": "คุณยาย",
+            "roman": "khun-yaai",
+            "zh": "外婆",
+            "say": true
+          },
+          {
+            "thai": "เคลื่อนไหว",
+            "roman": "khlûean-wǎi",
+            "zh": "行动",
             "say": true
           },
           {
@@ -29013,21 +28996,15 @@
             "say": true
           },
           {
-            "thai": "เคลื่อน",
-            "roman": "khlûean",
-            "zh": "移动",
-            "say": true
-          },
-          {
-            "thai": "เลย",
-            "roman": "loei",
-            "zh": "（加强语气）",
+            "thai": "สะดวก",
+            "roman": "sà-dùak",
+            "zh": "方便",
             "say": true
           }
         ],
-        "zh": "车一动也不动。",
-        "en": "The traffic isn't moving at all.",
-        "audio": "78236b845508"
+        "zh": "外婆行动不太方便。",
+        "en": "Grandma has trouble getting around.",
+        "audio": "b5e280f0f290"
       }
     },
     {
@@ -29194,27 +29171,33 @@
       "daily": {
         "cells": [
           {
-            "thai": "แล้ว",
-            "roman": "láeo",
-            "zh": "那么",
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
             "say": true
           },
           {
-            "thai": "คุณ",
-            "roman": "khun",
-            "zh": "你",
+            "thai": "ไปวัด",
+            "roman": "pai-wát",
+            "zh": "去寺里",
+            "say": true
+          },
+          {
+            "thai": "กี่โมง",
+            "roman": "kìi-moong",
+            "zh": "几点",
             "say": true
           },
           {
             "thai": "ล่ะ",
             "roman": "lâ",
-            "zh": "呢（追问）",
+            "zh": "（语气，追问）",
             "say": true
           }
         ],
-        "zh": "那你呢？",
-        "en": "And you?",
-        "audio": "3527fcde767d"
+        "zh": "明天几点去寺里呢？",
+        "en": "So what time are we going to the temple tomorrow?",
+        "audio": "b27ea63be643"
       }
     },
     {
@@ -29276,38 +29259,7 @@
           },
           "vowelKey": "aa"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "นึก ว่า",
-            "roman": "núek-wâa",
-            "zh": "以为",
-            "say": true
-          },
-          {
-            "thai": "ไม่",
-            "roman": "mâi",
-            "zh": "不",
-            "say": true
-          },
-          {
-            "thai": "มา",
-            "roman": "maa",
-            "zh": "来",
-            "say": true
-          },
-          {
-            "thai": "แล้ว",
-            "roman": "láeo",
-            "zh": "了",
-            "say": true
-          }
-        ],
-        "zh": "还以为你不来了。",
-        "en": "I thought you weren't coming anymore.",
-        "audio": "8aafb2c40db9"
-      }
+      ]
     },
     {
       "thai": "เท่า ไหร่",
@@ -29922,38 +29874,7 @@
           "noteEn": "โ is written before the consonant but read after ล.",
           "vowelKey": "oo"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "โลก",
-            "roman": "lôok",
-            "zh": "世界",
-            "say": true
-          },
-          {
-            "thai": "กลม",
-            "roman": "klom",
-            "zh": "圆",
-            "say": true
-          },
-          {
-            "thai": "จัง",
-            "roman": "jang",
-            "zh": "真",
-            "say": true
-          },
-          {
-            "thai": "เลย",
-            "roman": "loei",
-            "zh": "（加强语气）",
-            "say": true
-          }
-        ],
-        "zh": "世界真小啊！（直译：世界真圆）",
-        "en": "It's a small world! (literally: the world is so round)",
-        "audio": "6585af2b5f7a"
-      }
+      ]
     },
     {
       "thai": "ทั้ง วัน",
@@ -30457,32 +30378,7 @@
           "noteEn": "ห is silent and only sets the tone; อ as a vowel reads aw",
           "vowelKey": "aaw"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "อย่า",
-            "roman": "yàa",
-            "zh": "别",
-            "say": true
-          },
-          {
-            "thai": "ย่อหย่อน",
-            "roman": "yâw-yàwn",
-            "zh": "松懈",
-            "say": true
-          },
-          {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（叮嘱语气）",
-            "say": true
-          }
-        ],
-        "zh": "别松懈哦。",
-        "en": "Don't slack off, okay.",
-        "audio": "2cd6924034e7"
-      }
+      ]
     },
     {
       "thai": "ตึง เครียด",
@@ -30550,32 +30446,7 @@
           "noteEn": "เ is written first but read after the consonant. ด as a final reads t.",
           "vowelKey": "ia"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "บรรยากาศ",
-            "roman": "ban-yaa-kàat",
-            "zh": "气氛",
-            "say": true
-          },
-          {
-            "thai": "ตึงเครียด",
-            "roman": "tueng-khrîat",
-            "zh": "紧张",
-            "say": true
-          },
-          {
-            "thai": "จัง",
-            "roman": "jang",
-            "zh": "（很）",
-            "say": true
-          }
-        ],
-        "zh": "气氛好紧张。",
-        "en": "The atmosphere is so tense.",
-        "audio": "b5c6fb604a22"
-      }
+      ]
     },
     {
       "thai": "เกิน ไป",
@@ -30736,27 +30607,39 @@
       "daily": {
         "cells": [
           {
-            "thai": "ช่วงนี้",
-            "roman": "chûang-níi",
-            "zh": "最近",
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
             "say": true
           },
           {
-            "thai": "เครียดๆ",
+            "thai": "เครียด ๆ",
             "roman": "khrîat-khrîat",
-            "zh": "有点紧张",
+            "zh": "压力大",
             "say": true
           },
           {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（语气）",
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ดีกว่า",
+            "roman": "dii-gwàa",
+            "zh": "还是…好",
             "say": true
           }
         ],
-        "zh": "最近有点紧张呢。",
-        "en": "I've been a bit stressed lately.",
-        "audio": "ac546551dbb3"
+        "zh": "今天有点压力大，还是去寺里吧。",
+        "en": "I'm a bit stressed today, so I'd rather go to the temple.",
+        "audio": "4ac8cb5621ab"
       }
     },
     {
@@ -31031,38 +30914,7 @@
           },
           "vowelKey": "ue"
         }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ขอ",
-            "roman": "khǎaw",
-            "zh": "请给",
-            "say": true
-          },
-          {
-            "thai": "น้ำ",
-            "roman": "nám",
-            "zh": "水",
-            "say": true
-          },
-          {
-            "thai": "แก้ว",
-            "roman": "kâew",
-            "zh": "杯",
-            "say": true
-          },
-          {
-            "thai": "นึง",
-            "roman": "nueng",
-            "zh": "一",
-            "say": true
-          }
-        ],
-        "zh": "请给我一杯水。",
-        "en": "Could I have a glass of water?",
-        "audio": "596acf334103"
-      }
+      ]
     },
     {
       "thai": "คำ ว่า",
@@ -31230,27 +31082,27 @@
       "daily": {
         "cells": [
           {
-            "thai": "ขอบคุณ",
-            "roman": "khàawp-khun",
-            "zh": "谢谢",
+            "thai": "ดื่มน้ำ",
+            "roman": "dùem-náam",
+            "zh": "喝水",
             "say": true
           },
           {
             "thai": "มาก ๆ",
             "roman": "mâak-mâak",
-            "zh": "非常",
+            "zh": "多多",
             "say": true
           },
           {
             "thai": "นะ",
             "roman": "ná",
-            "zh": "（语气词）",
+            "zh": "（语气，叮嘱）",
             "say": true
           }
         ],
-        "zh": "非常感谢你哦。",
-        "en": "Thank you so much.",
-        "audio": "bddc53737e32"
+        "zh": "要多喝水啊。",
+        "en": "Drink lots of water, okay?",
+        "audio": "a8195e04c419"
       }
     },
     {
@@ -31402,7 +31254,38 @@
           "noteEn": "Final ย reads i.",
           "vowelKey": "aaw"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ช่วย",
+            "roman": "chûai",
+            "zh": "帮忙",
+            "say": true
+          },
+          {
+            "thai": "คอยดู",
+            "roman": "khoi-duu",
+            "zh": "留意着",
+            "say": true
+          },
+          {
+            "thai": "คุณยาย",
+            "roman": "khun-yaai",
+            "zh": "外婆",
+            "say": true
+          },
+          {
+            "thai": "หน่อย",
+            "roman": "nòi",
+            "zh": "（请求，语气轻）",
+            "say": true
+          }
+        ],
+        "zh": "帮忙看着点外婆。",
+        "en": "Please keep an eye on Grandma for me.",
+        "audio": "119c9384c5d0"
+      }
     },
     {
       "thai": "สุข",
@@ -31463,7 +31346,38 @@
           "noteEn": "ข as a final reads k",
           "vowelKey": "u"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขอให้",
+            "roman": "khǎw-hâi",
+            "zh": "祝你",
+            "say": true
+          },
+          {
+            "thai": "มี",
+            "roman": "mii",
+            "zh": "有",
+            "say": true
+          },
+          {
+            "thai": "ความสุข",
+            "roman": "khwaam-sùk",
+            "zh": "快乐",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（语气词，叮嘱）",
+            "say": true
+          }
+        ],
+        "zh": "祝你快快乐乐的啊。",
+        "en": "I wish you happiness.",
+        "audio": "a0e19565a295"
+      }
     },
     {
       "thai": "ทุกข์",
@@ -31599,7 +31513,44 @@
           "noteEn": "โ is written before the consonant but read after it; ภ as a final reads p.",
           "vowelKey": "oo"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "พระ",
+            "roman": "phrá",
+            "zh": "师父",
+            "say": true
+          },
+          {
+            "thai": "เทศน์",
+            "roman": "thêet",
+            "zh": "讲开示",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "（关于）",
+            "say": true
+          },
+          {
+            "thai": "ความโลภ",
+            "roman": "khwaam-lôop",
+            "zh": "贪心",
+            "say": true
+          }
+        ],
+        "zh": "今天师父讲的是贪心。",
+        "en": "Today the monk gave a talk about greed.",
+        "audio": "85089301cd09"
+      }
     },
     {
       "thai": "หด หู่",
@@ -31842,7 +31793,38 @@
           "noteEn": "ใ is written before the consonant but read after it.",
           "vowelKey": "ai"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "คุณ",
+            "roman": "khun",
+            "zh": "你",
+            "say": true
+          },
+          {
+            "thai": "สนใจ",
+            "roman": "sǒn-jai",
+            "zh": "有兴趣",
+            "say": true
+          },
+          {
+            "thai": "อันนี้",
+            "roman": "an-níi",
+            "zh": "这个",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
+            "say": true
+          }
+        ],
+        "zh": "你对这个有兴趣吗？",
+        "en": "Are you interested in this one?",
+        "audio": "a3e911427d5e"
+      }
     },
     {
       "thai": "คุณ ค่า",
@@ -31910,7 +31892,32 @@
           },
           "vowelKey": "aa"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ข้าวกล้อง",
+            "roman": "khâao-klâwng",
+            "zh": "糙米",
+            "say": true
+          },
+          {
+            "thai": "มี",
+            "roman": "mii",
+            "zh": "有",
+            "say": true
+          },
+          {
+            "thai": "คุณค่าทางอาหาร",
+            "roman": "khun-khâa-thaang-aa-hǎan",
+            "zh": "营养价值",
+            "say": true
+          }
+        ],
+        "zh": "糙米挺有营养的。",
+        "en": "Brown rice has good nutritional value.",
+        "audio": "03067ae9c1a8"
+      }
     },
     {
       "thai": "เพลิด เพลิน",
@@ -31988,7 +31995,38 @@
           "noteEn": "เ is written before the letter but read after it",
           "vowelKey": "ooe"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เด็กๆ",
+            "roman": "dèk-dèk",
+            "zh": "孩子们",
+            "say": true
+          },
+          {
+            "thai": "เล่น",
+            "roman": "lên",
+            "zh": "玩",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "（一起）",
+            "say": true
+          },
+          {
+            "thai": "เพลิดเพลิน",
+            "roman": "phlôet-phloen",
+            "zh": "开心入迷",
+            "say": true
+          }
+        ],
+        "zh": "孩子们一起玩得可开心了。",
+        "en": "The kids are playing together, having a great time.",
+        "audio": "2fe3403ea9e2"
+      }
     },
     {
       "thai": "เพลิน ๆ",
@@ -39601,7 +39639,6 @@
       "พระ พุทธเจ้า": 18,
       "เปลี่ยน แปลง": 2,
       "สัตว์ เลี้ยง": 2,
-      "อยู่ ดี มี สุข": 0,
       "เพราะ ฉะ นั้น": 2,
       "จุดตั้งต้น": 3,
       "เคลื่อนไหว": 6,
@@ -39776,6 +39813,7 @@
       "กลิ่น": 3,
       "โอกาส": 5,
       "สุคติ": 8,
+      "แวด วง": 2,
       "กิเลส": 29,
       "ปัญญา": 26,
       "ทำ ทาน": 2,
@@ -39842,10 +39880,10 @@
       "เกเร": 1,
       "อยาก": 21,
       "ผ่าน": 4,
+      "อยู่": 81,
       "เห็น": 36,
       "สบาย": 7,
       "แล้ว": 93,
-      "อยู่": 81,
       "ความ": 28,
       "อะไร": 37,
       "ต้อง": 34,
@@ -39913,6 +39951,7 @@
       "ป่า": 5,
       "หิว": 3,
       "พระ": 36,
+      "เคย": 18,
       "จิต": 112,
       "ขาด": 9,
       "ไม่": 102,
@@ -39937,7 +39976,6 @@
       "กิน": 11,
       "ถูก": 15,
       "เอา": 20,
-      "เคย": 18,
       "การ": 17,
       "บอก": 15,
       "ลอย": 0,
@@ -74584,6 +74622,519 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 14:51–15:15"
+    },
+    "64": {
+      "v": 1,
+      "no": 64,
+      "audio": "原话/064.mp3",
+      "length": 11.58,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 15:15–15:26",
+      "lines": [
+        {
+          "text": "因为曾经训练过了，所以当饿鬼的时间不长",
+          "from": 0.0,
+          "to": 3.26,
+          "thai": "เคย ฝึก มา แล้ว เนี่ย ก็ เลย เป็น เปรต อยู่ ไม่ นาน นะ",
+          "beats": [
+            {
+              "text": "เคย",
+              "at": 0.0,
+              "zh": "曾经"
+            },
+            {
+              "text": "ฝึก",
+              "at": 0.1,
+              "zh": "训练"
+            },
+            {
+              "text": "มา",
+              "at": 0.36,
+              "zh": "过"
+            },
+            {
+              "text": "แล้ว",
+              "at": 0.48,
+              "zh": "了"
+            },
+            {
+              "text": "เนี่ย",
+              "at": 1.1
+            },
+            {
+              "text": "ก็",
+              "at": 1.72
+            },
+            {
+              "text": "เลย",
+              "at": 1.92,
+              "zh": "所以"
+            },
+            {
+              "text": "เป็น",
+              "at": 2.04,
+              "zh": "当"
+            },
+            {
+              "text": "เปรต",
+              "at": 2.36,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "อยู่",
+              "at": 2.58
+            },
+            {
+              "text": "ไม่",
+              "at": 2.78,
+              "zh": "不"
+            },
+            {
+              "text": "นาน",
+              "at": 2.94,
+              "zh": "长"
+            },
+            {
+              "text": "นะ",
+              "at": 3.1
+            }
+          ],
+          "en": "Because you've trained before, you're a hungry ghost for only a short time.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "曾经",
+              "en": "ever"
+            },
+            {
+              "n": 1,
+              "zh": "训练",
+              "en": "train"
+            },
+            {
+              "n": 1,
+              "zh": "过",
+              "en": "come (so far)"
+            },
+            {
+              "n": 1,
+              "zh": "已经",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "this (particle)"
+            },
+            {
+              "n": 2,
+              "zh": "所以",
+              "en": "so"
+            },
+            {
+              "n": 1,
+              "zh": "当",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "待",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "久",
+              "en": "long"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "如果我们处于高僧大德的旁边，",
+          "from": 5.68,
+          "to": 8.54,
+          "thai": "เนี่ย ถ้า เรา อยู่ ใน แวด วง กับ ครู บา อาจารย์ นะ บาง ที ท่าน ก็ เล่า อะไร ให้ ฟัง",
+          "beats": [
+            {
+              "text": "เนี่ย",
+              "at": 5.68
+            },
+            {
+              "text": "ถ้า",
+              "at": 5.68,
+              "zh": "如果"
+            },
+            {
+              "text": "เรา",
+              "at": 6.16,
+              "zh": "我们"
+            },
+            {
+              "text": "อยู่",
+              "at": 6.3,
+              "zh": "处于"
+            },
+            {
+              "text": "ใน",
+              "at": 6.98
+            },
+            {
+              "text": "แวด",
+              "at": 7.22,
+              "zh": "旁边"
+            },
+            {
+              "text": "วง",
+              "at": 8.24
+            },
+            {
+              "text": "กับ",
+              "at": 8.36
+            },
+            {
+              "text": "ครู",
+              "at": 8.64,
+              "zh": "高僧大德"
+            },
+            {
+              "text": "บา",
+              "at": 8.92,
+              "zh": "高僧大德"
+            },
+            {
+              "text": "อาจารย์",
+              "at": 9.08,
+              "zh": "高僧大德"
+            },
+            {
+              "text": "นะ",
+              "at": 9.32
+            },
+            {
+              "text": "บาง",
+              "at": 9.56,
+              "zh": "有时"
+            },
+            {
+              "text": "ที",
+              "at": 9.82,
+              "zh": "有时"
+            },
+            {
+              "text": "ท่าน",
+              "at": 9.86,
+              "zh": "他"
+            },
+            {
+              "text": "ก็",
+              "at": 10.16
+            },
+            {
+              "text": "เล่า",
+              "at": 10.28,
+              "zh": "分享"
+            },
+            {
+              "text": "อะไร",
+              "at": 10.46,
+              "zh": "事情"
+            },
+            {
+              "text": "ให้",
+              "at": 10.66,
+              "zh": "给"
+            },
+            {
+              "text": "ฟัง",
+              "at": 10.86,
+              "zh": "听"
+            }
+          ],
+          "en": "If you're around revered teachers,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "this (particle)"
+            },
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "处于",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "在…里",
+              "en": "in"
+            },
+            {
+              "n": 2,
+              "zh": "旁边",
+              "en": "circle"
+            },
+            {
+              "n": 1,
+              "zh": "和",
+              "en": "with"
+            },
+            {
+              "n": 3,
+              "zh": "高僧大德",
+              "en": "revered teachers"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "有时",
+              "en": "sometimes"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "they"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "(emphasis)"
+            },
+            {
+              "n": 1,
+              "zh": "讲",
+              "en": "tell"
+            },
+            {
+              "n": 1,
+              "zh": "些事情",
+              "en": "what"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "give"
+            },
+            {
+              "n": 1,
+              "zh": "听",
+              "en": "listen"
+            }
+          ]
+        },
+        {
+          "text": "有时他会分享些事情给我们听",
+          "from": 8.54,
+          "to": 11.2,
+          "thai": "เนี่ย ถ้า เรา อยู่ ใน แวด วง กับ ครู บา อาจารย์ นะ บาง ที ท่าน ก็ เล่า อะไร ให้ ฟัง",
+          "beats": [
+            {
+              "text": "เนี่ย",
+              "at": 5.68
+            },
+            {
+              "text": "ถ้า",
+              "at": 5.68,
+              "zh": "如果"
+            },
+            {
+              "text": "เรา",
+              "at": 6.16,
+              "zh": "我们"
+            },
+            {
+              "text": "อยู่",
+              "at": 6.3,
+              "zh": "处于"
+            },
+            {
+              "text": "ใน",
+              "at": 6.98
+            },
+            {
+              "text": "แวด",
+              "at": 7.22,
+              "zh": "旁边"
+            },
+            {
+              "text": "วง",
+              "at": 8.24
+            },
+            {
+              "text": "กับ",
+              "at": 8.36
+            },
+            {
+              "text": "ครู",
+              "at": 8.64,
+              "zh": "高僧大德"
+            },
+            {
+              "text": "บา",
+              "at": 8.92,
+              "zh": "高僧大德"
+            },
+            {
+              "text": "อาจารย์",
+              "at": 9.08,
+              "zh": "高僧大德"
+            },
+            {
+              "text": "นะ",
+              "at": 9.32
+            },
+            {
+              "text": "บาง",
+              "at": 9.56,
+              "zh": "有时"
+            },
+            {
+              "text": "ที",
+              "at": 9.82,
+              "zh": "有时"
+            },
+            {
+              "text": "ท่าน",
+              "at": 9.86,
+              "zh": "他"
+            },
+            {
+              "text": "ก็",
+              "at": 10.16
+            },
+            {
+              "text": "เล่า",
+              "at": 10.28,
+              "zh": "分享"
+            },
+            {
+              "text": "อะไร",
+              "at": 10.46,
+              "zh": "事情"
+            },
+            {
+              "text": "ให้",
+              "at": 10.66,
+              "zh": "给"
+            },
+            {
+              "text": "ฟัง",
+              "at": 10.86,
+              "zh": "听"
+            }
+          ],
+          "en": "sometimes they tell you about things.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "this (particle)"
+            },
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "处于",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "在…里",
+              "en": "in"
+            },
+            {
+              "n": 2,
+              "zh": "旁边",
+              "en": "circle"
+            },
+            {
+              "n": 1,
+              "zh": "和",
+              "en": "with"
+            },
+            {
+              "n": 3,
+              "zh": "高僧大德",
+              "en": "revered teachers"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "有时",
+              "en": "sometimes"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "they"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "(emphasis)"
+            },
+            {
+              "n": 1,
+              "zh": "讲",
+              "en": "tell"
+            },
+            {
+              "n": 1,
+              "zh": "些事情",
+              "en": "what"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "give"
+            },
+            {
+              "n": 1,
+              "zh": "听",
+              "en": "listen"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 15:15–15:26"
     }
   },
   "spans": [
@@ -79267,7 +79818,7 @@
       "roman": "fang",
       "zh": "听",
       "en": "listen",
-      "count": 2,
+      "count": 4,
       "examples": [
         {
           "clip": "57",
@@ -81940,6 +82491,90 @@
           "vowelKey": "aa"
         }
       ]
+    },
+    {
+      "thai": "ก็เลย",
+      "roman": "kâw-loei",
+      "zh": "所以",
+      "en": "so",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "64",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ก็",
+          "say": "ก็",
+          "roman": "kâw",
+          "initial": "ก",
+          "vowel": "◌็",
+          "note": "◌็ 读 aw，读法特别",
+          "sound": {
+            "initial": "k",
+            "vowel": "aaw",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "◌็ is read aw, a special reading",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "เลย",
+          "say": "เลย",
+          "roman": "loei",
+          "initial": "ล",
+          "vowel": "เ◌",
+          "final": "ย",
+          "note": "元音写在前面却在后面读；เ◌ย 合起来读 oei",
+          "sound": {
+            "initial": "l",
+            "vowel": "ooe",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "The vowel is written before the consonant but read after it; เ◌ย together read oei",
+          "vowelKey": "ooe"
+        }
+      ]
+    },
+    {
+      "thai": "เล่า",
+      "roman": "lâo",
+      "zh": "讲",
+      "en": "tell",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "64",
+          "line": 1
+        },
+        {
+          "clip": "64",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เล่า",
+          "say": "เล่า",
+          "roman": "lâo",
+          "initial": "ล",
+          "vowel": "เ◌า",
+          "mark": "่",
+          "note": "元音 เ◌า 写在辅音两边，读 ao",
+          "sound": {
+            "initial": "l",
+            "vowel": "a",
+            "final": "w",
+            "tone": 3
+          },
+          "noteEn": "The vowel เ◌า is written on both sides of the consonant and read ao",
+          "vowelKey": "ao"
+        }
+      ]
     }
   ],
   "files": [
@@ -82116,6 +82751,10 @@
       213746
     ],
     [
+      "原话/064.mp3",
+      100829
+    ],
+    [
       "读音/กฎ.mp3",
       1292
     ],
@@ -82224,6 +82863,10 @@
       3980
     ],
     [
+      "读音/กินยา.mp3",
+      3980
+    ],
+    [
       "读音/กิเลส.mp3",
       3020
     ],
@@ -82234,6 +82877,10 @@
     [
       "读音/กิเลสตัวเอง.mp3",
       5228
+    ],
+    [
+      "读音/กี่.mp3",
+      2444
     ],
     [
       "读音/กี่โมง.mp3",
@@ -82250,6 +82897,10 @@
     [
       "读音/ก็.mp3",
       2252
+    ],
+    [
+      "读音/ก็เลย.mp3",
+      3500
     ],
     [
       "读音/ก่อน.mp3",
@@ -82276,6 +82927,10 @@
       3212
     ],
     [
+      "读音/ของจริง.mp3",
+      3980
+    ],
+    [
       "读音/ของฉัน.mp3",
       4076
     ],
@@ -82300,12 +82955,24 @@
       4076
     ],
     [
+      "读音/ขัด.mp3",
+      1484
+    ],
+    [
       "读音/ขับรถ.mp3",
       3020
     ],
     [
+      "读音/ขา.mp3",
+      3116
+    ],
+    [
       "读音/ขาด.mp3",
       2444
+    ],
+    [
+      "读音/ขาย.mp3",
+      3212
     ],
     [
       "读音/ขึ้น มา.mp3",
@@ -82348,6 +83015,10 @@
       2924
     ],
     [
+      "读音/ข้าวกล้อง.mp3",
+      4172
+    ],
+    [
       "读音/คน อื่น.mp3",
       3884
     ],
@@ -82364,11 +83035,19 @@
       3884
     ],
     [
+      "读音/คนนี้.mp3",
+      3596
+    ],
+    [
       "读音/คนอื่น.mp3",
       3884
     ],
     [
       "读音/คนเดียว.mp3",
+      3884
+    ],
+    [
+      "读音/คนเรา.mp3",
       3884
     ],
     [
@@ -82484,8 +83163,16 @@
       4172
     ],
     [
+      "读音/ความโลภ.mp3",
+      3884
+    ],
+    [
       "读音/คอย.mp3",
       2924
+    ],
+    [
+      "读音/คอยดู.mp3",
+      3980
     ],
     [
       "读音/คะ.mp3",
@@ -82546,6 +83233,10 @@
     [
       "读音/คุณ.mp3",
       2636
+    ],
+    [
+      "读音/คุณค่าทางอาหาร.mp3",
+      6764
     ],
     [
       "读音/คุณตา.mp3",
@@ -82800,6 +83491,10 @@
       2828
     ],
     [
+      "读音/ดีกว่า.mp3",
+      3980
+    ],
+    [
       "读音/ดีที่สุด.mp3",
       3500
     ],
@@ -82814,6 +83509,10 @@
     [
       "读音/ดึก.mp3",
       1580
+    ],
+    [
+      "读音/ดื่มน้ำ.mp3",
+      4460
     ],
     [
       "读音/ดื้อ.mp3",
@@ -82842,6 +83541,10 @@
     [
       "读音/ตน.mp3",
       2348
+    ],
+    [
+      "读音/ตรง.mp3",
+      2828
     ],
     [
       "读音/ตรงนี้.mp3",
@@ -82882,6 +83585,10 @@
     [
       "读音/ตัวนี้.mp3",
       3596
+    ],
+    [
+      "读音/ตัวร้อน.mp3",
+      3884
     ],
     [
       "读音/ตัวเดียว.mp3",
@@ -82940,12 +83647,20 @@
       2732
     ],
     [
+      "读音/ตายตัว.mp3",
+      4076
+    ],
+    [
       "读音/ตายไป.mp3",
       3884
     ],
     [
       "读音/ติด.mp3",
       1100
+    ],
+    [
+      "读音/ติดรถ.mp3",
+      2828
     ],
     [
       "读音/ตึง เครียด.mp3",
@@ -83024,6 +83739,10 @@
       4172
     ],
     [
+      "读音/ถือศีล.mp3",
+      4172
+    ],
+    [
       "读音/ถูก.mp3",
       2156
     ],
@@ -83034,6 +83753,10 @@
     [
       "读音/ถ้า.mp3",
       2828
+    ],
+    [
+      "读音/ทอง.mp3",
+      2924
     ],
     [
       "读音/ทะเล.mp3",
@@ -83080,6 +83803,10 @@
       2924
     ],
     [
+      "读音/ทางไหน.mp3",
+      3788
+    ],
+    [
       "读音/ทาน.mp3",
       2924
     ],
@@ -83117,6 +83844,10 @@
     ],
     [
       "读音/ทำงาน.mp3",
+      4172
+    ],
+    [
+      "读音/ทำทาน.mp3",
       4172
     ],
     [
@@ -83200,6 +83931,10 @@
       2636
     ],
     [
+      "读音/ที่ซอง.mp3",
+      3980
+    ],
+    [
       "读音/ที่ดี.mp3",
       3596
     ],
@@ -83214,6 +83949,10 @@
     [
       "读音/ที่บ้าน.mp3",
       3884
+    ],
+    [
+      "读音/ที่วัด.mp3",
+      2732
     ],
     [
       "读音/ที่สุด.mp3",
@@ -83268,6 +84007,10 @@
       4268
     ],
     [
+      "读音/ธนาคาร.mp3",
+      4748
+    ],
+    [
       "读音/ธรรมะ.mp3",
       2444
     ],
@@ -83312,6 +84055,10 @@
       2732
     ],
     [
+      "读音/นั่งกรรมฐาน.mp3",
+      5612
+    ],
+    [
       "读音/นั่งสมาธิ.mp3",
       4748
     ],
@@ -83329,6 +84076,10 @@
     ],
     [
       "读音/นิด หน่อย.mp3",
+      3788
+    ],
+    [
+      "读音/นิดหน่อย.mp3",
       3788
     ],
     [
@@ -83436,6 +84187,10 @@
       4172
     ],
     [
+      "读音/บิณฑบาต.mp3",
+      3980
+    ],
+    [
       "读音/บุญ.mp3",
       2828
     ],
@@ -83462,6 +84217,10 @@
     [
       "读音/ปฏิบัติ.mp3",
       2828
+    ],
+    [
+      "读音/ปฏิบัติธรรม.mp3",
+      5036
     ],
     [
       "读音/ประตู.mp3",
@@ -83514,6 +84273,10 @@
     [
       "读音/ผลักดัน.mp3",
       4172
+    ],
+    [
+      "读音/ผลไม้.mp3",
+      4268
     ],
     [
       "读音/ผัก.mp3",
@@ -83608,6 +84371,10 @@
       3788
     ],
     [
+      "读音/พรุ่งนี้เช้า.mp3",
+      4748
+    ],
+    [
       "读音/พลาด.mp3",
       2732
     ],
@@ -83644,12 +84411,20 @@
       3980
     ],
     [
+      "读音/พัฒนาการ.mp3",
+      5420
+    ],
+    [
       "读音/พา.mp3",
       2924
     ],
     [
       "读音/พิสดาร.mp3",
       4364
+    ],
+    [
+      "读音/พี่.mp3",
+      3020
     ],
     [
       "读音/พี่น้อง.mp3",
@@ -83674,6 +84449,14 @@
     [
       "读音/ฟัง.mp3",
       2540
+    ],
+    [
+      "读音/ฟังธรรม.mp3",
+      3884
+    ],
+    [
+      "读音/ฟังเทศน์.mp3",
+      3788
     ],
     [
       "读音/ฟุ้งซ่าน.mp3",
@@ -83760,6 +84543,10 @@
       2732
     ],
     [
+      "读音/มีความสุข.mp3",
+      3308
+    ],
+    [
       "读音/มีสติ.mp3",
       3116
     ],
@@ -83780,6 +84567,10 @@
       4076
     ],
     [
+      "读音/มื้อ.mp3",
+      2540
+    ],
+    [
       "读音/ยก.mp3",
       1580
     ],
@@ -83798,6 +84589,10 @@
     [
       "读音/ยังไง.mp3",
       3788
+    ],
+    [
+      "读音/ยา.mp3",
+      3020
     ],
     [
       "读音/ยาก.mp3",
@@ -83828,6 +84623,10 @@
       2828
     ],
     [
+      "读音/ยุง.mp3",
+      2732
+    ],
+    [
       "读音/ยุ่ง.mp3",
       2636
     ],
@@ -83842,6 +84641,10 @@
     [
       "读音/ย่อหย่อนไป.mp3",
       5132
+    ],
+    [
+      "读音/ย่า.mp3",
+      2924
     ],
     [
       "读音/รถ.mp3",
@@ -83894,6 +84697,10 @@
     [
       "读音/ราคา.mp3",
       4460
+    ],
+    [
+      "读音/ราคาต้นทุน.mp3",
+      5612
     ],
     [
       "读音/รุนแรง.mp3",
@@ -84060,8 +84867,16 @@
       3788
     ],
     [
+      "读音/วัดป่า.mp3",
+      4172
+    ],
+    [
       "读音/วัน.mp3",
       2636
+    ],
+    [
+      "读音/วันชาติ.mp3",
+      3884
     ],
     [
       "读音/วันนี้.mp3",
@@ -84074,6 +84889,10 @@
     [
       "读音/วันเกิด.mp3",
       3692
+    ],
+    [
+      "读音/วันเสาร์.mp3",
+      3884
     ],
     [
       "读音/วาง.mp3",
@@ -84096,6 +84915,10 @@
       2828
     ],
     [
+      "读音/ว่าย.mp3",
+      3116
+    ],
+    [
       "读音/ศักดิ์สิทธิ์.mp3",
       2828
     ],
@@ -84114,6 +84937,10 @@
     [
       "读音/สน ใจ.mp3",
       4172
+    ],
+    [
+      "读音/สนใจ.mp3",
+      4268
     ],
     [
       "读音/สบาย.mp3",
@@ -84172,6 +84999,10 @@
       4364
     ],
     [
+      "读音/สองอัน.mp3",
+      4172
+    ],
+    [
       "读音/สอน.mp3",
       3308
     ],
@@ -84186,6 +85017,10 @@
     [
       "读音/สะสม.mp3",
       4076
+    ],
+    [
+      "读音/สะสมแต้ม.mp3",
+      5228
     ],
     [
       "读音/สังสารวัฏ.mp3",
@@ -84222,6 +85057,10 @@
     [
       "读音/สัตว์ทั้งหลาย.mp3",
       4940
+    ],
+    [
+      "读音/สัตว์อื่น.mp3",
+      3884
     ],
     [
       "读音/สามารถ.mp3",
@@ -84288,6 +85127,10 @@
       4076
     ],
     [
+      "读音/หกโมงเช้า.mp3",
+      5036
+    ],
+    [
       "读音/หด หู่.mp3",
       3788
     ],
@@ -84328,6 +85171,10 @@
       1484
     ],
     [
+      "读音/หมอ.mp3",
+      2828
+    ],
+    [
       "读音/หมอง.mp3",
       3116
     ],
@@ -84350,6 +85197,10 @@
     [
       "读音/หยิบ.mp3",
       1388
+    ],
+    [
+      "读音/หยุด.mp3",
+      1484
     ],
     [
       "读音/หยุดนิ่ง.mp3",
@@ -84454,6 +85305,10 @@
     [
       "读音/หายไป.mp3",
       4172
+    ],
+    [
+      "读音/หาหมอ.mp3",
+      4556
     ],
     [
       "读音/หิว.mp3",
@@ -84656,6 +85511,10 @@
       4076
     ],
     [
+      "读音/อาหารแมว.mp3",
+      4940
+    ],
+    [
       "读音/อีก.mp3",
       1964
     ],
@@ -84666,6 +85525,10 @@
     [
       "读音/อุทิศ ส่วน กุศล.mp3",
       6188
+    ],
+    [
+      "读音/อุทิศ.mp3",
+      2540
     ],
     [
       "读音/อุบัติเหตุ.mp3",
@@ -84742,6 +85605,10 @@
     [
       "读音/เขา.mp3",
       2732
+    ],
+    [
+      "读音/เขียน.mp3",
+      3116
     ],
     [
       "读音/เข้า ถึง.mp3",
@@ -84876,12 +85743,24 @@
       2828
     ],
     [
+      "读音/เดี๋ยว.mp3",
+      2924
+    ],
+    [
       "读音/เด็ก.mp3",
       1484
     ],
     [
+      "读音/เด็กๆ.mp3",
+      2828
+    ],
+    [
       "读音/เถอะ.mp3",
       1964
+    ],
+    [
+      "读音/เทศน์.mp3",
+      2444
     ],
     [
       "读音/เทียน.mp3",
@@ -84898,6 +85777,10 @@
     [
       "读音/เท่า ไหร่.mp3",
       3596
+    ],
+    [
+      "读音/เท่ากัน.mp3",
+      3692
     ],
     [
       "读音/เท่านั้น.mp3",
@@ -84956,6 +85839,10 @@
       2828
     ],
     [
+      "读音/เปิด.mp3",
+      2060
+    ],
+    [
       "读音/เปิดร้าน.mp3",
       4076
     ],
@@ -84966,6 +85853,10 @@
     [
       "读音/เป็น.mp3",
       2444
+    ],
+    [
+      "读音/เป็นอะไร.mp3",
+      3980
     ],
     [
       "读音/เป่า.mp3",
@@ -85032,8 +85923,16 @@
       2636
     ],
     [
+      "读音/เมื่อคืน.mp3",
+      3884
+    ],
+    [
       "读音/เมื่อวาน.mp3",
       4076
+    ],
+    [
+      "读音/เม็ด.mp3",
+      1580
     ],
     [
       "读音/เยอะ ๆ.mp3",
@@ -85132,6 +86031,10 @@
       5612
     ],
     [
+      "读音/เวียน.mp3",
+      2924
+    ],
+    [
       "读音/เศร้า หมอง.mp3",
       4268
     ],
@@ -85142,6 +86045,10 @@
     [
       "读音/เสมอ ไป.mp3",
       4748
+    ],
+    [
+      "读音/เสาร์นี้.mp3",
+      3980
     ],
     [
       "读音/เสียใจ.mp3",
@@ -85158,6 +86065,10 @@
     [
       "读音/เสื้อผ้า.mp3",
       4460
+    ],
+    [
+      "读音/เส้น.mp3",
+      2828
     ],
     [
       "读音/เหตุ.mp3",
@@ -85201,6 +86112,10 @@
     ],
     [
       "读音/เอามา.mp3",
+      3788
+    ],
+    [
+      "读音/เอาไป.mp3",
       3788
     ],
     [
@@ -85256,6 +86171,10 @@
       4076
     ],
     [
+      "读音/แปด.mp3",
+      2252
+    ],
+    [
       "读音/แปล.mp3",
       2828
     ],
@@ -85294,6 +86213,10 @@
     [
       "读音/แพง.mp3",
       2924
+    ],
+    [
+      "读音/แพ้.mp3",
+      2828
     ],
     [
       "读音/แมว.mp3",
@@ -85340,6 +86263,10 @@
       3788
     ],
     [
+      "读音/แวด วง.mp3",
+      4172
+    ],
+    [
       "读音/แว่น.mp3",
       2828
     ],
@@ -85370,6 +86297,10 @@
     [
       "读音/โซฟา.mp3",
       4652
+    ],
+    [
+      "读音/โดน.mp3",
+      3116
     ],
     [
       "读音/โต ขึ้น.mp3",
@@ -85456,6 +86387,10 @@
       2828
     ],
     [
+      "读音/ใช่ไหม.mp3",
+      3884
+    ],
+    [
       "读音/ใช้.mp3",
       2924
     ],
@@ -85492,8 +86427,20 @@
       4460
     ],
     [
+      "读音/ให้อาหาร.mp3",
+      4940
+    ],
+    [
+      "读音/ไกล.mp3",
+      2732
+    ],
+    [
       "读音/ไก่.mp3",
       2444
+    ],
+    [
+      "读音/ไข้.mp3",
+      2732
     ],
     [
       "读音/ได้.mp3",
@@ -85522,6 +86469,10 @@
     [
       "读音/ไปที่.mp3",
       3404
+    ],
+    [
+      "读音/ไปวัด.mp3",
+      2636
     ],
     [
       "读音/ไปสู่.mp3",
@@ -87124,6 +88075,10 @@
       2924
     ],
     [
+      "读音/拆读/วง.mp3",
+      2732
+    ],
+    [
       "读音/拆读/วะ.mp3",
       1868
     ],
@@ -87600,6 +88555,10 @@
       2636
     ],
     [
+      "读音/拆读/เล่า.mp3",
+      2732
+    ],
+    [
       "读音/拆读/เว.mp3",
       2828
     ],
@@ -87714,6 +88673,10 @@
     [
       "读音/拆读/แล้ว.mp3",
       2732
+    ],
+    [
+      "读音/拆读/แวด.mp3",
+      2540
     ],
     [
       "读音/拆读/แหละ.mp3",
@@ -87880,6 +88843,10 @@
       5900
     ],
     [
+      "读音/日常/03067ae9c1a8.mp3",
+      9644
+    ],
+    [
       "读音/日常/0355d1b5dd9a.mp3",
       7916
     ],
@@ -87908,12 +88875,20 @@
       7820
     ],
     [
+      "读音/日常/061adb70d1da.mp3",
+      9260
+    ],
+    [
       "读音/日常/0681d9d7637e.mp3",
       5132
     ],
     [
       "读音/日常/06ffc963945e.mp3",
       5132
+    ],
+    [
+      "读音/日常/076e65f3b042.mp3",
+      7340
     ],
     [
       "读音/日常/07e862048813.mp3",
@@ -87944,6 +88919,14 @@
       6572
     ],
     [
+      "读音/日常/0dbcd625a309.mp3",
+      9068
+    ],
+    [
+      "读音/日常/0e27908129b3.mp3",
+      6380
+    ],
+    [
       "读音/日常/0fa54f290322.mp3",
       7820
     ],
@@ -87970,6 +88953,14 @@
     [
       "读音/日常/116ed6ed37e9.mp3",
       5900
+    ],
+    [
+      "读音/日常/1196dc4aaae3.mp3",
+      8876
+    ],
+    [
+      "读音/日常/119c9384c5d0.mp3",
+      7436
     ],
     [
       "读音/日常/1396a46f4bfc.mp3",
@@ -88116,6 +89107,10 @@
       5228
     ],
     [
+      "读音/日常/250872f1e407.mp3",
+      7052
+    ],
+    [
       "读音/日常/2519a7db2b43.mp3",
       8204
     ],
@@ -88126,6 +89121,14 @@
     [
       "读音/日常/26a5d93a6813.mp3",
       6092
+    ],
+    [
+      "读音/日常/27856eb4f1d4.mp3",
+      8684
+    ],
+    [
+      "读音/日常/278d999e8660.mp3",
+      6572
     ],
     [
       "读音/日常/2a1463ce3dcf.mp3",
@@ -88172,12 +89175,24 @@
       5516
     ],
     [
+      "读音/日常/2e0c6c9c9366.mp3",
+      6380
+    ],
+    [
       "读音/日常/2e0dd051a5f6.mp3",
       5228
     ],
     [
       "读音/日常/2e819860697d.mp3",
       4748
+    ],
+    [
+      "读音/日常/2fe3403ea9e2.mp3",
+      8108
+    ],
+    [
+      "读音/日常/308a8fe486c9.mp3",
+      7916
     ],
     [
       "读音/日常/30c5b9f970ca.mp3",
@@ -88194,6 +89209,10 @@
     [
       "读音/日常/324173f5b282.mp3",
       3596
+    ],
+    [
+      "读音/日常/335a3c8390b9.mp3",
+      6092
     ],
     [
       "读音/日常/33c0212e5677.mp3",
@@ -88256,6 +89275,10 @@
       7052
     ],
     [
+      "读音/日常/3c0054aba94d.mp3",
+      7052
+    ],
+    [
       "读音/日常/3c1aad9f1b5a.mp3",
       8204
     ],
@@ -88268,6 +89291,10 @@
       6380
     ],
     [
+      "读音/日常/3d65f6ad9506.mp3",
+      5708
+    ],
+    [
       "读音/日常/3e2baf867380.mp3",
       6764
     ],
@@ -88276,12 +89303,24 @@
       6668
     ],
     [
+      "读音/日常/3fa208cd159b.mp3",
+      7820
+    ],
+    [
       "读音/日常/422ac23f4a0c.mp3",
       5420
     ],
     [
       "读音/日常/4277dadbf1f6.mp3",
       5324
+    ],
+    [
+      "读音/日常/436232e9c995.mp3",
+      5132
+    ],
+    [
+      "读音/日常/43fe3aba922d.mp3",
+      8780
     ],
     [
       "读音/日常/4435ed05d85c.mp3",
@@ -88328,8 +89367,16 @@
       4748
     ],
     [
+      "读音/日常/482b21c7bdff.mp3",
+      6476
+    ],
+    [
       "读音/日常/48aa4f436e97.mp3",
       7436
+    ],
+    [
+      "读音/日常/48b23a6f32ba.mp3",
+      8588
     ],
     [
       "读音/日常/48cd564e13c7.mp3",
@@ -88340,8 +89387,16 @@
       4460
     ],
     [
+      "读音/日常/49e301f9af57.mp3",
+      6188
+    ],
+    [
       "读音/日常/49fbf9c56e61.mp3",
       6092
+    ],
+    [
+      "读音/日常/4ac8cb5621ab.mp3",
+      9260
     ],
     [
       "读音/日常/4ad241d8120a.mp3",
@@ -88354,6 +89409,14 @@
     [
       "读音/日常/4bb2383744b3.mp3",
       7916
+    ],
+    [
+      "读音/日常/4cdd8e1baea6.mp3",
+      8876
+    ],
+    [
+      "读音/日常/4cdef4a42a6f.mp3",
+      7052
     ],
     [
       "读音/日常/4d1bd96c1324.mp3",
@@ -88388,6 +89451,10 @@
       9260
     ],
     [
+      "读音/日常/51e0c7ef2d9b.mp3",
+      6092
+    ],
+    [
       "读音/日常/520ceea5abb4.mp3",
       8492
     ],
@@ -88404,8 +89471,16 @@
       6188
     ],
     [
+      "读音/日常/5426fb07a415.mp3",
+      7436
+    ],
+    [
       "读音/日常/54906e5571c1.mp3",
       6188
+    ],
+    [
+      "读音/日常/5564f7f1e496.mp3",
+      8396
     ],
     [
       "读音/日常/55821827e543.mp3",
@@ -88414,6 +89489,10 @@
     [
       "读音/日常/564e7910fc4b.mp3",
       6284
+    ],
+    [
+      "读音/日常/5682ead882d3.mp3",
+      7916
     ],
     [
       "读音/日常/56ba330e40a2.mp3",
@@ -88432,6 +89511,10 @@
       8492
     ],
     [
+      "读音/日常/57a0d9d9d5b8.mp3",
+      4652
+    ],
+    [
       "读音/日常/589f26ffef03.mp3",
       4940
     ],
@@ -88444,8 +89527,20 @@
       6956
     ],
     [
+      "读音/日常/5a4d0b8a4292.mp3",
+      7340
+    ],
+    [
       "读音/日常/5a95bc902073.mp3",
       3308
+    ],
+    [
+      "读音/日常/5ab1f014a5f7.mp3",
+      7148
+    ],
+    [
+      "读音/日常/5b12081cc045.mp3",
+      5324
     ],
     [
       "读音/日常/5ed2d01c3810.mp3",
@@ -88461,6 +89556,10 @@
     ],
     [
       "读音/日常/60411aa209df.mp3",
+      4748
+    ],
+    [
+      "读音/日常/611a87912bf7.mp3",
       4748
     ],
     [
@@ -88568,8 +89667,20 @@
       5324
     ],
     [
+      "读音/日常/6f57e7c2ee2e.mp3",
+      7436
+    ],
+    [
       "读音/日常/6f64200a6cf6.mp3",
       6572
+    ],
+    [
+      "读音/日常/6ff423785b08.mp3",
+      6284
+    ],
+    [
+      "读音/日常/706d07faa9db.mp3",
+      8492
     ],
     [
       "读音/日常/708b334b73e7.mp3",
@@ -88600,6 +89711,14 @@
       6956
     ],
     [
+      "读音/日常/71e759112670.mp3",
+      6860
+    ],
+    [
+      "读音/日常/733bd6ccf1fd.mp3",
+      7244
+    ],
+    [
       "读音/日常/741fffdda2a0.mp3",
       4844
     ],
@@ -88610,6 +89729,14 @@
     [
       "读音/日常/748f2290048b.mp3",
       7340
+    ],
+    [
+      "读音/日常/75179db3a260.mp3",
+      7916
+    ],
+    [
+      "读音/日常/773109bb3d71.mp3",
+      8396
     ],
     [
       "读音/日常/773f753fa8f5.mp3",
@@ -88636,6 +89763,14 @@
       6380
     ],
     [
+      "读音/日常/7c09dd28458f.mp3",
+      8396
+    ],
+    [
+      "读音/日常/7c362eeb1a52.mp3",
+      6668
+    ],
+    [
       "读音/日常/7c3eea08168e.mp3",
       6188
     ],
@@ -88654,6 +89789,14 @@
     [
       "读音/日常/7fc8a6f92869.mp3",
       7244
+    ],
+    [
+      "读音/日常/802411c45073.mp3",
+      5804
+    ],
+    [
+      "读音/日常/8042beb998fe.mp3",
+      9740
     ],
     [
       "读音/日常/806f22ab4023.mp3",
@@ -88676,8 +89819,28 @@
       6092
     ],
     [
+      "读音/日常/830a9b820390.mp3",
+      7916
+    ],
+    [
+      "读音/日常/8380d84169bd.mp3",
+      5996
+    ],
+    [
       "读音/日常/83a4fdcedaa4.mp3",
       5900
+    ],
+    [
+      "读音/日常/843ff8fcbc52.mp3",
+      7916
+    ],
+    [
+      "读音/日常/846b6b7efb8f.mp3",
+      4172
+    ],
+    [
+      "读音/日常/85089301cd09.mp3",
+      8012
     ],
     [
       "读音/日常/850fa3dafffb.mp3",
@@ -88690,6 +89853,10 @@
     [
       "读音/日常/875e62270a7f.mp3",
       5132
+    ],
+    [
+      "读音/日常/87f46b298685.mp3",
+      7436
     ],
     [
       "读音/日常/8a425ce5f623.mp3",
@@ -88712,6 +89879,10 @@
       4748
     ],
     [
+      "读音/日常/8ba8607ffc93.mp3",
+      4940
+    ],
+    [
       "读音/日常/8be444ec942c.mp3",
       7052
     ],
@@ -88728,12 +89899,20 @@
       5804
     ],
     [
+      "读音/日常/8f4672068174.mp3",
+      9260
+    ],
+    [
       "读音/日常/8fbc9f621154.mp3",
       6476
     ],
     [
       "读音/日常/90577936ca27.mp3",
       9068
+    ],
+    [
+      "读音/日常/906f1a3e40e1.mp3",
+      6668
     ],
     [
       "读音/日常/907f6908e7a6.mp3",
@@ -88780,8 +89959,16 @@
       5996
     ],
     [
+      "读音/日常/97dc3d55e397.mp3",
+      7628
+    ],
+    [
       "读音/日常/985ca7b50ca5.mp3",
       6668
+    ],
+    [
+      "读音/日常/98f762d7fc04.mp3",
+      8684
     ],
     [
       "读音/日常/9976204f575d.mp3",
@@ -88824,6 +90011,10 @@
       6572
     ],
     [
+      "读音/日常/a0063ae18b8a.mp3",
+      7340
+    ],
+    [
       "读音/日常/a0e19565a295.mp3",
       6284
     ],
@@ -88856,6 +90047,18 @@
       8396
     ],
     [
+      "读音/日常/a31508724604.mp3",
+      8972
+    ],
+    [
+      "读音/日常/a37d235e2f53.mp3",
+      7532
+    ],
+    [
+      "读音/日常/a3e911427d5e.mp3",
+      6764
+    ],
+    [
       "读音/日常/a4f90d9e4f6d.mp3",
       4556
     ],
@@ -88872,8 +90075,16 @@
       7340
     ],
     [
+      "读音/日常/a652511d5456.mp3",
+      6860
+    ],
+    [
       "读音/日常/a6fb239b643d.mp3",
       7244
+    ],
+    [
+      "读音/日常/a8195e04c419.mp3",
+      6380
     ],
     [
       "读音/日常/a8af48bbbd5d.mp3",
@@ -88886,6 +90097,10 @@
     [
       "读音/日常/aa287d54f5bd.mp3",
       6188
+    ],
+    [
+      "读音/日常/aa6060d3e2ff.mp3",
+      6668
     ],
     [
       "读音/日常/abd85332df89.mp3",
@@ -88924,6 +90139,10 @@
       5324
     ],
     [
+      "读音/日常/b1b64aeacf78.mp3",
+      11468
+    ],
+    [
       "读音/日常/b1e21d465ecc.mp3",
       6572
     ],
@@ -88932,8 +90151,20 @@
       6572
     ],
     [
+      "读音/日常/b27ea63be643.mp3",
+      7052
+    ],
+    [
       "读音/日常/b2b5ea292ff2.mp3",
       5516
+    ],
+    [
+      "读音/日常/b2e0163dd103.mp3",
+      8684
+    ],
+    [
+      "读音/日常/b34049d1c5c1.mp3",
+      7532
     ],
     [
       "读音/日常/b3885c033570.mp3",
@@ -88942,6 +90173,10 @@
     [
       "读音/日常/b394768bc009.mp3",
       6572
+    ],
+    [
+      "读音/日常/b40530d16a2e.mp3",
+      7052
     ],
     [
       "读音/日常/b4a7fca0aa9f.mp3",
@@ -88964,6 +90199,10 @@
       7532
     ],
     [
+      "读音/日常/b5e280f0f290.mp3",
+      7916
+    ],
+    [
       "读音/日常/b65d2eda7740.mp3",
       6956
     ],
@@ -88974,6 +90213,10 @@
     [
       "读音/日常/b744457941b4.mp3",
       5996
+    ],
+    [
+      "读音/日常/b7fbe8066666.mp3",
+      7244
     ],
     [
       "读音/日常/b8809c9e27f5.mp3",
@@ -88998,6 +90241,10 @@
     [
       "读音/日常/bb767514235b.mp3",
       7628
+    ],
+    [
+      "读音/日常/bb96c995a995.mp3",
+      6380
     ],
     [
       "读音/日常/bbe373555f19.mp3",
@@ -89144,6 +90391,10 @@
       5324
     ],
     [
+      "读音/日常/cfcf4a77fc39.mp3",
+      8492
+    ],
+    [
       "读音/日常/d09d342c35c0.mp3",
       7052
     ],
@@ -89164,12 +90415,24 @@
       5708
     ],
     [
+      "读音/日常/d2a681fd837e.mp3",
+      8012
+    ],
+    [
       "读音/日常/d2dadd478c52.mp3",
       6380
     ],
     [
+      "读音/日常/d3002bb92d5a.mp3",
+      6476
+    ],
+    [
       "读音/日常/d3002f38433f.mp3",
       6188
+    ],
+    [
+      "读音/日常/d45a1669b695.mp3",
+      5324
     ],
     [
       "读音/日常/d49d03ec9865.mp3",
@@ -89200,6 +90463,10 @@
       6380
     ],
     [
+      "读音/日常/d5df60cf890e.mp3",
+      8492
+    ],
+    [
       "读音/日常/d6062c2c9568.mp3",
       6956
     ],
@@ -89210,6 +90477,10 @@
     [
       "读音/日常/d84b764b8525.mp3",
       6380
+    ],
+    [
+      "读音/日常/d8537a639fc4.mp3",
+      7628
     ],
     [
       "读音/日常/d933fb27ba52.mp3",
@@ -89228,8 +90499,16 @@
       7148
     ],
     [
+      "读音/日常/dcc6277b8985.mp3",
+      9356
+    ],
+    [
       "读音/日常/de62fec31891.mp3",
       4844
+    ],
+    [
+      "读音/日常/df97e9cf1542.mp3",
+      8012
     ],
     [
       "读音/日常/e00b0bb15a8c.mp3",
@@ -89254,6 +90533,10 @@
     [
       "读音/日常/e42ab77854cf.mp3",
       7340
+    ],
+    [
+      "读音/日常/e6319ae65355.mp3",
+      9836
     ],
     [
       "读音/日常/e7062e1008ae.mp3",
@@ -89284,6 +90567,10 @@
       8876
     ],
     [
+      "读音/日常/ea77a5914536.mp3",
+      5900
+    ],
+    [
       "读音/日常/eadbb74dd0cb.mp3",
       4460
     ],
@@ -89302,6 +90589,14 @@
     [
       "读音/日常/ecaef5052969.mp3",
       5228
+    ],
+    [
+      "读音/日常/ed672e02713f.mp3",
+      7244
+    ],
+    [
+      "读音/日常/ed6a94667b13.mp3",
+      7148
     ],
     [
       "读音/日常/ed6a948eab97.mp3",
@@ -89336,8 +90631,24 @@
       5420
     ],
     [
+      "读音/日常/ef41a96e60af.mp3",
+      5804
+    ],
+    [
       "读音/日常/ef8759b3dfec.mp3",
       6860
+    ],
+    [
+      "读音/日常/f025fd5c7da3.mp3",
+      7628
+    ],
+    [
+      "读音/日常/f036ed60c4ad.mp3",
+      5804
+    ],
+    [
+      "读音/日常/f1c737a01414.mp3",
+      6572
     ],
     [
       "读音/日常/f27fbc319f24.mp3",
@@ -89352,12 +90663,20 @@
       4940
     ],
     [
+      "读音/日常/f48c9cd0744a.mp3",
+      5708
+    ],
+    [
       "读音/日常/f49ba356eaf4.mp3",
       6284
     ],
     [
       "读音/日常/f4a8c2f170ae.mp3",
       4652
+    ],
+    [
+      "读音/日常/f54ce03f0af6.mp3",
+      8684
     ],
     [
       "读音/日常/f5a104897de0.mp3",
@@ -89368,8 +90687,16 @@
       7916
     ],
     [
+      "读音/日常/f6fd8c248145.mp3",
+      7148
+    ],
+    [
       "读音/日常/f7576be507d2.mp3",
       7916
+    ],
+    [
+      "读音/日常/f78a20fc2c93.mp3",
+      6668
     ],
     [
       "读音/日常/f79b0d5c6b38.mp3",
@@ -89400,6 +90727,10 @@
       9356
     ],
     [
+      "读音/日常/fb9b171180cf.mp3",
+      6380
+    ],
+    [
       "读音/日常/fc7631cace78.mp3",
       4652
     ],
@@ -89410,6 +90741,10 @@
     [
       "读音/日常/fd9028e9c7a2.mp3",
       6284
+    ],
+    [
+      "读音/日常/fdb87f029303.mp3",
+      6668
     ],
     [
       "读音/日常/fdccae332270.mp3",
