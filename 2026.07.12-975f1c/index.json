@@ -90,7 +90,7 @@
           },
           {
             "thai": "ต้อง",
-            "roman": "tông",
+            "roman": "tâwng",
             "zh": "要",
             "say": true
           },
@@ -2961,7 +2961,7 @@
           },
           {
             "thai": "แล้ว",
-            "roman": "láaeo",
+            "roman": "láeo",
             "zh": "了",
             "say": true
           }
@@ -9038,7 +9038,7 @@
         "cells": [
           {
             "thai": "แม่",
-            "roman": "mâae",
+            "roman": "mâe",
             "zh": "妈妈",
             "say": true
           },
