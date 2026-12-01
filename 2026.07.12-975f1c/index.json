@@ -3482,6 +3482,10 @@
         {
           "clip": "65",
           "line": 3
+        },
+        {
+          "clip": "66",
+          "line": 0
         }
       ],
       "kind": "法义词",
@@ -10855,7 +10859,46 @@
       "no": 63,
       "titleEn": "Only a Hungry Mind Can't Receive Merit: Mindfulness Arises, Then a Happy Realm",
       "count": 2,
-      "examples": []
+      "examples": [],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "意思是寻找、追求，想得到某样东西而去找。多指对想要的东西（食物、真理、解脱的方法等）不断地去找、去求，带有一直在找的意味。",
+        "compare": [
+          {
+            "thai": "หา",
+            "roman": "hǎa",
+            "zh": "找",
+            "diff": "หา 是日常说的找，什么都能找；แสวงหา 更书面，强调带着渴求去追寻。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "寻找",
+            "use": "不停地去找、追求某样东西，如 แสวงหาอาหาร（寻找食物）、แสวงหาธรรม"
+          }
+        ],
+        "en": {
+          "meaning": "To look for something and keep seeking it, because one wants to obtain it. It is a somewhat formal word, used for continually seeking things such as food, truth, or a way out of suffering. It carries a sense of ongoing, hungry searching.",
+          "senses": [
+            {
+              "en": "searching",
+              "use": "Continually looking for something one wants, as in แสวงหาอาหาร (searching for food)."
+            },
+            {
+              "en": "seeking",
+              "use": "Pursuing something of value such as truth or liberation, as in แสวงหาธรรม."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "หา",
+              "en": "to look for",
+              "diff": "หา is the everyday word for looking for or finding anything, while แสวงหา is more formal and stresses searching with strong desire."
+            }
+          ]
+        }
+      }
     },
     {
       "thai": "ผ่าน",
@@ -11219,6 +11262,49 @@
           "line": 1
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指某个圈子、范围，也就是一群人所处的周围环境。อยู่ในแวดวง 就是处在某个圈子里，和那里的人经常接触。",
+        "compare": [
+          {
+            "thai": "วง",
+            "roman": "wong",
+            "zh": "圈、一伙",
+            "diff": "วง 只是圈子、一圈的意思；แวดวง 指人所处的社交或行业圈子，范围更广。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "圈子",
+            "use": "指某人所处的范围、周围的圈子，如 อยู่ในแวดวง（身处……的圈子里）"
+          },
+          {
+            "zh": "周围",
+            "use": "指四周围绕的范围、环境"
+          }
+        ],
+        "en": {
+          "meaning": "A circle or sphere of people and surroundings that someone belongs to or moves in. It refers to the group or field one is around and regularly in contact with. It is often used as อยู่ในแวดวง, meaning to be within a certain circle.",
+          "senses": [
+            {
+              "en": "circle",
+              "use": "The social or professional group someone is part of, as in อยู่ในแวดวง (to be in the circle of)."
+            },
+            {
+              "en": "surroundings",
+              "use": "The area or environment around a person or thing."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "วง",
+              "en": "circle, ring",
+              "diff": "วง simply means a circle or ring, while แวดวง refers to the wider social or professional circle a person moves in."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "แวด",
@@ -11270,6 +11356,54 @@
           "line": 0
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "pali": "hetu + phala",
+        "meaning": "原指原因和结果，合起来也指道理、合乎情理。说 มีเหตุผล 就是说得通、合乎因果、站得住脚。",
+        "compare": [
+          {
+            "thai": "สาเหตุ",
+            "roman": "sǎa-hèet",
+            "zh": "原因",
+            "diff": "สาเหตุ 只指起因；เหตุผล 既有原因，也有合理、讲得通的意思。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "道理",
+            "use": "说得通、合乎因果逻辑的理由，如 มีเหตุผล（有道理、讲得通）"
+          },
+          {
+            "zh": "理由",
+            "use": "做某事或持某看法的原因、缘由，如 ให้เหตุผล（给出理由）"
+          }
+        ],
+        "en": {
+          "meaning": "Literally cause and result, and also used for reasoning that makes sense. Saying มีเหตุผล means something is logical, holds together, and fits cause and effect. It can also mean the reason someone gives for an action or opinion.",
+          "senses": [
+            {
+              "en": "cause and effect",
+              "use": "Things that follow logically from one another, as in ดูมีเหตุผลมั้ย (does it make sense in terms of cause and effect?)."
+            },
+            {
+              "en": "reason",
+              "use": "The grounds for doing something or holding a view, as in ให้เหตุผล (give a reason)."
+            },
+            {
+              "en": "logic",
+              "use": "Something that is reasonable and holds up, as in มีเหตุผล."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "สาเหตุ",
+              "en": "cause",
+              "diff": "สาเหตุ refers only to the cause or origin of something, while เหตุผล includes both cause and result and also means being reasonable."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "เหตุ",
@@ -11490,6 +11624,440 @@
         "zh": "你在做什么呢？",
         "en": "What are you doing?",
         "audio": "60411aa209df"
+      }
+    },
+    {
+      "thai": "อนันตริยกรรม",
+      "roman": "à-nan-tà-rí-yá-kam",
+      "zh": "不可逆转",
+      "en": "irreversible kamma",
+      "title": "重业果报来得快",
+      "no": 66,
+      "titleEn": "Kamma Has Different Results: Irreversible, Heavy Kamma Ripens Fast",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 0
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "anantariyakamma",
+        "meaning": "指立即给果报、中间不会被隔开的极重恶业，共有五种：杀父、杀母、杀阿罗汉、使佛身出血、破僧。造了这种业，死后马上就受报。",
+        "compare": [
+          {
+            "thai": "ครุกรรม",
+            "roman": "khá-rú-kam",
+            "zh": "重业",
+            "diff": "ครุกรรม 是泛指分量重的业，善恶都有；อนันตริยกรรม 专指那五种最重的恶业。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "无间业",
+            "use": "佛法中指果报必定紧接而来、无法阻挡的五种极重恶业，如杀父、杀母、杀阿罗汉"
+          }
+        ],
+        "en": {
+          "meaning": "The most serious kinds of bad kamma, whose results follow immediately, with nothing able to intervene or block them. There are five: killing one's father, killing one's mother, killing an arahant, causing a Buddha's blood to be shed, and splitting the Sangha. Their results come right after death.",
+          "senses": [
+            {
+              "en": "irreversible kamma",
+              "use": "The five gravest unwholesome actions whose results come immediately and cannot be stopped."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ครุกรรม",
+              "en": "heavy kamma",
+              "diff": "ครุกรรม is any weighty kamma, good or bad, while อนันตริยกรรม refers only to the five gravest bad actions."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "อ",
+          "say": "อะ",
+          "roman": "à",
+          "initial": "อ",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "นัน",
+          "say": "นัน",
+          "roman": "nan",
+          "initial": "น",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ต",
+          "say": "ตะ",
+          "roman": "tà",
+          "initial": "ต",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "t",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ริ",
+          "say": "ริ",
+          "roman": "rí",
+          "initial": "ร",
+          "vowel": "◌ิ",
+          "sound": {
+            "initial": "r",
+            "vowel": "i",
+            "final": "",
+            "tone": 4
+          },
+          "vowelKey": "i"
+        },
+        {
+          "thai": "ย",
+          "say": "ยะ",
+          "roman": "yá",
+          "initial": "ย",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "y",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "กรรม",
+          "say": "กรรม",
+          "roman": "kam",
+          "initial": "ก",
+          "vowel": "◌รร◌",
+          "final": "ม",
+          "note": "รร 读短 a",
+          "sound": {
+            "initial": "k",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "รร reads as a short a",
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听法",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "关于",
+            "say": true
+          },
+          {
+            "thai": "อนันตริยกรรม",
+            "roman": "à-nan-tà-rí-yá-kam",
+            "zh": "无间业",
+            "say": true
+          }
+        ],
+        "zh": "今天听法，讲的是无间业。",
+        "en": "Today's Dhamma talk is about anantariya-kamma (the gravest kind of karma).",
+        "audio": "6082977acfbe"
+      }
+    },
+    {
+      "thai": "ครุกรรม",
+      "roman": "khá-rú-kam",
+      "zh": "重业",
+      "en": "heavy kamma",
+      "title": "重业果报来得快",
+      "no": 66,
+      "titleEn": "Kamma Has Different Results: Irreversible, Heavy Kamma Ripens Fast",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 2
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "garukamma",
+        "meaning": "重业，指力量很强的业，善的恶的都有。它会比其他的业先结果，而且结果很快。",
+        "compare": [
+          {
+            "thai": "อนันตริยกรรม",
+            "roman": "à-nan-tà-rí-yá-kam",
+            "zh": "无间业",
+            "diff": "อนันตริยกรรม 是重业里最重的五种恶业；ครุกรรม 范围更大，也包括重的善业。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "重业",
+            "use": "佛法中指力量最强、会最先结果的业，善恶皆有，如禅定之业或无间业"
+          }
+        ],
+        "en": {
+          "meaning": "Heavy kamma, meaning kamma with great force. It can be good or bad. It gives its result before other kinds of kamma and does so quickly.",
+          "senses": [
+            {
+              "en": "heavy kamma",
+              "use": "Kamma strong enough to ripen first, whether good (such as deep meditative absorption) or bad (such as the five grave actions)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "อนันตริยกรรม",
+              "en": "irreversible kamma",
+              "diff": "อนันตริยกรรม is the heaviest group of five bad actions, while ครุกรรม is broader and also includes heavy good kamma."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ค",
+          "say": "คะ",
+          "roman": "khá",
+          "initial": "ค",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "kh",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "รุ",
+          "say": "รุ",
+          "roman": "rú",
+          "initial": "ร",
+          "vowel": "◌ุ",
+          "sound": {
+            "initial": "r",
+            "vowel": "u",
+            "final": "",
+            "tone": 4
+          },
+          "vowelKey": "u"
+        },
+        {
+          "thai": "กรรม",
+          "say": "กรรม",
+          "roman": "kam",
+          "initial": "ก",
+          "vowel": "◌รร◌",
+          "final": "ม",
+          "note": "รร 读短 a",
+          "sound": {
+            "initial": "k",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "รร reads as a short a",
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พระ",
+            "roman": "phrá",
+            "zh": "师父",
+            "say": true
+          },
+          {
+            "thai": "เทศน์",
+            "roman": "thêet",
+            "zh": "讲法",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "关于",
+            "say": true
+          },
+          {
+            "thai": "ครุกรรม",
+            "roman": "khá-rú-kam",
+            "zh": "重业",
+            "say": true
+          }
+        ],
+        "zh": "师父在讲重业的事。",
+        "en": "The monk is giving a talk about garuka-kamma (weighty karma).",
+        "audio": "7e871bcf6aba"
+      }
+    },
+    {
+      "thai": "ชั่ว",
+      "roman": "chûa",
+      "zh": "恶业",
+      "en": "bad",
+      "title": "重业果报来得快",
+      "no": 66,
+      "titleEn": "Kamma Has Different Results: Irreversible, Heavy Kamma Ripens Fast",
+      "count": 13,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 2
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "坏、恶，指行为、心念不好，与 ดี（好）相对。ชั่วดี 连用就是好坏、善恶。",
+        "compare": [
+          {
+            "thai": "เลว",
+            "roman": "leeo",
+            "zh": "低劣、恶劣",
+            "diff": "ชั่ว 偏重道德上的恶；เลว 偏重品质差、很糟糕，口语里更常用来骂人。",
+            "say": true
+          },
+          {
+            "thai": "บาป",
+            "roman": "bàap",
+            "zh": "罪恶",
+            "diff": "บาป 是佛法里的恶业、罪；ชั่ว 是日常说的坏。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "恶",
+            "use": "指不善的、坏的，与 ดี（善）相对，如 ผิดชอบชั่วดี（是非善恶）"
+          },
+          {
+            "zh": "坏",
+            "use": "形容人品行恶劣、不好，如 คนชั่ว（坏人）"
+          }
+        ],
+        "en": {
+          "meaning": "Bad or evil, describing actions, speech, or thoughts that are not good. It is the opposite of ดี (good). The pair ชั่วดี is used together to mean good and bad, as in ผิดชอบชั่วดี (right and wrong).",
+          "senses": [
+            {
+              "en": "bad",
+              "use": "Unwholesome or evil, opposite of ดี, as in ผิดชอบชั่วดี (right and wrong, good and bad)."
+            },
+            {
+              "en": "wicked",
+              "use": "Describing a person of bad character, as in คนชั่ว (a bad person)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "เลว",
+              "en": "lousy, vile",
+              "diff": "ชั่ว leans toward moral badness, while เลว stresses poor or despicable quality and is more often used as an insult in speech."
+            },
+            {
+              "thai": "บาป",
+              "en": "sin, demerit",
+              "diff": "บาป is the Buddhist term for unwholesome kamma or demerit, while ชั่ว is the everyday word for bad."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ชั่ว",
+          "say": "ชั่ว",
+          "roman": "chûa",
+          "initial": "ช",
+          "vowel": "◌ัว",
+          "mark": "่",
+          "note": "ว 是元音的一部分",
+          "sound": {
+            "initial": "ch",
+            "vowel": "ua",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "ว is part of the vowel",
+          "vowelKey": "ua"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "อีก",
+            "roman": "ìik",
+            "zh": "再过",
+            "say": true
+          },
+          {
+            "thai": "ชั่วโมง",
+            "roman": "chûa-moong",
+            "zh": "一小时",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "（一起）",
+            "say": true
+          }
+        ],
+        "zh": "过一个小时去寺里吧。",
+        "en": "Let's go to the temple in an hour.",
+        "audio": "d64a8b44aaa9"
       }
     },
     {
@@ -38175,6 +38743,10 @@
         {
           "clip": "50",
           "line": 2
+        },
+        {
+          "clip": "66",
+          "line": 0
         }
       ],
       "detail": {
@@ -40739,6 +41311,7 @@
       "อะไร อย่าง เงี้": 3,
       "ผิดชอบชั่วดี": 12,
       "ไม่ รู้ เรื่อง": 9,
+      "อนันตริยกรรม": 3,
       "ครู บา อาจารย์": 24,
       "ความ แช่ม ชื่น": 3,
       "กิเลสคนอื่น": 6,
@@ -40813,6 +41386,7 @@
       "อสุรกาย": 3,
       "รูป ร่าง": 8,
       "เครื่อง": 3,
+      "ครุกรรม": 4,
       "ความสงบ": 8,
       "เรื่อย ๆ": 28,
       "หลวง พ่อ": 16,
@@ -40991,6 +41565,7 @@
       "อยาก": 21,
       "ผ่าน": 4,
       "อยู่": 81,
+      "ชั่ว": 13,
       "เห็น": 36,
       "สบาย": 7,
       "แล้ว": 93,
@@ -77356,6 +77931,697 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 15:28–15:48"
+    },
+    "66": {
+      "v": 1,
+      "no": 66,
+      "audio": "原话/066.mp3",
+      "length": 16.24,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 15:49–16:05",
+      "lines": [
+        {
+          "text": "业可以有好几种结果的方式，某些业是很强的，",
+          "from": 0.2,
+          "to": 6.85,
+          "thai": "กรรม มัน สามารถ ให้ ผล ได้ หลาย แบบ นะ กรรม บาง อย่าง ที่ รุนแรง อ่ะ เป็น อนันตริยกรรม",
+          "beats": [
+            {
+              "text": "กรรม",
+              "at": 0.2,
+              "zh": "业"
+            },
+            {
+              "text": "มัน",
+              "at": 0.68
+            },
+            {
+              "text": "สามารถ",
+              "at": 1.06,
+              "zh": "可以"
+            },
+            {
+              "text": "ให้",
+              "at": 1.62,
+              "zh": "结果"
+            },
+            {
+              "text": "ผล",
+              "at": 1.78,
+              "zh": "结果"
+            },
+            {
+              "text": "ได้",
+              "at": 2.06
+            },
+            {
+              "text": "หลาย",
+              "at": 2.26,
+              "zh": "好几种"
+            },
+            {
+              "text": "แบบ",
+              "at": 2.46,
+              "zh": "方式"
+            },
+            {
+              "text": "นะ",
+              "at": 2.78
+            },
+            {
+              "text": "กรรม",
+              "at": 4.22,
+              "zh": "业"
+            },
+            {
+              "text": "บาง",
+              "at": 4.72,
+              "zh": "某些"
+            },
+            {
+              "text": "อย่าง",
+              "at": 4.9,
+              "zh": "某些"
+            },
+            {
+              "text": "ที่",
+              "at": 5.3
+            },
+            {
+              "text": "รุนแรง",
+              "at": 5.68,
+              "zh": "很强"
+            },
+            {
+              "text": "อ่ะ",
+              "at": 6.02
+            },
+            {
+              "text": "เป็น",
+              "at": 6.36,
+              "zh": "属于"
+            },
+            {
+              "text": "อนันตริยกรรม",
+              "at": 8.04,
+              "zh": "不可逆转的业"
+            }
+          ],
+          "en": "Kamma can give results in several ways, and some kamma is very strong,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "可以",
+              "en": "able"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "give"
+            },
+            {
+              "n": 1,
+              "zh": "结果",
+              "en": "result"
+            },
+            {
+              "n": 1,
+              "zh": "能",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "好几",
+              "en": "several"
+            },
+            {
+              "n": 1,
+              "zh": "种",
+              "en": "kind"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 2,
+              "zh": "某些",
+              "en": "some kind"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "很强",
+              "en": "strong"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "不可逆转",
+              "en": "irreversible kamma"
+            }
+          ]
+        },
+        {
+          "text": "那是属于不可逆转的业",
+          "from": 6.85,
+          "to": 10.02,
+          "thai": "กรรม มัน สามารถ ให้ ผล ได้ หลาย แบบ นะ กรรม บาง อย่าง ที่ รุนแรง อ่ะ เป็น อนันตริยกรรม",
+          "beats": [
+            {
+              "text": "กรรม",
+              "at": 0.2,
+              "zh": "业"
+            },
+            {
+              "text": "มัน",
+              "at": 0.68
+            },
+            {
+              "text": "สามารถ",
+              "at": 1.06,
+              "zh": "可以"
+            },
+            {
+              "text": "ให้",
+              "at": 1.62,
+              "zh": "结果"
+            },
+            {
+              "text": "ผล",
+              "at": 1.78,
+              "zh": "结果"
+            },
+            {
+              "text": "ได้",
+              "at": 2.06
+            },
+            {
+              "text": "หลาย",
+              "at": 2.26,
+              "zh": "好几种"
+            },
+            {
+              "text": "แบบ",
+              "at": 2.46,
+              "zh": "方式"
+            },
+            {
+              "text": "นะ",
+              "at": 2.78
+            },
+            {
+              "text": "กรรม",
+              "at": 4.22,
+              "zh": "业"
+            },
+            {
+              "text": "บาง",
+              "at": 4.72,
+              "zh": "某些"
+            },
+            {
+              "text": "อย่าง",
+              "at": 4.9,
+              "zh": "某些"
+            },
+            {
+              "text": "ที่",
+              "at": 5.3
+            },
+            {
+              "text": "รุนแรง",
+              "at": 5.68,
+              "zh": "很强"
+            },
+            {
+              "text": "อ่ะ",
+              "at": 6.02
+            },
+            {
+              "text": "เป็น",
+              "at": 6.36,
+              "zh": "属于"
+            },
+            {
+              "text": "อนันตริยกรรม",
+              "at": 8.04,
+              "zh": "不可逆转的业"
+            }
+          ],
+          "en": "the kind that is irreversible kamma.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "可以",
+              "en": "able"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "give"
+            },
+            {
+              "n": 1,
+              "zh": "结果",
+              "en": "result"
+            },
+            {
+              "n": 1,
+              "zh": "能",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "好几",
+              "en": "several"
+            },
+            {
+              "n": 1,
+              "zh": "种",
+              "en": "kind"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 2,
+              "zh": "某些",
+              "en": "some kind"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "很强",
+              "en": "strong"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "不可逆转",
+              "en": "irreversible kamma"
+            }
+          ]
+        },
+        {
+          "text": "是重业，既包括善业也包括恶业，",
+          "from": 10.02,
+          "to": 12.74,
+          "thai": "เป็น ครุกรรม ทั้ง ฝ่าย ดี ฝ่าย ชั่ว จะ ให้ ผล ทัน ที นะ ให้ ผล รวด เร็ว นะ",
+          "beats": [
+            {
+              "text": "เป็น",
+              "at": 10.02,
+              "zh": "是"
+            },
+            {
+              "text": "ครุกรรม",
+              "at": 10.02,
+              "zh": "重业"
+            },
+            {
+              "text": "ทั้ง",
+              "at": 10.12,
+              "zh": "既"
+            },
+            {
+              "text": "ฝ่าย",
+              "at": 10.52,
+              "zh": "包括"
+            },
+            {
+              "text": "ดี",
+              "at": 10.66,
+              "zh": "善业"
+            },
+            {
+              "text": "ฝ่าย",
+              "at": 10.94,
+              "zh": "也包括"
+            },
+            {
+              "text": "ชั่ว",
+              "at": 11.18,
+              "zh": "恶业"
+            },
+            {
+              "text": "จะ",
+              "at": 11.62,
+              "zh": "会"
+            },
+            {
+              "text": "ให้",
+              "at": 12.84,
+              "zh": "结果"
+            },
+            {
+              "text": "ผล",
+              "at": 13.14,
+              "zh": "结果"
+            },
+            {
+              "text": "ทัน",
+              "at": 13.34,
+              "zh": "立马"
+            },
+            {
+              "text": "ที",
+              "at": 13.56,
+              "zh": "立马"
+            },
+            {
+              "text": "นะ",
+              "at": 13.73
+            },
+            {
+              "text": "ให้",
+              "at": 13.9,
+              "zh": "产生"
+            },
+            {
+              "text": "ผล",
+              "at": 14.92,
+              "zh": "果报"
+            },
+            {
+              "text": "รวด",
+              "at": 15.16,
+              "zh": "很快"
+            },
+            {
+              "text": "เร็ว",
+              "at": 15.34,
+              "zh": "很快"
+            },
+            {
+              "text": "นะ",
+              "at": 15.49
+            }
+          ],
+          "en": "It's weighty kamma, both good and bad,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "重业",
+              "en": "weighty kamma"
+            },
+            {
+              "n": 1,
+              "zh": "既",
+              "en": "both"
+            },
+            {
+              "n": 2,
+              "zh": "善的一面",
+              "en": "good side"
+            },
+            {
+              "n": 2,
+              "zh": "恶的一面",
+              "en": "bad side"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "give"
+            },
+            {
+              "n": 1,
+              "zh": "结果",
+              "en": "result"
+            },
+            {
+              "n": 2,
+              "zh": "立刻",
+              "en": "immediately"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "give"
+            },
+            {
+              "n": 1,
+              "zh": "结果",
+              "en": "result"
+            },
+            {
+              "n": 2,
+              "zh": "很快",
+              "en": "quick"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "就是立马会结果的，果报产生得很快",
+          "from": 12.74,
+          "to": 15.64,
+          "thai": "เป็น ครุกรรม ทั้ง ฝ่าย ดี ฝ่าย ชั่ว จะ ให้ ผล ทัน ที นะ ให้ ผล รวด เร็ว นะ",
+          "beats": [
+            {
+              "text": "เป็น",
+              "at": 10.02,
+              "zh": "是"
+            },
+            {
+              "text": "ครุกรรม",
+              "at": 10.02,
+              "zh": "重业"
+            },
+            {
+              "text": "ทั้ง",
+              "at": 10.12,
+              "zh": "既"
+            },
+            {
+              "text": "ฝ่าย",
+              "at": 10.52,
+              "zh": "包括"
+            },
+            {
+              "text": "ดี",
+              "at": 10.66,
+              "zh": "善业"
+            },
+            {
+              "text": "ฝ่าย",
+              "at": 10.94,
+              "zh": "也包括"
+            },
+            {
+              "text": "ชั่ว",
+              "at": 11.18,
+              "zh": "恶业"
+            },
+            {
+              "text": "จะ",
+              "at": 11.62,
+              "zh": "会"
+            },
+            {
+              "text": "ให้",
+              "at": 12.84,
+              "zh": "结果"
+            },
+            {
+              "text": "ผล",
+              "at": 13.14,
+              "zh": "结果"
+            },
+            {
+              "text": "ทัน",
+              "at": 13.34,
+              "zh": "立马"
+            },
+            {
+              "text": "ที",
+              "at": 13.56,
+              "zh": "立马"
+            },
+            {
+              "text": "นะ",
+              "at": 13.73
+            },
+            {
+              "text": "ให้",
+              "at": 13.9,
+              "zh": "产生"
+            },
+            {
+              "text": "ผล",
+              "at": 14.92,
+              "zh": "果报"
+            },
+            {
+              "text": "รวด",
+              "at": 15.16,
+              "zh": "很快"
+            },
+            {
+              "text": "เร็ว",
+              "at": 15.34,
+              "zh": "很快"
+            },
+            {
+              "text": "นะ",
+              "at": 15.49
+            }
+          ],
+          "en": "and it gives results right away, very quickly.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "重业",
+              "en": "weighty kamma"
+            },
+            {
+              "n": 1,
+              "zh": "既",
+              "en": "both"
+            },
+            {
+              "n": 2,
+              "zh": "善的一面",
+              "en": "good side"
+            },
+            {
+              "n": 2,
+              "zh": "恶的一面",
+              "en": "bad side"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "give"
+            },
+            {
+              "n": 1,
+              "zh": "结果",
+              "en": "result"
+            },
+            {
+              "n": 2,
+              "zh": "立刻",
+              "en": "immediately"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "give"
+            },
+            {
+              "n": 1,
+              "zh": "结果",
+              "en": "result"
+            },
+            {
+              "n": 2,
+              "zh": "很快",
+              "en": "quick"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 15:49–16:05"
     }
   },
   "spans": [
@@ -85805,6 +87071,433 @@
         "en": "When are we going to the temple?",
         "audio": "1395f79c8b99"
       }
+    },
+    {
+      "thai": "สามารถ",
+      "roman": "sǎa-mâat",
+      "zh": "可以",
+      "en": "able",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 0
+        },
+        {
+          "clip": "66",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "สา",
+          "say": "สา",
+          "roman": "sǎa",
+          "initial": "ส",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "s",
+            "vowel": "aa",
+            "final": "",
+            "tone": 5
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "มารถ",
+          "say": "มารถ",
+          "roman": "mâat",
+          "initial": "ม",
+          "vowel": "◌า",
+          "final": "ถ",
+          "silent": "ร",
+          "note": "รถ 合起来读尾音 t，ร 不发音",
+          "sound": {
+            "initial": "m",
+            "vowel": "aa",
+            "final": "t",
+            "tone": 3
+          },
+          "noteEn": "รถ together read as a final t; ร is silent",
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "แบบ",
+      "roman": "bàep",
+      "zh": "种",
+      "en": "kind",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 0
+        },
+        {
+          "clip": "66",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "แบบ",
+          "say": "แบบ",
+          "roman": "bàep",
+          "initial": "บ",
+          "vowel": "แ◌",
+          "final": "บ",
+          "note": "แ 写在前面却在后面读",
+          "sound": {
+            "initial": "b",
+            "vowel": "aae",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "แ is written before the consonant but read after it.",
+          "vowelKey": "aae"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เอา",
+            "roman": "ao",
+            "zh": "要",
+            "say": true
+          },
+          {
+            "thai": "แบบนี้",
+            "roman": "bàep-níi",
+            "zh": "这种",
+            "say": true
+          },
+          {
+            "thai": "หนึ่ง",
+            "roman": "nùeng",
+            "zh": "一",
+            "say": true
+          },
+          {
+            "thai": "อัน",
+            "roman": "an",
+            "zh": "个",
+            "say": true
+          }
+        ],
+        "zh": "要这种的，来一个。",
+        "en": "I'll take this kind, one please.",
+        "audio": "013fdd7b0c59"
+      }
+    },
+    {
+      "thai": "บางอย่าง",
+      "roman": "baang-yàang",
+      "zh": "某些",
+      "en": "some kind",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 0
+        },
+        {
+          "clip": "66",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "บาง",
+          "say": "บาง",
+          "roman": "baang",
+          "initial": "บ",
+          "vowel": "◌า",
+          "final": "ง",
+          "sound": {
+            "initial": "b",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "อย่าง",
+          "say": "อย่าง",
+          "roman": "yàang",
+          "initial": "อย",
+          "vowel": "◌า",
+          "final": "ง",
+          "mark": "่",
+          "note": "อ 不发音，只带 ย 读中调",
+          "sound": {
+            "initial": "y",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 2
+          },
+          "noteEn": "อ is silent; it only carries ย in the mid tone",
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "รุนแรง",
+      "roman": "run-raeng",
+      "zh": "很强",
+      "en": "strong",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 0
+        },
+        {
+          "clip": "66",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "รุน",
+          "say": "รุน",
+          "roman": "run",
+          "initial": "ร",
+          "vowel": "◌ุ",
+          "final": "น",
+          "sound": {
+            "initial": "r",
+            "vowel": "u",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "u"
+        },
+        {
+          "thai": "แรง",
+          "say": "แรง",
+          "roman": "raeng",
+          "initial": "ร",
+          "vowel": "แ◌",
+          "final": "ง",
+          "note": "แ 写在前面却在后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "aae",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "แ is written before the consonant but read after it.",
+          "vowelKey": "aae"
+        }
+      ]
+    },
+    {
+      "thai": "ฝ่ายดี",
+      "roman": "fàai-dii",
+      "zh": "善的一面",
+      "en": "good side",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 2
+        },
+        {
+          "clip": "66",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ฝ่าย",
+          "say": "ฝ่าย",
+          "roman": "fàai",
+          "initial": "ฝ",
+          "vowel": "◌า",
+          "final": "ย",
+          "mark": "่",
+          "note": "尾音 ย 读 i",
+          "sound": {
+            "initial": "f",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 2
+          },
+          "noteEn": "Final ย reads i",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ดี",
+          "say": "ดี",
+          "roman": "dii",
+          "initial": "ด",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "d",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        }
+      ]
+    },
+    {
+      "thai": "ฝ่ายชั่ว",
+      "roman": "fàai-chûa",
+      "zh": "恶的一面",
+      "en": "bad side",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 2
+        },
+        {
+          "clip": "66",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ฝ่าย",
+          "say": "ฝ่าย",
+          "roman": "fàai",
+          "initial": "ฝ",
+          "vowel": "◌า",
+          "final": "ย",
+          "mark": "่",
+          "note": "ย 作尾音，读 i",
+          "sound": {
+            "initial": "f",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 2
+          },
+          "noteEn": "ย as a final letter reads i",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ชั่ว",
+          "say": "ชั่ว",
+          "roman": "chûa",
+          "initial": "ช",
+          "vowel": "◌ัว",
+          "mark": "่",
+          "note": "ว 是元音 ◌ัว 的一部分，不是尾音",
+          "sound": {
+            "initial": "ch",
+            "vowel": "ua",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "ว is part of the vowel ◌ัว, not a final consonant",
+          "vowelKey": "ua"
+        }
+      ]
+    },
+    {
+      "thai": "ทันที",
+      "roman": "than-thii",
+      "zh": "立刻",
+      "en": "immediately",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 2
+        },
+        {
+          "clip": "66",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ทัน",
+          "say": "ทัน",
+          "roman": "than",
+          "initial": "ท",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ที",
+          "say": "ที",
+          "roman": "thii",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        }
+      ]
+    },
+    {
+      "thai": "รวดเร็ว",
+      "roman": "rûat-reo",
+      "zh": "很快",
+      "en": "quick",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "66",
+          "line": 2
+        },
+        {
+          "clip": "66",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "รวด",
+          "say": "รวด",
+          "roman": "rûat",
+          "initial": "ร",
+          "vowel": "◌ว◌",
+          "final": "ด",
+          "note": "ว 是元音 ua 的一部分；ด 作尾音读 t",
+          "sound": {
+            "initial": "r",
+            "vowel": "ua",
+            "final": "t",
+            "tone": 3
+          },
+          "noteEn": "ว is part of the vowel ua; ด as a final reads t",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "เร็ว",
+          "say": "เร็ว",
+          "roman": "reo",
+          "initial": "ร",
+          "vowel": "เ◌็",
+          "final": "ว",
+          "note": "เ 写在前面却在后面读；ว 作尾音读 o",
+          "sound": {
+            "initial": "r",
+            "vowel": "e",
+            "final": "w",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the consonant but read after it; ว as a final reads o",
+          "vowelKey": "e"
+        }
+      ]
     }
   ],
   "files": [
@@ -85987,6 +87680,10 @@
     [
       "原话/065.mp3",
       183157
+    ],
+    [
+      "原话/066.mp3",
+      146357
     ],
     [
       "读音/กฎ.mp3",
@@ -86345,6 +88042,10 @@
       3884
     ],
     [
+      "读音/ครุกรรม.mp3",
+      3692
+    ],
+    [
       "读音/ครู บา อาจารย์.mp3",
       5612
     ],
@@ -86687,6 +88388,10 @@
     [
       "读音/ชั่ว ดี.mp3",
       3884
+    ],
+    [
+      "读音/ชั่ว.mp3",
+      2924
     ],
     [
       "读音/ชั่วโมง.mp3",
@@ -87549,6 +89254,10 @@
       4268
     ],
     [
+      "读音/บางอย่าง.mp3",
+      4172
+    ],
+    [
       "读音/บาท.mp3",
       2540
     ],
@@ -87747,6 +89456,14 @@
     [
       "读音/ฝึกมาเยอะ.mp3",
       3884
+    ],
+    [
+      "读音/ฝ่ายชั่ว.mp3",
+      4268
+    ],
+    [
+      "读音/ฝ่ายดี.mp3",
+      4268
     ],
     [
       "读音/พนักงาน.mp3",
@@ -88097,6 +89814,10 @@
       4076
     ],
     [
+      "读音/รวดเร็ว.mp3",
+      4076
+    ],
+    [
       "读音/รวม.mp3",
       3020
     ],
@@ -88311,6 +90032,10 @@
     [
       "读音/ล้างมือ.mp3",
       3980
+    ],
+    [
+      "读音/วง.mp3",
+      2732
     ],
     [
       "读音/วัด.mp3",
@@ -88535,6 +90260,10 @@
     [
       "读音/สามโล.mp3",
       4268
+    ],
+    [
+      "读音/สาเหตุ.mp3",
+      3788
     ],
     [
       "读音/สำคัญ.mp3",
@@ -88831,6 +90560,10 @@
     [
       "读音/อธิษฐาน.mp3",
       4460
+    ],
+    [
+      "读音/อนันตริยกรรม.mp3",
+      5804
     ],
     [
       "读音/อบาย ภูมิ.mp3",
@@ -89542,6 +91275,10 @@
     ],
     [
       "读音/เลย.mp3",
+      2828
+    ],
+    [
+      "读音/เลว.mp3",
       2828
     ],
     [
@@ -90837,6 +92574,10 @@
       2732
     ],
     [
+      "读音/拆读/กรรม.mp3",
+      2540
+    ],
+    [
       "读音/拆读/กลาง.mp3",
       3020
     ],
@@ -91209,6 +92950,10 @@
       2636
     ],
     [
+      "读音/拆读/ทัน.mp3",
+      2636
+    ],
+    [
       "读音/拆读/ทั่ว.mp3",
       2828
     ],
@@ -91291,6 +93036,10 @@
     [
       "读音/拆读/นะ.mp3",
       1868
+    ],
+    [
+      "读音/拆读/นัน.mp3",
+      2636
     ],
     [
       "读音/拆读/นั่ง.mp3",
@@ -91457,6 +93206,10 @@
       1676
     ],
     [
+      "读音/拆读/ฝ่าย.mp3",
+      3116
+    ],
+    [
       "读音/拆读/พระ.mp3",
       1868
     ],
@@ -91553,6 +93306,10 @@
       2636
     ],
     [
+      "读音/拆读/มารถ.mp3",
+      2924
+    ],
+    [
       "读音/拆读/มี.mp3",
       2732
     ],
@@ -91605,6 +93362,10 @@
       1676
     ],
     [
+      "读音/拆读/รวด.mp3",
+      2348
+    ],
+    [
       "读音/拆读/ระ.mp3",
       2156
     ],
@@ -91631,6 +93392,18 @@
     [
       "读音/拆读/ราย.mp3",
       3116
+    ],
+    [
+      "读音/拆读/ริ.mp3",
+      1772
+    ],
+    [
+      "读音/拆读/รุ.mp3",
+      1964
+    ],
+    [
+      "读音/拆读/รุน.mp3",
+      2732
     ],
     [
       "读音/拆读/รูป.mp3",
@@ -91767,6 +93540,10 @@
     [
       "读音/拆读/สัต.mp3",
       1676
+    ],
+    [
+      "读音/拆读/สา.mp3",
+      3308
     ],
     [
       "读音/拆读/สำ.mp3",
@@ -92253,6 +94030,10 @@
       2828
     ],
     [
+      "读音/拆读/แบบ.mp3",
+      2444
+    ],
+    [
       "读音/拆读/แบ่ง.mp3",
       2732
     ],
@@ -92463,6 +94244,10 @@
     [
       "读音/日常/0107c4eabe76.mp3",
       7532
+    ],
+    [
+      "读音/日常/013fdd7b0c59.mp3",
+      6380
     ],
     [
       "读音/日常/0245ee7259ea.mp3",
@@ -93329,6 +95114,10 @@
       4748
     ],
     [
+      "读音/日常/6082977acfbe.mp3",
+      10124
+    ],
+    [
       "读音/日常/611a87912bf7.mp3",
       4748
     ],
@@ -93587,6 +95376,10 @@
     [
       "读音/日常/7da59b9b07c2.mp3",
       5516
+    ],
+    [
+      "读音/日常/7e871bcf6aba.mp3",
+      6380
     ],
     [
       "读音/日常/7fc8a6f92869.mp3",
@@ -94395,6 +96188,10 @@
     [
       "读音/日常/d6062c2c9568.mp3",
       6956
+    ],
+    [
+      "读音/日常/d64a8b44aaa9.mp3",
+      7244
     ],
     [
       "读音/日常/d66f5882b927.mp3",
