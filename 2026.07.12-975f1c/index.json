@@ -12061,6 +12061,321 @@
       }
     },
     {
+      "thai": "นิโรธ สมาบัติ",
+      "roman": "ní-rôot sà-maa-bàt",
+      "zh": "灭尽定",
+      "en": "cessation attainment",
+      "title": "灭尽定出来救济穷人",
+      "no": 67,
+      "titleEn": "Why Arahants Choose to Help the Poor After Cessation Attainment",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 0
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "nirodha samāpatti",
+        "meaning": "灭尽定，是一种很深的禅定成就，入定时心和心所的活动暂时全部停止。只有证得不还果或阿罗汉果、又得了八种定的圣者才能入。入定和出定都说 เข้า / ออก。",
+        "senses": [
+          {
+            "zh": "灭尽定",
+            "use": "指灭除受想、心与心所暂时止息的高深禅定，如 เข้า/ออก นิโรธสมาบัติ（入/出灭尽定）"
+          }
+        ],
+        "en": {
+          "meaning": "Cessation attainment is a very deep meditative attainment in which the activity of the mind and its mental factors stops for a time. Only noble ones who are non-returners or arahants and who have also mastered the eight absorptions can enter it. People say เข้า (enter) and ออก (emerge) with it, as in เข้านิโรธสมาบัติ and ออกจากนิโรธสมาบัติ.",
+          "senses": [
+            {
+              "en": "cessation attainment",
+              "use": "Refers to the deep attainment in which feeling, perception and mental activity temporarily cease, as in เข้า/ออก นิโรธสมาบัติ."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "นิ",
+          "say": "นิ",
+          "roman": "ní",
+          "initial": "น",
+          "vowel": "◌ิ",
+          "sound": {
+            "initial": "n",
+            "vowel": "i",
+            "final": "",
+            "tone": 4
+          },
+          "vowelKey": "i"
+        },
+        {
+          "thai": "โรธ",
+          "say": "โรธ",
+          "roman": "rôot",
+          "initial": "ร",
+          "vowel": "โ◌",
+          "final": "ธ",
+          "note": "โ 写在前面却在后面读；ธ 作尾音读 t",
+          "sound": {
+            "initial": "r",
+            "vowel": "oo",
+            "final": "t",
+            "tone": 3
+          },
+          "vowelKey": "oo"
+        },
+        {
+          "thai": "ส",
+          "say": "สะ",
+          "roman": "sà",
+          "initial": "ส",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "มา",
+          "say": "มา",
+          "roman": "maa",
+          "initial": "ม",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "m",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "บัติ",
+          "say": "บัด",
+          "roman": "bàt",
+          "initial": "บ",
+          "vowel": "◌ั◌",
+          "final": "ต",
+          "silent": "ิ",
+          "note": "ต 作尾音读 t；ิ 不发音",
+          "sound": {
+            "initial": "b",
+            "vowel": "a",
+            "final": "t",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-ní",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听法",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "（引出内容）",
+            "say": true
+          },
+          {
+            "thai": "นิโรธสมาบัติ",
+            "roman": "ní-rôot sà-maa-bàt",
+            "zh": "灭尽定",
+            "say": true
+          }
+        ],
+        "zh": "今天听法，讲的是灭尽定。",
+        "en": "Today's Dhamma talk is about nirodha-samapatti (the attainment of cessation).",
+        "audio": "38835118e480"
+      }
+    },
+    {
+      "thai": "ลำ เอียง",
+      "roman": "lam-iang",
+      "zh": "偏心",
+      "en": "favoritism",
+      "title": "灭尽定出来救济穷人",
+      "no": 67,
+      "titleEn": "Why Arahants Choose to Help the Poor After Cessation Attainment",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ลำ",
+          "say": "ลำ",
+          "roman": "lam",
+          "initial": "ล",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am",
+          "sound": {
+            "initial": "l",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "vowelKey": "am"
+        },
+        {
+          "thai": "เอียง",
+          "say": "เอียง",
+          "roman": "iang",
+          "initial": "อ",
+          "vowel": "เ◌ีย",
+          "final": "ง",
+          "note": "เ 写在前面却在后面读；อ 只是承载元音",
+          "sound": {
+            "initial": "",
+            "vowel": "ia",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "ia"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
+            "say": true
+          },
+          {
+            "thai": "ไม่",
+            "roman": "mâi",
+            "zh": "不",
+            "say": true
+          },
+          {
+            "thai": "ลำ เอียง",
+            "roman": "lam-iang",
+            "zh": "偏心",
+            "say": true
+          },
+          {
+            "thai": "รัก",
+            "roman": "rák",
+            "zh": "疼",
+            "say": true
+          },
+          {
+            "thai": "เท่ากัน",
+            "roman": "thâo-kan",
+            "zh": "一样",
+            "say": true
+          }
+        ],
+        "zh": "妈妈不偏心，都一样疼。",
+        "en": "Mom doesn't play favorites; she loves you all the same.",
+        "audio": "b2ab8408d649"
+      }
+    },
+    {
+      "thai": "สงเคราะห์",
+      "roman": "sǒng-khró",
+      "zh": "救济穷人",
+      "en": "help the poor",
+      "title": "灭尽定出来救济穷人",
+      "no": 67,
+      "titleEn": "Why Arahants Choose to Help the Poor After Cessation Attainment",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 2
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "saṅgaha",
+        "meaning": "救济、帮助，指拿出财物、力量去照顾有困难的人，让他们得到支持。常和 คนยาก คนจน（穷苦的人）这类词连用，也可以泛指关照、接济别人。",
+        "senses": [
+          {
+            "zh": "救济",
+            "use": "指以物资或善意帮助贫困、有需要的人，如 สงเคราะห์คนจน（救济穷人）"
+          },
+          {
+            "zh": "摄受",
+            "use": "指接纳、关照并引导他人，如师长摄受弟子"
+          },
+          {
+            "zh": "归入",
+            "use": "指把某事物归类、包括在某一类之中，如 สงเคราะห์เข้าใน（归入……之内）"
+          }
+        ],
+        "en": {
+          "meaning": "To help or support people by giving them material aid or kindness, especially those in need. It is often used with คนยาก คนจน (poor and needy people), and it can also mean looking after others more generally.",
+          "senses": [
+            {
+              "en": "help the poor",
+              "use": "Means giving material help to people in need, as in สงเคราะห์คนจน."
+            },
+            {
+              "en": "take under care",
+              "use": "Means to accept, look after and guide someone, as a teacher does with students."
+            },
+            {
+              "en": "include",
+              "use": "Means to classify something as belonging to a category, as in สงเคราะห์เข้าใน (be included in)."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-ní",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "สงเคราะห์",
+            "roman": "sǒng-khró",
+            "zh": "帮助",
+            "say": true
+          },
+          {
+            "thai": "คนชรา",
+            "roman": "khon-chá-raa",
+            "zh": "老人",
+            "say": true
+          }
+        ],
+        "zh": "明天去帮助老人家。",
+        "en": "Tomorrow we're going to help the elderly.",
+        "audio": "39caf2c50b69"
+      }
+    },
+    {
       "thai": "ความรู้สึกตัว",
       "roman": "khwaam-rúu-sùek-tua",
       "zh": "觉知自己（名词）",
@@ -13943,7 +14258,12 @@
       "title": "其他",
       "titleEn": "Other",
       "count": 7,
-      "examples": [],
+      "examples": [
+        {
+          "clip": "67",
+          "line": 3
+        }
+      ],
       "kind": "常用词",
       "detail": {
         "meaning": "「舒服、自在」，可指身体舒服、心里轻松，也可指没有病（如句中「ไม่สบาย」是不舒服、生病）。在修行语境里常提醒：觉得舒服、快乐，容易让心陶醉而迷失。",
@@ -23918,6 +24238,10 @@
         {
           "clip": "6",
           "line": 1
+        },
+        {
+          "clip": "67",
+          "line": 3
         }
       ],
       "detail": {
@@ -37107,6 +37431,10 @@
         {
           "clip": "46",
           "line": 0
+        },
+        {
+          "clip": "67",
+          "line": 0
         }
       ],
       "detail": {
@@ -41312,6 +41640,7 @@
       "ผิดชอบชั่วดี": 12,
       "ไม่ รู้ เรื่อง": 9,
       "อนันตริยกรรม": 3,
+      "นิโรธ สมาบัติ": 8,
       "ครู บา อาจารย์": 24,
       "ความ แช่ม ชื่น": 3,
       "กิเลสคนอื่น": 6,
@@ -41333,6 +41662,7 @@
       "ลืมตัวเอง": 3,
       "หายใจเข้า": 9,
       "ความทุกข์": 20,
+      "สงเคราะห์": 1,
       "ฝึกมาเยอะ": 3,
       "สัตว์ อื่น": 6,
       "เดิน จงกรม": 24,
@@ -41387,6 +41717,7 @@
       "รูป ร่าง": 8,
       "เครื่อง": 3,
       "ครุกรรม": 4,
+      "ลำ เอียง": 2,
       "ความสงบ": 8,
       "เรื่อย ๆ": 28,
       "หลวง พ่อ": 16,
@@ -78622,6 +78953,844 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 15:49–16:05"
+    },
+    "67": {
+      "v": 1,
+      "no": 67,
+      "audio": "原话/067.mp3",
+      "length": 25.53,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 16:05–16:31",
+      "lines": [
+        {
+          "text": "如果有些业，比如佛陀时代的僧人入到灭尽定，",
+          "from": 0.8,
+          "to": 7.12,
+          "thai": "ถ้า กรรม อย่าง พระ สมัย พุทธกาล นั้น เข้า นิโรธ สมาบัติ ออก จาก นิโรธ สมาบัติ แล้ว ท่าน ก็ ไป โปรด",
+          "beats": [
+            {
+              "text": "ถ้า",
+              "at": 0.8,
+              "zh": "如果"
+            },
+            {
+              "text": "กรรม",
+              "at": 1.31,
+              "zh": "业"
+            },
+            {
+              "text": "อย่าง",
+              "at": 1.6,
+              "zh": "比如"
+            },
+            {
+              "text": "พระ",
+              "at": 3.42,
+              "zh": "僧人"
+            },
+            {
+              "text": "สมัย",
+              "at": 3.82,
+              "zh": "时代"
+            },
+            {
+              "text": "พุทธกาล",
+              "at": 5.4,
+              "zh": "佛陀"
+            },
+            {
+              "text": "นั้น",
+              "at": 5.89
+            },
+            {
+              "text": "เข้า",
+              "at": 6.38,
+              "zh": "入到"
+            },
+            {
+              "text": "นิโรธ",
+              "at": 6.64,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "สมาบัติ",
+              "at": 7.06,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "ออก",
+              "at": 7.8,
+              "zh": "出来"
+            },
+            {
+              "text": "จาก",
+              "at": 9.24,
+              "zh": "从"
+            },
+            {
+              "text": "นิโรธ",
+              "at": 9.42,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "สมาบัติ",
+              "at": 9.76,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "แล้ว",
+              "at": 10.28,
+              "zh": "后"
+            },
+            {
+              "text": "ท่าน",
+              "at": 10.48
+            },
+            {
+              "text": "ก็",
+              "at": 10.62,
+              "zh": "就"
+            },
+            {
+              "text": "ไป",
+              "at": 10.76,
+              "zh": "去"
+            },
+            {
+              "text": "โปรด",
+              "at": 10.86,
+              "zh": "救度"
+            }
+          ],
+          "en": "Take some kinds of kamma, for example monks in the Buddha's time who entered cessation attainment.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "比如",
+              "en": "such as"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            },
+            {
+              "n": 2,
+              "zh": "佛陀时代",
+              "en": "Buddha's time"
+            },
+            {
+              "n": 1,
+              "zh": "那",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "入",
+              "en": "enter"
+            },
+            {
+              "n": 2,
+              "zh": "灭尽定",
+              "en": "cessation attainment"
+            },
+            {
+              "n": 2,
+              "zh": "出来",
+              "en": "come out of"
+            },
+            {
+              "n": 2,
+              "zh": "灭尽定",
+              "en": "cessation attainment"
+            },
+            {
+              "n": 1,
+              "zh": "之后",
+              "en": "after"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he/she (respectful)"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "救度",
+              "en": "help"
+            }
+          ]
+        },
+        {
+          "text": "从灭尽定出来后，就去救度人，",
+          "from": 7.12,
+          "to": 11.34,
+          "thai": "ถ้า กรรม อย่าง พระ สมัย พุทธกาล นั้น เข้า นิโรธ สมาบัติ ออก จาก นิโรธ สมาบัติ แล้ว ท่าน ก็ ไป โปรด",
+          "beats": [
+            {
+              "text": "ถ้า",
+              "at": 0.8,
+              "zh": "如果"
+            },
+            {
+              "text": "กรรม",
+              "at": 1.31,
+              "zh": "业"
+            },
+            {
+              "text": "อย่าง",
+              "at": 1.6,
+              "zh": "比如"
+            },
+            {
+              "text": "พระ",
+              "at": 3.42,
+              "zh": "僧人"
+            },
+            {
+              "text": "สมัย",
+              "at": 3.82,
+              "zh": "时代"
+            },
+            {
+              "text": "พุทธกาล",
+              "at": 5.4,
+              "zh": "佛陀"
+            },
+            {
+              "text": "นั้น",
+              "at": 5.89
+            },
+            {
+              "text": "เข้า",
+              "at": 6.38,
+              "zh": "入到"
+            },
+            {
+              "text": "นิโรธ",
+              "at": 6.64,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "สมาบัติ",
+              "at": 7.06,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "ออก",
+              "at": 7.8,
+              "zh": "出来"
+            },
+            {
+              "text": "จาก",
+              "at": 9.24,
+              "zh": "从"
+            },
+            {
+              "text": "นิโรธ",
+              "at": 9.42,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "สมาบัติ",
+              "at": 9.76,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "แล้ว",
+              "at": 10.28,
+              "zh": "后"
+            },
+            {
+              "text": "ท่าน",
+              "at": 10.48
+            },
+            {
+              "text": "ก็",
+              "at": 10.62,
+              "zh": "就"
+            },
+            {
+              "text": "ไป",
+              "at": 10.76,
+              "zh": "去"
+            },
+            {
+              "text": "โปรด",
+              "at": 10.86,
+              "zh": "救度"
+            }
+          ],
+          "en": "When they came out of cessation attainment, they would go out to help people.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "比如",
+              "en": "such as"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            },
+            {
+              "n": 2,
+              "zh": "佛陀时代",
+              "en": "Buddha's time"
+            },
+            {
+              "n": 1,
+              "zh": "那",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "入",
+              "en": "enter"
+            },
+            {
+              "n": 2,
+              "zh": "灭尽定",
+              "en": "cessation attainment"
+            },
+            {
+              "n": 2,
+              "zh": "出来",
+              "en": "come out of"
+            },
+            {
+              "n": 2,
+              "zh": "灭尽定",
+              "en": "cessation attainment"
+            },
+            {
+              "n": 1,
+              "zh": "之后",
+              "en": "after"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he/she (respectful)"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "救度",
+              "en": "help"
+            }
+          ]
+        },
+        {
+          "text": "大部分时候他会选择救济穷人，并不是偏心",
+          "from": 11.34,
+          "to": 18.8,
+          "thai": "คน ส่วน ใหญ่ ท่าน จะ ไป เลือก สงเคราะห์ คน ยาก คน จน นะ ไม่ ได้ ลำ เอียง หรอก",
+          "beats": [
+            {
+              "text": "คน",
+              "at": 11.34
+            },
+            {
+              "text": "ส่วน",
+              "at": 12.65,
+              "zh": "大部分"
+            },
+            {
+              "text": "ใหญ่",
+              "at": 12.92,
+              "zh": "大部分"
+            },
+            {
+              "text": "ท่าน",
+              "at": 13.06,
+              "zh": "他"
+            },
+            {
+              "text": "จะ",
+              "at": 13.22,
+              "zh": "会"
+            },
+            {
+              "text": "ไป",
+              "at": 13.26
+            },
+            {
+              "text": "เลือก",
+              "at": 13.4,
+              "zh": "选择"
+            },
+            {
+              "text": "สงเคราะห์",
+              "at": 14.42,
+              "zh": "救济"
+            },
+            {
+              "text": "คน",
+              "at": 15.32
+            },
+            {
+              "text": "ยาก",
+              "at": 15.34,
+              "zh": "穷人"
+            },
+            {
+              "text": "คน",
+              "at": 15.66
+            },
+            {
+              "text": "จน",
+              "at": 15.82,
+              "zh": "穷人"
+            },
+            {
+              "text": "นะ",
+              "at": 16.03
+            },
+            {
+              "text": "ไม่",
+              "at": 16.24,
+              "zh": "并不"
+            },
+            {
+              "text": "ได้",
+              "at": 17.94
+            },
+            {
+              "text": "ลำ",
+              "at": 18.16
+            },
+            {
+              "text": "เอียง",
+              "at": 18.3,
+              "zh": "偏心"
+            },
+            {
+              "text": "หรอก",
+              "at": 18.56
+            }
+          ],
+          "en": "Most of the time they chose to help the poor. It wasn't favoritism.",
+          "words": [
+            {
+              "n": 3,
+              "zh": "大多数人",
+              "en": "most people"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he/she (respectful)"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "选择",
+              "en": "choose"
+            },
+            {
+              "n": 1,
+              "zh": "救济",
+              "en": "support"
+            },
+            {
+              "n": 2,
+              "zh": "苦人",
+              "en": "hard-up person"
+            },
+            {
+              "n": 2,
+              "zh": "穷人",
+              "en": "poor person"
+            },
+            {
+              "n": 1,
+              "zh": "（语气，让话柔和）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "并不",
+              "en": "not"
+            },
+            {
+              "n": 2,
+              "zh": "偏心",
+              "en": "favor"
+            },
+            {
+              "n": 1,
+              "zh": "（语气，加强否定）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "而是看到富翁们、国王们已经很舒服了，",
+          "from": 18.8,
+          "to": 23.47,
+          "thai": "ท่าน เห็น มั๊ย พวก เศรษฐี พวก พระ ราชา อะไร เค้า สบาย แล้ว สงสาร คน ยาก คน จน",
+          "beats": [
+            {
+              "text": "ท่าน",
+              "at": 18.8
+            },
+            {
+              "text": "เห็น",
+              "at": 18.8,
+              "zh": "看到"
+            },
+            {
+              "text": "มั๊ย",
+              "at": 18.8
+            },
+            {
+              "text": "พวก",
+              "at": 18.8
+            },
+            {
+              "text": "เศรษฐี",
+              "at": 19.74,
+              "zh": "富翁们"
+            },
+            {
+              "text": "พวก",
+              "at": 20.44
+            },
+            {
+              "text": "พระ",
+              "at": 20.7,
+              "zh": "国王们"
+            },
+            {
+              "text": "ราชา",
+              "at": 20.9,
+              "zh": "国王们"
+            },
+            {
+              "text": "อะไร",
+              "at": 21.24
+            },
+            {
+              "text": "เค้า",
+              "at": 21.58
+            },
+            {
+              "text": "สบาย",
+              "at": 21.8,
+              "zh": "舒服"
+            },
+            {
+              "text": "แล้ว",
+              "at": 22.24,
+              "zh": "已经"
+            },
+            {
+              "text": "สงสาร",
+              "at": 23.92,
+              "zh": "可怜"
+            },
+            {
+              "text": "คน",
+              "at": 24.2
+            },
+            {
+              "text": "ยาก",
+              "at": 24.42,
+              "zh": "穷人"
+            },
+            {
+              "text": "คน",
+              "at": 24.68
+            },
+            {
+              "text": "จน",
+              "at": 24.98,
+              "zh": "穷人"
+            }
+          ],
+          "en": "They saw that the rich and the kings were already at ease,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "they"
+            },
+            {
+              "n": 1,
+              "zh": "看到",
+              "en": "see"
+            },
+            {
+              "n": 1,
+              "zh": "（语气，征询）",
+              "en": "(question particle)"
+            },
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "富翁",
+              "en": "rich person"
+            },
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 2,
+              "zh": "国王",
+              "en": "king"
+            },
+            {
+              "n": 1,
+              "zh": "之类",
+              "en": "what (and such)"
+            },
+            {
+              "n": 1,
+              "zh": "他们",
+              "en": "they"
+            },
+            {
+              "n": 1,
+              "zh": "舒服",
+              "en": "at ease"
+            },
+            {
+              "n": 1,
+              "zh": "已经",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "可怜",
+              "en": "pity"
+            },
+            {
+              "n": 2,
+              "zh": "苦人",
+              "en": "hard-up person"
+            },
+            {
+              "n": 2,
+              "zh": "穷人",
+              "en": "poor person"
+            }
+          ]
+        },
+        {
+          "text": "所以他可怜穷人",
+          "from": 23.47,
+          "to": 25.28,
+          "thai": "ท่าน เห็น มั๊ย พวก เศรษฐี พวก พระ ราชา อะไร เค้า สบาย แล้ว สงสาร คน ยาก คน จน",
+          "beats": [
+            {
+              "text": "ท่าน",
+              "at": 18.8
+            },
+            {
+              "text": "เห็น",
+              "at": 18.8,
+              "zh": "看到"
+            },
+            {
+              "text": "มั๊ย",
+              "at": 18.8
+            },
+            {
+              "text": "พวก",
+              "at": 18.8
+            },
+            {
+              "text": "เศรษฐี",
+              "at": 19.74,
+              "zh": "富翁们"
+            },
+            {
+              "text": "พวก",
+              "at": 20.44
+            },
+            {
+              "text": "พระ",
+              "at": 20.7,
+              "zh": "国王们"
+            },
+            {
+              "text": "ราชา",
+              "at": 20.9,
+              "zh": "国王们"
+            },
+            {
+              "text": "อะไร",
+              "at": 21.24
+            },
+            {
+              "text": "เค้า",
+              "at": 21.58
+            },
+            {
+              "text": "สบาย",
+              "at": 21.8,
+              "zh": "舒服"
+            },
+            {
+              "text": "แล้ว",
+              "at": 22.24,
+              "zh": "已经"
+            },
+            {
+              "text": "สงสาร",
+              "at": 23.92,
+              "zh": "可怜"
+            },
+            {
+              "text": "คน",
+              "at": 24.2
+            },
+            {
+              "text": "ยาก",
+              "at": 24.42,
+              "zh": "穷人"
+            },
+            {
+              "text": "คน",
+              "at": 24.68
+            },
+            {
+              "text": "จน",
+              "at": 24.98,
+              "zh": "穷人"
+            }
+          ],
+          "en": "so they felt compassion for the poor.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "they"
+            },
+            {
+              "n": 1,
+              "zh": "看到",
+              "en": "see"
+            },
+            {
+              "n": 1,
+              "zh": "（语气，征询）",
+              "en": "(question particle)"
+            },
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "富翁",
+              "en": "rich person"
+            },
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 2,
+              "zh": "国王",
+              "en": "king"
+            },
+            {
+              "n": 1,
+              "zh": "之类",
+              "en": "what (and such)"
+            },
+            {
+              "n": 1,
+              "zh": "他们",
+              "en": "they"
+            },
+            {
+              "n": 1,
+              "zh": "舒服",
+              "en": "at ease"
+            },
+            {
+              "n": 1,
+              "zh": "已经",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "可怜",
+              "en": "pity"
+            },
+            {
+              "n": 2,
+              "zh": "苦人",
+              "en": "hard-up person"
+            },
+            {
+              "n": 2,
+              "zh": "穷人",
+              "en": "poor person"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 16:05–16:31"
     }
   },
   "spans": [
@@ -85088,7 +86257,7 @@
       "roman": "àawk-jàak",
       "zh": "走出",
       "en": "out of",
-      "count": 2,
+      "count": 4,
       "examples": [
         {
           "clip": "62",
@@ -87498,6 +88667,743 @@
           "vowelKey": "e"
         }
       ]
+    },
+    {
+      "thai": "สมัยพุทธกาล",
+      "roman": "",
+      "zh": "佛陀时代",
+      "en": "Buddha's time",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 0
+        },
+        {
+          "clip": "67",
+          "line": 1
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ยาย",
+            "roman": "yaai",
+            "zh": "外婆",
+            "say": true
+          },
+          {
+            "thai": "เล่า",
+            "roman": "lâo",
+            "zh": "讲",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "故事",
+            "say": true
+          },
+          {
+            "thai": "สมัยพุทธกาล",
+            "roman": "sà-mǎi-phút-thá-kaan",
+            "zh": "佛陀时代",
+            "say": true
+          }
+        ],
+        "zh": "外婆讲佛陀时代的事。",
+        "en": "Grandma tells stories from the Buddha's time.",
+        "audio": "33d81eb2cdc1"
+      }
+    },
+    {
+      "thai": "เข้า",
+      "roman": "khâo",
+      "zh": "入",
+      "en": "enter",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 0
+        },
+        {
+          "clip": "67",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เข้า",
+          "say": "เข้า",
+          "roman": "khâo",
+          "initial": "ข",
+          "vowel": "เ◌า",
+          "mark": "้",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "kh",
+            "vowel": "a",
+            "final": "w",
+            "tone": 3
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "ao"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขอ",
+            "roman": "khǎw",
+            "zh": "让我",
+            "say": true
+          },
+          {
+            "thai": "เข้า",
+            "roman": "khâo",
+            "zh": "进去",
+            "say": true
+          },
+          {
+            "thai": "ห้องน้ำ",
+            "roman": "hâwng-náam",
+            "zh": "洗手间",
+            "say": true
+          },
+          {
+            "thai": "หน่อย",
+            "roman": "nòi",
+            "zh": "（语气词，一下）",
+            "say": true
+          }
+        ],
+        "zh": "我想进洗手间一下。",
+        "en": "May I go into the restroom, please?",
+        "audio": "e44eae98e138"
+      }
+    },
+    {
+      "thai": "โปรด",
+      "roman": "pròot",
+      "zh": "救度",
+      "en": "help",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 0
+        },
+        {
+          "clip": "67",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "โปรด",
+          "say": "โปรด",
+          "roman": "pròot",
+          "initial": "ปร",
+          "vowel": "โ◌",
+          "final": "ด",
+          "note": "โ 写在前面却在后面读；ด 尾音读 t",
+          "sound": {
+            "initial": "pr",
+            "vowel": "oo",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "โ is written before the consonant but read after it; ด as a final reads t",
+          "vowelKey": "oo"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ของโปรด",
+            "roman": "khǎwng-pròot",
+            "zh": "最爱吃的",
+            "say": true
+          },
+          {
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
+            "say": true
+          },
+          {
+            "thai": "คือ",
+            "roman": "khuue",
+            "zh": "就是",
+            "say": true
+          },
+          {
+            "thai": "มะม่วง",
+            "roman": "má-mûang",
+            "zh": "芒果",
+            "say": true
+          }
+        ],
+        "zh": "妈妈最爱吃的是芒果。",
+        "en": "Mom's favorite is mango.",
+        "audio": "bba34de934d6"
+      }
+    },
+    {
+      "thai": "คนส่วนใหญ่",
+      "roman": "khon-sùan-yài",
+      "zh": "大多数人",
+      "en": "most people",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "คน",
+          "say": "คน",
+          "roman": "khon",
+          "initial": "ค",
+          "final": "น",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "kh",
+            "vowel": "o",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "ส่วน",
+          "say": "ส่วน",
+          "roman": "sùan",
+          "initial": "ส",
+          "vowel": "◌ว◌",
+          "final": "น",
+          "mark": "่",
+          "note": "ว 当元音读 ua",
+          "sound": {
+            "initial": "s",
+            "vowel": "ua",
+            "final": "n",
+            "tone": 2
+          },
+          "noteEn": "ว as a vowel reads ua",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "ใหญ่",
+          "say": "ใหญ่",
+          "roman": "yài",
+          "initial": "หญ",
+          "vowel": "ใ◌",
+          "mark": "่",
+          "note": "ห 不发音只带声调；ใ 写在前面却在后面读",
+          "sound": {
+            "initial": "y",
+            "vowel": "a",
+            "final": "y",
+            "tone": 2
+          },
+          "noteEn": "ห is silent and only sets the tone; ใ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "คนส่วนใหญ่",
+            "roman": "khon-sùan-yài",
+            "zh": "大多数人",
+            "say": true
+          },
+          {
+            "thai": "ที่นี่",
+            "roman": "thîi-nîi",
+            "zh": "这儿",
+            "say": true
+          },
+          {
+            "thai": "ใส่บาตร",
+            "roman": "sài-bàat",
+            "zh": "布施食物",
+            "say": true
+          },
+          {
+            "thai": "ตอนเช้า",
+            "roman": "tawn-cháao",
+            "zh": "早上",
+            "say": true
+          }
+        ],
+        "zh": "这儿大多数人早上都会给师父布施食物。",
+        "en": "Most people here offer alms food in the morning.",
+        "audio": "2797e0abd313"
+      }
+    },
+    {
+      "thai": "เลือก",
+      "roman": "lûeak",
+      "zh": "选择",
+      "en": "choose",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เลือก",
+          "say": "เลือก",
+          "roman": "lûeak",
+          "initial": "ล",
+          "vowel": "เ◌ือ",
+          "final": "ก",
+          "note": "เ 写在前面却在后面读；ก 尾音读 k",
+          "sound": {
+            "initial": "l",
+            "vowel": "uea",
+            "final": "k",
+            "tone": 3
+          },
+          "noteEn": "เ is written before the consonant but read after it; ก as a final reads k",
+          "vowelKey": "uea"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
+            "say": true
+          },
+          {
+            "thai": "เลือก",
+            "roman": "lûeak",
+            "zh": "挑",
+            "say": true
+          },
+          {
+            "thai": "ผัก",
+            "roman": "phàk",
+            "zh": "菜",
+            "say": true
+          },
+          {
+            "thai": "ที่",
+            "roman": "thîi",
+            "zh": "（在）",
+            "say": true
+          },
+          {
+            "thai": "ตลาด",
+            "roman": "tà-làat",
+            "zh": "市场",
+            "say": true
+          }
+        ],
+        "zh": "妈妈在市场挑菜。",
+        "en": "Mom is picking out vegetables at the market.",
+        "audio": "828e4dbc301d"
+      }
+    },
+    {
+      "thai": "คนยาก",
+      "roman": "khon-yâak",
+      "zh": "苦人",
+      "en": "hard-up person",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 2
+        },
+        {
+          "clip": "67",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "คน",
+          "say": "คน",
+          "roman": "khon",
+          "initial": "ค",
+          "final": "น",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "kh",
+            "vowel": "o",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "ยาก",
+          "say": "ยาก",
+          "roman": "yâak",
+          "initial": "ย",
+          "vowel": "◌า",
+          "final": "ก",
+          "sound": {
+            "initial": "y",
+            "vowel": "aa",
+            "final": "k",
+            "tone": 3
+          },
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "คนจน",
+      "roman": "khon-jon",
+      "zh": "穷人",
+      "en": "poor person",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 2
+        },
+        {
+          "clip": "67",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "คน",
+          "say": "คน",
+          "roman": "khon",
+          "initial": "ค",
+          "final": "น",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "kh",
+            "vowel": "o",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "จน",
+          "say": "จน",
+          "roman": "jon",
+          "initial": "จ",
+          "final": "น",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "j",
+            "vowel": "o",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "แจก",
+            "roman": "jàaek",
+            "zh": "发",
+            "say": true
+          },
+          {
+            "thai": "ข้าว",
+            "roman": "khâao",
+            "zh": "饭",
+            "say": true
+          },
+          {
+            "thai": "คนจน",
+            "roman": "khon-jon",
+            "zh": "穷人",
+            "say": true
+          }
+        ],
+        "zh": "寺里给穷人发饭。",
+        "en": "The temple hands out meals to poor people.",
+        "audio": "2c723eef3737"
+      }
+    },
+    {
+      "thai": "มั๊ย",
+      "roman": "mái",
+      "zh": "（语气，征询）",
+      "en": "(question particle)",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 3
+        },
+        {
+          "clip": "67",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "thai": "เศรษฐี",
+      "roman": "sèet-thǐi",
+      "zh": "富翁",
+      "en": "rich person",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 3
+        },
+        {
+          "clip": "67",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เศรษ",
+          "say": "เสด",
+          "roman": "sèet",
+          "initial": "ศ",
+          "vowel": "เ◌",
+          "final": "ษ",
+          "silent": "ร",
+          "note": "เ 写在前面却在后面读；ร 不发音；ษ 尾音读 t",
+          "sound": {
+            "initial": "s",
+            "vowel": "ee",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "เ is written before the consonant but read after it; ร is silent; ษ as a final reads t",
+          "vowelKey": "ee"
+        },
+        {
+          "thai": "ฐี",
+          "say": "ฐี",
+          "roman": "thǐi",
+          "initial": "ฐ",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 5
+          },
+          "vowelKey": "ii"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เศรษฐี",
+            "roman": "sèet-thǐi",
+            "zh": "富翁",
+            "say": true
+          },
+          {
+            "thai": "มา",
+            "roman": "maa",
+            "zh": "来",
+            "say": true
+          },
+          {
+            "thai": "ทำบุญ",
+            "roman": "tham-bun",
+            "zh": "做功德",
+            "say": true
+          },
+          {
+            "thai": "ที่",
+            "roman": "thîi",
+            "zh": "（在）",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          }
+        ],
+        "zh": "有个富翁来寺里做功德。",
+        "en": "A wealthy man came to make merit at the temple.",
+        "audio": "8bca7c66e67b"
+      }
+    },
+    {
+      "thai": "พระราชา",
+      "roman": "phrá-raa-chaa",
+      "zh": "国王",
+      "en": "king",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 3
+        },
+        {
+          "clip": "67",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "พระ",
+          "say": "พระ",
+          "roman": "phrá",
+          "initial": "พร",
+          "vowel": "◌ะ",
+          "note": "พร 是复辅音",
+          "sound": {
+            "initial": "phr",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "พร is a consonant cluster",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "รา",
+          "say": "รา",
+          "roman": "raa",
+          "initial": "ร",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "r",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ชา",
+          "say": "ชา",
+          "roman": "chaa",
+          "initial": "ช",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "ch",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "สงสาร",
+      "roman": "sǒng-sǎan",
+      "zh": "可怜",
+      "en": "pity",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "67",
+          "line": 3
+        },
+        {
+          "clip": "67",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "สง",
+          "say": "สง",
+          "roman": "sǒng",
+          "initial": "ส",
+          "final": "ง",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "s",
+            "vowel": "o",
+            "final": "ng",
+            "tone": 5
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "สาร",
+          "say": "สาร",
+          "roman": "sǎan",
+          "initial": "ส",
+          "vowel": "◌า",
+          "final": "ร",
+          "note": "尾音 ร 读成 n",
+          "sound": {
+            "initial": "s",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 5
+          },
+          "noteEn": "ร as a final reads n",
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "สงสาร",
+            "roman": "sǒng-sǎan",
+            "zh": "可怜",
+            "say": true
+          },
+          {
+            "thai": "เขา",
+            "roman": "khǎo",
+            "zh": "他",
+            "say": true
+          },
+          {
+            "thai": "ช่วย",
+            "roman": "chûai",
+            "zh": "帮",
+            "say": true
+          },
+          {
+            "thai": "หน่อย",
+            "roman": "nòi",
+            "zh": "（请求，稍微）",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（句末，劝说）",
+            "say": true
+          }
+        ],
+        "zh": "他怪可怜的，帮帮他吧。",
+        "en": "Poor him, please help him out.",
+        "audio": "bdb9be1e6ae7"
+      }
     }
   ],
   "files": [
@@ -87684,6 +89590,10 @@
     [
       "原话/066.mp3",
       146357
+    ],
+    [
+      "原话/067.mp3",
+      226797
     ],
     [
       "读音/กฎ.mp3",
@@ -87886,6 +89796,10 @@
       4076
     ],
     [
+      "读音/ของโปรด.mp3",
+      3596
+    ],
+    [
       "读音/ขอบคุณ.mp3",
       4076
     ],
@@ -87990,12 +89904,24 @@
       3884
     ],
     [
+      "读音/คนชรา.mp3",
+      4748
+    ],
+    [
       "读音/คนดี.mp3",
       3884
     ],
     [
       "读音/คนนี้.mp3",
       3596
+    ],
+    [
+      "读音/คนยาก.mp3",
+      3884
+    ],
+    [
+      "读音/คนส่วนใหญ่.mp3",
+      4844
     ],
     [
       "读音/คนอื่น.mp3",
@@ -89154,6 +91080,14 @@
       3980
     ],
     [
+      "读音/นิโรธ สมาบัติ.mp3",
+      4748
+    ],
+    [
+      "读音/นิโรธสมาบัติ.mp3",
+      4748
+    ],
+    [
       "读音/นิ่ง.mp3",
       2540
     ],
@@ -89494,6 +91428,10 @@
       4748
     ],
     [
+      "读音/พระราชา.mp3",
+      5036
+    ],
+    [
       "读音/พริก.mp3",
       1580
     ],
@@ -89638,11 +91576,19 @@
       2540
     ],
     [
+      "读音/มะม่วง.mp3",
+      3692
+    ],
+    [
       "读音/มัน.mp3",
       2732
     ],
     [
       "读音/มั้ย.mp3",
+      2636
+    ],
+    [
+      "读音/มั๊ย.mp3",
       2636
     ],
     [
@@ -89958,6 +91904,10 @@
       1868
     ],
     [
+      "读音/ลำ เอียง.mp3",
+      4076
+    ],
+    [
       "读音/ลำบาก.mp3",
       3404
     ],
@@ -90110,6 +92060,14 @@
       2348
     ],
     [
+      "读音/สงสาร.mp3",
+      4364
+    ],
+    [
+      "读音/สงเคราะห์.mp3",
+      3596
+    ],
+    [
       "读音/สติ.mp3",
       2636
     ],
@@ -90140,6 +92098,10 @@
     [
       "读音/สมัยนั้น.mp3",
       4556
+    ],
+    [
+      "读音/สมัยพุทธกาล.mp3",
+      6092
     ],
     [
       "读音/สมัยเด็ก.mp3",
@@ -91290,6 +93252,10 @@
       3884
     ],
     [
+      "读音/เลือก.mp3",
+      2252
+    ],
+    [
       "读音/เล่น.mp3",
       2636
     ],
@@ -91308,6 +93274,10 @@
     [
       "读音/เวียน.mp3",
       2924
+    ],
+    [
+      "读音/เศรษฐี.mp3",
+      4364
     ],
     [
       "读音/เศร้า หมอง.mp3",
@@ -91432,6 +93402,10 @@
     [
       "读音/แค่.mp3",
       2828
+    ],
+    [
+      "读音/แจก.mp3",
+      2252
     ],
     [
       "读音/แต่ ละ.mp3",
@@ -91644,6 +93618,10 @@
     [
       "读音/โน้น.mp3",
       3020
+    ],
+    [
+      "读音/โปรด.mp3",
+      2348
     ],
     [
       "读音/โมหะ.mp3",
@@ -92818,6 +94796,10 @@
       2924
     ],
     [
+      "读音/拆读/ชา.mp3",
+      3020
+    ],
+    [
       "读音/拆读/ชาติ.mp3",
       2732
     ],
@@ -92852,6 +94834,10 @@
     [
       "读音/拆读/ฐิ.mp3",
       1580
+    ],
+    [
+      "读音/拆读/ฐี.mp3",
+      2924
     ],
     [
       "读音/拆读/ฒะ.mp3",
@@ -93060,6 +95046,10 @@
     [
       "读音/拆读/นาน.mp3",
       3116
+    ],
+    [
+      "读音/拆读/นิ.mp3",
+      1772
     ],
     [
       "读音/拆读/นิด.mp3",
@@ -93510,6 +95500,10 @@
       3308
     ],
     [
+      "读音/拆读/สง.mp3",
+      3020
+    ],
+    [
       "读音/拆读/สน.mp3",
       3020
     ],
@@ -93543,6 +95537,10 @@
     ],
     [
       "读音/拆读/สา.mp3",
+      3308
+    ],
+    [
+      "读音/拆读/สาร.mp3",
       3308
     ],
     [
@@ -93950,6 +95948,10 @@
       2732
     ],
     [
+      "读音/拆读/เลือก.mp3",
+      2252
+    ],
+    [
       "读音/拆读/เล่น.mp3",
       2636
     ],
@@ -93968,6 +95970,10 @@
     [
       "读音/拆读/เศร้า.mp3",
       2828
+    ],
+    [
+      "读音/拆读/เสด.mp3",
+      2540
     ],
     [
       "读音/拆读/เสื้อ.mp3",
@@ -94008,6 +96014,10 @@
     [
       "读音/拆读/เอา.mp3",
       2540
+    ],
+    [
+      "读音/拆读/เอียง.mp3",
+      2636
     ],
     [
       "读音/拆读/เฮ้ย.mp3",
@@ -94114,6 +96124,10 @@
       2444
     ],
     [
+      "读音/拆读/โปรด.mp3",
+      2348
+    ],
+    [
       "读音/拆读/โม.mp3",
       2732
     ],
@@ -94124,6 +96138,10 @@
     [
       "读音/拆读/โรง.mp3",
       3020
+    ],
+    [
+      "读音/拆读/โรธ.mp3",
+      2540
     ],
     [
       "读音/拆读/โล.mp3",
@@ -94594,6 +96612,10 @@
       6572
     ],
     [
+      "读音/日常/2797e0abd313.mp3",
+      10796
+    ],
+    [
       "读音/日常/2a1463ce3dcf.mp3",
       8780
     ],
@@ -94623,6 +96645,10 @@
     ],
     [
       "读音/日常/2bc35c114fe9.mp3",
+      6668
+    ],
+    [
+      "读音/日常/2c723eef3737.mp3",
       6668
     ],
     [
@@ -94706,6 +96732,10 @@
       6860
     ],
     [
+      "读音/日常/33d81eb2cdc1.mp3",
+      9164
+    ],
+    [
       "读音/日常/3432fcc86cae.mp3",
       5516
     ],
@@ -94738,6 +96768,10 @@
       4940
     ],
     [
+      "读音/日常/38835118e480.mp3",
+      9068
+    ],
+    [
       "读音/日常/3890af0bbcc1.mp3",
       6764
     ],
@@ -94748,6 +96782,10 @@
     [
       "读音/日常/39b79669603c.mp3",
       7436
+    ],
+    [
+      "读音/日常/39caf2c50b69.mp3",
+      8780
     ],
     [
       "读音/日常/3a309f6f0a09.mp3",
@@ -95418,6 +97456,10 @@
       7244
     ],
     [
+      "读音/日常/828e4dbc301d.mp3",
+      6476
+    ],
+    [
       "读音/日常/82a40062b62e.mp3",
       6092
     ],
@@ -95492,6 +97534,10 @@
     [
       "读音/日常/8ba8607ffc93.mp3",
       4940
+    ],
+    [
+      "读音/日常/8bca7c66e67b.mp3",
+      7436
     ],
     [
       "读音/日常/8bdeb77223c2.mp3",
@@ -95830,6 +97876,10 @@
       7052
     ],
     [
+      "读音/日常/b2ab8408d649.mp3",
+      7820
+    ],
+    [
       "读音/日常/b2b5ea292ff2.mp3",
       5516
     ],
@@ -95938,6 +97988,10 @@
       6380
     ],
     [
+      "读音/日常/bba34de934d6.mp3",
+      7916
+    ],
+    [
       "读音/日常/bbe373555f19.mp3",
       6188
     ],
@@ -95952,6 +98006,10 @@
     [
       "读音/日常/bce6ea34dbab.mp3",
       6476
+    ],
+    [
+      "读音/日常/bdb9be1e6ae7.mp3",
+      7340
     ],
     [
       "读音/日常/bddc53737e32.mp3",
@@ -96272,6 +98330,10 @@
     [
       "读音/日常/e42ab77854cf.mp3",
       7340
+    ],
+    [
+      "读音/日常/e44eae98e138.mp3",
+      5996
     ],
     [
       "读音/日常/e588934de363.mp3",
