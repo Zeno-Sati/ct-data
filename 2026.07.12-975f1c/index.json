@@ -12785,6 +12785,126 @@
       }
     },
     {
+      "thai": "ชาติ ต่อ ไป",
+      "roman": "châat tàw pai",
+      "zh": "下一世",
+      "en": "next life",
+      "title": "无效业是已结果的业",
+      "no": 70,
+      "titleEn": "When Kamma Yields Results: Next Life, Later, or Ahosikamma",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "70",
+          "line": 0
+        }
+      ]
+    },
+    {
+      "thai": "อโหสิกรรม",
+      "roman": "à-hǒo-sì-kam",
+      "zh": "无效业",
+      "en": "defunct kamma",
+      "title": "无效业是已结果的业",
+      "no": 70,
+      "titleEn": "When Kamma Yields Results: Next Life, Later, or Ahosikamma",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "70",
+          "line": 3
+        }
+      ]
+    },
+    {
+      "thai": "นาน",
+      "roman": "naan",
+      "zh": "很久",
+      "en": "long time",
+      "title": "无效业是已结果的业",
+      "no": 70,
+      "titleEn": "When Kamma Yields Results: Next Life, Later, or Ahosikamma",
+      "count": 10,
+      "examples": [
+        {
+          "clip": "70",
+          "line": 1
+        },
+        {
+          "clip": "39",
+          "line": 0
+        }
+      ],
+      "kind": "原话词",
+      "detail": {
+        "meaning": "久",
+        "senses": [
+          {
+            "zh": "久",
+            "use": "时间长，常说 นานแล้ว（很久了）、นานมาก"
+          }
+        ],
+        "en": {
+          "meaning": "Describes a long span of time. It is often used after a verb or with แล้ว (already) and มาก (very), as in นานแล้ว (a long time ago) and นานมาก (a very long time).",
+          "senses": [
+            {
+              "en": "long (time)",
+              "use": "Says that a period of time is long, as in นานแล้ว or เกิดซ้ำๆ นาน."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "นาน",
+          "say": "นาน",
+          "roman": "naan",
+          "initial": "น",
+          "vowel": "◌า",
+          "final": "น",
+          "sound": {
+            "initial": "n",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ต้อง",
+            "roman": "tâwng",
+            "zh": "要",
+            "say": true
+          },
+          {
+            "thai": "รอ",
+            "roman": "raw",
+            "zh": "等",
+            "say": true
+          },
+          {
+            "thai": "นาน",
+            "roman": "naan",
+            "zh": "很久",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（疑问）吗",
+            "say": true
+          }
+        ],
+        "zh": "要等很久吗？",
+        "en": "Do I have to wait long?",
+        "audio": "ef41a96e60af"
+      }
+    },
+    {
       "thai": "ความรู้สึกตัว",
       "roman": "khwaam-rúu-sùek-tua",
       "zh": "觉知自己（名词）",
@@ -21759,92 +21879,6 @@
         "zh": "一起去放水灯吧。",
         "en": "Let's go float krathong together.",
         "audio": "026b0cfbb2a3"
-      }
-    },
-    {
-      "thai": "นาน",
-      "roman": "naan",
-      "zh": "久",
-      "en": "long (time)",
-      "title": "",
-      "kind": "原话词",
-      "count": 10,
-      "examples": [
-        {
-          "clip": "39",
-          "line": 0
-        },
-        {
-          "clip": "40",
-          "line": 3
-        }
-      ],
-      "detail": {
-        "meaning": "久",
-        "senses": [
-          {
-            "zh": "久",
-            "use": "时间长，常说 นานแล้ว（很久了）、นานมาก"
-          }
-        ],
-        "en": {
-          "meaning": "Describes a long span of time. It is often used after a verb or with แล้ว (already) and มาก (very), as in นานแล้ว (a long time ago) and นานมาก (a very long time).",
-          "senses": [
-            {
-              "en": "long (time)",
-              "use": "Says that a period of time is long, as in นานแล้ว or เกิดซ้ำๆ นาน."
-            }
-          ],
-          "compare": []
-        }
-      },
-      "parts": [
-        {
-          "thai": "นาน",
-          "say": "นาน",
-          "roman": "naan",
-          "initial": "น",
-          "vowel": "◌า",
-          "final": "น",
-          "sound": {
-            "initial": "n",
-            "vowel": "aa",
-            "final": "n",
-            "tone": 1
-          },
-          "vowelKey": "aa"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ต้อง",
-            "roman": "tâwng",
-            "zh": "要",
-            "say": true
-          },
-          {
-            "thai": "รอ",
-            "roman": "raw",
-            "zh": "等",
-            "say": true
-          },
-          {
-            "thai": "นาน",
-            "roman": "naan",
-            "zh": "很久",
-            "say": true
-          },
-          {
-            "thai": "ไหม",
-            "roman": "mǎi",
-            "zh": "（疑问）吗",
-            "say": true
-          }
-        ],
-        "zh": "要等很久吗？",
-        "en": "Do I have to wait long?",
-        "audio": "ef41a96e60af"
       }
     },
     {
@@ -41988,6 +42022,8 @@
       "หายใจเข้า": 9,
       "ความทุกข์": 20,
       "สงเคราะห์": 1,
+      "ชาติ ต่อ ไป": 8,
+      "อโหสิกรรม": 3,
       "ฝึกมาเยอะ": 3,
       "สัตว์ อื่น": 6,
       "เดิน จงกรม": 24,
@@ -42253,7 +42289,7 @@
       "เค้า": 27,
       "อื่น": 4,
       "หรือ": 7,
-      "ชาติ": 6,
+      "ชาติ": 4,
       "จุฬา": 2,
       "บ้าน": 8,
       "ช่วย": 5,
@@ -42297,6 +42333,7 @@
       "พระ": 29,
       "เคย": 18,
       "ทอง": 2,
+      "นาน": 10,
       "จิต": 112,
       "ขาด": 9,
       "ไม่": 102,
@@ -42324,7 +42361,6 @@
       "การ": 17,
       "บอก": 15,
       "ลอย": 0,
-      "นาน": 10,
       "ฝึก": 14,
       "ลืม": 4,
       "ยาก": 9,
@@ -42380,7 +42416,7 @@
       "ใน": 46,
       "นะ": 312,
       "มี": 130,
-      "ไป": 170,
+      "ไป": 168,
       "มา": 51,
       "ดี": 49,
       "พอ": 24,
@@ -81160,6 +81196,305 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 16:49–17:14"
+    },
+    "70": {
+      "v": 1,
+      "no": 70,
+      "audio": "原话/070.mp3",
+      "length": 26.25,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 17:14–17:40",
+      "lines": [
+        {
+          "text": "另一种是在下一世会结果的业",
+          "from": 0.12,
+          "to": 4.86,
+          "thai": "อีก อัน นึง แล้ว กรรม ที่ ให้ ผล ใน ลำ ดับ ต่อ ไป ใน ใน ชาติ ต่อ ไป",
+          "beats": [
+            {
+              "text": "อีก",
+              "at": 0.19
+            },
+            {
+              "text": "อัน",
+              "at": 0.27
+            },
+            {
+              "text": "นึง",
+              "at": 0.34
+            },
+            {
+              "text": "แล้ว",
+              "at": 0.5
+            },
+            {
+              "text": "กรรม",
+              "at": 0.66
+            },
+            {
+              "text": "ที่",
+              "at": 0.96
+            },
+            {
+              "text": "ให้",
+              "at": 1.16
+            },
+            {
+              "text": "ผล",
+              "at": 1.34
+            },
+            {
+              "text": "ใน",
+              "at": 1.68
+            },
+            {
+              "text": "ลำ",
+              "at": 2.02
+            },
+            {
+              "text": "ดับ",
+              "at": 2.22
+            },
+            {
+              "text": "ต่อ",
+              "at": 2.36
+            },
+            {
+              "text": "ไป",
+              "at": 2.72
+            },
+            {
+              "text": "ใน",
+              "at": 2.86
+            },
+            {
+              "text": "ใน",
+              "at": 3.38
+            },
+            {
+              "text": "ชาติ",
+              "at": 3.9
+            },
+            {
+              "text": "ต่อ",
+              "at": 4.22
+            },
+            {
+              "text": "ไป",
+              "at": 4.4
+            }
+          ],
+          "en": "Another type is kamma that gives results in the next life."
+        },
+        {
+          "text": "有的业是在3世、7世后才结果的，",
+          "from": 6.48,
+          "to": 10.3,
+          "thai": "บาง กรรม ก็ ให้ ผล 3 ชาติ 7 ชาติ ไป แล้ว อะไร เงี้ย บาง กรรม อีก นาน กว่า จะ ให้ ผล",
+          "beats": [
+            {
+              "text": "บาง",
+              "at": 6.48
+            },
+            {
+              "text": "กรรม",
+              "at": 6.62
+            },
+            {
+              "text": "ก็",
+              "at": 7.0
+            },
+            {
+              "text": "ให้",
+              "at": 7.16
+            },
+            {
+              "text": "ผล",
+              "at": 7.36
+            },
+            {
+              "text": "3",
+              "at": 8.28
+            },
+            {
+              "text": "ชาติ",
+              "at": 9.06
+            },
+            {
+              "text": "7",
+              "at": 9.38
+            },
+            {
+              "text": "ชาติ",
+              "at": 9.6
+            },
+            {
+              "text": "ไป",
+              "at": 9.96
+            },
+            {
+              "text": "แล้ว",
+              "at": 10.08
+            },
+            {
+              "text": "อะไร",
+              "at": 10.19
+            },
+            {
+              "text": "เงี้ย",
+              "at": 10.31
+            },
+            {
+              "text": "บาง",
+              "at": 10.42
+            },
+            {
+              "text": "กรรม",
+              "at": 11.46
+            },
+            {
+              "text": "อีก",
+              "at": 11.74
+            },
+            {
+              "text": "นาน",
+              "at": 12.02
+            },
+            {
+              "text": "กว่า",
+              "at": 12.3
+            },
+            {
+              "text": "จะ",
+              "at": 12.5
+            },
+            {
+              "text": "ให้",
+              "at": 12.6
+            },
+            {
+              "text": "ผล",
+              "at": 12.84
+            }
+          ],
+          "en": "Some kamma gives results after 3 or 7 lifetimes,"
+        },
+        {
+          "text": "有的业要很久很久才能结果",
+          "from": 10.3,
+          "to": 13.16,
+          "thai": "บาง กรรม ก็ ให้ ผล 3 ชาติ 7 ชาติ ไป แล้ว อะไร เงี้ย บาง กรรม อีก นาน กว่า จะ ให้ ผล",
+          "beats": [
+            {
+              "text": "บาง",
+              "at": 6.48
+            },
+            {
+              "text": "กรรม",
+              "at": 6.62
+            },
+            {
+              "text": "ก็",
+              "at": 7.0
+            },
+            {
+              "text": "ให้",
+              "at": 7.16
+            },
+            {
+              "text": "ผล",
+              "at": 7.36
+            },
+            {
+              "text": "3",
+              "at": 8.28
+            },
+            {
+              "text": "ชาติ",
+              "at": 9.06
+            },
+            {
+              "text": "7",
+              "at": 9.38
+            },
+            {
+              "text": "ชาติ",
+              "at": 9.6
+            },
+            {
+              "text": "ไป",
+              "at": 9.96
+            },
+            {
+              "text": "แล้ว",
+              "at": 10.08
+            },
+            {
+              "text": "อะไร",
+              "at": 10.19
+            },
+            {
+              "text": "เงี้ย",
+              "at": 10.31
+            },
+            {
+              "text": "บาง",
+              "at": 10.42
+            },
+            {
+              "text": "กรรม",
+              "at": 11.46
+            },
+            {
+              "text": "อีก",
+              "at": 11.74
+            },
+            {
+              "text": "นาน",
+              "at": 12.02
+            },
+            {
+              "text": "กว่า",
+              "at": 12.3
+            },
+            {
+              "text": "จะ",
+              "at": 12.5
+            },
+            {
+              "text": "ให้",
+              "at": 12.6
+            },
+            {
+              "text": "ผล",
+              "at": 12.84
+            }
+          ],
+          "en": "and some kamma takes much longer to give results."
+        },
+        {
+          "text": "有的业终止了，不产生果报，",
+          "from": 13.16,
+          "to": 16.66,
+          "thai": "กรรม บาง อย่าง ยุติ ไป ไม่ ให้ ผล เรียก อโหสิกรรม อโหสิกรรม คือ กรรม ที่ ให้ ผล เสร็จ แล้ว นะ",
+          "en": "Some kamma ends and gives no results,"
+        },
+        {
+          "text": "称为“无效业”（Ahosikamma），",
+          "from": 16.66,
+          "to": 22.05,
+          "thai": "กรรม บาง อย่าง ยุติ ไป ไม่ ให้ ผล เรียก อโหสิกรรม อโหสิกรรม คือ กรรม ที่ ให้ ผล เสร็จ แล้ว นะ",
+          "en": "called Ahosikamma."
+        },
+        {
+          "text": "“无效业”是已经产生完果报的业，",
+          "from": 22.05,
+          "to": 26.36,
+          "thai": "กรรม บาง อย่าง ยุติ ไป ไม่ ให้ ผล เรียก อโหสิกรรม อโหสิกรรม คือ กรรม ที่ ให้ ผล เสร็จ แล้ว นะ",
+          "en": "Ahosikamma is kamma that has finished giving results,"
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 17:14–17:40"
     }
   },
   "spans": [
@@ -91122,6 +91457,10 @@
       215429
     ],
     [
+      "原话/070.mp3",
+      244499
+    ],
+    [
       "读音/กฎ.mp3",
       1292
     ],
@@ -91852,6 +92191,10 @@
     [
       "读音/ชา.mp3",
       3020
+    ],
+    [
+      "读音/ชาติ ต่อ ไป.mp3",
+      4268
     ],
     [
       "读音/ชาติ.mp3",
@@ -94272,6 +94615,10 @@
     [
       "读音/อุปกรณ์.mp3",
       4460
+    ],
+    [
+      "读音/อโหสิกรรม.mp3",
+      3788
     ],
     [
       "读音/อ่ะ.mp3",
