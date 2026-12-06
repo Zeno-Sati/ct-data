@@ -10493,7 +10493,7 @@
       "title": "部分饿鬼能接收功德",
       "no": 62,
       "titleEn": "Hungry Ghosts Don't Know When You Dedicate Merit to Them",
-      "count": 36,
+      "count": 29,
       "examples": [
         {
           "clip": "62",
@@ -10589,7 +10589,7 @@
           },
           {
             "thai": "ใส่บาตร",
-            "roman": "sài-bàat",
+            "roman": "sài bàat",
             "zh": "布施食物",
             "say": true
           },
@@ -12073,6 +12073,10 @@
         {
           "clip": "67",
           "line": 0
+        },
+        {
+          "clip": "68",
+          "line": 0
         }
       ],
       "kind": "法义词",
@@ -12125,6 +12129,7 @@
             "final": "t",
             "tone": 3
           },
+          "noteEn": "โ is written before the consonant but read after it; ธ as a final reads t.",
           "vowelKey": "oo"
         },
         {
@@ -12139,6 +12144,7 @@
             "final": "",
             "tone": 2
           },
+          "noteEn": "Hidden vowel a.",
           "vowelKey": "a"
         },
         {
@@ -12170,6 +12176,7 @@
             "final": "t",
             "tone": 2
           },
+          "noteEn": "ต as a final reads t; ิ is silent",
           "vowelKey": "a"
         }
       ],
@@ -12234,6 +12241,7 @@
             "final": "m",
             "tone": 1
           },
+          "noteEn": "ำ reads am",
           "vowelKey": "am"
         },
         {
@@ -12250,6 +12258,7 @@
             "final": "ng",
             "tone": 1
           },
+          "noteEn": "เ is written before but read after; อ only carries the vowel",
           "vowelKey": "ia"
         }
       ],
@@ -12373,6 +12382,271 @@
         "zh": "明天去帮助老人家。",
         "en": "Tomorrow we're going to help the elderly.",
         "audio": "39caf2c50b69"
+      }
+    },
+    {
+      "thai": "บิณฑบาต",
+      "roman": "bin-thá-bàat",
+      "zh": "托钵",
+      "en": "collect alms",
+      "title": "果报立马就现前",
+      "no": 68,
+      "titleEn": "A Poor Person Offers Alms to an Arahant: The Result Is Immediate",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "68",
+          "line": 0
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "piṇḍapāta",
+        "meaning": "托钵。出家人拿着钵到信众那里接受食物供养，是出家人获取每日饮食的方式。也可以作动词，说出家人去托钵。",
+        "compare": [
+          {
+            "thai": "ใส่บาตร",
+            "roman": "sài bàat",
+            "zh": "供养（食物入钵）",
+            "diff": "บิณฑบาต是出家人去托钵的一方；ใส่บาตร是在家人把食物放进钵里的一方。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "托钵",
+            "use": "比丘持钵外出接受食物供养，如 ไปบิณฑบาต"
+          }
+        ],
+        "en": {
+          "meaning": "บิณฑบาต means to go out with an alms bowl to receive food from lay people. It is how monks and novices get their daily food. It is used as a verb (\"go on alms round\") and also names the practice itself.",
+          "senses": [
+            {
+              "en": "collect alms",
+              "use": "A monk goes out with a bowl to receive food offerings, as in ไปบิณฑบาต."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ใส่บาตร",
+              "en": "put food in the alms bowl",
+              "diff": "บิณฑบาต is what the monk does by going out to receive food, while ใส่บาตร is what the lay person does by placing food into the monk's bowl."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "บิณ",
+          "say": "บิน",
+          "roman": "bin",
+          "initial": "บ",
+          "vowel": "◌ิ",
+          "final": "ณ",
+          "note": "ณ作尾音读n",
+          "sound": {
+            "initial": "b",
+            "vowel": "i",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "ณ as a final reads n",
+          "vowelKey": "i"
+        },
+        {
+          "thai": "ฑ",
+          "say": "ฑะ",
+          "roman": "thá",
+          "initial": "ฑ",
+          "note": "隐藏元音a",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "บาต",
+          "say": "บาต",
+          "roman": "bàat",
+          "initial": "บ",
+          "vowel": "◌า",
+          "final": "ต",
+          "note": "ต作尾音读t",
+          "sound": {
+            "initial": "b",
+            "vowel": "aa",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ต as a final reads t",
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พระ",
+            "roman": "phrá",
+            "zh": "僧人",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "บิณฑบาต",
+            "roman": "bin-thá-bàat",
+            "zh": "托钵",
+            "say": true
+          },
+          {
+            "thai": "ตอนเช้า",
+            "roman": "tawn-cháo",
+            "zh": "早上",
+            "say": true
+          }
+        ],
+        "zh": "僧人早上出去托钵。",
+        "en": "The monks go out on their alms round in the morning.",
+        "audio": "c07174bdb044"
+      }
+    },
+    {
+      "thai": "ใส่ บาตร",
+      "roman": "sài bàat",
+      "zh": "供养",
+      "en": "offer alms",
+      "title": "果报立马就现前",
+      "no": 68,
+      "titleEn": "A Poor Person Offers Alms to an Arahant: The Result Is Immediate",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "68",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ใส่",
+          "say": "ใส่",
+          "roman": "sài",
+          "initial": "ส",
+          "vowel": "ใ◌",
+          "mark": "่",
+          "note": "ใ写在前面却在后面读",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "y",
+            "tone": 2
+          },
+          "noteEn": "ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "บาตร",
+          "say": "บาต",
+          "roman": "bàat",
+          "initial": "บ",
+          "vowel": "◌า",
+          "final": "ต",
+          "silent": "ร",
+          "note": "ร不发音，ต作尾音读t",
+          "sound": {
+            "initial": "b",
+            "vowel": "aa",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ร is silent; ต as a final reads t",
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เช้านี้",
+            "roman": "cháo-níi",
+            "zh": "今天早上",
+            "say": true
+          },
+          {
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "ใส่บาตร",
+            "roman": "sài bàat",
+            "zh": "供养僧人",
+            "say": true
+          }
+        ],
+        "zh": "今天早上妈妈去给师父供饭了。",
+        "en": "This morning Mom went to put food in the monks' alms bowls.",
+        "audio": "8347ae3ef17a"
+      }
+    },
+    {
+      "thai": "พระ อรหันต์",
+      "roman": "phrá à-rá-hǎn",
+      "zh": "阿罗汉",
+      "en": "Arahant",
+      "title": "果报立马就现前",
+      "no": 68,
+      "titleEn": "A Poor Person Offers Alms to an Arahant: The Result Is Immediate",
+      "count": 7,
+      "examples": [
+        {
+          "clip": "68",
+          "line": 1
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ที่วัด",
+            "roman": "thîi-wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "มี",
+            "roman": "mii",
+            "zh": "有",
+            "say": true
+          },
+          {
+            "thai": "รูป",
+            "roman": "rûup",
+            "zh": "像",
+            "say": true
+          },
+          {
+            "thai": "พระอรหันต์",
+            "roman": "phrá à-rá-hǎn",
+            "zh": "阿罗汉",
+            "say": true
+          }
+        ],
+        "zh": "寺里有阿罗汉的像",
+        "en": "There is an image of an arahant at the temple.",
+        "audio": "e65033ccb268"
       }
     },
     {
@@ -41655,6 +41929,7 @@
       "แผ่ ส่วน บุญ": 12,
       "คิด ถึง บ้าน": 3,
       "รับ ส่วน บุญ": 9,
+      "พระ อรหันต์": 14,
       "ที่ แท้ จริง": 3,
       "เพลิด เพลิน": 2,
       "อย่าง เนี้ย": 16,
@@ -41718,6 +41993,8 @@
       "เครื่อง": 3,
       "ครุกรรม": 4,
       "ลำ เอียง": 2,
+      "บิณฑบาต": 1,
+      "ใส่ บาตร": 2,
       "ความสงบ": 8,
       "เรื่อย ๆ": 28,
       "หลวง พ่อ": 16,
@@ -41966,7 +42243,7 @@
       "สงบ": 3,
       "ป่า": 5,
       "หิว": 3,
-      "พระ": 36,
+      "พระ": 29,
       "เคย": 18,
       "จิต": 112,
       "ขาด": 9,
@@ -79791,6 +80068,546 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 16:05–16:31"
+    },
+    "68": {
+      "v": 1,
+      "no": 68,
+      "audio": "原话/068.mp3",
+      "length": 18.64,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 16:31–16:49",
+      "lines": [
+        {
+          "text": "从灭尽定出来后，他就会去到穷人那里托钵，",
+          "from": -0.23,
+          "to": 4.89,
+          "thai": "ออก จาก นิโรธ สมาบัติ มัน ก็ ไม่ จะ ไป บิณฑบาต กับ คน จน ๆ นะ",
+          "beats": [
+            {
+              "text": "ออก",
+              "at": 0.81,
+              "zh": "出来"
+            },
+            {
+              "text": "จาก",
+              "at": 1.05,
+              "zh": "从"
+            },
+            {
+              "text": "นิโรธ",
+              "at": 1.29,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "สมาบัติ",
+              "at": 1.53,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "มัน",
+              "at": 2.19,
+              "zh": "他"
+            },
+            {
+              "text": "ก็",
+              "at": 2.39,
+              "zh": "就"
+            },
+            {
+              "text": "ไม่",
+              "at": 2.61
+            },
+            {
+              "text": "จะ",
+              "at": 2.8,
+              "zh": "会"
+            },
+            {
+              "text": "ไป",
+              "at": 2.99,
+              "zh": "去到"
+            },
+            {
+              "text": "บิณฑบาต",
+              "at": 3.23,
+              "zh": "托钵"
+            },
+            {
+              "text": "กับ",
+              "at": 3.63
+            },
+            {
+              "text": "คน",
+              "at": 4.03,
+              "zh": "穷人"
+            },
+            {
+              "text": "จน",
+              "at": 4.31,
+              "zh": "穷人"
+            },
+            {
+              "text": "ๆ",
+              "at": 4.47
+            },
+            {
+              "text": "นะ",
+              "at": 4.71
+            }
+          ],
+          "en": "After emerging from Nirodha Samapatti, he would go collect alms from the poor,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "出来（从）",
+              "en": "come out of"
+            },
+            {
+              "n": 2,
+              "zh": "灭尽定",
+              "en": "Nirodha Samapatti"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "would"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "托钵",
+              "en": "alms round"
+            },
+            {
+              "n": 1,
+              "zh": "向",
+              "en": "from"
+            },
+            {
+              "n": 3,
+              "zh": "穷人",
+              "en": "poor people"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "当那个穷人供养了从灭尽定里面退出来的阿罗汉，",
+          "from": 8.09,
+          "to": 15.45,
+          "thai": "แล้ว คน จน นั้น ใส่ บาตร กับ พระ อรหันต์ ที่ ท่าน ออก จาก นิโรธ สมาบัติ นะ ผล กรรม ให้ ผล ทัน ที เลย",
+          "beats": [
+            {
+              "text": "แล้ว",
+              "at": 8.09
+            },
+            {
+              "text": "คน",
+              "at": 8.09,
+              "zh": "穷人"
+            },
+            {
+              "text": "จน",
+              "at": 8.19,
+              "zh": "穷人"
+            },
+            {
+              "text": "นั้น",
+              "at": 8.29,
+              "zh": "那个"
+            },
+            {
+              "text": "ใส่",
+              "at": 8.47,
+              "zh": "供养"
+            },
+            {
+              "text": "บาตร",
+              "at": 8.99,
+              "zh": "供养"
+            },
+            {
+              "text": "กับ",
+              "at": 9.35
+            },
+            {
+              "text": "พระ",
+              "at": 11.01,
+              "zh": "阿罗汉"
+            },
+            {
+              "text": "อรหันต์",
+              "at": 11.25,
+              "zh": "阿罗汉"
+            },
+            {
+              "text": "ที่",
+              "at": 12.35
+            },
+            {
+              "text": "ท่าน",
+              "at": 12.61
+            },
+            {
+              "text": "ออก",
+              "at": 12.87,
+              "zh": "退出来"
+            },
+            {
+              "text": "จาก",
+              "at": 13.43,
+              "zh": "从"
+            },
+            {
+              "text": "นิโรธ",
+              "at": 13.63,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "สมาบัติ",
+              "at": 14.07,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "นะ",
+              "at": 14.45
+            },
+            {
+              "text": "ผล",
+              "at": 16.3,
+              "zh": "果报"
+            },
+            {
+              "text": "กรรม",
+              "at": 16.79,
+              "zh": "果报"
+            },
+            {
+              "text": "ให้",
+              "at": 17.03,
+              "zh": "现前"
+            },
+            {
+              "text": "ผล",
+              "at": 17.43,
+              "zh": "现前"
+            },
+            {
+              "text": "ทัน",
+              "at": 17.59,
+              "zh": "立马"
+            },
+            {
+              "text": "ที",
+              "at": 17.83,
+              "zh": "立马"
+            },
+            {
+              "text": "เลย",
+              "at": 17.97,
+              "zh": "就"
+            }
+          ],
+          "en": "When that poor person offers food to the Arahant who emerged from Nirodha Samapatti,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "然后",
+              "en": "then"
+            },
+            {
+              "n": 2,
+              "zh": "穷人",
+              "en": "poor person"
+            },
+            {
+              "n": 1,
+              "zh": "那",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "供养",
+              "en": "offer alms"
+            },
+            {
+              "n": 1,
+              "zh": "向",
+              "en": "to"
+            },
+            {
+              "n": 2,
+              "zh": "阿罗汉",
+              "en": "Arahant"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "who"
+            },
+            {
+              "n": 1,
+              "zh": "他（尊称）",
+              "en": "he (honorific)"
+            },
+            {
+              "n": 2,
+              "zh": "出来（从）",
+              "en": "come out of"
+            },
+            {
+              "n": 2,
+              "zh": "灭尽定",
+              "en": "Nirodha Samapatti"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "果报",
+              "en": "kamma result"
+            },
+            {
+              "n": 2,
+              "zh": "现果",
+              "en": "give result"
+            },
+            {
+              "n": 2,
+              "zh": "立刻",
+              "en": "immediately"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "(emphasis)"
+            }
+          ]
+        },
+        {
+          "text": "果报立马就现前了",
+          "from": 15.45,
+          "to": 18.13,
+          "thai": "แล้ว คน จน นั้น ใส่ บาตร กับ พระ อรหันต์ ที่ ท่าน ออก จาก นิโรธ สมาบัติ นะ ผล กรรม ให้ ผล ทัน ที เลย",
+          "beats": [
+            {
+              "text": "แล้ว",
+              "at": 8.09
+            },
+            {
+              "text": "คน",
+              "at": 8.09,
+              "zh": "穷人"
+            },
+            {
+              "text": "จน",
+              "at": 8.19,
+              "zh": "穷人"
+            },
+            {
+              "text": "นั้น",
+              "at": 8.29,
+              "zh": "那个"
+            },
+            {
+              "text": "ใส่",
+              "at": 8.47,
+              "zh": "供养"
+            },
+            {
+              "text": "บาตร",
+              "at": 8.99,
+              "zh": "供养"
+            },
+            {
+              "text": "กับ",
+              "at": 9.35
+            },
+            {
+              "text": "พระ",
+              "at": 11.01,
+              "zh": "阿罗汉"
+            },
+            {
+              "text": "อรหันต์",
+              "at": 11.25,
+              "zh": "阿罗汉"
+            },
+            {
+              "text": "ที่",
+              "at": 12.35
+            },
+            {
+              "text": "ท่าน",
+              "at": 12.61
+            },
+            {
+              "text": "ออก",
+              "at": 12.87,
+              "zh": "退出来"
+            },
+            {
+              "text": "จาก",
+              "at": 13.43,
+              "zh": "从"
+            },
+            {
+              "text": "นิโรธ",
+              "at": 13.63,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "สมาบัติ",
+              "at": 14.07,
+              "zh": "灭尽定"
+            },
+            {
+              "text": "นะ",
+              "at": 14.45
+            },
+            {
+              "text": "ผล",
+              "at": 16.3,
+              "zh": "果报"
+            },
+            {
+              "text": "กรรม",
+              "at": 16.79,
+              "zh": "果报"
+            },
+            {
+              "text": "ให้",
+              "at": 17.03,
+              "zh": "现前"
+            },
+            {
+              "text": "ผล",
+              "at": 17.43,
+              "zh": "现前"
+            },
+            {
+              "text": "ทัน",
+              "at": 17.59,
+              "zh": "立马"
+            },
+            {
+              "text": "ที",
+              "at": 17.83,
+              "zh": "立马"
+            },
+            {
+              "text": "เลย",
+              "at": 17.97,
+              "zh": "就"
+            }
+          ],
+          "en": "the result of the kamma takes effect immediately.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "然后",
+              "en": "then"
+            },
+            {
+              "n": 2,
+              "zh": "穷人",
+              "en": "poor person"
+            },
+            {
+              "n": 1,
+              "zh": "那",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "供养",
+              "en": "offer alms"
+            },
+            {
+              "n": 1,
+              "zh": "向",
+              "en": "to"
+            },
+            {
+              "n": 2,
+              "zh": "阿罗汉",
+              "en": "Arahant"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "who"
+            },
+            {
+              "n": 1,
+              "zh": "他（尊称）",
+              "en": "he (honorific)"
+            },
+            {
+              "n": 2,
+              "zh": "出来（从）",
+              "en": "come out of"
+            },
+            {
+              "n": 2,
+              "zh": "灭尽定",
+              "en": "Nirodha Samapatti"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "果报",
+              "en": "kamma result"
+            },
+            {
+              "n": 2,
+              "zh": "现果",
+              "en": "give result"
+            },
+            {
+              "n": 2,
+              "zh": "立刻",
+              "en": "immediately"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "(emphasis)"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 16:31–16:49"
     }
   },
   "spans": [
@@ -86257,7 +87074,7 @@
       "roman": "àawk-jàak",
       "zh": "走出",
       "en": "out of",
-      "count": 4,
+      "count": 7,
       "examples": [
         {
           "clip": "62",
@@ -88572,7 +89389,7 @@
       "roman": "than-thii",
       "zh": "立刻",
       "en": "immediately",
-      "count": 2,
+      "count": 4,
       "examples": [
         {
           "clip": "66",
@@ -88931,7 +89748,7 @@
           },
           {
             "thai": "ใส่บาตร",
-            "roman": "sài-bàat",
+            "roman": "sài bàat",
             "zh": "布施食物",
             "say": true
           },
@@ -89071,7 +89888,7 @@
       "roman": "khon-jon",
       "zh": "穷人",
       "en": "poor person",
-      "count": 3,
+      "count": 5,
       "examples": [
         {
           "clip": "67",
@@ -89404,6 +90221,155 @@
         "en": "Poor him, please help him out.",
         "audio": "bdb9be1e6ae7"
       }
+    },
+    {
+      "thai": "คนจนๆ",
+      "roman": "khon-chon-chon",
+      "zh": "穷人",
+      "en": "poor people",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "68",
+          "line": 0
+        }
+      ],
+      "silent": true
+    },
+    {
+      "thai": "ผลกรรม",
+      "roman": "phǒn-kam",
+      "zh": "果报",
+      "en": "kamma result",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "68",
+          "line": 1
+        },
+        {
+          "clip": "68",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ผล",
+          "say": "ผล",
+          "roman": "phǒn",
+          "initial": "ผ",
+          "final": "ล",
+          "note": "隐藏元音o，ล尾音读n",
+          "sound": {
+            "initial": "ph",
+            "vowel": "o",
+            "final": "n",
+            "tone": 5
+          },
+          "noteEn": "hidden vowel o; ล as a final reads n",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "กรรม",
+          "say": "กัม",
+          "roman": "kam",
+          "initial": "ก",
+          "vowel": "◌รร◌",
+          "final": "ม",
+          "note": "รร读a",
+          "sound": {
+            "initial": "k",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "รร reads a",
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "คุณยาย",
+            "roman": "khun-yaai",
+            "zh": "外婆",
+            "say": true
+          },
+          {
+            "thai": "เชื่อ",
+            "roman": "chûea",
+            "zh": "相信",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "（引出内容）",
+            "say": true
+          },
+          {
+            "thai": "ผลกรรม",
+            "roman": "phǒn-kam",
+            "zh": "果报",
+            "say": true
+          }
+        ],
+        "zh": "外婆信因果报应。",
+        "en": "Grandma believes in the results of karma.",
+        "audio": "86e6e85a3569"
+      }
+    },
+    {
+      "thai": "ให้ผล",
+      "roman": "hâi-phǒn",
+      "zh": "现果",
+      "en": "give result",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "68",
+          "line": 1
+        },
+        {
+          "clip": "68",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ให้",
+          "say": "ให้",
+          "roman": "hâi",
+          "initial": "ห",
+          "vowel": "ใ◌",
+          "mark": "้",
+          "note": "ใ写在前面却在后面读",
+          "sound": {
+            "initial": "h",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ผล",
+          "say": "ผล",
+          "roman": "phǒn",
+          "initial": "ผ",
+          "final": "ล",
+          "note": "隐藏元音o，ล尾音读n",
+          "sound": {
+            "initial": "ph",
+            "vowel": "o",
+            "final": "n",
+            "tone": 5
+          },
+          "noteEn": "hidden vowel o; ล as a final reads n",
+          "vowelKey": "o"
+        }
+      ]
     }
   ],
   "files": [
@@ -89594,6 +90560,10 @@
     [
       "原话/067.mp3",
       226797
+    ],
+    [
+      "原话/068.mp3",
+      164787
     ],
     [
       "读音/กฎ.mp3",
@@ -91300,6 +92270,10 @@
       2828
     ],
     [
+      "读音/ผลกรรม.mp3",
+      5228
+    ],
+    [
       "读音/ผลตรวจ.mp3",
       3500
     ],
@@ -91412,6 +92386,10 @@
       4844
     ],
     [
+      "读音/พระ อรหันต์.mp3",
+      4940
+    ],
+    [
       "读音/พระ.mp3",
       1868
     ],
@@ -91430,6 +92408,10 @@
     [
       "读音/พระราชา.mp3",
       5036
+    ],
+    [
+      "读音/พระอรหันต์.mp3",
+      5612
     ],
     [
       "读音/พริก.mp3",
@@ -92932,6 +93914,10 @@
       2924
     ],
     [
+      "读音/เช้านี้.mp3",
+      3692
+    ],
+    [
       "读音/เดิน จงกรม.mp3",
       5036
     ],
@@ -93704,6 +94690,10 @@
       3500
     ],
     [
+      "读音/ใส่ บาตร.mp3",
+      2540
+    ],
+    [
       "读音/ใส่.mp3",
       2636
     ],
@@ -93726,6 +94716,10 @@
     [
       "读音/ให้ข้าว.mp3",
       3884
+    ],
+    [
+      "读音/ให้ผล.mp3",
+      3116
     ],
     [
       "读音/ให้ฟัง.mp3",
@@ -94840,6 +95834,10 @@
       2924
     ],
     [
+      "读音/拆读/ฑะ.mp3",
+      1580
+    ],
+    [
       "读音/拆读/ฒะ.mp3",
       2060
     ],
@@ -95108,12 +96106,20 @@
       3212
     ],
     [
+      "读音/拆读/บาต.mp3",
+      1580
+    ],
+    [
       "读音/拆读/บาน.mp3",
       3212
     ],
     [
       "读音/拆读/บาย.mp3",
       3212
+    ],
+    [
+      "读音/拆读/บิน.mp3",
+      2732
     ],
     [
       "读音/拆读/บุญ.mp3",
@@ -96190,6 +97196,10 @@
     [
       "读音/拆读/ใน.mp3",
       2828
+    ],
+    [
+      "读音/拆读/ใส่.mp3",
+      2636
     ],
     [
       "读音/拆读/ใหญ่.mp3",
@@ -97468,6 +98478,10 @@
       7916
     ],
     [
+      "读音/日常/8347ae3ef17a.mp3",
+      6860
+    ],
+    [
       "读音/日常/8380d84169bd.mp3",
       5996
     ],
@@ -97494,6 +98508,10 @@
     [
       "读音/日常/86c88e42a0cc.mp3",
       6956
+    ],
+    [
+      "读音/日常/86e6e85a3569.mp3",
+      6380
     ],
     [
       "读音/日常/875e62270a7f.mp3",
@@ -98028,6 +99046,10 @@
       6380
     ],
     [
+      "读音/日常/c07174bdb044.mp3",
+      6956
+    ],
+    [
       "读音/日常/c0821e06eb8f.mp3",
       7244
     ],
@@ -98342,6 +99364,10 @@
     [
       "读音/日常/e6319ae65355.mp3",
       9836
+    ],
+    [
+      "读音/日常/e65033ccb268.mp3",
+      7916
     ],
     [
       "读音/日常/e7062e1008ae.mp3",
