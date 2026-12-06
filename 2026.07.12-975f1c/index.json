@@ -11547,7 +11547,7 @@
       "title": "业是区分众生的工具",
       "no": 65,
       "titleEn": "Whatever Kamma You Plant, You Will Receive the Result—Only When Is Uncertain",
-      "count": 73,
+      "count": 72,
       "examples": [
         {
           "clip": "65",
@@ -12647,6 +12647,141 @@
         "zh": "寺里有阿罗汉的像",
         "en": "There is an image of an arahant at the temple.",
         "audio": "e65033ccb268"
+      }
+    },
+    {
+      "thai": "ทำ นา",
+      "roman": "tham naa",
+      "zh": "种田",
+      "en": "farm",
+      "title": "业极快速地结果",
+      "no": 69,
+      "titleEn": "Dirt Turns to Gold: Kamma Yielding Fast Results",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 0
+        }
+      ]
+    },
+    {
+      "thai": "ทอง",
+      "roman": "thawng",
+      "zh": "黄金",
+      "en": "gold",
+      "title": "业极快速地结果",
+      "no": 69,
+      "titleEn": "Dirt Turns to Gold: Kamma Yielding Fast Results",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "thai": "จน",
+      "roman": "jon",
+      "zh": "穷",
+      "en": "poor",
+      "title": "业极快速地结果",
+      "no": 69,
+      "titleEn": "Dirt Turns to Gold: Kamma Yielding Fast Results",
+      "count": 18,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 0
+        },
+        {
+          "clip": "67",
+          "line": 2
+        }
+      ],
+      "kind": "原话词",
+      "detail": {
+        "meaning": "直到",
+        "senses": [
+          {
+            "zh": "直到",
+            "use": "表示动作持续到某个时点或结果，如 จนโต（直到长大）"
+          },
+          {
+            "zh": "穷",
+            "use": "指没钱、贫穷，如 คนจน（穷人）"
+          }
+        ],
+        "en": {
+          "meaning": "จน means \"until\": an action goes on up to a certain point or result. It also means \"poor,\" having little money, and this is a separate meaning of the same spelling.",
+          "senses": [
+            {
+              "en": "until",
+              "use": "An action continues to a point or result, as in จนโต (\"until grown up\")."
+            },
+            {
+              "en": "poor",
+              "use": "Having little money, as in คนจน (\"a poor person\")."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "จน",
+          "say": "จน",
+          "roman": "jon",
+          "initial": "จ",
+          "final": "น",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "j",
+            "vowel": "o",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "รอ",
+            "roman": "raw",
+            "zh": "等",
+            "say": true
+          },
+          {
+            "thai": "จน",
+            "roman": "jon",
+            "zh": "到",
+            "say": true
+          },
+          {
+            "thai": "ฝน",
+            "roman": "fǒn",
+            "zh": "雨",
+            "say": true
+          },
+          {
+            "thai": "หยุด",
+            "roman": "yùt",
+            "zh": "停",
+            "say": true
+          },
+          {
+            "thai": "ก่อน",
+            "roman": "kàwn",
+            "zh": "（先）",
+            "say": true
+          }
+        ],
+        "zh": "先等雨停了再说",
+        "en": "Let's wait until the rain stops first.",
+        "audio": "aa6060d3e2ff"
       }
     },
     {
@@ -21201,107 +21336,6 @@
       }
     },
     {
-      "thai": "จน",
-      "roman": "jon",
-      "zh": "直到",
-      "en": "until",
-      "title": "",
-      "kind": "原话词",
-      "count": 18,
-      "examples": [
-        {
-          "clip": "1",
-          "line": 2
-        },
-        {
-          "clip": "46",
-          "line": 3
-        }
-      ],
-      "detail": {
-        "meaning": "直到",
-        "senses": [
-          {
-            "zh": "直到",
-            "use": "表示动作持续到某个时点或结果，如 จนโต（直到长大）"
-          },
-          {
-            "zh": "穷",
-            "use": "指没钱、贫穷，如 คนจน（穷人）"
-          }
-        ],
-        "en": {
-          "meaning": "จน means \"until\": an action goes on up to a certain point or result. It also means \"poor,\" having little money, and this is a separate meaning of the same spelling.",
-          "senses": [
-            {
-              "en": "until",
-              "use": "An action continues to a point or result, as in จนโต (\"until grown up\")."
-            },
-            {
-              "en": "poor",
-              "use": "Having little money, as in คนจน (\"a poor person\")."
-            }
-          ],
-          "compare": []
-        }
-      },
-      "parts": [
-        {
-          "thai": "จน",
-          "say": "จน",
-          "roman": "jon",
-          "initial": "จ",
-          "final": "น",
-          "note": "隐藏元音 o",
-          "sound": {
-            "initial": "j",
-            "vowel": "o",
-            "final": "n",
-            "tone": 1
-          },
-          "noteEn": "Hidden vowel o.",
-          "vowelKey": "o"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "รอ",
-            "roman": "raw",
-            "zh": "等",
-            "say": true
-          },
-          {
-            "thai": "จน",
-            "roman": "jon",
-            "zh": "到",
-            "say": true
-          },
-          {
-            "thai": "ฝน",
-            "roman": "fǒn",
-            "zh": "雨",
-            "say": true
-          },
-          {
-            "thai": "หยุด",
-            "roman": "yùt",
-            "zh": "停",
-            "say": true
-          },
-          {
-            "thai": "ก่อน",
-            "roman": "kàwn",
-            "zh": "（先）",
-            "say": true
-          }
-        ],
-        "zh": "先等雨停了再说",
-        "en": "Let's wait until the rain stops first.",
-        "audio": "aa6060d3e2ff"
-      }
-    },
-    {
       "thai": "เยอะ",
       "roman": "yóe",
       "zh": "多",
@@ -28407,6 +28441,10 @@
         {
           "clip": "1",
           "line": 0
+        },
+        {
+          "clip": "69",
+          "line": 2
         }
       ],
       "detail": {
@@ -32506,6 +32544,10 @@
         {
           "clip": "27",
           "line": 0
+        },
+        {
+          "clip": "69",
+          "line": 0
         }
       ],
       "detail": {
@@ -36053,6 +36095,10 @@
         {
           "clip": "41",
           "line": 3
+        },
+        {
+          "clip": "69",
+          "line": 0
         }
       ],
       "detail": {
@@ -37558,6 +37604,10 @@
         {
           "clip": "46",
           "line": 0
+        },
+        {
+          "clip": "69",
+          "line": 2
         }
       ],
       "detail": {
@@ -42174,6 +42224,7 @@
       "ผ่าน": 4,
       "อยู่": 81,
       "ชั่ว": 13,
+      "ทำ นา": 2,
       "เห็น": 36,
       "สบาย": 7,
       "แล้ว": 93,
@@ -42245,6 +42296,7 @@
       "หิว": 3,
       "พระ": 29,
       "เคย": 18,
+      "ทอง": 2,
       "จิต": 112,
       "ขาด": 9,
       "ไม่": 102,
@@ -42320,7 +42372,8 @@
       "ผล": 40,
       "คน": 43,
       "ภพ": 5,
-      "ทำ": 73,
+      "ทำ": 72,
+      "จน": 18,
       "ใจ": 35,
       "ก็": 180,
       "จะ": 114,
@@ -42330,7 +42383,6 @@
       "ไป": 170,
       "มา": 51,
       "ดี": 49,
-      "จน": 18,
       "พอ": 24,
       "จำ": 3,
       "คำ": 4,
@@ -80608,6 +80660,506 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 16:31–16:49"
+    },
+    "69": {
+      "v": 1,
+      "no": 69,
+      "audio": "原话/069.mp3",
+      "length": 24.33,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 16:49–17:14",
+      "lines": [
+        {
+          "text": "有一个受雇种田的人，夫妻俩都很穷，",
+          "from": 0.55,
+          "to": 6.91,
+          "thai": "มี คน นึง นะ รับ จ้าง ทำ นา นะ ยาก จน ทั้ง ผัว ทั้ง เมีย ก็ ไป ทำ บุญ กับ พระ สารีบุตร เค้า นะ",
+          "beats": [
+            {
+              "text": "มี",
+              "at": 0.55
+            },
+            {
+              "text": "คน",
+              "at": 0.99
+            },
+            {
+              "text": "นึง",
+              "at": 2.27
+            },
+            {
+              "text": "นะ",
+              "at": 2.43
+            },
+            {
+              "text": "รับ",
+              "at": 2.59
+            },
+            {
+              "text": "จ้าง",
+              "at": 3.13
+            },
+            {
+              "text": "ทำ",
+              "at": 3.39
+            },
+            {
+              "text": "นา",
+              "at": 3.65
+            },
+            {
+              "text": "นะ",
+              "at": 4.37
+            },
+            {
+              "text": "ยาก",
+              "at": 5.09
+            },
+            {
+              "text": "จน",
+              "at": 5.81
+            },
+            {
+              "text": "ทั้ง",
+              "at": 5.99
+            },
+            {
+              "text": "ผัว",
+              "at": 6.19
+            },
+            {
+              "text": "ทั้ง",
+              "at": 6.39
+            },
+            {
+              "text": "เมีย",
+              "at": 6.55
+            },
+            {
+              "text": "ก็",
+              "at": 6.96
+            },
+            {
+              "text": "ไป",
+              "at": 7.37
+            },
+            {
+              "text": "ทำ",
+              "at": 7.55
+            },
+            {
+              "text": "บุญ",
+              "at": 7.79
+            },
+            {
+              "text": "กับ",
+              "at": 8.09
+            },
+            {
+              "text": "พระ",
+              "at": 9.11
+            },
+            {
+              "text": "สารีบุตร",
+              "at": 10.13
+            },
+            {
+              "text": "เค้า",
+              "at": 10.39
+            },
+            {
+              "text": "นะ",
+              "at": 10.52
+            }
+          ],
+          "en": "There was a hired farmer, both husband and wife were very poor,"
+        },
+        {
+          "text": "去供养了舍利弗尊者，",
+          "from": 6.91,
+          "to": 10.65,
+          "thai": "มี คน นึง นะ รับ จ้าง ทำ นา นะ ยาก จน ทั้ง ผัว ทั้ง เมีย ก็ ไป ทำ บุญ กับ พระ สารีบุตร เค้า นะ",
+          "beats": [
+            {
+              "text": "มี",
+              "at": 0.55
+            },
+            {
+              "text": "คน",
+              "at": 0.99
+            },
+            {
+              "text": "นึง",
+              "at": 2.27
+            },
+            {
+              "text": "นะ",
+              "at": 2.43
+            },
+            {
+              "text": "รับ",
+              "at": 2.59
+            },
+            {
+              "text": "จ้าง",
+              "at": 3.13
+            },
+            {
+              "text": "ทำ",
+              "at": 3.39
+            },
+            {
+              "text": "นา",
+              "at": 3.65
+            },
+            {
+              "text": "นะ",
+              "at": 4.37
+            },
+            {
+              "text": "ยาก",
+              "at": 5.09
+            },
+            {
+              "text": "จน",
+              "at": 5.81
+            },
+            {
+              "text": "ทั้ง",
+              "at": 5.99
+            },
+            {
+              "text": "ผัว",
+              "at": 6.19
+            },
+            {
+              "text": "ทั้ง",
+              "at": 6.39
+            },
+            {
+              "text": "เมีย",
+              "at": 6.55
+            },
+            {
+              "text": "ก็",
+              "at": 6.96
+            },
+            {
+              "text": "ไป",
+              "at": 7.37
+            },
+            {
+              "text": "ทำ",
+              "at": 7.55
+            },
+            {
+              "text": "บุญ",
+              "at": 7.79
+            },
+            {
+              "text": "กับ",
+              "at": 8.09
+            },
+            {
+              "text": "พระ",
+              "at": 9.11
+            },
+            {
+              "text": "สารีบุตร",
+              "at": 10.13
+            },
+            {
+              "text": "เค้า",
+              "at": 10.39
+            },
+            {
+              "text": "นะ",
+              "at": 10.52
+            }
+          ],
+          "en": "and they went to make merit with Venerable Sariputta."
+        },
+        {
+          "text": "结果挖出来的土块什么的，变成了金子，",
+          "from": 12.21,
+          "to": 16.61,
+          "thai": "ไอ้ ก้อน ดิน อะไร ที่ ขุด ออก มา นะ มัน กลาย เป็น ทอง คือ ไป ๆ มา ๆ ก็ คือ ไป เจอ เหมือง ทอง แหละ นะ",
+          "beats": [
+            {
+              "text": "ไอ้",
+              "at": 12.21
+            },
+            {
+              "text": "ก้อน",
+              "at": 12.21
+            },
+            {
+              "text": "ดิน",
+              "at": 12.77
+            },
+            {
+              "text": "อะไร",
+              "at": 13.0
+            },
+            {
+              "text": "ที่",
+              "at": 13.24
+            },
+            {
+              "text": "ขุด",
+              "at": 13.47
+            },
+            {
+              "text": "ออก",
+              "at": 13.69
+            },
+            {
+              "text": "มา",
+              "at": 13.87
+            },
+            {
+              "text": "นะ",
+              "at": 13.94
+            },
+            {
+              "text": "มัน",
+              "at": 14.0
+            },
+            {
+              "text": "กลาย",
+              "at": 14.07
+            },
+            {
+              "text": "เป็น",
+              "at": 14.65
+            },
+            {
+              "text": "ทอง",
+              "at": 14.85
+            },
+            {
+              "text": "คือ",
+              "at": 15.65
+            },
+            {
+              "text": "ไป",
+              "at": 16.45
+            },
+            {
+              "text": "ๆ",
+              "at": 16.76
+            },
+            {
+              "text": "มา",
+              "at": 17.07
+            },
+            {
+              "text": "ๆ",
+              "at": 17.29
+            },
+            {
+              "text": "ก็",
+              "at": 17.49
+            },
+            {
+              "text": "คือ",
+              "at": 17.69
+            },
+            {
+              "text": "ไป",
+              "at": 17.85
+            },
+            {
+              "text": "เจอ",
+              "at": 17.95
+            },
+            {
+              "text": "เหมือง",
+              "at": 18.23
+            },
+            {
+              "text": "ทอง",
+              "at": 18.45
+            },
+            {
+              "text": "แหละ",
+              "at": 18.79
+            },
+            {
+              "text": "นะ",
+              "at": 18.92
+            }
+          ],
+          "en": "The clods of earth they dug up turned into gold,"
+        },
+        {
+          "text": "也就是说他找到了黄金",
+          "from": 16.61,
+          "to": 19.05,
+          "thai": "ไอ้ ก้อน ดิน อะไร ที่ ขุด ออก มา นะ มัน กลาย เป็น ทอง คือ ไป ๆ มา ๆ ก็ คือ ไป เจอ เหมือง ทอง แหละ นะ",
+          "beats": [
+            {
+              "text": "ไอ้",
+              "at": 12.21
+            },
+            {
+              "text": "ก้อน",
+              "at": 12.21
+            },
+            {
+              "text": "ดิน",
+              "at": 12.77
+            },
+            {
+              "text": "อะไร",
+              "at": 13.0
+            },
+            {
+              "text": "ที่",
+              "at": 13.24
+            },
+            {
+              "text": "ขุด",
+              "at": 13.47
+            },
+            {
+              "text": "ออก",
+              "at": 13.69
+            },
+            {
+              "text": "มา",
+              "at": 13.87
+            },
+            {
+              "text": "นะ",
+              "at": 13.94
+            },
+            {
+              "text": "มัน",
+              "at": 14.0
+            },
+            {
+              "text": "กลาย",
+              "at": 14.07
+            },
+            {
+              "text": "เป็น",
+              "at": 14.65
+            },
+            {
+              "text": "ทอง",
+              "at": 14.85
+            },
+            {
+              "text": "คือ",
+              "at": 15.65
+            },
+            {
+              "text": "ไป",
+              "at": 16.45
+            },
+            {
+              "text": "ๆ",
+              "at": 16.76
+            },
+            {
+              "text": "มา",
+              "at": 17.07
+            },
+            {
+              "text": "ๆ",
+              "at": 17.29
+            },
+            {
+              "text": "ก็",
+              "at": 17.49
+            },
+            {
+              "text": "คือ",
+              "at": 17.69
+            },
+            {
+              "text": "ไป",
+              "at": 17.85
+            },
+            {
+              "text": "เจอ",
+              "at": 17.95
+            },
+            {
+              "text": "เหมือง",
+              "at": 18.23
+            },
+            {
+              "text": "ทอง",
+              "at": 18.45
+            },
+            {
+              "text": "แหละ",
+              "at": 18.79
+            },
+            {
+              "text": "นะ",
+              "at": 18.92
+            }
+          ],
+          "en": "meaning they had found a gold mine."
+        },
+        {
+          "text": "这就是业极快速地结果了",
+          "from": 21.15,
+          "to": 24.45,
+          "thai": "อัน เนี้ย มัน เป็น กรรม ที่ ให้ ผล รวด เร็ว นะ",
+          "beats": [
+            {
+              "text": "อัน",
+              "at": 21.15
+            },
+            {
+              "text": "เนี้ย",
+              "at": 21.15
+            },
+            {
+              "text": "มัน",
+              "at": 21.15
+            },
+            {
+              "text": "เป็น",
+              "at": 21.15
+            },
+            {
+              "text": "กรรม",
+              "at": 21.23
+            },
+            {
+              "text": "ที่",
+              "at": 21.41
+            },
+            {
+              "text": "ให้",
+              "at": 21.59
+            },
+            {
+              "text": "ผล",
+              "at": 21.77
+            },
+            {
+              "text": "รวด",
+              "at": 21.99
+            },
+            {
+              "text": "เร็ว",
+              "at": 22.17
+            },
+            {
+              "text": "นะ",
+              "at": 23.31
+            }
+          ],
+          "en": "This is kamma giving results very quickly."
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 16:49–17:14"
     }
   },
   "spans": [
@@ -90566,6 +91118,10 @@
       164787
     ],
     [
+      "原话/069.mp3",
+      215429
+    ],
+    [
       "读音/กฎ.mp3",
       1292
     ],
@@ -91768,6 +92324,10 @@
     [
       "读音/ทำ ทาน.mp3",
       3308
+    ],
+    [
+      "读音/ทำ นา.mp3",
+      5324
     ],
     [
       "读音/ทำ บุญ.mp3",
