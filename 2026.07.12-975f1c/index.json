@@ -12948,6 +12948,161 @@
       ]
     },
     {
+      "thai": "เข้าใจ",
+      "roman": "khâo-jai",
+      "zh": "明白",
+      "en": "understand",
+      "title": "明白业努力生善道",
+      "no": 72,
+      "titleEn": "Understanding Kamma Directs Rebirth: Strive for Happy Realms",
+      "count": 9,
+      "examples": [
+        {
+          "clip": "72",
+          "line": 0
+        }
+      ]
+    },
+    {
+      "thai": "จำแนก",
+      "roman": "jam-nàek",
+      "zh": "指导",
+      "en": "direct",
+      "title": "明白业努力生善道",
+      "no": 72,
+      "titleEn": "Understanding Kamma Directs Rebirth: Strive for Happy Realms",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "72",
+          "line": 0
+        }
+      ]
+    },
+    {
+      "thai": "พยายาม",
+      "roman": "phá-yaa-yaam",
+      "zh": "努力",
+      "en": "strive",
+      "title": "明白业努力生善道",
+      "no": 72,
+      "titleEn": "Understanding Kamma Directs Rebirth: Strive for Happy Realms",
+      "count": 13,
+      "examples": [
+        {
+          "clip": "72",
+          "line": 2
+        },
+        {
+          "clip": "3",
+          "line": 2
+        }
+      ],
+      "kind": "原话词",
+      "detail": {
+        "meaning": "努力",
+        "senses": [
+          {
+            "zh": "努力",
+            "use": "尽力去做某事，如 พยายามรู้สึกตัว"
+          }
+        ],
+        "en": {
+          "meaning": "To put effort into doing something and not give up. It is followed by the thing one is trying to do, as in พยายามรู้สึกตัว (try to be aware of oneself).",
+          "senses": [
+            {
+              "en": "try",
+              "use": "Makes an effort to do something, as in พยายามรู้สึกตัว."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "พ",
+          "say": "พะ",
+          "roman": "phá",
+          "initial": "พ",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "ph",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ยา",
+          "say": "ยา",
+          "roman": "yaa",
+          "initial": "ย",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "y",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ยาม",
+          "say": "ยาม",
+          "roman": "yaam",
+          "initial": "ย",
+          "vowel": "◌า",
+          "final": "ม",
+          "sound": {
+            "initial": "y",
+            "vowel": "aa",
+            "final": "m",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พยายาม",
+            "roman": "phá-yaa-yaam",
+            "zh": "尽量",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ทุก",
+            "roman": "thúk",
+            "zh": "每个",
+            "say": true
+          },
+          {
+            "thai": "วันพระ",
+            "roman": "wan-phrá",
+            "zh": "佛日",
+            "say": true
+          }
+        ],
+        "zh": "我尽量每个佛日都去寺里。",
+        "en": "I try to go to the temple on every Buddhist holy day.",
+        "audio": "b34049d1c5c1"
+      }
+    },
+    {
       "thai": "ความรู้สึกตัว",
       "roman": "khwaam-rúu-sùek-tua",
       "zh": "觉知自己（名词）",
@@ -14590,7 +14745,7 @@
       "en": "heart · mind",
       "title": "其他",
       "titleEn": "Other",
-      "count": 35,
+      "count": 26,
       "examples": [
         {
           "clip": "12",
@@ -22314,127 +22469,6 @@
         "zh": "在哪儿上公交车？",
         "en": "Where do I get on the bus?",
         "audio": "fb9b171180cf"
-      }
-    },
-    {
-      "thai": "พยายาม",
-      "roman": "phá-yaa-yaam",
-      "zh": "努力",
-      "en": "try",
-      "title": "",
-      "kind": "原话词",
-      "count": 13,
-      "examples": [
-        {
-          "clip": "3",
-          "line": 2
-        },
-        {
-          "clip": "15",
-          "line": 4
-        }
-      ],
-      "detail": {
-        "meaning": "努力",
-        "senses": [
-          {
-            "zh": "努力",
-            "use": "尽力去做某事，如 พยายามรู้สึกตัว"
-          }
-        ],
-        "en": {
-          "meaning": "To put effort into doing something and not give up. It is followed by the thing one is trying to do, as in พยายามรู้สึกตัว (try to be aware of oneself).",
-          "senses": [
-            {
-              "en": "try",
-              "use": "Makes an effort to do something, as in พยายามรู้สึกตัว."
-            }
-          ],
-          "compare": []
-        }
-      },
-      "parts": [
-        {
-          "thai": "พ",
-          "say": "พะ",
-          "roman": "phá",
-          "initial": "พ",
-          "note": "隐藏元音 a",
-          "sound": {
-            "initial": "ph",
-            "vowel": "a",
-            "final": "",
-            "tone": 4
-          },
-          "noteEn": "Hidden vowel a.",
-          "vowelKey": "a"
-        },
-        {
-          "thai": "ยา",
-          "say": "ยา",
-          "roman": "yaa",
-          "initial": "ย",
-          "vowel": "◌า",
-          "sound": {
-            "initial": "y",
-            "vowel": "aa",
-            "final": "",
-            "tone": 1
-          },
-          "vowelKey": "aa"
-        },
-        {
-          "thai": "ยาม",
-          "say": "ยาม",
-          "roman": "yaam",
-          "initial": "ย",
-          "vowel": "◌า",
-          "final": "ม",
-          "sound": {
-            "initial": "y",
-            "vowel": "aa",
-            "final": "m",
-            "tone": 1
-          },
-          "vowelKey": "aa"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "พยายาม",
-            "roman": "phá-yaa-yaam",
-            "zh": "尽量",
-            "say": true
-          },
-          {
-            "thai": "ไป",
-            "roman": "pai",
-            "zh": "去",
-            "say": true
-          },
-          {
-            "thai": "วัด",
-            "roman": "wát",
-            "zh": "寺里",
-            "say": true
-          },
-          {
-            "thai": "ทุก",
-            "roman": "thúk",
-            "zh": "每个",
-            "say": true
-          },
-          {
-            "thai": "วันพระ",
-            "roman": "wan-phrá",
-            "zh": "佛日",
-            "say": true
-          }
-        ],
-        "zh": "我尽量每个佛日都去寺里。",
-        "en": "I try to go to the temple on every Buddhist holy day.",
-        "audio": "b34049d1c5c1"
       }
     },
     {
@@ -30173,6 +30207,10 @@
       "examples": [
         {
           "clip": "8",
+          "line": 0
+        },
+        {
+          "clip": "72",
           "line": 0
         }
       ],
@@ -42169,6 +42207,8 @@
       "สวย งาม": 2,
       "แสวง หา": 4,
       "เหตุ ผล": 4,
+      "เข้าใจ": 18,
+      "พยายาม": 13,
       "หมาป่า": 2,
       "รู้ สึก": 64,
       "แล้ว ก็": 42,
@@ -42177,7 +42217,6 @@
       "ไม่ ได้": 64,
       "ไม่ใช่": 34,
       "เลี้ยง": 5,
-      "พยายาม": 13,
       "ต่อ ยอด": 6,
       "เรื่อง": 15,
       "คน อื่น": 8,
@@ -42237,6 +42276,7 @@
       "สุคติ": 8,
       "แวด วง": 2,
       "ขอ ขมา": 4,
+      "จำแนก": 2,
       "กิเลส": 29,
       "ปัญญา": 26,
       "ทำ ทาน": 2,
@@ -42456,7 +42496,7 @@
       "ภพ": 5,
       "ทำ": 72,
       "จน": 18,
-      "ใจ": 35,
+      "ใจ": 26,
       "ก็": 180,
       "จะ": 114,
       "ใน": 46,
@@ -82150,6 +82190,236 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 17:40–18:11"
+    },
+    "72": {
+      "v": 1,
+      "no": 72,
+      "audio": "原话/072.mp3",
+      "length": 13.17,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 18:13–18:26",
+      "lines": [
+        {
+          "text": "如果我们明白业在区分不同的众生，",
+          "from": 0.0,
+          "to": 4.26,
+          "thai": "และ ถ้า เรา เข้า ใจ กรรม เป็น เครื่อง จำแนก สัตว์ ว่า เรา จะ ไป เกิด ที่ ไหน อะไร",
+          "beats": [
+            {
+              "text": "และ",
+              "at": 0.0
+            },
+            {
+              "text": "ถ้า",
+              "at": 0.3
+            },
+            {
+              "text": "เรา",
+              "at": 0.6
+            },
+            {
+              "text": "เข้า",
+              "at": 0.72
+            },
+            {
+              "text": "ใจ",
+              "at": 2.0
+            },
+            {
+              "text": "กรรม",
+              "at": 2.3
+            },
+            {
+              "text": "เป็น",
+              "at": 3.82
+            },
+            {
+              "text": "เครื่อง",
+              "at": 4.02
+            },
+            {
+              "text": "จำแนก",
+              "at": 4.24
+            },
+            {
+              "text": "สัตว์",
+              "at": 4.72
+            },
+            {
+              "text": "ว่า",
+              "at": 5.3
+            },
+            {
+              "text": "เรา",
+              "at": 5.46
+            },
+            {
+              "text": "จะ",
+              "at": 5.54
+            },
+            {
+              "text": "ไป",
+              "at": 5.7
+            },
+            {
+              "text": "เกิด",
+              "at": 5.82
+            },
+            {
+              "text": "ที่",
+              "at": 6.16
+            },
+            {
+              "text": "ไหน",
+              "at": 6.38
+            },
+            {
+              "text": "อะไร",
+              "at": 6.68
+            }
+          ],
+          "en": "If you understand that kamma classifies beings,"
+        },
+        {
+          "text": "指导我们去哪里投生，",
+          "from": 4.26,
+          "to": 6.92,
+          "thai": "และ ถ้า เรา เข้า ใจ กรรม เป็น เครื่อง จำแนก สัตว์ ว่า เรา จะ ไป เกิด ที่ ไหน อะไร",
+          "beats": [
+            {
+              "text": "และ",
+              "at": 0.0
+            },
+            {
+              "text": "ถ้า",
+              "at": 0.3
+            },
+            {
+              "text": "เรา",
+              "at": 0.6
+            },
+            {
+              "text": "เข้า",
+              "at": 0.72
+            },
+            {
+              "text": "ใจ",
+              "at": 2.0
+            },
+            {
+              "text": "กรรม",
+              "at": 2.3
+            },
+            {
+              "text": "เป็น",
+              "at": 3.82
+            },
+            {
+              "text": "เครื่อง",
+              "at": 4.02
+            },
+            {
+              "text": "จำแนก",
+              "at": 4.24
+            },
+            {
+              "text": "สัตว์",
+              "at": 4.72
+            },
+            {
+              "text": "ว่า",
+              "at": 5.3
+            },
+            {
+              "text": "เรา",
+              "at": 5.46
+            },
+            {
+              "text": "จะ",
+              "at": 5.54
+            },
+            {
+              "text": "ไป",
+              "at": 5.7
+            },
+            {
+              "text": "เกิด",
+              "at": 5.82
+            },
+            {
+              "text": "ที่",
+              "at": 6.16
+            },
+            {
+              "text": "ไหน",
+              "at": 6.38
+            },
+            {
+              "text": "อะไร",
+              "at": 6.68
+            }
+          ],
+          "en": "determining where you will be born,"
+        },
+        {
+          "text": "我们就要努力地去造那些会在善道出生的业",
+          "from": 9.18,
+          "to": 13.08,
+          "thai": "เรา ก็ พยายาม สร้าง กรรม ที่ จะ เกิด ใน สุคติ เอา ไว้",
+          "beats": [
+            {
+              "text": "เรา",
+              "at": 9.18
+            },
+            {
+              "text": "ก็",
+              "at": 9.18
+            },
+            {
+              "text": "พยายาม",
+              "at": 9.18
+            },
+            {
+              "text": "สร้าง",
+              "at": 9.2
+            },
+            {
+              "text": "กรรม",
+              "at": 9.64
+            },
+            {
+              "text": "ที่",
+              "at": 10.02
+            },
+            {
+              "text": "จะ",
+              "at": 10.24
+            },
+            {
+              "text": "เกิด",
+              "at": 10.38
+            },
+            {
+              "text": "ใน",
+              "at": 10.74
+            },
+            {
+              "text": "สุคติ",
+              "at": 11.68
+            },
+            {
+              "text": "เอา",
+              "at": 12.2
+            },
+            {
+              "text": "ไว้",
+              "at": 12.42
+            }
+          ],
+          "en": "you should try to create kamma to be born in the happy realms."
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 18:13–18:26"
     }
   },
   "spans": [
@@ -90311,19 +90581,6 @@
       }
     },
     {
-      "thai": "จำแนก",
-      "roman": "cam-nâek",
-      "zh": "区分",
-      "en": "distinguish",
-      "count": 1,
-      "examples": [
-        {
-          "clip": "65",
-          "line": 2
-        }
-      ]
-    },
-    {
       "thai": "อันใด",
       "roman": "an-dai",
       "zh": "什么样",
@@ -92118,6 +92375,10 @@
     [
       "原话/071.mp3",
       281258
+    ],
+    [
+      "原话/072.mp3",
+      120310
     ],
     [
       "读音/กฎ.mp3",
