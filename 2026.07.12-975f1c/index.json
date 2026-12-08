@@ -9337,6 +9337,10 @@
         {
           "clip": "58",
           "line": 5
+        },
+        {
+          "clip": "72",
+          "line": 2
         }
       ],
       "kind": "法义词",
@@ -12663,6 +12667,38 @@
           "clip": "69",
           "line": 0
         }
+      ],
+      "parts": [
+        {
+          "thai": "ทำ",
+          "say": "ทำ",
+          "roman": "tham",
+          "initial": "ท",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am，m 当尾音",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "ำ is read am, with m as the final",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "นา",
+          "say": "นา",
+          "roman": "naa",
+          "initial": "น",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "n",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
       ]
     },
     {
@@ -12678,6 +12714,55 @@
         {
           "clip": "69",
           "line": 2
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "黄金，也可指金色或金子做的东西。比如 เหมืองทอง 就是金矿。",
+        "senses": [
+          {
+            "zh": "黄金",
+            "use": "指金子这种贵重金属，如 เหมืองทอง（金矿）"
+          },
+          {
+            "zh": "金色",
+            "use": "指金黄色，如 สีทอง"
+          }
+        ],
+        "en": {
+          "meaning": "ทอง means gold, the precious yellow metal. It can also mean the color gold or something made of gold. In this talk it refers to the actual metal found by digging in the ground.",
+          "senses": [
+            {
+              "en": "gold",
+              "use": "The precious metal itself, as in เหมืองทอง (gold mine)."
+            },
+            {
+              "en": "golden color",
+              "use": "A gold or golden-yellow color, as in สีทอง."
+            },
+            {
+              "en": "gold item",
+              "use": "Something made of gold, such as jewelry."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "ทอง",
+          "say": "ทอง",
+          "roman": "thawng",
+          "initial": "ท",
+          "vowel": "◌อ",
+          "final": "ง",
+          "sound": {
+            "initial": "th",
+            "vowel": "aaw",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "aaw"
         }
       ]
     },
@@ -12798,6 +12883,57 @@
           "clip": "70",
           "line": 0
         }
+      ],
+      "parts": [
+        {
+          "thai": "ชาติ",
+          "say": "ชาติ",
+          "roman": "châat",
+          "initial": "ช",
+          "vowel": "◌า",
+          "final": "ต",
+          "silent": "ิ",
+          "note": "ิ 不发音，ต 作尾音读 t",
+          "sound": {
+            "initial": "ch",
+            "vowel": "aa",
+            "final": "t",
+            "tone": 3
+          },
+          "noteEn": "ิ is silent here; ต as a final reads t",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ต่อ",
+          "say": "ต่อ",
+          "roman": "tàw",
+          "initial": "ต",
+          "vowel": "◌อ",
+          "mark": "่",
+          "sound": {
+            "initial": "t",
+            "vowel": "aaw",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面，在辅音后读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before but read after the consonant",
+          "vowelKey": "ai"
+        }
       ]
     },
     {
@@ -12813,6 +12949,103 @@
         {
           "clip": "70",
           "line": 3
+        },
+        {
+          "clip": "71",
+          "line": 4
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "ahosikamma",
+        "meaning": "无效业，指已经产生完果报、或不会再产生果报的业，业的力量已经用尽。也就是做过的业已经结了果，不再有后续的效力。",
+        "senses": [
+          {
+            "zh": "无效业",
+            "use": "指已经产生完果报、不再起作用的业"
+          },
+          {
+            "zh": "原谅",
+            "use": "口语中说「อโหสิ」，表示放下过节、不再追究，如 ขออโหสิ"
+          }
+        ],
+        "en": {
+          "meaning": "อโหสิกรรม means kamma that has lapsed: it has already given its result, or will never give one, so it has no further power. It is used to say that a past action is finished and can no longer bring consequences. The short form อโหสิ is also used in everyday speech to mean forgiving someone and letting a grievance go.",
+          "senses": [
+            {
+              "en": "lapsed kamma",
+              "use": "Kamma that has already borne its result or will no longer bear any, so its force is spent."
+            },
+            {
+              "en": "forgiveness",
+              "use": "In speech, อโหสิ means letting go of a grudge, as in ขออโหสิ (ask for forgiveness)."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "อ",
+          "say": "อะ",
+          "roman": "à",
+          "initial": "อ",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "โห",
+          "say": "โห",
+          "roman": "hǒo",
+          "initial": "ห",
+          "vowel": "โ◌",
+          "note": "โ 写在前面，在辅音后读",
+          "sound": {
+            "initial": "h",
+            "vowel": "oo",
+            "final": "",
+            "tone": 5
+          },
+          "noteEn": "โ is written before but read after the consonant",
+          "vowelKey": "oo"
+        },
+        {
+          "thai": "สิ",
+          "say": "สิ",
+          "roman": "sì",
+          "initial": "ส",
+          "vowel": "◌ิ",
+          "sound": {
+            "initial": "s",
+            "vowel": "i",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "i"
+        },
+        {
+          "thai": "กรรม",
+          "say": "กรรม",
+          "roman": "kam",
+          "initial": "ก",
+          "vowel": "◌รร◌",
+          "final": "ม",
+          "note": "รร 合起来读短 a",
+          "sound": {
+            "initial": "k",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "รร together read a short a",
+          "vowelKey": "a"
         }
       ]
     },
@@ -12913,7 +13146,43 @@
       "no": 71,
       "titleEn": "Ahosikamma is Kamma That Has Already Yielded Its Result",
       "count": 0,
-      "examples": []
+      "examples": [],
+      "kind": "法义词",
+      "detail": {
+        "pali": "khama",
+        "meaning": "请求原谅、忍让宽恕，多用在认错、请对方原谅的场合。单独少用，常和 ขอ 连着说成 ขอขมา。",
+        "compare": [
+          {
+            "thai": "ขอโทษ",
+            "roman": "khǎw thôot",
+            "zh": "道歉、对不起",
+            "diff": "ขอโทษ 是日常的道歉用语，ขมา 偏正式，带有请求宽恕、化解过失的意味。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "道歉",
+            "use": "为过错请求对方原谅，如 ขอขมา"
+          }
+        ],
+        "en": {
+          "meaning": "ขมา means to ask for pardon or to forgive, and it is rather formal. It is rarely used alone and usually appears as ขอขมา, meaning to apologize and ask for the wrong to be forgiven. It is used when someone admits a fault and asks the other person to let it go.",
+          "senses": [
+            {
+              "en": "apologize",
+              "use": "Asking someone to forgive a wrong you did, as in ขอขมา."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ขอโทษ",
+              "en": "say sorry",
+              "diff": "ขอโทษ is the ordinary everyday word for saying sorry, while ขอขมา is more formal and means asking to be forgiven and to have the offense cleared away."
+            }
+          ]
+        }
+      }
     },
     {
       "thai": "เจ้า กรรม นาย เวร",
@@ -12961,23 +13230,151 @@
           "clip": "72",
           "line": 0
         }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "明白、理解。指对某件事、某个道理看清楚了、弄懂了，后面可以直接接内容，也可以接「ว่า」引出所明白的内容。也常用来表示听懂了别人的话。",
+        "compare": [
+          {
+            "thai": "รู้",
+            "roman": "rúu",
+            "zh": "知道",
+            "diff": "รู้ 是知道、认得，不一定弄懂道理；เข้าใจ 是弄明白了其中的意思或缘由。",
+            "say": true
+          },
+          {
+            "thai": "ทราบ",
+            "roman": "sâap",
+            "zh": "知悉",
+            "diff": "ทราบ 是「知道」的敬语、书面说法，只是得知；เข้าใจ 强调理解明白。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "明白",
+            "use": "理解了道理或事情，如 เข้าใจแล้ว"
+          },
+          {
+            "zh": "理解",
+            "use": "体谅他人的处境或想法，如 เข้าใจเขา"
+          }
+        ],
+        "en": {
+          "meaning": "เข้าใจ means to understand: to see clearly what something means or why it is so. It can be followed directly by the thing understood or by ว่า to introduce what is understood. It is also used for understanding what someone says, or for sympathizing with someone's situation.",
+          "senses": [
+            {
+              "en": "understand",
+              "use": "Grasping the meaning or reason of something, as in เข้าใจแล้ว (I understand now)."
+            },
+            {
+              "en": "empathize",
+              "use": "Understanding another person's situation or feelings, as in เข้าใจเขา."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "รู้",
+              "en": "know",
+              "diff": "รู้ means to know or be aware of something, without necessarily grasping why, while เข้าใจ means the meaning or reason has become clear."
+            },
+            {
+              "thai": "ทราบ",
+              "en": "know (polite)",
+              "diff": "ทราบ is a polite or formal word for knowing, meaning only being informed, while เข้าใจ stresses actually understanding."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "เข้า",
+          "say": "เข้า",
+          "roman": "khâo",
+          "initial": "ข",
+          "vowel": "เ◌า",
+          "mark": "้",
+          "note": "เ 写在前面，在辅音后读",
+          "sound": {
+            "initial": "kh",
+            "vowel": "a",
+            "final": "w",
+            "tone": 3
+          },
+          "noteEn": "เ is written before but read after the consonant",
+          "vowelKey": "ao"
+        },
+        {
+          "thai": "ใจ",
+          "say": "ใจ",
+          "roman": "jai",
+          "initial": "จ",
+          "vowel": "ใ◌",
+          "note": "ใ 写在前面，在辅音后读",
+          "sound": {
+            "initial": "j",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
       ]
     },
     {
       "thai": "จำแนก",
       "roman": "jam-nàek",
       "zh": "指导",
-      "en": "direct",
+      "en": "guide",
       "title": "明白业努力生善道",
       "no": 72,
       "titleEn": "Understanding Kamma Directs Rebirth: Strive for Happy Realms",
       "count": 2,
-      "examples": [
-        {
-          "clip": "72",
-          "line": 0
+      "examples": [],
+      "kind": "法义词",
+      "detail": {
+        "meaning": "区分、分辨、分类，把事物按不同情况分成不同的类别。例如业把众生按好坏分成不同的去处和境遇。这里指「区分」，不是「指导」。",
+        "compare": [
+          {
+            "thai": "แยก",
+            "roman": "yâek",
+            "zh": "分开",
+            "diff": "แยก 是日常说的把东西分开、分离；จำแนก 是按类别、种类来分辨归类，较书面。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "指导",
+            "use": "业决定众生去向，如 กรรมเป็นเครื่องจำแนกสัตว์"
+          },
+          {
+            "zh": "区分",
+            "use": "把事物按类别分开，如 จำแนกประเภท"
+          }
+        ],
+        "en": {
+          "meaning": "จำแนก means to distinguish, sort, or classify things into different kinds. It is a formal word. In this talk kamma is described as what sorts beings into different destinations and conditions, so it means 'to differentiate' and not 'to guide'.",
+          "senses": [
+            {
+              "en": "differentiate",
+              "use": "Sorting beings or things into different kinds, as in กรรมเป็นเครื่องจำแนกสัตว์ (kamma differentiates beings)."
+            },
+            {
+              "en": "classify",
+              "use": "Dividing things into categories, as in จำแนกประเภท."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "แยก",
+              "en": "separate",
+              "diff": "แยก is the everyday word for pulling things apart, while จำแนก is more formal and means sorting according to kind or category."
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "thai": "พยายาม",
@@ -24355,7 +24752,7 @@
           },
           {
             "thai": "ออก",
-            "roman": "àwk",
+            "roman": "àok",
             "zh": "开",
             "say": true
           }
@@ -80802,7 +81199,8 @@
             },
             {
               "text": "คน",
-              "at": 0.99
+              "at": 0.99,
+              "zh": "一个"
             },
             {
               "text": "นึง",
@@ -80814,7 +81212,8 @@
             },
             {
               "text": "รับ",
-              "at": 2.59
+              "at": 2.59,
+              "zh": "受雇"
             },
             {
               "text": "จ้าง",
@@ -80822,11 +81221,13 @@
             },
             {
               "text": "ทำ",
-              "at": 3.39
+              "at": 3.39,
+              "zh": "种田"
             },
             {
               "text": "นา",
-              "at": 3.65
+              "at": 3.65,
+              "zh": "田"
             },
             {
               "text": "นะ",
@@ -80834,11 +81235,13 @@
             },
             {
               "text": "ยาก",
-              "at": 5.09
+              "at": 5.09,
+              "zh": "很穷"
             },
             {
               "text": "จน",
-              "at": 5.81
+              "at": 5.81,
+              "zh": "穷"
             },
             {
               "text": "ทั้ง",
@@ -80846,7 +81249,8 @@
             },
             {
               "text": "ผัว",
-              "at": 6.19
+              "at": 6.19,
+              "zh": "夫妻俩"
             },
             {
               "text": "ทั้ง",
@@ -80862,11 +81266,13 @@
             },
             {
               "text": "ไป",
-              "at": 7.37
+              "at": 7.37,
+              "zh": "去"
             },
             {
               "text": "ทำ",
-              "at": 7.55
+              "at": 7.55,
+              "zh": "供养"
             },
             {
               "text": "บุญ",
@@ -80878,11 +81284,13 @@
             },
             {
               "text": "พระ",
-              "at": 9.11
+              "at": 9.11,
+              "zh": "舍利弗尊者"
             },
             {
               "text": "สารีบุตร",
-              "at": 10.13
+              "at": 10.13,
+              "zh": "舍利弗尊者"
             },
             {
               "text": "เค้า",
@@ -80893,7 +81301,109 @@
               "at": 10.52
             }
           ],
-          "en": "There was a hired farmer, both husband and wife were very poor,"
+          "en": "There was a hired farmer, both husband and wife were very poor,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "一个",
+              "en": "one"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "受雇",
+              "en": "hired"
+            },
+            {
+              "n": 2,
+              "zh": "种田",
+              "en": "farm"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "贫穷",
+              "en": "poor"
+            },
+            {
+              "n": 1,
+              "zh": "既",
+              "en": "both"
+            },
+            {
+              "n": 1,
+              "zh": "丈夫",
+              "en": "husband"
+            },
+            {
+              "n": 1,
+              "zh": "又",
+              "en": "and"
+            },
+            {
+              "n": 1,
+              "zh": "妻子",
+              "en": "wife"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 2,
+              "zh": "做功德",
+              "en": "make merit"
+            },
+            {
+              "n": 1,
+              "zh": "向",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "尊者",
+              "en": "monk"
+            },
+            {
+              "n": 1,
+              "zh": "舍利弗",
+              "en": "Sariputta"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he/she"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         },
         {
           "text": "去供养了舍利弗尊者，",
@@ -80907,7 +81417,8 @@
             },
             {
               "text": "คน",
-              "at": 0.99
+              "at": 0.99,
+              "zh": "一个"
             },
             {
               "text": "นึง",
@@ -80919,7 +81430,8 @@
             },
             {
               "text": "รับ",
-              "at": 2.59
+              "at": 2.59,
+              "zh": "受雇"
             },
             {
               "text": "จ้าง",
@@ -80927,11 +81439,13 @@
             },
             {
               "text": "ทำ",
-              "at": 3.39
+              "at": 3.39,
+              "zh": "种田"
             },
             {
               "text": "นา",
-              "at": 3.65
+              "at": 3.65,
+              "zh": "田"
             },
             {
               "text": "นะ",
@@ -80939,11 +81453,13 @@
             },
             {
               "text": "ยาก",
-              "at": 5.09
+              "at": 5.09,
+              "zh": "很穷"
             },
             {
               "text": "จน",
-              "at": 5.81
+              "at": 5.81,
+              "zh": "穷"
             },
             {
               "text": "ทั้ง",
@@ -80951,7 +81467,8 @@
             },
             {
               "text": "ผัว",
-              "at": 6.19
+              "at": 6.19,
+              "zh": "夫妻俩"
             },
             {
               "text": "ทั้ง",
@@ -80967,11 +81484,13 @@
             },
             {
               "text": "ไป",
-              "at": 7.37
+              "at": 7.37,
+              "zh": "去"
             },
             {
               "text": "ทำ",
-              "at": 7.55
+              "at": 7.55,
+              "zh": "供养"
             },
             {
               "text": "บุญ",
@@ -80983,11 +81502,13 @@
             },
             {
               "text": "พระ",
-              "at": 9.11
+              "at": 9.11,
+              "zh": "舍利弗尊者"
             },
             {
               "text": "สารีบุตร",
-              "at": 10.13
+              "at": 10.13,
+              "zh": "舍利弗尊者"
             },
             {
               "text": "เค้า",
@@ -80998,7 +81519,109 @@
               "at": 10.52
             }
           ],
-          "en": "and they went to make merit with Venerable Sariputta."
+          "en": "and they went to make merit with Venerable Sariputta.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "一个",
+              "en": "one"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "受雇",
+              "en": "hired"
+            },
+            {
+              "n": 2,
+              "zh": "种田",
+              "en": "farm"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "贫穷",
+              "en": "poor"
+            },
+            {
+              "n": 1,
+              "zh": "既",
+              "en": "both"
+            },
+            {
+              "n": 1,
+              "zh": "丈夫",
+              "en": "husband"
+            },
+            {
+              "n": 1,
+              "zh": "又",
+              "en": "and"
+            },
+            {
+              "n": 1,
+              "zh": "妻子",
+              "en": "wife"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 2,
+              "zh": "做功德",
+              "en": "make merit"
+            },
+            {
+              "n": 1,
+              "zh": "向",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "尊者",
+              "en": "monk"
+            },
+            {
+              "n": 1,
+              "zh": "舍利弗",
+              "en": "Sariputta"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he/she"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         },
         {
           "text": "结果挖出来的土块什么的，变成了金子，",
@@ -81012,15 +81635,18 @@
             },
             {
               "text": "ก้อน",
-              "at": 12.21
+              "at": 12.21,
+              "zh": "土块"
             },
             {
               "text": "ดิน",
-              "at": 12.77
+              "at": 12.77,
+              "zh": "土块"
             },
             {
               "text": "อะไร",
-              "at": 13.0
+              "at": 13.0,
+              "zh": "什么"
             },
             {
               "text": "ที่",
@@ -81028,11 +81654,13 @@
             },
             {
               "text": "ขุด",
-              "at": 13.47
+              "at": 13.47,
+              "zh": "挖"
             },
             {
               "text": "ออก",
-              "at": 13.69
+              "at": 13.69,
+              "zh": "出来"
             },
             {
               "text": "มา",
@@ -81048,7 +81676,8 @@
             },
             {
               "text": "กลาย",
-              "at": 14.07
+              "at": 14.07,
+              "zh": "变成"
             },
             {
               "text": "เป็น",
@@ -81056,7 +81685,8 @@
             },
             {
               "text": "ทอง",
-              "at": 14.85
+              "at": 14.85,
+              "zh": "金子"
             },
             {
               "text": "คือ",
@@ -81092,15 +81722,18 @@
             },
             {
               "text": "เจอ",
-              "at": 17.95
+              "at": 17.95,
+              "zh": "找到"
             },
             {
               "text": "เหมือง",
-              "at": 18.23
+              "at": 18.23,
+              "zh": "黄金"
             },
             {
               "text": "ทอง",
-              "at": 18.45
+              "at": 18.45,
+              "zh": "黄金"
             },
             {
               "text": "แหละ",
@@ -81111,7 +81744,99 @@
               "at": 18.92
             }
           ],
-          "en": "The clods of earth they dug up turned into gold,"
+          "en": "The clods of earth they dug up turned into gold,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "那个",
+              "en": "(prefix)"
+            },
+            {
+              "n": 2,
+              "zh": "土块",
+              "en": "clod of earth"
+            },
+            {
+              "n": 1,
+              "zh": "什么",
+              "en": "what"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "挖",
+              "en": "dig"
+            },
+            {
+              "n": 1,
+              "zh": "出",
+              "en": "out"
+            },
+            {
+              "n": 1,
+              "zh": "来",
+              "en": "come"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "变成",
+              "en": "turn into"
+            },
+            {
+              "n": 1,
+              "zh": "金子",
+              "en": "gold"
+            },
+            {
+              "n": 1,
+              "zh": "就是",
+              "en": "namely"
+            },
+            {
+              "n": 4,
+              "zh": "到头来",
+              "en": "eventually"
+            },
+            {
+              "n": 2,
+              "zh": "也就是",
+              "en": "that is"
+            },
+            {
+              "n": 2,
+              "zh": "碰到",
+              "en": "come across"
+            },
+            {
+              "n": 2,
+              "zh": "金矿",
+              "en": "gold mine"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         },
         {
           "text": "也就是说他找到了黄金",
@@ -81125,15 +81850,18 @@
             },
             {
               "text": "ก้อน",
-              "at": 12.21
+              "at": 12.21,
+              "zh": "土块"
             },
             {
               "text": "ดิน",
-              "at": 12.77
+              "at": 12.77,
+              "zh": "土块"
             },
             {
               "text": "อะไร",
-              "at": 13.0
+              "at": 13.0,
+              "zh": "什么"
             },
             {
               "text": "ที่",
@@ -81141,11 +81869,13 @@
             },
             {
               "text": "ขุด",
-              "at": 13.47
+              "at": 13.47,
+              "zh": "挖"
             },
             {
               "text": "ออก",
-              "at": 13.69
+              "at": 13.69,
+              "zh": "出来"
             },
             {
               "text": "มา",
@@ -81161,7 +81891,8 @@
             },
             {
               "text": "กลาย",
-              "at": 14.07
+              "at": 14.07,
+              "zh": "变成"
             },
             {
               "text": "เป็น",
@@ -81169,7 +81900,8 @@
             },
             {
               "text": "ทอง",
-              "at": 14.85
+              "at": 14.85,
+              "zh": "金子"
             },
             {
               "text": "คือ",
@@ -81205,15 +81937,18 @@
             },
             {
               "text": "เจอ",
-              "at": 17.95
+              "at": 17.95,
+              "zh": "找到"
             },
             {
               "text": "เหมือง",
-              "at": 18.23
+              "at": 18.23,
+              "zh": "黄金"
             },
             {
               "text": "ทอง",
-              "at": 18.45
+              "at": 18.45,
+              "zh": "黄金"
             },
             {
               "text": "แหละ",
@@ -81224,7 +81959,99 @@
               "at": 18.92
             }
           ],
-          "en": "meaning they had found a gold mine."
+          "en": "meaning they had found a gold mine.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "那个",
+              "en": "(prefix)"
+            },
+            {
+              "n": 2,
+              "zh": "土块",
+              "en": "clod of earth"
+            },
+            {
+              "n": 1,
+              "zh": "什么",
+              "en": "what"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "挖",
+              "en": "dig"
+            },
+            {
+              "n": 1,
+              "zh": "出",
+              "en": "out"
+            },
+            {
+              "n": 1,
+              "zh": "来",
+              "en": "come"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "变成",
+              "en": "turn into"
+            },
+            {
+              "n": 1,
+              "zh": "金子",
+              "en": "gold"
+            },
+            {
+              "n": 1,
+              "zh": "就是",
+              "en": "namely"
+            },
+            {
+              "n": 4,
+              "zh": "到头来",
+              "en": "eventually"
+            },
+            {
+              "n": 2,
+              "zh": "也就是",
+              "en": "that is"
+            },
+            {
+              "n": 2,
+              "zh": "碰到",
+              "en": "come across"
+            },
+            {
+              "n": 2,
+              "zh": "金矿",
+              "en": "gold mine"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         },
         {
           "text": "这就是业极快速地结果了",
@@ -81250,7 +82077,8 @@
             },
             {
               "text": "กรรม",
-              "at": 21.23
+              "at": 21.23,
+              "zh": "业"
             },
             {
               "text": "ที่",
@@ -81262,22 +82090,67 @@
             },
             {
               "text": "ผล",
-              "at": 21.77
+              "at": 21.77,
+              "zh": "结果"
             },
             {
               "text": "รวด",
-              "at": 21.99
+              "at": 21.99,
+              "zh": "极快速"
             },
             {
               "text": "เร็ว",
-              "at": 22.17
+              "at": 22.17,
+              "zh": "极快速"
             },
             {
               "text": "นะ",
               "at": 23.31
             }
           ],
-          "en": "This is kamma giving results very quickly."
+          "en": "This is kamma giving results very quickly.",
+          "words": [
+            {
+              "n": 2,
+              "zh": "这个",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "（的，连接）",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            },
+            {
+              "n": 2,
+              "zh": "迅速",
+              "en": "quick"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         }
       ],
       "splitChecked": true,
@@ -81298,7 +82171,8 @@
           "beats": [
             {
               "text": "อีก",
-              "at": 0.19
+              "at": 0.19,
+              "zh": "另"
             },
             {
               "text": "อัน",
@@ -81306,7 +82180,8 @@
             },
             {
               "text": "นึง",
-              "at": 0.34
+              "at": 0.34,
+              "zh": "一种"
             },
             {
               "text": "แล้ว",
@@ -81314,7 +82189,8 @@
             },
             {
               "text": "กรรม",
-              "at": 0.66
+              "at": 0.66,
+              "zh": "业"
             },
             {
               "text": "ที่",
@@ -81326,7 +82202,8 @@
             },
             {
               "text": "ผล",
-              "at": 1.34
+              "at": 1.34,
+              "zh": "结果"
             },
             {
               "text": "ใน",
@@ -81354,22 +82231,77 @@
             },
             {
               "text": "ใน",
-              "at": 3.38
+              "at": 3.38,
+              "zh": "在"
             },
             {
               "text": "ชาติ",
-              "at": 3.9
+              "at": 3.9,
+              "zh": "世"
             },
             {
               "text": "ต่อ",
-              "at": 4.22
+              "at": 4.22,
+              "zh": "下一"
             },
             {
               "text": "ไป",
               "at": 4.4
             }
           ],
-          "en": "Another type is kamma that gives results in the next life."
+          "en": "Another type is kamma that gives results in the next life.",
+          "words": [
+            {
+              "n": 3,
+              "zh": "另一个",
+              "en": "another one"
+            },
+            {
+              "n": 1,
+              "zh": "然后",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "（的，连接）",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "in"
+            },
+            {
+              "n": 4,
+              "zh": "下一个",
+              "en": "next"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "in"
+            },
+            {
+              "n": 1,
+              "zh": "（重复）在",
+              "en": "in (repeated)"
+            },
+            {
+              "n": 3,
+              "zh": "下一世",
+              "en": "next life"
+            }
+          ]
         },
         {
           "text": "有的业是在3世、7世后才结果的，",
@@ -81379,11 +82311,13 @@
           "beats": [
             {
               "text": "บาง",
-              "at": 6.48
+              "at": 6.48,
+              "zh": "有的"
             },
             {
               "text": "กรรม",
-              "at": 6.62
+              "at": 6.62,
+              "zh": "业"
             },
             {
               "text": "ก็",
@@ -81395,23 +82329,28 @@
             },
             {
               "text": "ผล",
-              "at": 7.36
+              "at": 7.36,
+              "zh": "结果"
             },
             {
               "text": "3",
-              "at": 8.28
+              "at": 8.28,
+              "zh": "3"
             },
             {
               "text": "ชาติ",
-              "at": 9.06
+              "at": 9.06,
+              "zh": "世"
             },
             {
               "text": "7",
-              "at": 9.38
+              "at": 9.38,
+              "zh": "7"
             },
             {
               "text": "ชาติ",
-              "at": 9.6
+              "at": 9.6,
+              "zh": "世"
             },
             {
               "text": "ไป",
@@ -81431,11 +82370,13 @@
             },
             {
               "text": "บาง",
-              "at": 10.42
+              "at": 10.42,
+              "zh": "有的"
             },
             {
               "text": "กรรม",
-              "at": 11.46
+              "at": 11.46,
+              "zh": "业"
             },
             {
               "text": "อีก",
@@ -81443,15 +82384,18 @@
             },
             {
               "text": "นาน",
-              "at": 12.02
+              "at": 12.02,
+              "zh": "很久很久"
             },
             {
               "text": "กว่า",
-              "at": 12.3
+              "at": 12.3,
+              "zh": "才"
             },
             {
               "text": "จะ",
-              "at": 12.5
+              "at": 12.5,
+              "zh": "能"
             },
             {
               "text": "ให้",
@@ -81459,10 +82403,93 @@
             },
             {
               "text": "ผล",
-              "at": 12.84
+              "at": 12.84,
+              "zh": "结果"
             }
           ],
-          "en": "Some kamma gives results after 3 or 7 lifetimes,"
+          "en": "Some kamma gives results after 3 or 7 lifetimes,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "有的",
+              "en": "some"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            },
+            {
+              "n": 1,
+              "zh": "3",
+              "en": "3"
+            },
+            {
+              "n": 1,
+              "zh": "世",
+              "en": "life"
+            },
+            {
+              "n": 1,
+              "zh": "7",
+              "en": "7"
+            },
+            {
+              "n": 1,
+              "zh": "世",
+              "en": "life"
+            },
+            {
+              "n": 1,
+              "zh": "过去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "之后",
+              "en": "already"
+            },
+            {
+              "n": 2,
+              "zh": "之类的",
+              "en": "and so on"
+            },
+            {
+              "n": 1,
+              "zh": "有的",
+              "en": "some"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 2,
+              "zh": "还要很久",
+              "en": "still long"
+            },
+            {
+              "n": 2,
+              "zh": "等到才",
+              "en": "before"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            }
+          ]
         },
         {
           "text": "有的业要很久很久才能结果",
@@ -81472,11 +82499,13 @@
           "beats": [
             {
               "text": "บาง",
-              "at": 6.48
+              "at": 6.48,
+              "zh": "有的"
             },
             {
               "text": "กรรม",
-              "at": 6.62
+              "at": 6.62,
+              "zh": "业"
             },
             {
               "text": "ก็",
@@ -81488,23 +82517,28 @@
             },
             {
               "text": "ผล",
-              "at": 7.36
+              "at": 7.36,
+              "zh": "结果"
             },
             {
               "text": "3",
-              "at": 8.28
+              "at": 8.28,
+              "zh": "3"
             },
             {
               "text": "ชาติ",
-              "at": 9.06
+              "at": 9.06,
+              "zh": "世"
             },
             {
               "text": "7",
-              "at": 9.38
+              "at": 9.38,
+              "zh": "7"
             },
             {
               "text": "ชาติ",
-              "at": 9.6
+              "at": 9.6,
+              "zh": "世"
             },
             {
               "text": "ไป",
@@ -81524,11 +82558,13 @@
             },
             {
               "text": "บาง",
-              "at": 10.42
+              "at": 10.42,
+              "zh": "有的"
             },
             {
               "text": "กรรม",
-              "at": 11.46
+              "at": 11.46,
+              "zh": "业"
             },
             {
               "text": "อีก",
@@ -81536,15 +82572,18 @@
             },
             {
               "text": "นาน",
-              "at": 12.02
+              "at": 12.02,
+              "zh": "很久很久"
             },
             {
               "text": "กว่า",
-              "at": 12.3
+              "at": 12.3,
+              "zh": "才"
             },
             {
               "text": "จะ",
-              "at": 12.5
+              "at": 12.5,
+              "zh": "能"
             },
             {
               "text": "ให้",
@@ -81552,31 +82591,360 @@
             },
             {
               "text": "ผล",
-              "at": 12.84
+              "at": 12.84,
+              "zh": "结果"
             }
           ],
-          "en": "and some kamma takes much longer to give results."
+          "en": "and some kamma takes much longer to give results.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "有的",
+              "en": "some"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            },
+            {
+              "n": 1,
+              "zh": "3",
+              "en": "3"
+            },
+            {
+              "n": 1,
+              "zh": "世",
+              "en": "life"
+            },
+            {
+              "n": 1,
+              "zh": "7",
+              "en": "7"
+            },
+            {
+              "n": 1,
+              "zh": "世",
+              "en": "life"
+            },
+            {
+              "n": 1,
+              "zh": "过去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "之后",
+              "en": "already"
+            },
+            {
+              "n": 2,
+              "zh": "之类的",
+              "en": "and so on"
+            },
+            {
+              "n": 1,
+              "zh": "有的",
+              "en": "some"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 2,
+              "zh": "还要很久",
+              "en": "still long"
+            },
+            {
+              "n": 2,
+              "zh": "等到才",
+              "en": "before"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            }
+          ]
         },
         {
           "text": "有的业终止了，不产生果报，",
           "from": 13.16,
           "to": 16.66,
           "thai": "กรรม บาง อย่าง ยุติ ไป ไม่ ให้ ผล เรียก อโหสิกรรม อโหสิกรรม คือ กรรม ที่ ให้ ผล เสร็จ แล้ว นะ",
-          "en": "Some kamma ends and gives no results,"
+          "en": "Some kamma ends and gives no results,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 2,
+              "zh": "有的",
+              "en": "some kind"
+            },
+            {
+              "n": 1,
+              "zh": "终止",
+              "en": "end"
+            },
+            {
+              "n": 1,
+              "zh": "掉",
+              "en": "away"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            },
+            {
+              "n": 1,
+              "zh": "称为",
+              "en": "call"
+            },
+            {
+              "n": 1,
+              "zh": "无效业",
+              "en": "Ahosikamma"
+            },
+            {
+              "n": 1,
+              "zh": "无效业",
+              "en": "Ahosikamma"
+            },
+            {
+              "n": 1,
+              "zh": "就是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "（的，连接）",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            },
+            {
+              "n": 1,
+              "zh": "完",
+              "en": "finish"
+            },
+            {
+              "n": 1,
+              "zh": "已经",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         },
         {
           "text": "称为“无效业”（Ahosikamma），",
           "from": 16.66,
           "to": 22.05,
           "thai": "กรรม บาง อย่าง ยุติ ไป ไม่ ให้ ผล เรียก อโหสิกรรม อโหสิกรรม คือ กรรม ที่ ให้ ผล เสร็จ แล้ว นะ",
-          "en": "called Ahosikamma."
+          "en": "called Ahosikamma.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 2,
+              "zh": "有的",
+              "en": "some kind"
+            },
+            {
+              "n": 1,
+              "zh": "终止",
+              "en": "end"
+            },
+            {
+              "n": 1,
+              "zh": "掉",
+              "en": "away"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            },
+            {
+              "n": 1,
+              "zh": "称为",
+              "en": "call"
+            },
+            {
+              "n": 1,
+              "zh": "无效业",
+              "en": "Ahosikamma"
+            },
+            {
+              "n": 1,
+              "zh": "无效业",
+              "en": "Ahosikamma"
+            },
+            {
+              "n": 1,
+              "zh": "就是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "（的，连接）",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            },
+            {
+              "n": 1,
+              "zh": "完",
+              "en": "finish"
+            },
+            {
+              "n": 1,
+              "zh": "已经",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         },
         {
           "text": "“无效业”是已经产生完果报的业，",
           "from": 22.05,
           "to": 26.36,
           "thai": "กรรม บาง อย่าง ยุติ ไป ไม่ ให้ ผล เรียก อโหสิกรรม อโหสิกรรม คือ กรรม ที่ ให้ ผล เสร็จ แล้ว นะ",
-          "en": "Ahosikamma is kamma that has finished giving results,"
+          "en": "Ahosikamma is kamma that has finished giving results,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 2,
+              "zh": "有的",
+              "en": "some kind"
+            },
+            {
+              "n": 1,
+              "zh": "终止",
+              "en": "end"
+            },
+            {
+              "n": 1,
+              "zh": "掉",
+              "en": "away"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            },
+            {
+              "n": 1,
+              "zh": "称为",
+              "en": "call"
+            },
+            {
+              "n": 1,
+              "zh": "无效业",
+              "en": "Ahosikamma"
+            },
+            {
+              "n": 1,
+              "zh": "无效业",
+              "en": "Ahosikamma"
+            },
+            {
+              "n": 1,
+              "zh": "就是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "（的，连接）",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give results"
+            },
+            {
+              "n": 1,
+              "zh": "完",
+              "en": "finish"
+            },
+            {
+              "n": 1,
+              "zh": "已经",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         }
       ],
       "splitChecked": true,
@@ -81597,7 +82965,8 @@
           "beats": [
             {
               "text": "ไม่",
-              "at": 0.11
+              "at": 0.11,
+              "zh": "不"
             },
             {
               "text": "ใช่",
@@ -81609,19 +82978,23 @@
             },
             {
               "text": "ตี",
-              "at": 0.47
+              "at": 0.47,
+              "zh": "敲"
             },
             {
               "text": "หัว",
-              "at": 0.79
+              "at": 0.79,
+              "zh": "头"
             },
             {
               "text": "ใคร",
-              "at": 1.01
+              "at": 1.01,
+              "zh": "谁"
             },
             {
               "text": "แล้ว",
-              "at": 1.39
+              "at": 1.39,
+              "zh": "然后"
             },
             {
               "text": "ก็",
@@ -81629,11 +83002,13 @@
             },
             {
               "text": "ไป",
-              "at": 1.73
+              "at": 1.73,
+              "zh": "去"
             },
             {
               "text": "ขอ",
-              "at": 1.89
+              "at": 1.89,
+              "zh": "求"
             },
             {
               "text": "ขมา",
@@ -81641,11 +83016,13 @@
             },
             {
               "text": "ขอ",
-              "at": 3.01
+              "at": 3.01,
+              "zh": "求"
             },
             {
               "text": "อโหสิ",
-              "at": 4.05
+              "at": 4.05,
+              "zh": "原谅"
             },
             {
               "text": "สิ",
@@ -81664,7 +83041,69 @@
               "at": 7.04
             }
           ],
-          "en": "It's not like you hit someone on the head and then go apologize and ask for forgiveness,"
+          "en": "It's not like you hit someone on the head and then go apologize and ask for forgiveness,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "不是",
+              "en": "is not"
+            },
+            {
+              "n": 1,
+              "zh": "想要",
+              "en": "want"
+            },
+            {
+              "n": 1,
+              "zh": "敲",
+              "en": "hit"
+            },
+            {
+              "n": 1,
+              "zh": "头",
+              "en": "head"
+            },
+            {
+              "n": 1,
+              "zh": "谁",
+              "en": "someone"
+            },
+            {
+              "n": 2,
+              "zh": "然后",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 2,
+              "zh": "道歉",
+              "en": "apologize"
+            },
+            {
+              "n": 2,
+              "zh": "求原谅",
+              "en": "ask forgiveness"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "是吗",
+              "en": "right"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         },
         {
           "text": "说这个人是冤亲债主，去跟他求忏悔，",
@@ -81674,7 +83113,8 @@
           "beats": [
             {
               "text": "ไป",
-              "at": 7.79
+              "at": 7.79,
+              "zh": "去"
             },
             {
               "text": "หา",
@@ -81682,11 +83122,13 @@
             },
             {
               "text": "อาจารย์",
-              "at": 7.79
+              "at": 7.79,
+              "zh": "老师"
             },
             {
               "text": "บอก",
-              "at": 7.85
+              "at": 7.85,
+              "zh": "说"
             },
             {
               "text": "ว่า",
@@ -81694,15 +83136,18 @@
             },
             {
               "text": "นี่",
-              "at": 8.73
+              "at": 8.73,
+              "zh": "这"
             },
             {
               "text": "คน",
-              "at": 8.83
+              "at": 8.83,
+              "zh": "个"
             },
             {
               "text": "นี้",
-              "at": 8.98
+              "at": 8.98,
+              "zh": "人"
             },
             {
               "text": "เจ้า",
@@ -81710,7 +83155,8 @@
             },
             {
               "text": "กรรม",
-              "at": 9.45
+              "at": 9.45,
+              "zh": "债主"
             },
             {
               "text": "นาย",
@@ -81726,15 +83172,18 @@
             },
             {
               "text": "ไป",
-              "at": 10.25
+              "at": 10.25,
+              "zh": "去"
             },
             {
               "text": "ขอ",
-              "at": 10.47
+              "at": 10.47,
+              "zh": "求"
             },
             {
               "text": "ขมา",
-              "at": 11.15
+              "at": 11.15,
+              "zh": "忏悔"
             },
             {
               "text": "นะ",
@@ -81742,15 +83191,18 @@
             },
             {
               "text": "โดน",
-              "at": 12.67
+              "at": 12.67,
+              "zh": "被"
             },
             {
               "text": "อาจารย์",
-              "at": 13.07
+              "at": 13.07,
+              "zh": "老师"
             },
             {
               "text": "หลอก",
-              "at": 13.53
+              "at": 13.53,
+              "zh": "骗"
             },
             {
               "text": "เอา",
@@ -81766,34 +83218,157 @@
             },
             {
               "text": "อาจารย์",
-              "at": 14.29
+              "at": 14.29,
+              "zh": "老师"
             },
             {
               "text": "ตอน",
-              "at": 15.61
+              "at": 15.61,
+              "zh": "现在"
             },
             {
               "text": "นี้",
-              "at": 15.91
+              "at": 15.91,
+              "zh": "现在"
             },
             {
               "text": "อยู่",
-              "at": 16.03
+              "at": 16.03,
+              "zh": "在"
             },
             {
               "text": "ใน",
-              "at": 16.19
+              "at": 16.19,
+              "zh": "里"
             },
             {
               "text": "คุก",
-              "at": 16.29
+              "at": 16.29,
+              "zh": "监狱"
             },
             {
               "text": "มั้ง",
               "at": 16.55
             }
           ],
-          "en": "saying this person is your karmic creditor, go ask for forgiveness,"
+          "en": "saying this person is your karmic creditor, go ask for forgiveness,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "找",
+              "en": "find"
+            },
+            {
+              "n": 1,
+              "zh": "老师",
+              "en": "teacher"
+            },
+            {
+              "n": 2,
+              "zh": "说",
+              "en": "say"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "（强调“这”）",
+              "en": "this"
+            },
+            {
+              "n": 4,
+              "zh": "冤亲债主",
+              "en": "karmic creditor"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 2,
+              "zh": "求忏悔",
+              "en": "apologize"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "被",
+              "en": "get"
+            },
+            {
+              "n": 1,
+              "zh": "老师",
+              "en": "teacher"
+            },
+            {
+              "n": 1,
+              "zh": "骗",
+              "en": "trick"
+            },
+            {
+              "n": 1,
+              "zh": "拿",
+              "en": "take"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "for"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "老师",
+              "en": "teacher"
+            },
+            {
+              "n": 2,
+              "zh": "现在",
+              "en": "now"
+            },
+            {
+              "n": 2,
+              "zh": "在里面",
+              "en": "be in"
+            },
+            {
+              "n": 1,
+              "zh": "监狱",
+              "en": "jail"
+            },
+            {
+              "n": 1,
+              "zh": "可能（语气）",
+              "en": "probably"
+            }
+          ]
         },
         {
           "text": "然后被那些所谓的老师们骗了，",
@@ -81803,7 +83378,8 @@
           "beats": [
             {
               "text": "ไป",
-              "at": 7.79
+              "at": 7.79,
+              "zh": "去"
             },
             {
               "text": "หา",
@@ -81811,11 +83387,13 @@
             },
             {
               "text": "อาจารย์",
-              "at": 7.79
+              "at": 7.79,
+              "zh": "老师"
             },
             {
               "text": "บอก",
-              "at": 7.85
+              "at": 7.85,
+              "zh": "说"
             },
             {
               "text": "ว่า",
@@ -81823,15 +83401,18 @@
             },
             {
               "text": "นี่",
-              "at": 8.73
+              "at": 8.73,
+              "zh": "这"
             },
             {
               "text": "คน",
-              "at": 8.83
+              "at": 8.83,
+              "zh": "个"
             },
             {
               "text": "นี้",
-              "at": 8.98
+              "at": 8.98,
+              "zh": "人"
             },
             {
               "text": "เจ้า",
@@ -81839,7 +83420,8 @@
             },
             {
               "text": "กรรม",
-              "at": 9.45
+              "at": 9.45,
+              "zh": "债主"
             },
             {
               "text": "นาย",
@@ -81855,15 +83437,18 @@
             },
             {
               "text": "ไป",
-              "at": 10.25
+              "at": 10.25,
+              "zh": "去"
             },
             {
               "text": "ขอ",
-              "at": 10.47
+              "at": 10.47,
+              "zh": "求"
             },
             {
               "text": "ขมา",
-              "at": 11.15
+              "at": 11.15,
+              "zh": "忏悔"
             },
             {
               "text": "นะ",
@@ -81871,15 +83456,18 @@
             },
             {
               "text": "โดน",
-              "at": 12.67
+              "at": 12.67,
+              "zh": "被"
             },
             {
               "text": "อาจารย์",
-              "at": 13.07
+              "at": 13.07,
+              "zh": "老师"
             },
             {
               "text": "หลอก",
-              "at": 13.53
+              "at": 13.53,
+              "zh": "骗"
             },
             {
               "text": "เอา",
@@ -81895,34 +83483,157 @@
             },
             {
               "text": "อาจารย์",
-              "at": 14.29
+              "at": 14.29,
+              "zh": "老师"
             },
             {
               "text": "ตอน",
-              "at": 15.61
+              "at": 15.61,
+              "zh": "现在"
             },
             {
               "text": "นี้",
-              "at": 15.91
+              "at": 15.91,
+              "zh": "现在"
             },
             {
               "text": "อยู่",
-              "at": 16.03
+              "at": 16.03,
+              "zh": "在"
             },
             {
               "text": "ใน",
-              "at": 16.19
+              "at": 16.19,
+              "zh": "里"
             },
             {
               "text": "คุก",
-              "at": 16.29
+              "at": 16.29,
+              "zh": "监狱"
             },
             {
               "text": "มั้ง",
               "at": 16.55
             }
           ],
-          "en": "and then you get tricked by those teachers."
+          "en": "and then you get tricked by those teachers.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "找",
+              "en": "find"
+            },
+            {
+              "n": 1,
+              "zh": "老师",
+              "en": "teacher"
+            },
+            {
+              "n": 2,
+              "zh": "说",
+              "en": "say"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "（强调“这”）",
+              "en": "this"
+            },
+            {
+              "n": 4,
+              "zh": "冤亲债主",
+              "en": "karmic creditor"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 2,
+              "zh": "求忏悔",
+              "en": "apologize"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "被",
+              "en": "get"
+            },
+            {
+              "n": 1,
+              "zh": "老师",
+              "en": "teacher"
+            },
+            {
+              "n": 1,
+              "zh": "骗",
+              "en": "trick"
+            },
+            {
+              "n": 1,
+              "zh": "拿",
+              "en": "take"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "for"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "老师",
+              "en": "teacher"
+            },
+            {
+              "n": 2,
+              "zh": "现在",
+              "en": "now"
+            },
+            {
+              "n": 2,
+              "zh": "在里面",
+              "en": "be in"
+            },
+            {
+              "n": 1,
+              "zh": "监狱",
+              "en": "jail"
+            },
+            {
+              "n": 1,
+              "zh": "可能（语气）",
+              "en": "probably"
+            }
+          ]
         },
         {
           "text": "那位老师现在可能在监狱里呢",
@@ -81932,7 +83643,8 @@
           "beats": [
             {
               "text": "ไป",
-              "at": 7.79
+              "at": 7.79,
+              "zh": "去"
             },
             {
               "text": "หา",
@@ -81940,11 +83652,13 @@
             },
             {
               "text": "อาจารย์",
-              "at": 7.79
+              "at": 7.79,
+              "zh": "老师"
             },
             {
               "text": "บอก",
-              "at": 7.85
+              "at": 7.85,
+              "zh": "说"
             },
             {
               "text": "ว่า",
@@ -81952,15 +83666,18 @@
             },
             {
               "text": "นี่",
-              "at": 8.73
+              "at": 8.73,
+              "zh": "这"
             },
             {
               "text": "คน",
-              "at": 8.83
+              "at": 8.83,
+              "zh": "个"
             },
             {
               "text": "นี้",
-              "at": 8.98
+              "at": 8.98,
+              "zh": "人"
             },
             {
               "text": "เจ้า",
@@ -81968,7 +83685,8 @@
             },
             {
               "text": "กรรม",
-              "at": 9.45
+              "at": 9.45,
+              "zh": "债主"
             },
             {
               "text": "นาย",
@@ -81984,15 +83702,18 @@
             },
             {
               "text": "ไป",
-              "at": 10.25
+              "at": 10.25,
+              "zh": "去"
             },
             {
               "text": "ขอ",
-              "at": 10.47
+              "at": 10.47,
+              "zh": "求"
             },
             {
               "text": "ขมา",
-              "at": 11.15
+              "at": 11.15,
+              "zh": "忏悔"
             },
             {
               "text": "นะ",
@@ -82000,15 +83721,18 @@
             },
             {
               "text": "โดน",
-              "at": 12.67
+              "at": 12.67,
+              "zh": "被"
             },
             {
               "text": "อาจารย์",
-              "at": 13.07
+              "at": 13.07,
+              "zh": "老师"
             },
             {
               "text": "หลอก",
-              "at": 13.53
+              "at": 13.53,
+              "zh": "骗"
             },
             {
               "text": "เอา",
@@ -82024,34 +83748,157 @@
             },
             {
               "text": "อาจารย์",
-              "at": 14.29
+              "at": 14.29,
+              "zh": "老师"
             },
             {
               "text": "ตอน",
-              "at": 15.61
+              "at": 15.61,
+              "zh": "现在"
             },
             {
               "text": "นี้",
-              "at": 15.91
+              "at": 15.91,
+              "zh": "现在"
             },
             {
               "text": "อยู่",
-              "at": 16.03
+              "at": 16.03,
+              "zh": "在"
             },
             {
               "text": "ใน",
-              "at": 16.19
+              "at": 16.19,
+              "zh": "里"
             },
             {
               "text": "คุก",
-              "at": 16.29
+              "at": 16.29,
+              "zh": "监狱"
             },
             {
               "text": "มั้ง",
               "at": 16.55
             }
           ],
-          "en": "That teacher is probably in jail right now."
+          "en": "That teacher is probably in jail right now.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "找",
+              "en": "find"
+            },
+            {
+              "n": 1,
+              "zh": "老师",
+              "en": "teacher"
+            },
+            {
+              "n": 2,
+              "zh": "说",
+              "en": "say"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "（强调“这”）",
+              "en": "this"
+            },
+            {
+              "n": 4,
+              "zh": "冤亲债主",
+              "en": "karmic creditor"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 2,
+              "zh": "求忏悔",
+              "en": "apologize"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "被",
+              "en": "get"
+            },
+            {
+              "n": 1,
+              "zh": "老师",
+              "en": "teacher"
+            },
+            {
+              "n": 1,
+              "zh": "骗",
+              "en": "trick"
+            },
+            {
+              "n": 1,
+              "zh": "拿",
+              "en": "take"
+            },
+            {
+              "n": 1,
+              "zh": "给",
+              "en": "for"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "老师",
+              "en": "teacher"
+            },
+            {
+              "n": 2,
+              "zh": "现在",
+              "en": "now"
+            },
+            {
+              "n": 2,
+              "zh": "在里面",
+              "en": "be in"
+            },
+            {
+              "n": 1,
+              "zh": "监狱",
+              "en": "jail"
+            },
+            {
+              "n": 1,
+              "zh": "可能（语气）",
+              "en": "probably"
+            }
+          ]
         },
         {
           "text": "无效业（Ahosikamma）实际上就是做了的业已经结果了",
@@ -82081,7 +83928,8 @@
             },
             {
               "text": "อโหสิกรรม",
-              "at": 22.59
+              "at": 22.59,
+              "zh": "无效业"
             },
             {
               "text": "คือ",
@@ -82089,7 +83937,8 @@
             },
             {
               "text": "กรรม",
-              "at": 24.07
+              "at": 24.07,
+              "zh": "业"
             },
             {
               "text": "ที่",
@@ -82105,7 +83954,8 @@
             },
             {
               "text": "ผล",
-              "at": 24.91
+              "at": 24.91,
+              "zh": "结果"
             },
             {
               "text": "สำเร็จ",
@@ -82117,14 +83967,77 @@
             },
             {
               "text": "แล้ว",
-              "at": 25.69
+              "at": 25.69,
+              "zh": "已经"
             },
             {
               "text": "นะ",
               "at": 26.52
             }
           ],
-          "en": "Ahosikamma is actually kamma that has already given its result."
+          "en": "Ahosikamma is actually kamma that has already given its result.",
+          "words": [
+            {
+              "n": 4,
+              "zh": "冤亲债主",
+              "en": "karmic creditor"
+            },
+            {
+              "n": 1,
+              "zh": "他们",
+              "en": "he/they"
+            },
+            {
+              "n": 1,
+              "zh": "无效业",
+              "en": "ahosikamma"
+            },
+            {
+              "n": 1,
+              "zh": "就是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "（的）",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "给果报",
+              "en": "gives result"
+            },
+            {
+              "n": 1,
+              "zh": "完成",
+              "en": "completed"
+            },
+            {
+              "n": 1,
+              "zh": "（已发生）",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "已经",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         },
         {
           "text": "不再产生果报，而不是说造了业不会结果",
@@ -82134,19 +84047,23 @@
           "beats": [
             {
               "text": "ไม่",
-              "at": 27.35
+              "at": 27.35,
+              "zh": "不"
             },
             {
               "text": "ให้",
-              "at": 27.47
+              "at": 27.47,
+              "zh": "果报"
             },
             {
               "text": "ผล",
-              "at": 27.65
+              "at": 27.65,
+              "zh": "果报"
             },
             {
               "text": "อีก",
-              "at": 27.87
+              "at": 27.87,
+              "zh": "再"
             },
             {
               "text": "แล้ว",
@@ -82154,7 +84071,8 @@
             },
             {
               "text": "ไม่",
-              "at": 28.45
+              "at": 28.45,
+              "zh": "不"
             },
             {
               "text": "ใช่",
@@ -82162,7 +84080,8 @@
             },
             {
               "text": "กรรม",
-              "at": 29.69
+              "at": 29.69,
+              "zh": "业"
             },
             {
               "text": "ที่",
@@ -82178,14 +84097,67 @@
             },
             {
               "text": "ผล",
-              "at": 30.39
+              "at": 30.39,
+              "zh": "果"
             },
             {
               "text": "นะ",
               "at": 30.54
             }
           ],
-          "en": "It won't give results anymore, not that the kamma has no result."
+          "en": "It won't give results anymore, not that the kamma has no result.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 2,
+              "zh": "给果报",
+              "en": "gives result"
+            },
+            {
+              "n": 1,
+              "zh": "再",
+              "en": "again"
+            },
+            {
+              "n": 1,
+              "zh": "（了）",
+              "en": "now"
+            },
+            {
+              "n": 2,
+              "zh": "不是",
+              "en": "is not"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "（的）",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "没有",
+              "en": "has no"
+            },
+            {
+              "n": 1,
+              "zh": "果报",
+              "en": "result"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
         }
       ],
       "splitChecked": true,
@@ -82210,23 +84182,28 @@
             },
             {
               "text": "ถ้า",
-              "at": 0.3
+              "at": 0.3,
+              "zh": "如果"
             },
             {
               "text": "เรา",
-              "at": 0.6
+              "at": 0.6,
+              "zh": "我们"
             },
             {
               "text": "เข้า",
-              "at": 0.72
+              "at": 0.72,
+              "zh": "明白"
             },
             {
               "text": "ใจ",
-              "at": 2.0
+              "at": 2.0,
+              "zh": "明白"
             },
             {
               "text": "กรรม",
-              "at": 2.3
+              "at": 2.3,
+              "zh": "业"
             },
             {
               "text": "เป็น",
@@ -82238,11 +84215,13 @@
             },
             {
               "text": "จำแนก",
-              "at": 4.24
+              "at": 4.24,
+              "zh": "区分"
             },
             {
               "text": "สัตว์",
-              "at": 4.72
+              "at": 4.72,
+              "zh": "众生"
             },
             {
               "text": "ว่า",
@@ -82250,7 +84229,8 @@
             },
             {
               "text": "เรา",
-              "at": 5.46
+              "at": 5.46,
+              "zh": "我们"
             },
             {
               "text": "จะ",
@@ -82258,26 +84238,112 @@
             },
             {
               "text": "ไป",
-              "at": 5.7
+              "at": 5.7,
+              "zh": "去"
             },
             {
               "text": "เกิด",
-              "at": 5.82
+              "at": 5.82,
+              "zh": "投生"
             },
             {
               "text": "ที่",
-              "at": 6.16
+              "at": 6.16,
+              "zh": "哪里"
             },
             {
               "text": "ไหน",
-              "at": 6.38
+              "at": 6.38,
+              "zh": "哪里"
             },
             {
               "text": "อะไร",
               "at": 6.68
             }
           ],
-          "en": "If you understand that kamma classifies beings,"
+          "en": "If you understand that kamma classifies beings,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "和",
+              "en": "and"
+            },
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 2,
+              "zh": "明白",
+              "en": "understand"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "工具",
+              "en": "instrument"
+            },
+            {
+              "n": 1,
+              "zh": "区分",
+              "en": "classify"
+            },
+            {
+              "n": 1,
+              "zh": "众生",
+              "en": "beings"
+            },
+            {
+              "n": 1,
+              "zh": "（引出下文）",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "投生",
+              "en": "be born"
+            },
+            {
+              "n": 2,
+              "zh": "哪里",
+              "en": "where"
+            },
+            {
+              "n": 1,
+              "zh": "（之类）",
+              "en": "what"
+            }
+          ]
         },
         {
           "text": "指导我们去哪里投生，",
@@ -82291,23 +84357,28 @@
             },
             {
               "text": "ถ้า",
-              "at": 0.3
+              "at": 0.3,
+              "zh": "如果"
             },
             {
               "text": "เรา",
-              "at": 0.6
+              "at": 0.6,
+              "zh": "我们"
             },
             {
               "text": "เข้า",
-              "at": 0.72
+              "at": 0.72,
+              "zh": "明白"
             },
             {
               "text": "ใจ",
-              "at": 2.0
+              "at": 2.0,
+              "zh": "明白"
             },
             {
               "text": "กรรม",
-              "at": 2.3
+              "at": 2.3,
+              "zh": "业"
             },
             {
               "text": "เป็น",
@@ -82319,11 +84390,13 @@
             },
             {
               "text": "จำแนก",
-              "at": 4.24
+              "at": 4.24,
+              "zh": "区分"
             },
             {
               "text": "สัตว์",
-              "at": 4.72
+              "at": 4.72,
+              "zh": "众生"
             },
             {
               "text": "ว่า",
@@ -82331,7 +84404,8 @@
             },
             {
               "text": "เรา",
-              "at": 5.46
+              "at": 5.46,
+              "zh": "我们"
             },
             {
               "text": "จะ",
@@ -82339,26 +84413,112 @@
             },
             {
               "text": "ไป",
-              "at": 5.7
+              "at": 5.7,
+              "zh": "去"
             },
             {
               "text": "เกิด",
-              "at": 5.82
+              "at": 5.82,
+              "zh": "投生"
             },
             {
               "text": "ที่",
-              "at": 6.16
+              "at": 6.16,
+              "zh": "哪里"
             },
             {
               "text": "ไหน",
-              "at": 6.38
+              "at": 6.38,
+              "zh": "哪里"
             },
             {
               "text": "อะไร",
               "at": 6.68
             }
           ],
-          "en": "determining where you will be born,"
+          "en": "determining where you will be born,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "和",
+              "en": "and"
+            },
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 2,
+              "zh": "明白",
+              "en": "understand"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "工具",
+              "en": "instrument"
+            },
+            {
+              "n": 1,
+              "zh": "区分",
+              "en": "classify"
+            },
+            {
+              "n": 1,
+              "zh": "众生",
+              "en": "beings"
+            },
+            {
+              "n": 1,
+              "zh": "（引出下文）",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "投生",
+              "en": "be born"
+            },
+            {
+              "n": 2,
+              "zh": "哪里",
+              "en": "where"
+            },
+            {
+              "n": 1,
+              "zh": "（之类）",
+              "en": "what"
+            }
+          ]
         },
         {
           "text": "我们就要努力地去造那些会在善道出生的业",
@@ -82368,23 +84528,28 @@
           "beats": [
             {
               "text": "เรา",
-              "at": 9.18
+              "at": 9.18,
+              "zh": "我们"
             },
             {
               "text": "ก็",
-              "at": 9.18
+              "at": 9.18,
+              "zh": "就"
             },
             {
               "text": "พยายาม",
-              "at": 9.18
+              "at": 9.18,
+              "zh": "努力"
             },
             {
               "text": "สร้าง",
-              "at": 9.2
+              "at": 9.2,
+              "zh": "造"
             },
             {
               "text": "กรรม",
-              "at": 9.64
+              "at": 9.64,
+              "zh": "业"
             },
             {
               "text": "ที่",
@@ -82392,19 +84557,23 @@
             },
             {
               "text": "จะ",
-              "at": 10.24
+              "at": 10.24,
+              "zh": "会"
             },
             {
               "text": "เกิด",
-              "at": 10.38
+              "at": 10.38,
+              "zh": "出生"
             },
             {
               "text": "ใน",
-              "at": 10.74
+              "at": 10.74,
+              "zh": "在"
             },
             {
               "text": "สุคติ",
-              "at": 11.68
+              "at": 11.68,
+              "zh": "善道"
             },
             {
               "text": "เอา",
@@ -82415,7 +84584,64 @@
               "at": 12.42
             }
           ],
-          "en": "you should try to create kamma to be born in the happy realms."
+          "en": "you should try to create kamma to be born in the happy realms.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "努力",
+              "en": "try"
+            },
+            {
+              "n": 1,
+              "zh": "造",
+              "en": "create"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "投生",
+              "en": "be born"
+            },
+            {
+              "n": 1,
+              "zh": "在…里",
+              "en": "in"
+            },
+            {
+              "n": 1,
+              "zh": "善道",
+              "en": "happy realms"
+            },
+            {
+              "n": 2,
+              "zh": "（预先做好）",
+              "en": "in advance"
+            }
+          ]
         }
       ],
       "splitChecked": true,
@@ -82517,7 +84743,7 @@
       "roman": "klaai-pen",
       "zh": "变成",
       "en": "become",
-      "count": 2,
+      "count": 4,
       "examples": [
         {
           "clip": "1",
@@ -87184,7 +89410,7 @@
       "roman": "baang",
       "zh": "某些",
       "en": "some",
-      "count": 2,
+      "count": 6,
       "examples": [
         {
           "clip": "57",
@@ -87934,7 +90160,7 @@
       "roman": "làe",
       "zh": "（语气，强调）",
       "en": "(emphasis)",
-      "count": 2,
+      "count": 4,
       "examples": [
         {
           "clip": "59",
@@ -88828,7 +91054,7 @@
       "roman": "hǎa",
       "zh": "找",
       "en": "find",
-      "count": 2,
+      "count": 5,
       "examples": [
         {
           "clip": "62",
@@ -90980,7 +93206,7 @@
       "roman": "baang-yàang",
       "zh": "某些",
       "en": "some kind",
-      "count": 2,
+      "count": 5,
       "examples": [
         {
           "clip": "66",
@@ -91025,7 +93251,38 @@
           "noteEn": "อ is silent; it only carries ย in the mid tone",
           "vowelKey": "aa"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ผม",
+            "roman": "phǒm",
+            "zh": "我",
+            "say": true
+          },
+          {
+            "thai": "ลืม",
+            "roman": "luuem",
+            "zh": "忘了",
+            "say": true
+          },
+          {
+            "thai": "ของ",
+            "roman": "khǎwng",
+            "zh": "东西",
+            "say": true
+          },
+          {
+            "thai": "บางอย่าง",
+            "roman": "baang-yàang",
+            "zh": "某样",
+            "say": true
+          }
+        ],
+        "zh": "我落了点东西",
+        "en": "I forgot something.",
+        "audio": "75cd21b48f28"
+      }
     },
     {
       "thai": "รุนแรง",
@@ -91076,7 +93333,38 @@
           "noteEn": "แ is written before the consonant but read after it.",
           "vowelKey": "aae"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "หมอ",
+            "roman": "mǎaw",
+            "zh": "医生",
+            "say": true
+          },
+          {
+            "thai": "บอกว่า",
+            "roman": "bàwk-wâa",
+            "zh": "说",
+            "say": true
+          },
+          {
+            "thai": "ไม่",
+            "roman": "mâi",
+            "zh": "不",
+            "say": true
+          },
+          {
+            "thai": "รุนแรง",
+            "roman": "run-raeng",
+            "zh": "严重",
+            "say": true
+          }
+        ],
+        "zh": "医生说不严重",
+        "en": "The doctor says it's not serious.",
+        "audio": "687857634531"
+      }
     },
     {
       "thai": "ฝ่ายดี",
@@ -91229,14 +93517,45 @@
           },
           "vowelKey": "ii"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "กินยา",
+            "roman": "kin-yaa",
+            "zh": "吃药",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（了）",
+            "say": true
+          },
+          {
+            "thai": "ดีขึ้น",
+            "roman": "dii-khûen",
+            "zh": "好些",
+            "say": true
+          },
+          {
+            "thai": "ทันที",
+            "roman": "than-thii",
+            "zh": "马上",
+            "say": true
+          }
+        ],
+        "zh": "吃了药马上就好些了",
+        "en": "I felt better right after taking the medicine.",
+        "audio": "8513656107aa"
+      }
     },
     {
       "thai": "รวดเร็ว",
       "roman": "rûat-reo",
       "zh": "很快",
       "en": "quick",
-      "count": 2,
+      "count": 3,
       "examples": [
         {
           "clip": "66",
@@ -91930,7 +94249,44 @@
           },
           "vowelKey": "aa"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
+            "say": true
+          },
+          {
+            "thai": "เล่า",
+            "roman": "lâo",
+            "zh": "讲",
+            "say": true
+          },
+          {
+            "thai": "นิทาน",
+            "roman": "ní-thaan",
+            "zh": "故事",
+            "say": true
+          },
+          {
+            "thai": "พระราชา",
+            "roman": "phrá-raa-chaa",
+            "zh": "国王",
+            "say": true
+          },
+          {
+            "thai": "ก่อนนอน",
+            "roman": "kàwn-nawn",
+            "zh": "睡前",
+            "say": true
+          }
+        ],
+        "zh": "妈妈睡前讲国王的故事。",
+        "en": "Mom tells a story about a king before bed.",
+        "audio": "eba1d24aed6c"
+      }
     },
     {
       "thai": "สงสาร",
@@ -92123,7 +94479,7 @@
       "roman": "hâi-phǒn",
       "zh": "现果",
       "en": "give result",
-      "count": 2,
+      "count": 16,
       "examples": [
         {
           "clip": "68",
@@ -92169,6 +94525,2010 @@
           "vowelKey": "o"
         }
       ]
+    },
+    {
+      "thai": "รับจ้าง",
+      "roman": "ráp-châang",
+      "zh": "受雇",
+      "en": "hired",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 0
+        },
+        {
+          "clip": "69",
+          "line": 1
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พ่อ",
+            "roman": "phâw",
+            "zh": "爸爸",
+            "say": true
+          },
+          {
+            "thai": "รับจ้าง",
+            "roman": "ráp-châang",
+            "zh": "打工",
+            "say": true
+          },
+          {
+            "thai": "ขับรถ",
+            "roman": "khàp-rót",
+            "zh": "开车",
+            "say": true
+          }
+        ],
+        "zh": "爸爸给人开车打工。",
+        "en": "Dad works as a hired driver.",
+        "audio": "7806dac7d5a4"
+      }
+    },
+    {
+      "thai": "ยากจน",
+      "roman": "yâak-jon",
+      "zh": "贫穷",
+      "en": "poor",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 0
+        },
+        {
+          "clip": "69",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ยาก",
+          "say": "ยาก",
+          "roman": "yâak",
+          "initial": "ย",
+          "vowel": "◌า",
+          "final": "ก",
+          "sound": {
+            "initial": "y",
+            "vowel": "aa",
+            "final": "k",
+            "tone": 3
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "จน",
+          "say": "จน",
+          "roman": "jon",
+          "initial": "จ",
+          "final": "น",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "j",
+            "vowel": "o",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "แจก",
+            "roman": "jàek",
+            "zh": "发",
+            "say": true
+          },
+          {
+            "thai": "ข้าว",
+            "roman": "khâao",
+            "zh": "饭",
+            "say": true
+          },
+          {
+            "thai": "ให้",
+            "roman": "hâi",
+            "zh": "（给）",
+            "say": true
+          },
+          {
+            "thai": "คน",
+            "roman": "khon",
+            "zh": "人",
+            "say": true
+          },
+          {
+            "thai": "ยากจน",
+            "roman": "yâak-jon",
+            "zh": "穷",
+            "say": true
+          }
+        ],
+        "zh": "去给穷人发饭。",
+        "en": "I'm going to hand out meals to the poor.",
+        "audio": "3346be170fb8"
+      }
+    },
+    {
+      "thai": "ผัว",
+      "roman": "phǔa",
+      "zh": "丈夫",
+      "en": "husband",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 0
+        },
+        {
+          "clip": "69",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ผัว",
+          "say": "ผัว",
+          "roman": "phǔa",
+          "initial": "ผ",
+          "vowel": "◌ัว",
+          "note": "ว是元音的一部分，不是尾音",
+          "sound": {
+            "initial": "ph",
+            "vowel": "ua",
+            "final": "",
+            "tone": 5
+          },
+          "noteEn": "ว is part of the vowel, not a final consonant",
+          "vowelKey": "ua"
+        }
+      ]
+    },
+    {
+      "thai": "สารีบุตร",
+      "roman": "sǎa-ri-bùt",
+      "zh": "舍利弗",
+      "en": "Sariputta",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 0
+        },
+        {
+          "clip": "69",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "thai": "ก้อนดิน",
+      "roman": "kâwn-din",
+      "zh": "土块",
+      "en": "clod of earth",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 2
+        },
+        {
+          "clip": "69",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ก้อน",
+          "say": "ก้อน",
+          "roman": "kâwn",
+          "initial": "ก",
+          "vowel": "◌อ",
+          "final": "น",
+          "mark": "้",
+          "note": "อ在这里是元音，读 aw",
+          "sound": {
+            "initial": "k",
+            "vowel": "aaw",
+            "final": "n",
+            "tone": 3
+          },
+          "noteEn": "Here อ is a vowel, read aw",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "ดิน",
+          "say": "ดิน",
+          "roman": "din",
+          "initial": "ด",
+          "vowel": "◌ิ",
+          "final": "น",
+          "sound": {
+            "initial": "d",
+            "vowel": "i",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "i"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "มี",
+            "roman": "mii",
+            "zh": "有",
+            "say": true
+          },
+          {
+            "thai": "ก้อนดิน",
+            "roman": "kâwn-din",
+            "zh": "土块",
+            "say": true
+          },
+          {
+            "thai": "ติด",
+            "roman": "tìt",
+            "zh": "粘着",
+            "say": true
+          },
+          {
+            "thai": "รองเท้า",
+            "roman": "rawng-táo",
+            "zh": "鞋",
+            "say": true
+          }
+        ],
+        "zh": "鞋上粘了块泥。",
+        "en": "There's a clump of dirt stuck to my shoe.",
+        "audio": "34dc9d8f01f8"
+      }
+    },
+    {
+      "thai": "ขุด",
+      "roman": "khùt",
+      "zh": "挖",
+      "en": "dig",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 2
+        },
+        {
+          "clip": "69",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ขุด",
+          "say": "ขุด",
+          "roman": "khùt",
+          "initial": "ข",
+          "vowel": "◌ุ",
+          "final": "ด",
+          "note": "ด作尾音读 t",
+          "sound": {
+            "initial": "kh",
+            "vowel": "u",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "u"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พ่อ",
+            "roman": "phâw",
+            "zh": "爸爸",
+            "say": true
+          },
+          {
+            "thai": "ขุด",
+            "roman": "khùt",
+            "zh": "挖",
+            "say": true
+          },
+          {
+            "thai": "หลุม",
+            "roman": "lǔm",
+            "zh": "坑",
+            "say": true
+          },
+          {
+            "thai": "ปลูก",
+            "roman": "plùuk",
+            "zh": "种",
+            "say": true
+          },
+          {
+            "thai": "ต้นไม้",
+            "roman": "tôn-máai",
+            "zh": "树",
+            "say": true
+          }
+        ],
+        "zh": "爸爸挖坑种树。",
+        "en": "Dad digs a hole to plant a tree.",
+        "audio": "8117a300d1f7"
+      }
+    },
+    {
+      "thai": "ออก",
+      "roman": "àok",
+      "zh": "出",
+      "en": "out",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 2
+        },
+        {
+          "clip": "69",
+          "line": 3
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ออก",
+            "roman": "àok",
+            "zh": "出",
+            "say": true
+          },
+          {
+            "thai": "จาก",
+            "roman": "jàak",
+            "zh": "（从）",
+            "say": true
+          },
+          {
+            "thai": "บ้าน",
+            "roman": "bâan",
+            "zh": "家",
+            "say": true
+          },
+          {
+            "thai": "กี่โมง",
+            "roman": "kìi-moong",
+            "zh": "几点",
+            "say": true
+          }
+        ],
+        "zh": "几点出门？",
+        "en": "What time are you leaving the house?",
+        "audio": "d6e0b587594f"
+      }
+    },
+    {
+      "thai": "ไปๆมาๆ",
+      "roman": "pai-pai-maa-maa",
+      "zh": "到头来",
+      "en": "eventually",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 2
+        },
+        {
+          "clip": "69",
+          "line": 3
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ไปๆมาๆ",
+            "roman": "pai-pai-maa-maa",
+            "zh": "走着走着",
+            "say": true
+          },
+          {
+            "thai": "ก็",
+            "roman": "kâw",
+            "zh": "就",
+            "say": true
+          },
+          {
+            "thai": "ถึง",
+            "roman": "thǔeng",
+            "zh": "到",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（了）",
+            "say": true
+          }
+        ],
+        "zh": "走着走着就到寺里了。",
+        "en": "Before I knew it, we had arrived at the temple.",
+        "audio": "d61266707440"
+      }
+    },
+    {
+      "thai": "ก็คือ",
+      "roman": "kâw-khuue",
+      "zh": "也就是",
+      "en": "that is",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 2
+        },
+        {
+          "clip": "69",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ก็",
+          "say": "ก็",
+          "roman": "kâw",
+          "initial": "ก",
+          "vowel": "◌็",
+          "note": "ก็ 读特殊，读 kâw",
+          "sound": {
+            "initial": "k",
+            "vowel": "aaw",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "ก็ is a special word, read kâw",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "คือ",
+          "say": "คือ",
+          "roman": "khuue",
+          "initial": "ค",
+          "vowel": "◌ือ",
+          "sound": {
+            "initial": "kh",
+            "vowel": "uue",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "uue"
+        }
+      ]
+    },
+    {
+      "thai": "ไปเจอ",
+      "roman": "pai-joe",
+      "zh": "碰到",
+      "en": "come across",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 2
+        },
+        {
+          "clip": "69",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面，在 ป 后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after ป",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "เจอ",
+          "say": "เจอ",
+          "roman": "joe",
+          "initial": "จ",
+          "vowel": "เ◌อ",
+          "note": "เ 写在前面，在 จ 后面读",
+          "sound": {
+            "initial": "j",
+            "vowel": "ooe",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "เ is written before but read after จ",
+          "vowelKey": "ooe"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไปเจอ",
+            "roman": "pai-joe",
+            "zh": "去碰面",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "（一起）",
+            "say": true
+          },
+          {
+            "thai": "ที่",
+            "roman": "thîi",
+            "zh": "（在）",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          }
+        ],
+        "zh": "明天寺里见。",
+        "en": "See you at the temple tomorrow.",
+        "audio": "db728f016668"
+      }
+    },
+    {
+      "thai": "เหมืองทอง",
+      "roman": "mǔueang-thawng",
+      "zh": "金矿",
+      "en": "gold mine",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 2
+        },
+        {
+          "clip": "69",
+          "line": 3
+        }
+      ]
+    },
+    {
+      "thai": "อันเนี้ย",
+      "roman": "an-níia",
+      "zh": "这个",
+      "en": "this",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "69",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "thai": "อีกอันนึง",
+      "roman": "ìik-an-nueng",
+      "zh": "另一个",
+      "en": "another one",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "70",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "อีก",
+          "say": "อีก",
+          "roman": "ìik",
+          "initial": "อ",
+          "vowel": "◌ี",
+          "final": "ก",
+          "note": "อ 是零声母，不发辅音",
+          "sound": {
+            "initial": "",
+            "vowel": "ii",
+            "final": "k",
+            "tone": 2
+          },
+          "noteEn": "อ is a zero initial, with no consonant sound",
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "อัน",
+          "say": "อัน",
+          "roman": "an",
+          "initial": "อ",
+          "vowel": "◌ั",
+          "final": "น",
+          "note": "อ 是零声母，不发辅音",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "อ is a zero initial, with no consonant sound",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "นึง",
+          "say": "นึง",
+          "roman": "nueng",
+          "initial": "น",
+          "vowel": "◌ึ",
+          "final": "ง",
+          "sound": {
+            "initial": "n",
+            "vowel": "ue",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "ue"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขอ",
+            "roman": "khǎw",
+            "zh": "要",
+            "say": true
+          },
+          {
+            "thai": "อีกอันนึง",
+            "roman": "ìik-an-nueng",
+            "zh": "再一个",
+            "say": true
+          },
+          {
+            "thai": "ได้ไหม",
+            "roman": "dâai-mǎi",
+            "zh": "可以吗",
+            "say": true
+          }
+        ],
+        "zh": "再给我一个行吗？",
+        "en": "Can I have another one?",
+        "audio": "5369bdbe37fe"
+      }
+    },
+    {
+      "thai": "ลำดับต่อไป",
+      "roman": "lam-dàp-tàw-pai",
+      "zh": "下一个",
+      "en": "next",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "70",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ลำ",
+          "say": "ลำ",
+          "roman": "lam",
+          "initial": "ล",
+          "vowel": "◌ำ",
+          "note": "◌ำ 读 am，带 ม 的尾音",
+          "sound": {
+            "initial": "l",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "◌ำ is read am, with an m final",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "ดับ",
+          "say": "ดับ",
+          "roman": "dàp",
+          "initial": "ด",
+          "vowel": "◌ั",
+          "final": "บ",
+          "note": "บ 做尾音读 p",
+          "sound": {
+            "initial": "d",
+            "vowel": "a",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "บ as a final reads p",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ต่อ",
+          "say": "ต่อ",
+          "roman": "tàw",
+          "initial": "ต",
+          "vowel": "◌อ",
+          "mark": "่",
+          "sound": {
+            "initial": "t",
+            "vowel": "aaw",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面，在 ป 后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after ป",
+          "vowelKey": "ai"
+        }
+      ]
+    },
+    {
+      "thai": "อีกนาน",
+      "roman": "ìik-naan",
+      "zh": "还要很久",
+      "en": "still long",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "70",
+          "line": 1
+        },
+        {
+          "clip": "70",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "อีก",
+          "say": "อีก",
+          "roman": "ìik",
+          "initial": "อ",
+          "vowel": "◌ี",
+          "final": "ก",
+          "note": "อ 是零声母，不发辅音",
+          "sound": {
+            "initial": "",
+            "vowel": "ii",
+            "final": "k",
+            "tone": 2
+          },
+          "noteEn": "อ is a zero initial, with no consonant sound",
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "นาน",
+          "say": "นาน",
+          "roman": "naan",
+          "initial": "น",
+          "vowel": "◌า",
+          "final": "น",
+          "sound": {
+            "initial": "n",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "รถ",
+            "roman": "rót",
+            "zh": "车",
+            "say": true
+          },
+          {
+            "thai": "มา",
+            "roman": "maa",
+            "zh": "来",
+            "say": true
+          },
+          {
+            "thai": "อีกนาน",
+            "roman": "ìik-naan",
+            "zh": "还要很久",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
+            "say": true
+          }
+        ],
+        "zh": "车还要很久才来吗？",
+        "en": "Will the bus be a long while yet?",
+        "audio": "f2ba6a4610e4"
+      }
+    },
+    {
+      "thai": "ยุติ",
+      "roman": "yút-tì",
+      "zh": "终止",
+      "en": "end",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "70",
+          "line": 3
+        },
+        {
+          "clip": "70",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "thai": "เรียก",
+      "roman": "rîak",
+      "zh": "称为",
+      "en": "call",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "70",
+          "line": 3
+        },
+        {
+          "clip": "70",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เรียก",
+          "say": "เรียก",
+          "roman": "rîak",
+          "initial": "ร",
+          "vowel": "เ◌ีย",
+          "final": "ก",
+          "note": "เ写在前面却在辅音后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "ia",
+            "final": "k",
+            "tone": 3
+          },
+          "noteEn": "เ is written before but read after the consonant",
+          "vowelKey": "ia"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "อันนี้",
+            "roman": "an-níi",
+            "zh": "这个",
+            "say": true
+          },
+          {
+            "thai": "เรียก",
+            "roman": "rîak",
+            "zh": "叫",
+            "say": true
+          },
+          {
+            "thai": "ว่า",
+            "roman": "wâa",
+            "zh": "（引出名称）",
+            "say": true
+          },
+          {
+            "thai": "อะไร",
+            "roman": "à-rai",
+            "zh": "什么",
+            "say": true
+          }
+        ],
+        "zh": "这个叫什么？",
+        "en": "What is this called?",
+        "audio": "933f288a4566"
+      }
+    },
+    {
+      "thai": "เสร็จ",
+      "roman": "sèt",
+      "zh": "完",
+      "en": "finish",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "70",
+          "line": 3
+        },
+        {
+          "clip": "70",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เสร็จ",
+          "say": "เสร็จ",
+          "roman": "sèt",
+          "initial": "ส",
+          "vowel": "เ◌็",
+          "final": "จ",
+          "silent": "ร",
+          "note": "ร不发音；เ写在前面却在后面读；จ作尾音读 t",
+          "sound": {
+            "initial": "s",
+            "vowel": "e",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ร is silent; เ is written before but read after; จ as a final reads t",
+          "vowelKey": "e"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "อาหาร",
+            "roman": "aa-hǎan",
+            "zh": "饭",
+            "say": true
+          },
+          {
+            "thai": "เสร็จ",
+            "roman": "sèt",
+            "zh": "做好",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（了）",
+            "say": true
+          }
+        ],
+        "zh": "饭做好了。",
+        "en": "The meal is ready.",
+        "audio": "dbaecdd50456"
+      }
+    },
+    {
+      "thai": "ตี",
+      "roman": "tii",
+      "zh": "敲",
+      "en": "hit",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ตี",
+          "say": "ตี",
+          "roman": "tii",
+          "initial": "ต",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "t",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ตีห้า",
+            "roman": "tii-hâa",
+            "zh": "早五点",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "ใส่บาตร",
+            "roman": "sài bàat",
+            "zh": "布施食物",
+            "say": true
+          }
+        ],
+        "zh": "明天早上五点去给僧人布施食物。",
+        "en": "Tomorrow at five in the morning I'm going to offer alms food to the monks.",
+        "audio": "dbe0628a55c7"
+      }
+    },
+    {
+      "thai": "หัว",
+      "roman": "hǔa",
+      "zh": "头",
+      "en": "head",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "หัว",
+          "say": "หัว",
+          "roman": "hǔa",
+          "initial": "ห",
+          "vowel": "◌ัว",
+          "sound": {
+            "initial": "h",
+            "vowel": "ua",
+            "final": "",
+            "tone": 5
+          },
+          "vowelKey": "ua"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ปวด",
+            "roman": "pùat",
+            "zh": "疼",
+            "say": true
+          },
+          {
+            "thai": "หัว",
+            "roman": "hǔa",
+            "zh": "头",
+            "say": true
+          },
+          {
+            "thai": "นิดหน่อย",
+            "roman": "nít-nòi",
+            "zh": "有点",
+            "say": true
+          }
+        ],
+        "zh": "今天有点头疼。",
+        "en": "I have a bit of a headache today.",
+        "audio": "4a1b279d6652"
+      }
+    },
+    {
+      "thai": "ขออโหสิ",
+      "roman": "khǒo-à-hǒo-sì",
+      "zh": "求原谅",
+      "en": "ask forgiveness",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 0
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขออโหสิกรรม",
+            "roman": "khǒo-à-hǒo-sì-kam",
+            "zh": "请原谅",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "互相",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（语气）",
+            "say": true
+          }
+        ],
+        "zh": "咱们互相原谅吧。",
+        "en": "Let's forgive one another, okay?",
+        "audio": "9c2f677c8d90"
+      }
+    },
+    {
+      "thai": "สิ",
+      "roman": "sì",
+      "zh": "（语气）",
+      "en": "(particle)",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "สิ",
+          "say": "สิ",
+          "roman": "sì",
+          "initial": "ส",
+          "vowel": "◌ิ",
+          "sound": {
+            "initial": "s",
+            "vowel": "i",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "i"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ทานข้าว",
+            "roman": "thaan-khâao",
+            "zh": "吃饭",
+            "say": true
+          },
+          {
+            "thai": "ด้วยกัน",
+            "roman": "dûai-kan",
+            "zh": "一起",
+            "say": true
+          },
+          {
+            "thai": "สิ",
+            "roman": "sì",
+            "zh": "（语气，劝请）",
+            "say": true
+          }
+        ],
+        "zh": "一起吃饭吧。",
+        "en": "Come on, let's eat together.",
+        "audio": "a2be7a08b18c"
+      }
+    },
+    {
+      "thai": "ใช่มั้ย",
+      "roman": "châi-máj",
+      "zh": "是吗",
+      "en": "right",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 0
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ใช่มั้ย",
+            "roman": "châi-máj",
+            "zh": "对吧",
+            "say": true
+          }
+        ],
+        "zh": "明天去寺里，对吧？",
+        "en": "We're going to the temple tomorrow, right?",
+        "audio": "133f0bec0b44"
+      }
+    },
+    {
+      "thai": "อาจารย์",
+      "roman": "aa-jaan",
+      "zh": "老师",
+      "en": "teacher",
+      "count": 9,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 1
+        },
+        {
+          "clip": "71",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "อา",
+          "say": "อา",
+          "roman": "aa",
+          "initial": "อ",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "จารย์",
+          "say": "จารย์",
+          "roman": "jaan",
+          "initial": "จ",
+          "vowel": "◌า",
+          "final": "ร",
+          "silent": "ย์",
+          "note": "ร作尾音读 n；ย์ 不发音",
+          "sound": {
+            "initial": "j",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "ร as a final reads n; ย์ is silent",
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "อาจารย์",
+            "roman": "aa-jaan",
+            "zh": "老师",
+            "say": true
+          },
+          {
+            "thai": "อยู่ที่",
+            "roman": "yùu-thîi",
+            "zh": "在",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
+            "say": true
+          }
+        ],
+        "zh": "老师在寺里吗？",
+        "en": "Is the teacher at the temple?",
+        "audio": "aee504274965"
+      }
+    },
+    {
+      "thai": "บอกว่า",
+      "roman": "bàwk-wâa",
+      "zh": "说",
+      "en": "say",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 1
+        },
+        {
+          "clip": "71",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "บอก",
+          "say": "บอก",
+          "roman": "bàwk",
+          "initial": "บ",
+          "vowel": "◌อ",
+          "final": "ก",
+          "sound": {
+            "initial": "b",
+            "vowel": "aaw",
+            "final": "k",
+            "tone": 2
+          },
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "ว่า",
+          "say": "ว่า",
+          "roman": "wâa",
+          "initial": "ว",
+          "vowel": "◌า",
+          "mark": "่",
+          "sound": {
+            "initial": "w",
+            "vowel": "aa",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
+            "say": true
+          },
+          {
+            "thai": "บอกว่า",
+            "roman": "bàwk-wâa",
+            "zh": "说",
+            "say": true
+          },
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ฝนตก",
+            "roman": "fǒn-tòk",
+            "zh": "下雨",
+            "say": true
+          }
+        ],
+        "zh": "妈妈说明天下雨。",
+        "en": "Mom said it will rain tomorrow.",
+        "audio": "581d743d4289"
+      }
+    },
+    {
+      "thai": "โดน",
+      "roman": "doon",
+      "zh": "被",
+      "en": "get",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 1
+        },
+        {
+          "clip": "71",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "โดน",
+          "say": "โดน",
+          "roman": "doon",
+          "initial": "ด",
+          "vowel": "โ◌",
+          "final": "น",
+          "note": "元音 โ 写在前面，在后面读",
+          "sound": {
+            "initial": "d",
+            "vowel": "oo",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "The vowel โ is written before but read after",
+          "vowelKey": "oo"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เมื่อวาน",
+            "roman": "mûea-waan",
+            "zh": "昨天",
+            "say": true
+          },
+          {
+            "thai": "ผม",
+            "roman": "phǒm",
+            "zh": "我",
+            "say": true
+          },
+          {
+            "thai": "โดน",
+            "roman": "doon",
+            "zh": "被",
+            "say": true
+          },
+          {
+            "thai": "ฝน",
+            "roman": "fǒn",
+            "zh": "雨淋",
+            "say": true
+          }
+        ],
+        "zh": "昨天我被雨淋了。",
+        "en": "I got caught in the rain yesterday.",
+        "audio": "027f8e615f13"
+      }
+    },
+    {
+      "thai": "หลอก",
+      "roman": "lòok",
+      "zh": "骗",
+      "en": "trick",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 1
+        },
+        {
+          "clip": "71",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "thai": "ตอนนี้",
+      "roman": "toon-níi",
+      "zh": "现在",
+      "en": "now",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 1
+        },
+        {
+          "clip": "71",
+          "line": 2
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ตอนนี้",
+            "roman": "toon-níi",
+            "zh": "现在",
+            "say": true
+          },
+          {
+            "thai": "กี่โมง",
+            "roman": "kìi-moong",
+            "zh": "几点",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（表示已经）",
+            "say": true
+          }
+        ],
+        "zh": "现在几点了？",
+        "en": "What time is it now?",
+        "audio": "c6a6083b9e29"
+      }
+    },
+    {
+      "thai": "อยู่ใน",
+      "roman": "yùu-nai",
+      "zh": "在里面",
+      "en": "be in",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 1
+        },
+        {
+          "clip": "71",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "อยู่",
+          "say": "อยู่",
+          "roman": "yùu",
+          "initial": "อย",
+          "vowel": "◌ู",
+          "mark": "่",
+          "note": "อ 不发音，只让 ย 读低调",
+          "sound": {
+            "initial": "y",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is silent; it only makes ย take a low tone",
+          "vowelKey": "uu"
+        },
+        {
+          "thai": "ใน",
+          "say": "ใน",
+          "roman": "nai",
+          "initial": "น",
+          "vowel": "ใ◌",
+          "note": "元音 ใ 写在前面，在后面读",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "The vowel ใ is written before but read after",
+          "vowelKey": "ai"
+        }
+      ]
+    },
+    {
+      "thai": "คุก",
+      "roman": "khúk",
+      "zh": "监狱",
+      "en": "jail",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 1
+        },
+        {
+          "clip": "71",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "คุก",
+          "say": "คุก",
+          "roman": "khúk",
+          "initial": "ค",
+          "vowel": "◌ุ",
+          "final": "ก",
+          "note": "低辅音短音节收 ก，读高调",
+          "sound": {
+            "initial": "kh",
+            "vowel": "u",
+            "final": "k",
+            "tone": 4
+          },
+          "noteEn": "A low-class consonant with a short syllable ending in ก reads with a high tone",
+          "vowelKey": "u"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ผม",
+            "roman": "phǒm",
+            "zh": "我",
+            "say": true
+          },
+          {
+            "thai": "คุกเข่า",
+            "roman": "khúk-khào",
+            "zh": "跪下",
+            "say": true
+          },
+          {
+            "thai": "กราบ",
+            "roman": "kràap",
+            "zh": "拜",
+            "say": true
+          },
+          {
+            "thai": "พระ",
+            "roman": "phrá",
+            "zh": "佛",
+            "say": true
+          }
+        ],
+        "zh": "我跪下来拜佛。",
+        "en": "I kneel down and bow to the Buddha.",
+        "audio": "1bbdb0d7f1d4"
+      }
+    },
+    {
+      "thai": "มั้ง",
+      "roman": "máng",
+      "zh": "可能（语气）",
+      "en": "probably",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 1
+        },
+        {
+          "clip": "71",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "มั้ง",
+          "say": "มั้ง",
+          "roman": "máng",
+          "initial": "ม",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "mark": "้",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 4
+          },
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ฝน",
+            "roman": "fǒn",
+            "zh": "雨",
+            "say": true
+          },
+          {
+            "thai": "จะ",
+            "roman": "jà",
+            "zh": "（将要）",
+            "say": true
+          },
+          {
+            "thai": "ตก",
+            "roman": "tòk",
+            "zh": "下",
+            "say": true
+          },
+          {
+            "thai": "มั้ง",
+            "roman": "máng",
+            "zh": "（猜测的语气，吧）",
+            "say": true
+          }
+        ],
+        "zh": "可能要下雨吧。",
+        "en": "It might rain, I guess.",
+        "audio": "dc435a826505"
+      }
+    },
+    {
+      "thai": "สำเร็จ",
+      "roman": "sǎm-rèt",
+      "zh": "完成",
+      "en": "completed",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "71",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "สำ",
+          "say": "สำ",
+          "roman": "sǎm",
+          "initial": "ส",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am，自带 m 尾音",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "m",
+            "tone": 5
+          },
+          "noteEn": "ำ reads am and has its own m ending",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "เร็จ",
+          "say": "เหร็จ",
+          "roman": "rèt",
+          "initial": "ร",
+          "vowel": "เ◌็◌",
+          "final": "จ",
+          "note": "เ 写在前面在后面读；จ 尾音读 t；声调读低调，是特例",
+          "sound": {
+            "initial": "r",
+            "vowel": "e",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "เ is written before but read after; จ as a final reads t; the tone is low, an exception",
+          "vowelKey": "e"
+        }
+      ]
+    },
+    {
+      "thai": "ที่ไหน",
+      "roman": "thîi-nǎi",
+      "zh": "哪里",
+      "en": "where",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "72",
+          "line": 0
+        },
+        {
+          "clip": "72",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ที่",
+          "say": "ที่",
+          "roman": "thîi",
+          "initial": "ท",
+          "vowel": "◌ี",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "ไหน",
+          "say": "ไหน",
+          "roman": "nǎi",
+          "initial": "หน",
+          "vowel": "ไ◌",
+          "note": "ไ写在前面却在后面读；ห只用来定声调，不单独发音",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "y",
+            "tone": 5
+          },
+          "noteEn": "ไ is written before but read after; ห only sets the tone and is not pronounced",
+          "vowelKey": "ai"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺",
+            "say": true
+          },
+          {
+            "thai": "อยู่",
+            "roman": "yùu",
+            "zh": "在",
+            "say": true
+          },
+          {
+            "thai": "ที่ไหน",
+            "roman": "thîi-nǎi",
+            "zh": "哪里",
+            "say": true
+          }
+        ],
+        "zh": "寺在哪里？",
+        "en": "Where is the temple?",
+        "audio": "20b60e7e6805"
+      }
+    },
+    {
+      "thai": "สร้าง",
+      "roman": "sâang",
+      "zh": "造",
+      "en": "create",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "72",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "สร้าง",
+          "say": "สร้าง",
+          "roman": "sâang",
+          "initial": "ส",
+          "vowel": "◌า",
+          "final": "ง",
+          "mark": "้",
+          "silent": "ร",
+          "note": "ร不发音",
+          "sound": {
+            "initial": "s",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 3
+          },
+          "noteEn": "ร is silent",
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พ่อ",
+            "roman": "phâaw",
+            "zh": "爸爸",
+            "say": true
+          },
+          {
+            "thai": "กำลัง",
+            "roman": "kam-lang",
+            "zh": "在（正在做）",
+            "say": true
+          },
+          {
+            "thai": "สร้าง",
+            "roman": "sâang",
+            "zh": "盖",
+            "say": true
+          },
+          {
+            "thai": "บ้าน",
+            "roman": "bâan",
+            "zh": "房子",
+            "say": true
+          },
+          {
+            "thai": "ใหม่",
+            "roman": "mài",
+            "zh": "新的",
+            "say": true
+          }
+        ],
+        "zh": "爸爸在盖新房子",
+        "en": "Dad is building a new house.",
+        "audio": "779289a5d7f8"
+      }
+    },
+    {
+      "thai": "เอาไว้",
+      "roman": "ao-wái",
+      "zh": "（预先做好）",
+      "en": "in advance",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "72",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เอา",
+          "say": "เอา",
+          "roman": "ao",
+          "initial": "อ",
+          "vowel": "เ◌า",
+          "note": "เ写在前面却在后面读",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "w",
+            "tone": 1
+          },
+          "noteEn": "เ is written first but read after the consonant.",
+          "vowelKey": "ao"
+        },
+        {
+          "thai": "ไว้",
+          "say": "ไว้",
+          "roman": "wái",
+          "initial": "ว",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ写在前面却在后面读",
+          "sound": {
+            "initial": "w",
+            "vowel": "a",
+            "final": "y",
+            "tone": 4
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เอาไว้",
+            "roman": "ao-wái",
+            "zh": "留着",
+            "say": true
+          },
+          {
+            "thai": "กิน",
+            "roman": "kin",
+            "zh": "吃",
+            "say": true
+          },
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          }
+        ],
+        "zh": "留着明天吃。",
+        "en": "Keep it to eat tomorrow.",
+        "audio": "bfb62cded3fd"
+      }
     }
   ],
   "files": [
@@ -92529,12 +96889,24 @@
       2252
     ],
     [
+      "读音/ก็คือ.mp3",
+      2924
+    ],
+    [
       "读音/ก็เลย.mp3",
       3500
     ],
     [
       "读音/ก่อน.mp3",
       2732
+    ],
+    [
+      "读音/ก่อนนอน.mp3",
+      3980
+    ],
+    [
+      "读音/ก้อนดิน.mp3",
+      2828
     ],
     [
       "读音/ขณะ นั้น.mp3",
@@ -92601,6 +96973,14 @@
       4652
     ],
     [
+      "读音/ขออโหสิ.mp3",
+      3404
+    ],
+    [
+      "读音/ขออโหสิกรรม.mp3",
+      5996
+    ],
+    [
       "读音/ขอโทษ.mp3",
       3980
     ],
@@ -92643,6 +97023,10 @@
     [
       "读音/ขึ้นได้.mp3",
       4172
+    ],
+    [
+      "读音/ขุด.mp3",
+      1580
     ],
     [
       "读音/ขโมย.mp3",
@@ -92915,6 +97299,14 @@
     [
       "读音/คือ.mp3",
       2732
+    ],
+    [
+      "读音/คุก.mp3",
+      1580
+    ],
+    [
+      "读音/คุกเข่า.mp3",
+      3596
     ],
     [
       "读音/คุณ ค่า.mp3",
@@ -93225,6 +97617,10 @@
       3980
     ],
     [
+      "读音/ดีขึ้น.mp3",
+      3692
+    ],
+    [
       "读音/ดีที่สุด.mp3",
       3500
     ],
@@ -93413,6 +97809,14 @@
       2828
     ],
     [
+      "读音/ตี.mp3",
+      2540
+    ],
+    [
+      "读音/ตีห้า.mp3",
+      3692
+    ],
+    [
       "读音/ตึง เครียด.mp3",
       3404
     ],
@@ -93523,6 +97927,10 @@
     [
       "读音/ถ้า.mp3",
       2828
+    ],
+    [
+      "读音/ทราบ.mp3",
+      2732
     ],
     [
       "读音/ทอง.mp3",
@@ -93965,6 +98373,10 @@
       2348
     ],
     [
+      "读音/บอกว่า.mp3",
+      4076
+    ],
+    [
       "读音/บาง คน.mp3",
       4172
     ],
@@ -94061,6 +98473,10 @@
       4076
     ],
     [
+      "读音/ปลูก.mp3",
+      2060
+    ],
+    [
       "读音/ปวด.mp3",
       2060
     ],
@@ -94123,6 +98539,10 @@
     [
       "读音/ผัก.mp3",
       1484
+    ],
+    [
+      "读音/ผัว.mp3",
+      2732
     ],
     [
       "读音/ผิด ชอบ.mp3",
@@ -94397,6 +98817,10 @@
       2732
     ],
     [
+      "读音/มั้ง.mp3",
+      2636
+    ],
+    [
       "读音/มั้ย.mp3",
       2636
     ],
@@ -94509,6 +98933,10 @@
       2732
     ],
     [
+      "读音/ยากจน.mp3",
+      3980
+    ],
+    [
       "读音/ยากที่สุด.mp3",
       3692
     ],
@@ -94539,6 +98967,10 @@
     [
       "读音/ยุง.mp3",
       2732
+    ],
+    [
+      "读音/ยุติ.mp3",
+      2348
     ],
     [
       "读音/ยุ่ง.mp3",
@@ -94585,6 +99017,10 @@
       2924
     ],
     [
+      "读音/รองเท้า.mp3",
+      4172
+    ],
+    [
       "读音/ระวัง.mp3",
       3596
     ],
@@ -94607,6 +99043,10 @@
     [
       "读音/รับ.mp3",
       1868
+    ],
+    [
+      "读音/รับจ้าง.mp3",
+      3980
     ],
     [
       "读音/รับผิดชอบ.mp3",
@@ -94719,6 +99159,10 @@
     [
       "读音/ลำ เอียง.mp3",
       4076
+    ],
+    [
+      "读音/ลำดับต่อไป.mp3",
+      4556
     ],
     [
       "读音/ลำบาก.mp3",
@@ -94929,6 +99373,10 @@
       5228
     ],
     [
+      "读音/สร้าง.mp3",
+      3212
+    ],
+    [
       "读音/สวดมนต์.mp3",
       4076
     ],
@@ -95037,6 +99485,10 @@
       4268
     ],
     [
+      "读音/สารีบุตร.mp3",
+      3020
+    ],
+    [
       "读音/สาเหตุ.mp3",
       3788
     ],
@@ -95051,6 +99503,10 @@
     [
       "读音/สำนึก.mp3",
       2732
+    ],
+    [
+      "读音/สำเร็จ.mp3",
+      2636
     ],
     [
       "读音/สิ.mp3",
@@ -95237,6 +99693,10 @@
       4172
     ],
     [
+      "读音/หลอก.mp3",
+      2060
+    ],
+    [
       "读音/หลัง.mp3",
       2924
     ],
@@ -95253,12 +99713,20 @@
       3116
     ],
     [
+      "读音/หลุม.mp3",
+      2732
+    ],
+    [
       "读音/หอน.mp3",
       3020
     ],
     [
       "读音/หอม.mp3",
       3116
+    ],
+    [
+      "读音/หัว.mp3",
+      2444
     ],
     [
       "读音/หา.mp3",
@@ -95365,6 +99833,10 @@
       2924
     ],
     [
+      "读音/อยู่ที่.mp3",
+      5036
+    ],
+    [
       "读音/อยู่ที่ไหน.mp3",
       4460
     ],
@@ -95375,6 +99847,10 @@
     [
       "读音/อยู่บ้าน.mp3",
       4076
+    ],
+    [
+      "读音/อยู่ใน.mp3",
+      3980
     ],
     [
       "读音/อย่า เงี้ย.mp3",
@@ -95489,6 +99965,10 @@
       3596
     ],
     [
+      "读音/อันเนี้ย.mp3",
+      2636
+    ],
+    [
       "读音/อันใด.mp3",
       3788
     ],
@@ -95505,6 +99985,10 @@
       3404
     ],
     [
+      "读音/อาจารย์.mp3",
+      3980
+    ],
+    [
       "读音/อาศัย.mp3",
       3788
     ],
@@ -95519,6 +100003,14 @@
     [
       "读音/อีก.mp3",
       1964
+    ],
+    [
+      "读音/อีกนาน.mp3",
+      3212
+    ],
+    [
+      "读音/อีกอันนึง.mp3",
+      3596
     ],
     [
       "读音/อื่น.mp3",
@@ -96013,6 +100505,10 @@
       2732
     ],
     [
+      "读音/เรียก.mp3",
+      2348
+    ],
+    [
       "读音/เรียน รู้.mp3",
       3884
     ],
@@ -96121,6 +100617,10 @@
       4748
     ],
     [
+      "读音/เสร็จ.mp3",
+      1676
+    ],
+    [
       "读音/เสาร์นี้.mp3",
       3980
     ],
@@ -96163,6 +100663,10 @@
     [
       "读音/เหมาะ.mp3",
       1676
+    ],
+    [
+      "读音/เหมืองทอง.mp3",
+      3212
     ],
     [
       "读音/เหมือน.mp3",
@@ -96211,6 +100715,10 @@
     [
       "读音/เอาไปวาง.mp3",
       4364
+    ],
+    [
+      "读音/เอาไว้.mp3",
+      3500
     ],
     [
       "读音/เฮ้ย.mp3",
@@ -96331,6 +100839,10 @@
     [
       "读音/แม่.mp3",
       2828
+    ],
+    [
+      "读音/แยก.mp3",
+      2636
     ],
     [
       "读音/แย่.mp3",
@@ -96509,6 +101021,10 @@
       2828
     ],
     [
+      "读音/ใช่มั้ย.mp3",
+      3596
+    ],
+    [
       "读音/ใช่ไหม.mp3",
       3884
     ],
@@ -96635,6 +101151,14 @@
     [
       "读音/ไปเก็บมา.mp3",
       4556
+    ],
+    [
+      "读音/ไปเจอ.mp3",
+      2540
+    ],
+    [
+      "读音/ไปๆมาๆ.mp3",
+      5036
     ],
     [
       "读音/ไฟ.mp3",
@@ -97453,6 +101977,10 @@
       2732
     ],
     [
+      "读音/拆读/ก้อน.mp3",
+      2540
+    ],
+    [
       "读音/拆读/ขอ.mp3",
       2924
     ],
@@ -97471,6 +101999,10 @@
     [
       "读音/拆读/ขึ้น.mp3",
       2636
+    ],
+    [
+      "读音/拆读/ขุด.mp3",
+      1580
     ],
     [
       "读音/拆读/ข้อ.mp3",
@@ -97527,6 +102059,10 @@
     [
       "读音/拆读/คือ.mp3",
       2732
+    ],
+    [
+      "读音/拆读/คุก.mp3",
+      1580
     ],
     [
       "读音/拆读/คุณ.mp3",
@@ -97587,6 +102123,10 @@
     [
       "读音/拆读/จาน.mp3",
       2924
+    ],
+    [
+      "读音/拆读/จารย์.mp3",
+      2156
     ],
     [
       "读音/拆读/จำ.mp3",
@@ -97689,8 +102229,16 @@
       2828
     ],
     [
+      "读音/拆读/ดับ.mp3",
+      1580
+    ],
+    [
       "读音/拆读/ดาน.mp3",
       3212
+    ],
+    [
+      "读音/拆读/ดิน.mp3",
+      2732
     ],
     [
       "读音/拆读/ดี.mp3",
@@ -97733,6 +102281,10 @@
       1100
     ],
     [
+      "读音/拆读/ตี.mp3",
+      2540
+    ],
+    [
       "读音/拆读/ตึง.mp3",
       2348
     ],
@@ -97771,6 +102323,10 @@
     [
       "读音/拆读/ทน.mp3",
       2636
+    ],
+    [
+      "读音/拆读/ทอง.mp3",
+      2924
     ],
     [
       "读音/拆读/ทัน.mp3",
@@ -98009,6 +102565,10 @@
       1676
     ],
     [
+      "读音/拆读/ผัว.mp3",
+      2732
+    ],
+    [
       "读音/拆读/ผิด.mp3",
       1484
     ],
@@ -98127,6 +102687,10 @@
     [
       "读音/拆读/มั่น.mp3",
       2732
+    ],
+    [
+      "读音/拆读/มั้ง.mp3",
+      2636
     ],
     [
       "读音/拆读/มั้ย.mp3",
@@ -98357,6 +102921,10 @@
       2924
     ],
     [
+      "读音/拆读/สร้าง.mp3",
+      3212
+    ],
+    [
       "读音/拆读/สวด.mp3",
       2444
     ],
@@ -98391,6 +102959,10 @@
     [
       "读音/拆读/สำ.mp3",
       2924
+    ],
+    [
+      "读音/拆读/สิ.mp3",
+      1676
     ],
     [
       "读音/拆读/สิ้น.mp3",
@@ -98515,6 +103087,10 @@
     [
       "读音/拆读/หะ.mp3",
       1676
+    ],
+    [
+      "读音/拆读/หัว.mp3",
+      2444
     ],
     [
       "读音/拆读/หา.mp3",
@@ -98769,6 +103345,10 @@
       2732
     ],
     [
+      "读音/拆读/เรียก.mp3",
+      2348
+    ],
+    [
       "读音/拆读/เรียน.mp3",
       3020
     ],
@@ -98821,6 +103401,10 @@
       2540
     ],
     [
+      "读音/拆读/เสร็จ.mp3",
+      1676
+    ],
+    [
       "读音/拆读/เสื้อ.mp3",
       3116
     ],
@@ -98843,6 +103427,10 @@
     [
       "读音/拆读/เหมอ.mp3",
       2732
+    ],
+    [
+      "读音/拆读/เหร็จ.mp3",
+      1292
     ],
     [
       "读音/拆读/เหลด.mp3",
@@ -98953,6 +103541,10 @@
       2444
     ],
     [
+      "读音/拆读/โดน.mp3",
+      3020
+    ],
+    [
       "读音/拆读/โต.mp3",
       2540
     ],
@@ -98999,6 +103591,10 @@
     [
       "读音/拆读/โลภ.mp3",
       2444
+    ],
+    [
+      "读音/拆读/โห.mp3",
+      2828
     ],
     [
       "读音/拆读/โหย.mp3",
@@ -99081,6 +103677,10 @@
       2636
     ],
     [
+      "读音/拆读/ไหน.mp3",
+      2828
+    ],
+    [
       "读音/拆读/ไหร่.mp3",
       2732
     ],
@@ -99127,6 +103727,10 @@
     [
       "读音/日常/026b0cfbb2a3.mp3",
       5900
+    ],
+    [
+      "读音/日常/027f8e615f13.mp3",
+      6284
     ],
     [
       "读音/日常/03067ae9c1a8.mp3",
@@ -99261,6 +103865,10 @@
       7436
     ],
     [
+      "读音/日常/133f0bec0b44.mp3",
+      6572
+    ],
+    [
       "读音/日常/1395f79c8b99.mp3",
       6380
     ],
@@ -99321,6 +103929,10 @@
       5036
     ],
     [
+      "读音/日常/1bbdb0d7f1d4.mp3",
+      5516
+    ],
+    [
       "读音/日常/1c04d7c359d3.mp3",
       8492
     ],
@@ -99367,6 +103979,10 @@
     [
       "读音/日常/20805d6c81b8.mp3",
       6380
+    ],
+    [
+      "读音/日常/20b60e7e6805.mp3",
+      4556
     ],
     [
       "读音/日常/20c55f65fef3.mp3",
@@ -99569,6 +104185,10 @@
       3596
     ],
     [
+      "读音/日常/3346be170fb8.mp3",
+      7340
+    ],
+    [
       "读音/日常/335a3c8390b9.mp3",
       6092
     ],
@@ -99591,6 +104211,10 @@
     [
       "读音/日常/34bf42f54ca3.mp3",
       7148
+    ],
+    [
+      "读音/日常/34dc9d8f01f8.mp3",
+      6860
     ],
     [
       "读音/日常/3526d75c81f8.mp3",
@@ -99797,6 +104421,10 @@
       6092
     ],
     [
+      "读音/日常/4a1b279d6652.mp3",
+      6380
+    ],
+    [
       "读音/日常/4ac8cb5621ab.mp3",
       9260
     ],
@@ -99877,6 +104505,10 @@
       8492
     ],
     [
+      "读音/日常/5369bdbe37fe.mp3",
+      6188
+    ],
+    [
       "读音/日常/5370ef0d563c.mp3",
       6380
     ],
@@ -99943,6 +104575,10 @@
     [
       "读音/日常/57a0d9d9d5b8.mp3",
       4652
+    ],
+    [
+      "读音/日常/581d743d4289.mp3",
+      6860
     ],
     [
       "读音/日常/589f26ffef03.mp3",
@@ -100085,6 +104721,10 @@
       5324
     ],
     [
+      "读音/日常/687857634531.mp3",
+      6380
+    ],
+    [
       "读音/日常/69ffdc382989.mp3",
       5420
     ],
@@ -100201,6 +104841,10 @@
       7916
     ],
     [
+      "读音/日常/75cd21b48f28.mp3",
+      5516
+    ],
+    [
       "读音/日常/7603fc3190fa.mp3",
       4748
     ],
@@ -100211,6 +104855,14 @@
     [
       "读音/日常/773f753fa8f5.mp3",
       6188
+    ],
+    [
+      "读音/日常/779289a5d7f8.mp3",
+      6092
+    ],
+    [
+      "读音/日常/7806dac7d5a4.mp3",
+      4748
     ],
     [
       "读音/日常/78236b845508.mp3",
@@ -100305,6 +104957,10 @@
       7244
     ],
     [
+      "读音/日常/8117a300d1f7.mp3",
+      6956
+    ],
+    [
       "读音/日常/828e4dbc301d.mp3",
       6476
     ],
@@ -100343,6 +104999,10 @@
     [
       "读音/日常/850fa3dafffb.mp3",
       8012
+    ],
+    [
+      "读音/日常/8513656107aa.mp3",
+      7532
     ],
     [
       "读音/日常/86c88e42a0cc.mp3",
@@ -100465,6 +105125,10 @@
       8396
     ],
     [
+      "读音/日常/933f288a4566.mp3",
+      5228
+    ],
+    [
       "读音/日常/933ff1502fd8.mp3",
       5612
     ],
@@ -100533,6 +105197,10 @@
       6956
     ],
     [
+      "读音/日常/9c2f677c8d90.mp3",
+      5804
+    ],
+    [
       "读音/日常/9cac22a484a1.mp3",
       5708
     ],
@@ -100583,6 +105251,10 @@
     [
       "读音/日常/a2a8dba0edfd.mp3",
       4844
+    ],
+    [
+      "读音/日常/a2be7a08b18c.mp3",
+      5708
     ],
     [
       "读音/日常/a2e067341599.mp3",
@@ -100695,6 +105367,10 @@
     [
       "读音/日常/aeb89a942579.mp3",
       5324
+    ],
+    [
+      "读音/日常/aee504274965.mp3",
+      6188
     ],
     [
       "读音/日常/af06dd82944b.mp3",
@@ -100877,6 +105553,10 @@
       8588
     ],
     [
+      "读音/日常/bfb62cded3fd.mp3",
+      5516
+    ],
+    [
       "读音/日常/c039ac569dc3.mp3",
       5900
     ],
@@ -100939,6 +105619,10 @@
     [
       "读音/日常/c606cf837b90.mp3",
       6764
+    ],
+    [
+      "读音/日常/c6a6083b9e29.mp3",
+      5996
     ],
     [
       "读音/日常/c70e80d679a5.mp3",
@@ -101109,12 +105793,20 @@
       6956
     ],
     [
+      "读音/日常/d61266707440.mp3",
+      7436
+    ],
+    [
       "读音/日常/d64a8b44aaa9.mp3",
       7244
     ],
     [
       "读音/日常/d66f5882b927.mp3",
       7628
+    ],
+    [
+      "读音/日常/d6e0b587594f.mp3",
+      6572
     ],
     [
       "读音/日常/d84b764b8525.mp3",
@@ -101139,6 +105831,22 @@
     [
       "读音/日常/db4114682254.mp3",
       6764
+    ],
+    [
+      "读音/日常/db728f016668.mp3",
+      5996
+    ],
+    [
+      "读音/日常/dbaecdd50456.mp3",
+      4460
+    ],
+    [
+      "读音/日常/dbe0628a55c7.mp3",
+      6764
+    ],
+    [
+      "读音/日常/dc435a826505.mp3",
+      4364
     ],
     [
       "读音/日常/dc64436cb531.mp3",
@@ -101265,6 +105973,10 @@
       7724
     ],
     [
+      "读音/日常/eba1d24aed6c.mp3",
+      8588
+    ],
+    [
       "读音/日常/ec3c86e7c639.mp3",
       6188
     ],
@@ -101359,6 +106071,10 @@
     [
       "读音/日常/f29dfbe1c1dc.mp3",
       7628
+    ],
+    [
+      "读音/日常/f2ba6a4610e4.mp3",
+      5516
     ],
     [
       "读音/日常/f302b0e8d6bd.mp3",
