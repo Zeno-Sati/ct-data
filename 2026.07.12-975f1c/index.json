@@ -13229,6 +13229,10 @@
         {
           "clip": "72",
           "line": 0
+        },
+        {
+          "clip": "73",
+          "line": 1
         }
       ],
       "kind": "常用词",
@@ -13497,6 +13501,293 @@
         "zh": "我尽量每个佛日都去寺里。",
         "en": "I try to go to the temple on every Buddhist holy day.",
         "audio": "b34049d1c5c1"
+      }
+    },
+    {
+      "thai": "สะสม",
+      "roman": "sà-sǒm",
+      "zh": "累积",
+      "en": "accumulate",
+      "title": "恶道是真实存在的",
+      "no": 73,
+      "titleEn": "Accumulating Only Defilements Leads to the Woeful Realms, and They Are Real",
+      "count": 6,
+      "examples": [
+        {
+          "clip": "73",
+          "line": 0
+        },
+        {
+          "clip": "1",
+          "line": 0
+        }
+      ],
+      "kind": "原话词",
+      "detail": {
+        "meaning": "累积",
+        "senses": [
+          {
+            "zh": "累积",
+            "use": "一点一点积聚，如 สะสมบุญ（积累功德）"
+          },
+          {
+            "zh": "收藏",
+            "use": "把东西收集起来保存，如 สะสมแสตมป์（集邮）"
+          }
+        ],
+        "en": {
+          "meaning": "To gather something little by little over time until it builds up. It is used for both good and bad things, such as merit or delusion, and also for collecting objects as a hobby.",
+          "senses": [
+            {
+              "en": "accumulate",
+              "use": "Builds something up gradually, as in สะสมบุญ or สะสมโมหะ (accumulating delusion)."
+            },
+            {
+              "en": "collect",
+              "use": "Gathers objects as a collection, as in สะสมแสตมป์."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "สะ",
+          "say": "สะ",
+          "roman": "sà",
+          "initial": "ส",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "สม",
+          "say": "สม",
+          "roman": "sǒm",
+          "initial": "ส",
+          "final": "ม",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "s",
+            "vowel": "o",
+            "final": "m",
+            "tone": 5
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขอ",
+            "roman": "khǎw",
+            "zh": "请",
+            "say": true
+          },
+          {
+            "thai": "สะสมแต้ม",
+            "roman": "sà-sǒm-tâem",
+            "zh": "积分",
+            "say": true
+          },
+          {
+            "thai": "ด้วย",
+            "roman": "dûai",
+            "zh": "（请求语气）",
+            "say": true
+          }
+        ],
+        "zh": "帮我积个分。",
+        "en": "Please add points to my card.",
+        "audio": "d3002bb92d5a"
+      }
+    },
+    {
+      "thai": "จริง",
+      "roman": "jing",
+      "zh": "真实",
+      "en": "real",
+      "title": "恶道是真实存在的",
+      "no": 73,
+      "titleEn": "Accumulating Only Defilements Leads to the Woeful Realms, and They Are Real",
+      "count": 7,
+      "examples": [
+        {
+          "clip": "73",
+          "line": 1
+        },
+        {
+          "clip": "9",
+          "line": 0
+        }
+      ],
+      "kind": "原话词",
+      "detail": {
+        "meaning": "真",
+        "senses": [
+          {
+            "zh": "真",
+            "use": "真实、不虚假，如 ตั้งมั่นจริง 真的安住"
+          },
+          {
+            "zh": "确实",
+            "use": "表示肯定属实，如 จริงด้วย 的确如此"
+          },
+          {
+            "zh": "事实上",
+            "use": "常叠用作 จริงๆ，指实际上、说真的"
+          }
+        ],
+        "en": {
+          "meaning": "Means 'true' or 'real.' It describes something that is genuinely so and not false. Doubled as จริงๆ, it means 'really' or 'in fact,' and it is often placed after a word for emphasis.",
+          "senses": [
+            {
+              "en": "true",
+              "use": "Real, not false, as in ตั้งมั่นจริง 'truly stable.'"
+            },
+            {
+              "en": "really",
+              "use": "Confirming that something is so, as in จริงด้วย 'that's right.'"
+            },
+            {
+              "en": "in fact",
+              "use": "Doubled as จริงๆ to say 'actually' or 'to tell the truth,' as in การปฏิบัติจริงๆ."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "จริง",
+          "say": "จิง",
+          "roman": "jing",
+          "initial": "จ",
+          "vowel": "◌ิ",
+          "final": "ง",
+          "silent": "ร",
+          "note": "ร不发音",
+          "sound": {
+            "initial": "j",
+            "vowel": "i",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "ร is silent",
+          "vowelKey": "i"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "อันนี้",
+            "roman": "an-níi",
+            "zh": "这个",
+            "say": true
+          },
+          {
+            "thai": "ของจริง",
+            "roman": "khǎawng-jing",
+            "zh": "真货",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
+            "say": true
+          }
+        ],
+        "zh": "这个是真货吗？",
+        "en": "Is this the real thing (genuine)?",
+        "audio": "ea77a5914536"
+      }
+    },
+    {
+      "thai": "มี",
+      "roman": "mii",
+      "zh": "存在",
+      "en": "exist",
+      "title": "恶道是真实存在的",
+      "no": 73,
+      "titleEn": "Accumulating Only Defilements Leads to the Woeful Realms, and They Are Real",
+      "count": 130,
+      "examples": [
+        {
+          "clip": "73",
+          "line": 1
+        }
+      ],
+      "kind": "原话词",
+      "detail": {
+        "meaning": "有",
+        "senses": [
+          {
+            "zh": "有",
+            "use": "表示拥有或存在，如 มีสติ"
+          }
+        ],
+        "en": {
+          "meaning": "A verb meaning to have something or for something to exist. It is used for possession and for saying that something is present, and it is also used before a noun such as สติ (awareness) to say someone has that quality.",
+          "senses": [
+            {
+              "en": "have",
+              "use": "Shows possession or having a quality, as in 'มีสติ' (have awareness)."
+            },
+            {
+              "en": "there is",
+              "use": "Says that something exists or is present, as in 'มีคนอยู่' (there are people)."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "มี",
+          "say": "มี",
+          "roman": "mii",
+          "initial": "ม",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "m",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "มี",
+            "roman": "mii",
+            "zh": "有",
+            "say": true
+          },
+          {
+            "thai": "เวลา",
+            "roman": "wee-laa",
+            "zh": "时间",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
+            "say": true
+          }
+        ],
+        "zh": "有空吗？",
+        "en": "Do you have time?",
+        "audio": "06ffc963945e"
       }
     },
     {
@@ -20102,89 +20393,6 @@
       }
     },
     {
-      "thai": "มี",
-      "roman": "mii",
-      "zh": "有",
-      "en": "have",
-      "title": "",
-      "kind": "原话词",
-      "count": 162,
-      "examples": [
-        {
-          "clip": "1",
-          "line": 0
-        },
-        {
-          "clip": "5",
-          "line": 2
-        }
-      ],
-      "detail": {
-        "meaning": "有",
-        "senses": [
-          {
-            "zh": "有",
-            "use": "表示拥有或存在，如 มีสติ"
-          }
-        ],
-        "en": {
-          "meaning": "A verb meaning to have something or for something to exist. It is used for possession and for saying that something is present, and it is also used before a noun such as สติ (awareness) to say someone has that quality.",
-          "senses": [
-            {
-              "en": "have",
-              "use": "Shows possession or having a quality, as in 'มีสติ' (have awareness)."
-            },
-            {
-              "en": "there is",
-              "use": "Says that something exists or is present, as in 'มีคนอยู่' (there are people)."
-            }
-          ],
-          "compare": []
-        }
-      },
-      "parts": [
-        {
-          "thai": "มี",
-          "say": "มี",
-          "roman": "mii",
-          "initial": "ม",
-          "vowel": "◌ี",
-          "sound": {
-            "initial": "m",
-            "vowel": "ii",
-            "final": "",
-            "tone": 1
-          },
-          "vowelKey": "ii"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "มี",
-            "roman": "mii",
-            "zh": "有",
-            "say": true
-          },
-          {
-            "thai": "เวลา",
-            "roman": "wee-laa",
-            "zh": "时间",
-            "say": true
-          },
-          {
-            "thai": "ไหม",
-            "roman": "mǎi",
-            "zh": "（吗）",
-            "say": true
-          }
-        ],
-        "zh": "有空吗？",
-        "en": "Do you have time?",
-        "audio": "06ffc963945e"
-      }
-    },
-    {
       "thai": "เป็น",
       "roman": "pen",
       "zh": "是、成为",
@@ -22666,109 +22874,6 @@
         "zh": "今天我请客",
         "en": "Today it's my treat.",
         "audio": "f90e9ea4e174"
-      }
-    },
-    {
-      "thai": "สะสม",
-      "roman": "sà-sǒm",
-      "zh": "累积",
-      "en": "accumulate",
-      "title": "",
-      "kind": "原话词",
-      "count": 6,
-      "examples": [
-        {
-          "clip": "1",
-          "line": 0
-        },
-        {
-          "clip": "34",
-          "line": 0
-        }
-      ],
-      "detail": {
-        "meaning": "累积",
-        "senses": [
-          {
-            "zh": "累积",
-            "use": "一点一点积聚，如 สะสมบุญ（积累功德）"
-          },
-          {
-            "zh": "收藏",
-            "use": "把东西收集起来保存，如 สะสมแสตมป์（集邮）"
-          }
-        ],
-        "en": {
-          "meaning": "To gather something little by little over time until it builds up. It is used for both good and bad things, such as merit or delusion, and also for collecting objects as a hobby.",
-          "senses": [
-            {
-              "en": "accumulate",
-              "use": "Builds something up gradually, as in สะสมบุญ or สะสมโมหะ (accumulating delusion)."
-            },
-            {
-              "en": "collect",
-              "use": "Gathers objects as a collection, as in สะสมแสตมป์."
-            }
-          ],
-          "compare": []
-        }
-      },
-      "parts": [
-        {
-          "thai": "สะ",
-          "say": "สะ",
-          "roman": "sà",
-          "initial": "ส",
-          "vowel": "◌ะ",
-          "sound": {
-            "initial": "s",
-            "vowel": "a",
-            "final": "",
-            "tone": 2
-          },
-          "vowelKey": "a"
-        },
-        {
-          "thai": "สม",
-          "say": "สม",
-          "roman": "sǒm",
-          "initial": "ส",
-          "final": "ม",
-          "note": "隐藏元音 o",
-          "sound": {
-            "initial": "s",
-            "vowel": "o",
-            "final": "m",
-            "tone": 5
-          },
-          "noteEn": "Hidden vowel o.",
-          "vowelKey": "o"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ขอ",
-            "roman": "khǎw",
-            "zh": "请",
-            "say": true
-          },
-          {
-            "thai": "สะสมแต้ม",
-            "roman": "sà-sǒm-tâem",
-            "zh": "积分",
-            "say": true
-          },
-          {
-            "thai": "ด้วย",
-            "roman": "dûai",
-            "zh": "（请求语气）",
-            "say": true
-          }
-        ],
-        "zh": "帮我积个分。",
-        "en": "Please add points to my card.",
-        "audio": "d3002bb92d5a"
       }
     },
     {
@@ -30880,101 +30985,6 @@
         "zh": "这里在家人能进去吗？",
         "en": "Can laypeople go in here?",
         "audio": "43fe3aba922d"
-      }
-    },
-    {
-      "thai": "จริง",
-      "roman": "jing",
-      "zh": "真",
-      "en": "true",
-      "title": "",
-      "kind": "原话词",
-      "count": 8,
-      "examples": [
-        {
-          "clip": "9",
-          "line": 0
-        }
-      ],
-      "detail": {
-        "meaning": "真",
-        "senses": [
-          {
-            "zh": "真",
-            "use": "真实、不虚假，如 ตั้งมั่นจริง 真的安住"
-          },
-          {
-            "zh": "确实",
-            "use": "表示肯定属实，如 จริงด้วย 的确如此"
-          },
-          {
-            "zh": "事实上",
-            "use": "常叠用作 จริงๆ，指实际上、说真的"
-          }
-        ],
-        "en": {
-          "meaning": "Means 'true' or 'real.' It describes something that is genuinely so and not false. Doubled as จริงๆ, it means 'really' or 'in fact,' and it is often placed after a word for emphasis.",
-          "senses": [
-            {
-              "en": "true",
-              "use": "Real, not false, as in ตั้งมั่นจริง 'truly stable.'"
-            },
-            {
-              "en": "really",
-              "use": "Confirming that something is so, as in จริงด้วย 'that's right.'"
-            },
-            {
-              "en": "in fact",
-              "use": "Doubled as จริงๆ to say 'actually' or 'to tell the truth,' as in การปฏิบัติจริงๆ."
-            }
-          ],
-          "compare": []
-        }
-      },
-      "parts": [
-        {
-          "thai": "จริง",
-          "say": "จิง",
-          "roman": "jing",
-          "initial": "จ",
-          "vowel": "◌ิ",
-          "final": "ง",
-          "silent": "ร",
-          "note": "ร不发音",
-          "sound": {
-            "initial": "j",
-            "vowel": "i",
-            "final": "ng",
-            "tone": 1
-          },
-          "noteEn": "ร is silent",
-          "vowelKey": "i"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "อันนี้",
-            "roman": "an-níi",
-            "zh": "这个",
-            "say": true
-          },
-          {
-            "thai": "ของจริง",
-            "roman": "khǎawng-jing",
-            "zh": "真货",
-            "say": true
-          },
-          {
-            "thai": "ไหม",
-            "roman": "mǎi",
-            "zh": "（吗）",
-            "say": true
-          }
-        ],
-        "zh": "这个是真货吗？",
-        "en": "Is this the real thing (genuine)?",
-        "audio": "ea77a5914536"
       }
     },
     {
@@ -42743,6 +42753,8 @@
       "อยู่": 81,
       "ชั่ว": 13,
       "ทำ นา": 2,
+      "สะสม": 6,
+      "จริง": 7,
       "เห็น": 36,
       "สบาย": 7,
       "แล้ว": 93,
@@ -42757,7 +42769,6 @@
       "นั่ง": 8,
       "เยอะ": 12,
       "ท่าน": 39,
-      "สะสม": 6,
       "ขึ้น": 19,
       "เก่ง": 4,
       "วิธี": 5,
@@ -42777,7 +42788,6 @@
       "ช่วย": 5,
       "กลาย": 3,
       "บ่อย": 5,
-      "จริง": 7,
       "มาก ๆ": 8,
       "สน ใจ": 2,
       "เหตุ": 3,
@@ -42893,12 +42903,12 @@
       "ภพ": 5,
       "ทำ": 72,
       "จน": 18,
+      "มี": 130,
       "ใจ": 26,
       "ก็": 180,
       "จะ": 114,
       "ใน": 46,
       "นะ": 312,
-      "มี": 130,
       "ไป": 168,
       "มา": 51,
       "ดี": 49,
@@ -84646,6 +84656,516 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 18:13–18:26"
+    },
+    "73": {
+      "v": 1,
+      "no": 73,
+      "audio": "原话/073.mp3",
+      "length": 13.88,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 18:26–18:40",
+      "lines": [
+        {
+          "text": "如果我们只累积烦恼习气，我们就会去恶道出生",
+          "from": -0.09,
+          "to": 5.41,
+          "thai": "ถ้า เรา สะสม แต่ กิเลส นะ เรา ก็ จะ ไป เกิด ใน ทุคติ",
+          "beats": [
+            {
+              "text": "ถ้า",
+              "at": 1.15,
+              "zh": "如果"
+            },
+            {
+              "text": "เรา",
+              "at": 1.67,
+              "zh": "我们"
+            },
+            {
+              "text": "สะสม",
+              "at": 1.79,
+              "zh": "累积"
+            },
+            {
+              "text": "แต่",
+              "at": 2.35,
+              "zh": "只"
+            },
+            {
+              "text": "กิเลส",
+              "at": 2.53,
+              "zh": "烦恼习气"
+            },
+            {
+              "text": "นะ",
+              "at": 2.77
+            },
+            {
+              "text": "เรา",
+              "at": 3.01,
+              "zh": "我们"
+            },
+            {
+              "text": "ก็",
+              "at": 3.35,
+              "zh": "就"
+            },
+            {
+              "text": "จะ",
+              "at": 3.63,
+              "zh": "会"
+            },
+            {
+              "text": "ไป",
+              "at": 3.75,
+              "zh": "去"
+            },
+            {
+              "text": "เกิด",
+              "at": 3.93,
+              "zh": "出生"
+            },
+            {
+              "text": "ใน",
+              "at": 4.61
+            },
+            {
+              "text": "ทุคติ",
+              "at": 4.81,
+              "zh": "恶道"
+            }
+          ],
+          "en": "If you only accumulate defilements, you'll be born in the woeful realms.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "累积",
+              "en": "accumulate"
+            },
+            {
+              "n": 1,
+              "zh": "只",
+              "en": "only"
+            },
+            {
+              "n": 1,
+              "zh": "烦恼",
+              "en": "defilements"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "出生",
+              "en": "be born"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "in"
+            },
+            {
+              "n": 1,
+              "zh": "恶道",
+              "en": "woeful realm"
+            }
+          ]
+        },
+        {
+          "text": "恶道是真实存在的，",
+          "from": 6.29,
+          "to": 8.74,
+          "thai": "ทุคติ มี จริง ๆ นะ แล้ว ภาวนา ไป แล้ว ก็ เข้า ใจ แล้ว ว่า ทุคติ มัน มี จริง ๆ",
+          "beats": [
+            {
+              "text": "ทุคติ",
+              "at": 6.29,
+              "zh": "恶道"
+            },
+            {
+              "text": "มี",
+              "at": 6.85,
+              "zh": "存在"
+            },
+            {
+              "text": "จริง",
+              "at": 7.03,
+              "zh": "真实"
+            },
+            {
+              "text": "ๆ",
+              "at": 7.37,
+              "zh": "真实"
+            },
+            {
+              "text": "นะ",
+              "at": 7.63
+            },
+            {
+              "text": "แล้ว",
+              "at": 8.54
+            },
+            {
+              "text": "ภาวนา",
+              "at": 9.45,
+              "zh": "修行"
+            },
+            {
+              "text": "ไป",
+              "at": 10.55
+            },
+            {
+              "text": "แล้ว",
+              "at": 10.83,
+              "zh": "之后"
+            },
+            {
+              "text": "ก็",
+              "at": 11.21,
+              "zh": "就"
+            },
+            {
+              "text": "เข้า",
+              "at": 11.33,
+              "zh": "明白"
+            },
+            {
+              "text": "ใจ",
+              "at": 11.57,
+              "zh": "明白"
+            },
+            {
+              "text": "แล้ว",
+              "at": 11.89
+            },
+            {
+              "text": "ว่า",
+              "at": 12.05
+            },
+            {
+              "text": "ทุคติ",
+              "at": 12.29,
+              "zh": "恶道"
+            },
+            {
+              "text": "มัน",
+              "at": 12.83
+            },
+            {
+              "text": "มี",
+              "at": 12.97,
+              "zh": "存在"
+            },
+            {
+              "text": "จริง",
+              "at": 13.13,
+              "zh": "真的"
+            },
+            {
+              "text": "ๆ",
+              "at": 13.45,
+              "zh": "真的"
+            }
+          ],
+          "en": "The woeful realms really exist.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "恶道",
+              "en": "woeful realm"
+            },
+            {
+              "n": 1,
+              "zh": "存在",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "真实",
+              "en": "truly"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "了",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "修行",
+              "en": "practice"
+            },
+            {
+              "n": 1,
+              "zh": "下去",
+              "en": "go on"
+            },
+            {
+              "n": 1,
+              "zh": "之后",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 2,
+              "zh": "明白",
+              "en": "understand"
+            },
+            {
+              "n": 1,
+              "zh": "了",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "恶道",
+              "en": "woeful realm"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "存在",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "真的",
+              "en": "truly"
+            }
+          ]
+        },
+        {
+          "text": "如果修行了之后就会明白恶道是真的存在",
+          "from": 8.74,
+          "to": 13.63,
+          "thai": "ทุคติ มี จริง ๆ นะ แล้ว ภาวนา ไป แล้ว ก็ เข้า ใจ แล้ว ว่า ทุคติ มัน มี จริง ๆ",
+          "beats": [
+            {
+              "text": "ทุคติ",
+              "at": 6.29,
+              "zh": "恶道"
+            },
+            {
+              "text": "มี",
+              "at": 6.85,
+              "zh": "存在"
+            },
+            {
+              "text": "จริง",
+              "at": 7.03,
+              "zh": "真实"
+            },
+            {
+              "text": "ๆ",
+              "at": 7.37,
+              "zh": "真实"
+            },
+            {
+              "text": "นะ",
+              "at": 7.63
+            },
+            {
+              "text": "แล้ว",
+              "at": 8.54
+            },
+            {
+              "text": "ภาวนา",
+              "at": 9.45,
+              "zh": "修行"
+            },
+            {
+              "text": "ไป",
+              "at": 10.55
+            },
+            {
+              "text": "แล้ว",
+              "at": 10.83,
+              "zh": "之后"
+            },
+            {
+              "text": "ก็",
+              "at": 11.21,
+              "zh": "就"
+            },
+            {
+              "text": "เข้า",
+              "at": 11.33,
+              "zh": "明白"
+            },
+            {
+              "text": "ใจ",
+              "at": 11.57,
+              "zh": "明白"
+            },
+            {
+              "text": "แล้ว",
+              "at": 11.89
+            },
+            {
+              "text": "ว่า",
+              "at": 12.05
+            },
+            {
+              "text": "ทุคติ",
+              "at": 12.29,
+              "zh": "恶道"
+            },
+            {
+              "text": "มัน",
+              "at": 12.83
+            },
+            {
+              "text": "มี",
+              "at": 12.97,
+              "zh": "存在"
+            },
+            {
+              "text": "จริง",
+              "at": 13.13,
+              "zh": "真的"
+            },
+            {
+              "text": "ๆ",
+              "at": 13.45,
+              "zh": "真的"
+            }
+          ],
+          "en": "If you practice, you'll come to understand that the woeful realms are real.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "恶道",
+              "en": "woeful realm"
+            },
+            {
+              "n": 1,
+              "zh": "存在",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "真实",
+              "en": "truly"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "了",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "修行",
+              "en": "practice"
+            },
+            {
+              "n": 1,
+              "zh": "下去",
+              "en": "go on"
+            },
+            {
+              "n": 1,
+              "zh": "之后",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 2,
+              "zh": "明白",
+              "en": "understand"
+            },
+            {
+              "n": 1,
+              "zh": "了",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "恶道",
+              "en": "woeful realm"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "存在",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "真的",
+              "en": "truly"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 18:26–18:40"
     }
   },
   "spans": [
@@ -96528,6 +97048,113 @@
         "en": "Keep it to eat tomorrow.",
         "audio": "bfb62cded3fd"
       }
+    },
+    {
+      "thai": "ทุคติ",
+      "roman": "thúk-khá-tì",
+      "zh": "恶道",
+      "en": "woeful realm",
+      "count": 5,
+      "examples": [
+        {
+          "clip": "73",
+          "line": 0
+        },
+        {
+          "clip": "73",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ทุค",
+          "say": "ทุก",
+          "roman": "thúk",
+          "initial": "ท",
+          "vowel": "◌ุ",
+          "final": "ค",
+          "note": "尾音字母 ค 读成 k",
+          "sound": {
+            "initial": "th",
+            "vowel": "u",
+            "final": "k",
+            "tone": 4
+          },
+          "noteEn": "As a final letter, ค is read k.",
+          "vowelKey": "u"
+        },
+        {
+          "thai": "ค",
+          "say": "คะ",
+          "roman": "khá",
+          "initial": "ค",
+          "note": "隐藏的元音 a",
+          "sound": {
+            "initial": "kh",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ติ",
+          "say": "ติ",
+          "roman": "tì",
+          "initial": "ต",
+          "vowel": "◌ิ",
+          "sound": {
+            "initial": "t",
+            "vowel": "i",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "i"
+        }
+      ]
+    },
+    {
+      "thai": "จริงๆ",
+      "roman": "ching-ching",
+      "zh": "真实",
+      "en": "truly",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "73",
+          "line": 1
+        },
+        {
+          "clip": "73",
+          "line": 2
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ร้อน",
+            "roman": "ráwn",
+            "zh": "热",
+            "say": true
+          },
+          {
+            "thai": "จริงๆ",
+            "roman": "ching-ching",
+            "zh": "真的",
+            "say": true
+          }
+        ],
+        "zh": "今天真的很热。",
+        "en": "It's really hot today.",
+        "audio": "d1098e25ba85"
+      }
     }
   ],
   "files": [
@@ -96738,6 +97365,10 @@
     [
       "原话/072.mp3",
       120310
+    ],
+    [
+      "原话/073.mp3",
+      125512
     ],
     [
       "读音/กฎ.mp3",
@@ -97386,6 +98017,10 @@
     [
       "读音/จริง.mp3",
       2444
+    ],
+    [
+      "读音/จริงๆ.mp3",
+      3596
     ],
     [
       "读音/จอด.mp3",
@@ -105718,6 +106353,10 @@
     [
       "读音/日常/d09d342c35c0.mp3",
       7052
+    ],
+    [
+      "读音/日常/d1098e25ba85.mp3",
+      6188
     ],
     [
       "读音/日常/d1a88b8ba7b5.mp3",
