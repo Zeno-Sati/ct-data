@@ -3954,7 +3954,7 @@
       "here": "饿鬼道",
       "no": 36,
       "titleEn": "Animals Are Born from Delusion",
-      "count": 34,
+      "count": 32,
       "examples": [
         {
           "clip": "36",
@@ -13888,6 +13888,10 @@
         {
           "clip": "74",
           "line": 4
+        },
+        {
+          "clip": "75",
+          "line": 2
         }
       ],
       "kind": "常用词",
@@ -14000,6 +14004,10 @@
         {
           "clip": "74",
           "line": 4
+        },
+        {
+          "clip": "75",
+          "line": 2
         }
       ],
       "kind": "常用词",
@@ -14080,6 +14088,114 @@
           },
           "noteEn": "ต as a final reads t; ิ is silent",
           "vowelKey": "a"
+        }
+      ]
+    },
+    {
+      "thai": "แปลก",
+      "roman": "bplàaek",
+      "zh": "奇怪",
+      "en": "strange",
+      "title": "饿鬼有好几种",
+      "no": 75,
+      "titleEn": "Hungry Ghosts: Some Look Human, Some Are Snakes",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "75",
+          "line": 0
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "和平常不一样，奇怪、特别。也可以指陌生，比如 แปลกหน้า 就是陌生人。",
+        "compare": [
+          {
+            "thai": "ประหลาด",
+            "roman": "prà-làat",
+            "zh": "古怪、怪异",
+            "diff": "แปลก只是不一样、不常见，不一定是坏事；ประหลาด更怪，常带有惊讶或不安的感觉。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "奇怪",
+            "use": "形容事物、样子、情况不寻常、古怪,如 รูปร่างแปลก ๆ"
+          },
+          {
+            "zh": "陌生",
+            "use": "指人或地方不熟悉、不认识,如 คนแปลกหน้า(陌生人)"
+          }
+        ],
+        "en": {
+          "meaning": "แปลก (bplàaek) means different from the usual, so it feels strange, odd or unusual. It can also mean unfamiliar, as in a person or place you do not know. It is a general, fairly mild word and is often doubled as แปลก ๆ to mean \"kind of strange\".",
+          "senses": [
+            {
+              "en": "strange",
+              "use": "Describes something that looks or seems unusual or different from normal, such as รูปร่างแปลก ๆ (a strange shape)."
+            },
+            {
+              "en": "unfamiliar",
+              "use": "Describes a person or place you do not know, as in คนแปลกหน้า (a stranger)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ประหลาด",
+              "en": "weird, bizarre",
+              "diff": "แปลก just means different or uncommon and is not necessarily bad, while ประหลาด is stronger and often carries a feeling of surprise or unease."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "thai": "เปรต งู",
+      "roman": "prèet nguu",
+      "zh": "蛇鬼",
+      "en": "snake ghost",
+      "title": "饿鬼有好几种",
+      "no": 75,
+      "titleEn": "Hungry Ghosts: Some Look Human, Some Are Snakes",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "75",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เปรต",
+          "say": "เปรต",
+          "roman": "prèet",
+          "initial": "ปร",
+          "vowel": "เ◌",
+          "final": "ต",
+          "note": "เ写在前面却在后面读；ต尾音读t",
+          "sound": {
+            "initial": "pr",
+            "vowel": "ee",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "เ is written before the consonant but read after it. Final ต reads t.",
+          "vowelKey": "ee"
+        },
+        {
+          "thai": "งู",
+          "say": "งู",
+          "roman": "nguu",
+          "initial": "ง",
+          "vowel": "◌ู",
+          "sound": {
+            "initial": "ng",
+            "vowel": "uu",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "uu"
         }
       ]
     },
@@ -42911,6 +43027,7 @@
       "เข้าใจ": 18,
       "พยายาม": 13,
       "สมบัติ": 2,
+      "เปรต งู": 4,
       "หมาป่า": 2,
       "รู้ สึก": 64,
       "แล้ว ก็": 42,
@@ -43030,7 +43147,7 @@
       "อดทน": 4,
       "โกรธ": 5,
       "เผลอ": 2,
-      "เปรต": 34,
+      "เปรต": 32,
       "เกิด": 57,
       "โมหะ": 12,
       "ตั้ง": 6,
@@ -43051,6 +43168,7 @@
       "สะสม": 6,
       "จริง": 7,
       "ห่วง": 32,
+      "แปลก": 1,
       "เห็น": 36,
       "สบาย": 7,
       "แล้ว": 93,
@@ -87208,6 +87326,1006 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 18:40–19:07"
+    },
+    "75": {
+      "v": 1,
+      "no": 75,
+      "audio": "原话/075.mp3",
+      "length": 34.95,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 19:07–19:42",
+      "lines": [
+        {
+          "text": "饿鬼也有奇怪的长相，有的饿鬼长得就像人，",
+          "from": 0.44,
+          "to": 8.68,
+          "thai": "เปรต ก็ มี รูป ร่าง แปลก ๆ นะ เปรต บาง ตัว ก็ มี รูป ร่าง เหมือน คน นะ",
+          "beats": [
+            {
+              "text": "เปรต",
+              "at": 0.44,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "ก็",
+              "at": 0.94,
+              "zh": "也"
+            },
+            {
+              "text": "มี",
+              "at": 1.24,
+              "zh": "有"
+            },
+            {
+              "text": "รูป",
+              "at": 1.4,
+              "zh": "长相"
+            },
+            {
+              "text": "ร่าง",
+              "at": 1.62,
+              "zh": "长相"
+            },
+            {
+              "text": "แปลก",
+              "at": 1.82,
+              "zh": "奇怪"
+            },
+            {
+              "text": "ๆ",
+              "at": 2.1
+            },
+            {
+              "text": "นะ",
+              "at": 2.46
+            },
+            {
+              "text": "เปรต",
+              "at": 3.86,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "บาง",
+              "at": 4.3,
+              "zh": "有的"
+            },
+            {
+              "text": "ตัว",
+              "at": 4.48,
+              "zh": "有的"
+            },
+            {
+              "text": "ก็",
+              "at": 4.74
+            },
+            {
+              "text": "มี",
+              "at": 5.0
+            },
+            {
+              "text": "รูป",
+              "at": 5.18
+            },
+            {
+              "text": "ร่าง",
+              "at": 5.4
+            },
+            {
+              "text": "เหมือน",
+              "at": 6.58,
+              "zh": "像"
+            },
+            {
+              "text": "คน",
+              "at": 6.84,
+              "zh": "人"
+            },
+            {
+              "text": "นะ",
+              "at": 7.76
+            }
+          ],
+          "en": "Hungry ghosts can look strange too. Some look just like people.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "长相",
+              "en": "body shape"
+            },
+            {
+              "n": 1,
+              "zh": "奇怪",
+              "en": "strange"
+            },
+            {
+              "n": 1,
+              "zh": "（重复，表多样）",
+              "en": "(repeats word)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "有的",
+              "en": "some"
+            },
+            {
+              "n": 1,
+              "zh": "（量词）",
+              "en": "classifier"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "长相",
+              "en": "body shape"
+            },
+            {
+              "n": 1,
+              "zh": "像",
+              "en": "like"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "白天它是天神，晚上是饿鬼，它就这样交替进行",
+          "from": 8.68,
+          "to": 15.1,
+          "thai": "กลาง วัน เป็น เทวดา กลาง คืน เป็น เปรต อะไร อย่าง เนี้ย สลับ ไป สลับ มา",
+          "beats": [
+            {
+              "text": "กลาง",
+              "at": 9.68,
+              "zh": "白天"
+            },
+            {
+              "text": "วัน",
+              "at": 9.76,
+              "zh": "白天"
+            },
+            {
+              "text": "เป็น",
+              "at": 10.22,
+              "zh": "是"
+            },
+            {
+              "text": "เทวดา",
+              "at": 11.2,
+              "zh": "天神"
+            },
+            {
+              "text": "กลาง",
+              "at": 12.4,
+              "zh": "晚上"
+            },
+            {
+              "text": "คืน",
+              "at": 12.4,
+              "zh": "晚上"
+            },
+            {
+              "text": "เป็น",
+              "at": 12.76,
+              "zh": "是"
+            },
+            {
+              "text": "เปรต",
+              "at": 13.0,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "อะไร",
+              "at": 13.26
+            },
+            {
+              "text": "อย่าง",
+              "at": 13.48,
+              "zh": "这样"
+            },
+            {
+              "text": "เนี้ย",
+              "at": 13.7,
+              "zh": "这样"
+            },
+            {
+              "text": "สลับ",
+              "at": 13.9,
+              "zh": "交替"
+            },
+            {
+              "text": "ไป",
+              "at": 14.3
+            },
+            {
+              "text": "สลับ",
+              "at": 14.44,
+              "zh": "交替"
+            },
+            {
+              "text": "มา",
+              "at": 14.94
+            }
+          ],
+          "en": "By day it's a deva, by night a hungry ghost. It switches back and forth like that.",
+          "words": [
+            {
+              "n": 2,
+              "zh": "白天",
+              "en": "daytime"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "天神",
+              "en": "deva"
+            },
+            {
+              "n": 2,
+              "zh": "夜晚",
+              "en": "nighttime"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "什么",
+              "en": "what"
+            },
+            {
+              "n": 2,
+              "zh": "这样",
+              "en": "like this"
+            },
+            {
+              "n": 1,
+              "zh": "交替",
+              "en": "switch"
+            },
+            {
+              "n": 1,
+              "zh": "过去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "交替",
+              "en": "switch"
+            },
+            {
+              "n": 1,
+              "zh": "过来",
+              "en": "come"
+            }
+          ]
+        },
+        {
+          "text": "有的饿鬼是动物，比如有“蛇鬼”，",
+          "from": 17.2,
+          "to": 21.8,
+          "thai": "เปรต บาง ตัว ก็ เป็น สัตว์ เดรัจฉาน ยัง มี เปรต งู นะ ตาย แล้ว ห่วง สมบัติ เป็น เปรต งู",
+          "beats": [
+            {
+              "text": "เปรต",
+              "at": 17.2,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "บาง",
+              "at": 17.52,
+              "zh": "有的"
+            },
+            {
+              "text": "ตัว",
+              "at": 17.72,
+              "zh": "有的"
+            },
+            {
+              "text": "ก็",
+              "at": 18.08
+            },
+            {
+              "text": "เป็น",
+              "at": 18.28,
+              "zh": "是"
+            },
+            {
+              "text": "สัตว์",
+              "at": 18.48,
+              "zh": "动物"
+            },
+            {
+              "text": "เดรัจฉาน",
+              "at": 18.66,
+              "zh": "动物"
+            },
+            {
+              "text": "ยัง",
+              "at": 19.38
+            },
+            {
+              "text": "มี",
+              "at": 21.46,
+              "zh": "有"
+            },
+            {
+              "text": "เปรต",
+              "at": 21.72,
+              "zh": "蛇鬼"
+            },
+            {
+              "text": "งู",
+              "at": 22.08,
+              "zh": "蛇鬼"
+            },
+            {
+              "text": "นะ",
+              "at": 22.3
+            },
+            {
+              "text": "ตาย",
+              "at": 22.52,
+              "zh": "死"
+            },
+            {
+              "text": "แล้ว",
+              "at": 24.32,
+              "zh": "了"
+            },
+            {
+              "text": "ห่วง",
+              "at": 24.6,
+              "zh": "紧抓不放"
+            },
+            {
+              "text": "สมบัติ",
+              "at": 24.72,
+              "zh": "资产"
+            },
+            {
+              "text": "เป็น",
+              "at": 25.26,
+              "zh": "变成"
+            },
+            {
+              "text": "เปรต",
+              "at": 25.8
+            },
+            {
+              "text": "งู",
+              "at": 26.08,
+              "zh": "蛇"
+            }
+          ],
+          "en": "Some hungry ghosts are animals. There are even \"snake ghosts\".",
+          "words": [
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "有的",
+              "en": "some"
+            },
+            {
+              "n": 1,
+              "zh": "（量词）",
+              "en": "classifier"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "are"
+            },
+            {
+              "n": 2,
+              "zh": "畜生",
+              "en": "animals"
+            },
+            {
+              "n": 1,
+              "zh": "还",
+              "en": "even"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "蛇鬼",
+              "en": "snake ghost"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "死",
+              "en": "die"
+            },
+            {
+              "n": 1,
+              "zh": "之后",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "cling to"
+            },
+            {
+              "n": 1,
+              "zh": "财产",
+              "en": "wealth"
+            },
+            {
+              "n": 1,
+              "zh": "变成",
+              "en": "become"
+            },
+            {
+              "n": 2,
+              "zh": "蛇鬼",
+              "en": "snake ghost"
+            }
+          ]
+        },
+        {
+          "text": "死了之后对资产紧抓不放，变成了蛇",
+          "from": 21.8,
+          "to": 26.4,
+          "thai": "เปรต บาง ตัว ก็ เป็น สัตว์ เดรัจฉาน ยัง มี เปรต งู นะ ตาย แล้ว ห่วง สมบัติ เป็น เปรต งู",
+          "beats": [
+            {
+              "text": "เปรต",
+              "at": 17.2,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "บาง",
+              "at": 17.52,
+              "zh": "有的"
+            },
+            {
+              "text": "ตัว",
+              "at": 17.72,
+              "zh": "有的"
+            },
+            {
+              "text": "ก็",
+              "at": 18.08
+            },
+            {
+              "text": "เป็น",
+              "at": 18.28,
+              "zh": "是"
+            },
+            {
+              "text": "สัตว์",
+              "at": 18.48,
+              "zh": "动物"
+            },
+            {
+              "text": "เดรัจฉาน",
+              "at": 18.66,
+              "zh": "动物"
+            },
+            {
+              "text": "ยัง",
+              "at": 19.38
+            },
+            {
+              "text": "มี",
+              "at": 21.46,
+              "zh": "有"
+            },
+            {
+              "text": "เปรต",
+              "at": 21.72,
+              "zh": "蛇鬼"
+            },
+            {
+              "text": "งู",
+              "at": 22.08,
+              "zh": "蛇鬼"
+            },
+            {
+              "text": "นะ",
+              "at": 22.3
+            },
+            {
+              "text": "ตาย",
+              "at": 22.52,
+              "zh": "死"
+            },
+            {
+              "text": "แล้ว",
+              "at": 24.32,
+              "zh": "了"
+            },
+            {
+              "text": "ห่วง",
+              "at": 24.6,
+              "zh": "紧抓不放"
+            },
+            {
+              "text": "สมบัติ",
+              "at": 24.72,
+              "zh": "资产"
+            },
+            {
+              "text": "เป็น",
+              "at": 25.26,
+              "zh": "变成"
+            },
+            {
+              "text": "เปรต",
+              "at": 25.8
+            },
+            {
+              "text": "งู",
+              "at": 26.08,
+              "zh": "蛇"
+            }
+          ],
+          "en": "After death, clinging to their wealth, they become snakes.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "有的",
+              "en": "some"
+            },
+            {
+              "n": 1,
+              "zh": "（量词）",
+              "en": "classifier"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "are"
+            },
+            {
+              "n": 2,
+              "zh": "畜生",
+              "en": "animals"
+            },
+            {
+              "n": 1,
+              "zh": "还",
+              "en": "even"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "蛇鬼",
+              "en": "snake ghost"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "死",
+              "en": "die"
+            },
+            {
+              "n": 1,
+              "zh": "之后",
+              "en": "already"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "cling to"
+            },
+            {
+              "n": 1,
+              "zh": "财产",
+              "en": "wealth"
+            },
+            {
+              "n": 1,
+              "zh": "变成",
+              "en": "become"
+            },
+            {
+              "n": 2,
+              "zh": "蛇鬼",
+              "en": "snake ghost"
+            }
+          ]
+        },
+        {
+          "text": "那不是真的蛇，而是饿鬼，",
+          "from": 26.84,
+          "to": 31.26,
+          "thai": "มัน ไม่ ใช่ งู จริง นะ มัน เป็น ภาพ ลวง ตา เป็น เปรต เค้า มี หลาก หลาย",
+          "beats": [
+            {
+              "text": "มัน",
+              "at": 26.84,
+              "zh": "那"
+            },
+            {
+              "text": "ไม่",
+              "at": 27.0,
+              "zh": "不是"
+            },
+            {
+              "text": "ใช่",
+              "at": 27.14,
+              "zh": "不是"
+            },
+            {
+              "text": "งู",
+              "at": 27.28,
+              "zh": "蛇"
+            },
+            {
+              "text": "จริง",
+              "at": 27.42,
+              "zh": "真"
+            },
+            {
+              "text": "นะ",
+              "at": 27.76
+            },
+            {
+              "text": "มัน",
+              "at": 27.92
+            },
+            {
+              "text": "เป็น",
+              "at": 29.0
+            },
+            {
+              "text": "ภาพ",
+              "at": 29.4
+            },
+            {
+              "text": "ลวง",
+              "at": 30.6
+            },
+            {
+              "text": "ตา",
+              "at": 30.82
+            },
+            {
+              "text": "เป็น",
+              "at": 31.18,
+              "zh": "是"
+            },
+            {
+              "text": "เปรต",
+              "at": 31.68,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "เค้า",
+              "at": 31.83
+            },
+            {
+              "text": "มี",
+              "at": 31.98,
+              "zh": "有"
+            },
+            {
+              "text": "หลาก",
+              "at": 34.18,
+              "zh": "好几种"
+            },
+            {
+              "text": "หลาย",
+              "at": 34.54,
+              "zh": "好几种"
+            }
+          ],
+          "en": "It's not a real snake. It's an illusion. It's a hungry ghost.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "不是",
+              "en": "is not"
+            },
+            {
+              "n": 1,
+              "zh": "蛇",
+              "en": "snake"
+            },
+            {
+              "n": 1,
+              "zh": "真的",
+              "en": "real"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 3,
+              "zh": "幻象",
+              "en": "illusion"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "他们",
+              "en": "they"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "好几种",
+              "en": "many kinds"
+            }
+          ]
+        },
+        {
+          "text": "所以饿鬼有好几种情况",
+          "from": 31.26,
+          "to": 34.94,
+          "thai": "มัน ไม่ ใช่ งู จริง นะ มัน เป็น ภาพ ลวง ตา เป็น เปรต เค้า มี หลาก หลาย",
+          "beats": [
+            {
+              "text": "มัน",
+              "at": 26.84,
+              "zh": "那"
+            },
+            {
+              "text": "ไม่",
+              "at": 27.0,
+              "zh": "不是"
+            },
+            {
+              "text": "ใช่",
+              "at": 27.14,
+              "zh": "不是"
+            },
+            {
+              "text": "งู",
+              "at": 27.28,
+              "zh": "蛇"
+            },
+            {
+              "text": "จริง",
+              "at": 27.42,
+              "zh": "真"
+            },
+            {
+              "text": "นะ",
+              "at": 27.76
+            },
+            {
+              "text": "มัน",
+              "at": 27.92
+            },
+            {
+              "text": "เป็น",
+              "at": 29.0
+            },
+            {
+              "text": "ภาพ",
+              "at": 29.4
+            },
+            {
+              "text": "ลวง",
+              "at": 30.6
+            },
+            {
+              "text": "ตา",
+              "at": 30.82
+            },
+            {
+              "text": "เป็น",
+              "at": 31.18,
+              "zh": "是"
+            },
+            {
+              "text": "เปรต",
+              "at": 31.68,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "เค้า",
+              "at": 31.83
+            },
+            {
+              "text": "มี",
+              "at": 31.98,
+              "zh": "有"
+            },
+            {
+              "text": "หลาก",
+              "at": 34.18,
+              "zh": "好几种"
+            },
+            {
+              "text": "หลาย",
+              "at": 34.54,
+              "zh": "好几种"
+            }
+          ],
+          "en": "So there are many kinds of hungry ghosts.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "不是",
+              "en": "is not"
+            },
+            {
+              "n": 1,
+              "zh": "蛇",
+              "en": "snake"
+            },
+            {
+              "n": 1,
+              "zh": "真的",
+              "en": "real"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 3,
+              "zh": "幻象",
+              "en": "illusion"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "他们",
+              "en": "they"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "好几种",
+              "en": "many kinds"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 19:07–19:42"
     }
   },
   "spans": [
@@ -91972,7 +93090,7 @@
       "roman": "baang",
       "zh": "某些",
       "en": "some",
-      "count": 6,
+      "count": 9,
       "examples": [
         {
           "clip": "57",
@@ -99531,6 +100649,481 @@
           "vowelKey": "e"
         }
       ]
+    },
+    {
+      "thai": "เหมือน",
+      "roman": "mǔean",
+      "zh": "像",
+      "en": "like",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "75",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เหมือน",
+          "say": "เหมือน",
+          "roman": "mǔean",
+          "initial": "หม",
+          "vowel": "เ◌ือ",
+          "final": "น",
+          "note": "เ写在前面却在后面读；ห不发音，只让ม读升调",
+          "sound": {
+            "initial": "m",
+            "vowel": "uea",
+            "final": "n",
+            "tone": 5
+          },
+          "noteEn": "เ is written before the consonant but read after it. ห is silent and only gives ม a rising tone.",
+          "vowelKey": "uea"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ผม",
+            "roman": "phǒm",
+            "zh": "我（男）",
+            "say": true
+          },
+          {
+            "thai": "ขอ",
+            "roman": "khǎw",
+            "zh": "要",
+            "say": true
+          },
+          {
+            "thai": "เหมือนกัน",
+            "roman": "mǔean-kan",
+            "zh": "一样的",
+            "say": true
+          }
+        ],
+        "zh": "我也要一样的",
+        "en": "I'll have the same, please.",
+        "audio": "e387b7f6d9ca"
+      }
+    },
+    {
+      "thai": "กลางวัน",
+      "roman": "klaang-wan",
+      "zh": "白天",
+      "en": "daytime",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "75",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "กลาง",
+          "say": "กลาง",
+          "roman": "klaang",
+          "initial": "กล",
+          "vowel": "◌า",
+          "final": "ง",
+          "sound": {
+            "initial": "kl",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "วัน",
+          "say": "วัน",
+          "roman": "wan",
+          "initial": "ว",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "sound": {
+            "initial": "w",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        }
+      ]
+    },
+    {
+      "thai": "เทวดา",
+      "roman": "thee-wá-daa",
+      "zh": "天神",
+      "en": "deva",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "75",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เท",
+          "say": "เท",
+          "roman": "thee",
+          "initial": "ท",
+          "vowel": "เ◌",
+          "note": "เ写在前面却在后面读",
+          "sound": {
+            "initial": "th",
+            "vowel": "ee",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "เ is written first but read after the consonant.",
+          "vowelKey": "ee"
+        },
+        {
+          "thai": "ว",
+          "say": "วะ",
+          "roman": "wá",
+          "initial": "ว",
+          "note": "隐藏的元音a",
+          "sound": {
+            "initial": "w",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ดา",
+          "say": "ดา",
+          "roman": "daa",
+          "initial": "ด",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "กลางคืน",
+      "roman": "klaang-khuuen",
+      "zh": "夜晚",
+      "en": "nighttime",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "75",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "กลาง",
+          "say": "กลาง",
+          "roman": "klaang",
+          "initial": "กล",
+          "vowel": "◌า",
+          "final": "ง",
+          "sound": {
+            "initial": "kl",
+            "vowel": "aa",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "คืน",
+          "say": "คืน",
+          "roman": "khuuen",
+          "initial": "ค",
+          "vowel": "◌ื",
+          "final": "น",
+          "sound": {
+            "initial": "kh",
+            "vowel": "uue",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "uue"
+        }
+      ]
+    },
+    {
+      "thai": "สลับ",
+      "roman": "sà-làp",
+      "zh": "交替",
+      "en": "switch",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "75",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ส",
+          "say": "สะ",
+          "roman": "sà",
+          "initial": "ส",
+          "note": "隐藏的元音a",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ลับ",
+          "say": "หลับ",
+          "roman": "làp",
+          "initial": "ล",
+          "vowel": "◌ั◌",
+          "final": "บ",
+          "note": "ล跟着前面的ส读声调，单独写要加ห；บ尾音读p",
+          "sound": {
+            "initial": "l",
+            "vowel": "a",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "ล follows the preceding ส for its tone; written alone, it needs an added ห. Final บ reads p.",
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ลูกๆ",
+            "roman": "lûuk-lûuk",
+            "zh": "孩子们",
+            "say": true
+          },
+          {
+            "thai": "สลับกัน",
+            "roman": "sà-làp-kan",
+            "zh": "轮流",
+            "say": true
+          },
+          {
+            "thai": "ดูแล",
+            "roman": "duu-lae",
+            "zh": "照顾",
+            "say": true
+          },
+          {
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
+            "say": true
+          }
+        ],
+        "zh": "孩子们轮流照顾妈妈",
+        "en": "The children take turns looking after Mom.",
+        "audio": "ce8ebfb42ad9"
+      }
+    },
+    {
+      "thai": "งู",
+      "roman": "nguu",
+      "zh": "蛇",
+      "en": "snake",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "75",
+          "line": 4
+        },
+        {
+          "clip": "75",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "งู",
+          "say": "งู",
+          "roman": "nguu",
+          "initial": "ง",
+          "vowel": "◌ู",
+          "sound": {
+            "initial": "ng",
+            "vowel": "uu",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "uu"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ในสวน",
+            "roman": "nai-sǔan",
+            "zh": "园子里",
+            "say": true
+          },
+          {
+            "thai": "มี",
+            "roman": "mii",
+            "zh": "有",
+            "say": true
+          },
+          {
+            "thai": "งู",
+            "roman": "nguu",
+            "zh": "蛇",
+            "say": true
+          },
+          {
+            "thai": "ระวัง",
+            "roman": "rá-wang",
+            "zh": "小心",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（提醒语气）",
+            "say": true
+          }
+        ],
+        "zh": "园子里有蛇，小心点",
+        "en": "There are snakes in the garden, be careful.",
+        "audio": "dd5e52863c93"
+      }
+    },
+    {
+      "thai": "ภาพลวงตา",
+      "roman": "phâap-luang-taa",
+      "zh": "幻象",
+      "en": "illusion",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "75",
+          "line": 4
+        },
+        {
+          "clip": "75",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ภาพ",
+          "say": "ภาพ",
+          "roman": "phâap",
+          "initial": "ภ",
+          "vowel": "◌า",
+          "final": "พ",
+          "note": "尾音字母พ读成p",
+          "sound": {
+            "initial": "ph",
+            "vowel": "aa",
+            "final": "p",
+            "tone": 3
+          },
+          "noteEn": "Final พ reads p.",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ลวง",
+          "say": "ลวง",
+          "roman": "luang",
+          "initial": "ล",
+          "vowel": "◌ว◌",
+          "final": "ง",
+          "note": "ว是元音的一部分，读ua",
+          "sound": {
+            "initial": "l",
+            "vowel": "ua",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "ว is part of the vowel and reads ua.",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "ตา",
+          "say": "ตา",
+          "roman": "taa",
+          "initial": "ต",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "t",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "หลากหลาย",
+      "roman": "làak-lǎai",
+      "zh": "好几种",
+      "en": "many kinds",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "75",
+          "line": 4
+        },
+        {
+          "clip": "75",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "หลาก",
+          "say": "หลาก",
+          "roman": "làak",
+          "initial": "หล",
+          "vowel": "◌า",
+          "final": "ก",
+          "note": "ห不发音，只用来改变ล的声调",
+          "sound": {
+            "initial": "l",
+            "vowel": "aa",
+            "final": "k",
+            "tone": 2
+          },
+          "noteEn": "ห is silent. It only changes the tone of ล.",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "หลาย",
+          "say": "หลาย",
+          "roman": "lǎai",
+          "initial": "หล",
+          "vowel": "◌า",
+          "final": "ย",
+          "note": "ห不发音，只改声调；尾音ย读成i",
+          "sound": {
+            "initial": "l",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 5
+          },
+          "noteEn": "ห is silent and only changes the tone. Final ย reads i.",
+          "vowelKey": "aa"
+        }
+      ]
     }
   ],
   "files": [
@@ -99751,6 +101344,10 @@
       229445
     ],
     [
+      "原话/075.mp3",
+      306230
+    ],
+    [
       "读音/กฎ.mp3",
       1292
     ],
@@ -99777,6 +101374,10 @@
     [
       "读音/กลางคืน.mp3",
       4172
+    ],
+    [
+      "读音/กลางวัน.mp3",
+      3980
     ],
     [
       "读音/กลาย.mp3",
@@ -100385,6 +101986,10 @@
     [
       "读音/งั้น.mp3",
       2636
+    ],
+    [
+      "读音/งู.mp3",
+      2540
     ],
     [
       "读音/ง่าย.mp3",
@@ -101503,6 +103108,10 @@
       3692
     ],
     [
+      "读音/ประหลาด.mp3",
+      2924
+    ],
+    [
       "读音/ประโยชน์.mp3",
       3020
     ],
@@ -101825,6 +103434,10 @@
     [
       "读音/ภพหน้า.mp3",
       3788
+    ],
+    [
+      "读音/ภาพลวงตา.mp3",
+      5228
     ],
     [
       "读音/ภาพวาด.mp3",
@@ -102271,6 +103884,10 @@
       4076
     ],
     [
+      "读音/ลูกๆ.mp3",
+      3308
+    ],
+    [
       "读音/ล่ะ.mp3",
       1676
     ],
@@ -102421,6 +104038,14 @@
     [
       "读音/สร้าง.mp3",
       3212
+    ],
+    [
+      "读音/สลับ.mp3",
+      2444
+    ],
+    [
+      "读音/สลับกัน.mp3",
+      3308
     ],
     [
       "读音/สวดมนต์.mp3",
@@ -102749,6 +104374,10 @@
     [
       "读音/หลับ.mp3",
       1388
+    ],
+    [
+      "读音/หลากหลาย.mp3",
+      4460
     ],
     [
       "读音/หลาน.mp3",
@@ -103339,6 +104968,10 @@
       1964
     ],
     [
+      "读音/เทวดา.mp3",
+      4460
+    ],
+    [
       "读音/เทศน์.mp3",
       2444
     ],
@@ -103397,6 +105030,10 @@
     [
       "读音/เบิกบาน.mp3",
       4652
+    ],
+    [
+      "读音/เปรต งู.mp3",
+      4748
     ],
     [
       "读音/เปรต.mp3",
@@ -103721,6 +105358,10 @@
     [
       "读音/เหมือน.mp3",
       3020
+    ],
+    [
+      "读音/เหมือนกัน.mp3",
+      3884
     ],
     [
       "读音/เหรอ.mp3",
@@ -104093,6 +105734,10 @@
     [
       "读音/ใน.mp3",
       2828
+    ],
+    [
+      "读音/ในสวน.mp3",
+      3692
     ],
     [
       "读音/ในโลก.mp3",
@@ -105127,6 +106772,10 @@
       1580
     ],
     [
+      "读音/拆读/คืน.mp3",
+      2924
+    ],
+    [
       "读音/拆读/คือ.mp3",
       2732
     ],
@@ -105165,6 +106814,10 @@
     [
       "读音/拆读/งำ.mp3",
       2636
+    ],
+    [
+      "读音/拆读/งู.mp3",
+      2540
     ],
     [
       "读音/拆读/จง.mp3",
@@ -105301,6 +106954,10 @@
     [
       "读音/拆读/ดับ.mp3",
       1580
+    ],
+    [
+      "读音/拆读/ดา.mp3",
+      3020
     ],
     [
       "读音/拆读/ดาน.mp3",
@@ -105739,6 +107396,10 @@
       2924
     ],
     [
+      "读音/拆读/ภาพ.mp3",
+      2540
+    ],
+    [
       "读音/拆读/ภูม.mp3",
       2924
     ],
@@ -105889,6 +107550,10 @@
     [
       "读音/拆读/ร้าย.mp3",
       3116
+    ],
+    [
+      "读音/拆读/ลวง.mp3",
+      2924
     ],
     [
       "读音/拆读/ลอย.mp3",
@@ -106151,6 +107816,14 @@
       2924
     ],
     [
+      "读音/拆读/หลับ.mp3",
+      1388
+    ],
+    [
+      "读音/拆读/หลาก.mp3",
+      2156
+    ],
+    [
       "读音/拆读/หลาน.mp3",
       3020
     ],
@@ -106347,6 +108020,10 @@
       2828
     ],
     [
+      "读音/拆读/เท.mp3",
+      2732
+    ],
+    [
       "读音/拆读/เท่า.mp3",
       2636
     ],
@@ -106505,6 +108182,10 @@
     [
       "读音/拆读/เหมอ.mp3",
       2732
+    ],
+    [
+      "读音/拆读/เหมือน.mp3",
+      2828
     ],
     [
       "读音/拆读/เหร็จ.mp3",
@@ -108791,6 +110472,10 @@
       6572
     ],
     [
+      "读音/日常/ce8ebfb42ad9.mp3",
+      8684
+    ],
+    [
       "读音/日常/cee417b15cd4.mp3",
       7244
     ],
@@ -108959,6 +110644,10 @@
       9356
     ],
     [
+      "读音/日常/dd5e52863c93.mp3",
+      7340
+    ],
+    [
       "读音/日常/dd6a5bc5dd80.mp3",
       5612
     ],
@@ -108997,6 +110686,10 @@
     [
       "读音/日常/e1c73cf1ee92.mp3",
       9932
+    ],
+    [
+      "读音/日常/e387b7f6d9ca.mp3",
+      4748
     ],
     [
       "读音/日常/e42ab77854cf.mp3",
