@@ -6498,7 +6498,12 @@
       "no": 47,
       "titleEn": "Won't Bite Even When a Kitten Walks In",
       "count": 5,
-      "examples": [],
+      "examples": [
+        {
+          "clip": "74",
+          "line": 4
+        }
+      ],
       "kind": "常用词",
       "detail": {
         "meaning": "猫。开示里常与狗一起出现，用来举动物的例子。",
@@ -13789,6 +13794,294 @@
         "en": "Do you have time?",
         "audio": "06ffc963945e"
       }
+    },
+    {
+      "thai": "น่า กลัว",
+      "roman": "nâa-klua",
+      "zh": "可怕的",
+      "en": "scary",
+      "title": "饿鬼是带着贪而去的",
+      "no": 74,
+      "titleEn": "Asuras Have Strong Ego; Hungry Ghosts Go With Greed",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "74",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "น่า",
+          "say": "น่า",
+          "roman": "nâa",
+          "initial": "น",
+          "vowel": "◌า",
+          "mark": "่",
+          "sound": {
+            "initial": "n",
+            "vowel": "aa",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "กลัว",
+          "say": "กลัว",
+          "roman": "klua",
+          "initial": "กล",
+          "vowel": "◌ัว",
+          "note": "กล是复辅音；ัว读ua",
+          "sound": {
+            "initial": "kl",
+            "vowel": "ua",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "กล is a consonant cluster; ัว is read ua",
+          "vowelKey": "ua"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "หมา",
+            "roman": "mǎa",
+            "zh": "狗",
+            "say": true
+          },
+          {
+            "thai": "ตัวนี้",
+            "roman": "tua-níi",
+            "zh": "这只",
+            "say": true
+          },
+          {
+            "thai": "น่ากลัว",
+            "roman": "nâa-klua",
+            "zh": "吓人",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（语气）",
+            "say": true
+          }
+        ],
+        "zh": "这只狗好吓人啊。",
+        "en": "This dog is scary.",
+        "audio": "abf953f8fe3d"
+      }
+    },
+    {
+      "thai": "ห่วง",
+      "roman": "hùang",
+      "zh": "紧抓",
+      "en": "cling to",
+      "title": "饿鬼是带着贪而去的",
+      "no": 74,
+      "titleEn": "Asuras Have Strong Ego; Hungry Ghosts Go With Greed",
+      "count": 32,
+      "examples": [
+        {
+          "clip": "74",
+          "line": 4
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "放不下心，牵挂、担心，心里一直挂着某个人或某件事。牵挂得太重，就变成放不下的执着。",
+        "compare": [
+          {
+            "thai": "กังวล",
+            "roman": "kang-won",
+            "zh": "忧虑",
+            "diff": "ห่วง偏向牵挂、放心不下所爱的人或物，กังวล偏向对事情的发展心里不安、焦虑。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "紧抓",
+            "use": "放不下、牵挂执着某人某物，如 ห่วงลูก、ห่วงสมบัติ"
+          },
+          {
+            "zh": "担心",
+            "use": "挂念并担忧某人的安危，如 เป็นห่วง"
+          },
+          {
+            "zh": "圈环",
+            "use": "指环状的东西，如 ห่วงยาง（救生圈）"
+          }
+        ],
+        "en": {
+          "meaning": "ห่วง means to be unable to let go of a person or thing you care about, so the mind keeps holding onto it. A light form is caring concern, and a heavy form is clinging. In Dhamma talks it often points to attachment that can't be released, even at death. It is also the word for a ring or loop.",
+          "senses": [
+            {
+              "en": "cling to",
+              "use": "The mind can't let go of someone or something it is attached to, as in ห่วงลูก or ห่วงสมบัติ."
+            },
+            {
+              "en": "worry about",
+              "use": "You are concerned for someone's safety or wellbeing, as in เป็นห่วง."
+            },
+            {
+              "en": "ring / loop",
+              "use": "A physical ring-shaped object, as in ห่วงยาง (life buoy)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "กังวล",
+              "en": "anxious, worried",
+              "diff": "ห่วง is caring attachment to a loved person or thing that you can't let go of, while กังวล is uneasy anxiety about how a situation will turn out."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ห่วง",
+          "say": "ห่วง",
+          "roman": "hùang",
+          "initial": "ห",
+          "vowel": "◌ว",
+          "final": "ง",
+          "mark": "่",
+          "note": "ว当元音ua，省略了ั",
+          "sound": {
+            "initial": "h",
+            "vowel": "ua",
+            "final": "ng",
+            "tone": 2
+          },
+          "noteEn": "ว works as the vowel ua; the ั is left out",
+          "vowelKey": "ua"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ห่วง",
+            "roman": "hùang",
+            "zh": "担心",
+            "say": true
+          },
+          {
+            "thai": "คุณแม่",
+            "roman": "khun-mâae",
+            "zh": "妈妈",
+            "say": true
+          },
+          {
+            "thai": "จัง",
+            "roman": "jang",
+            "zh": "（很，语气）",
+            "say": true
+          }
+        ],
+        "zh": "好担心妈妈啊。",
+        "en": "I'm so worried about Mom.",
+        "audio": "3392baecb39c"
+      }
+    },
+    {
+      "thai": "สมบัติ",
+      "roman": "sǒm-bàt",
+      "zh": "财产",
+      "en": "possessions",
+      "title": "饿鬼是带着贪而去的",
+      "no": 74,
+      "titleEn": "Asuras Have Strong Ego; Hungry Ghosts Go With Greed",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "74",
+          "line": 4
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "pali": "sampatti",
+        "meaning": "财产，属于自己的钱财、房子、东西等值钱的所有物。也可以指好的成就或福报，但一般多指财物。",
+        "compare": [
+          {
+            "thai": "ทรัพย์",
+            "roman": "sáp",
+            "zh": "财、钱财",
+            "diff": "ทรัพย์偏书面，常指钱财、资财，สมบัติ指自己拥有的各种财产。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "财产",
+            "use": "指拥有的钱财、资产，如 ห่วงสมบัติ"
+          },
+          {
+            "zh": "珍宝",
+            "use": "指珍贵的东西、宝物，如 สมบัติล้ำค่า"
+          }
+        ],
+        "en": {
+          "meaning": "สมบัติ means the things a person owns that have value, such as money, houses and belongings. In Dhamma talks it usually means material wealth that people become attached to. It can also mean something precious, or good qualities and merit.",
+          "senses": [
+            {
+              "en": "possessions",
+              "use": "Money, property and valuables that one owns, as in ห่วงสมบัติ."
+            },
+            {
+              "en": "treasure",
+              "use": "Something precious and highly valued, as in สมบัติล้ำค่า."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ทรัพย์",
+              "en": "wealth, money",
+              "diff": "ทรัพย์ is more formal or literary and refers to money and assets, while สมบัติ is the broad word for whatever one owns."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "สม",
+          "say": "สม",
+          "roman": "sǒm",
+          "initial": "ส",
+          "final": "ม",
+          "note": "隐藏元音o",
+          "sound": {
+            "initial": "s",
+            "vowel": "o",
+            "final": "m",
+            "tone": 5
+          },
+          "noteEn": "hidden vowel o",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "บัติ",
+          "say": "บัด",
+          "roman": "bàt",
+          "initial": "บ",
+          "vowel": "◌ั",
+          "final": "ต",
+          "silent": "ิ",
+          "note": "ต尾音读t；ิ不发音",
+          "sound": {
+            "initial": "b",
+            "vowel": "a",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ต as a final reads t; ิ is silent",
+          "vowelKey": "a"
+        }
+      ]
     },
     {
       "thai": "ความรู้สึกตัว",
@@ -42570,6 +42863,7 @@
       "ลำ เอียง": 2,
       "บิณฑบาต": 1,
       "ใส่ บาตร": 2,
+      "น่า กลัว": 2,
       "ความสงบ": 8,
       "เรื่อย ๆ": 28,
       "หลวง พ่อ": 16,
@@ -42616,6 +42910,7 @@
       "เหตุ ผล": 4,
       "เข้าใจ": 18,
       "พยายาม": 13,
+      "สมบัติ": 2,
       "หมาป่า": 2,
       "รู้ สึก": 64,
       "แล้ว ก็": 42,
@@ -42755,6 +43050,7 @@
       "ทำ นา": 2,
       "สะสม": 6,
       "จริง": 7,
+      "ห่วง": 32,
       "เห็น": 36,
       "สบาย": 7,
       "แล้ว": 93,
@@ -85166,6 +85462,1752 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 18:26–18:40"
+    },
+    "74": {
+      "v": 1,
+      "no": 74,
+      "audio": "原话/074.mp3",
+      "length": 26.57,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 18:40–19:07",
+      "lines": [
+        {
+          "text": "那些很可怕的，是属于阿修罗道的众生，",
+          "from": -0.23,
+          "to": 4.95,
+          "thai": "พวก ที่ น่า กลัว นะ คือ พวก อสุรกาย พวก นี้ เซลฟ์ จัด ไม่ รู้ ผิด ชอบ ชั่ว ดี กู เก่ง กู แน่ ใคร ก็ โปรด ไม่ ไหว นะ",
+          "beats": [
+            {
+              "text": "พวก",
+              "at": 1.61,
+              "zh": "那些"
+            },
+            {
+              "text": "ที่",
+              "at": 1.89
+            },
+            {
+              "text": "น่า",
+              "at": 2.19,
+              "zh": "可怕"
+            },
+            {
+              "text": "กลัว",
+              "at": 2.61,
+              "zh": "可怕"
+            },
+            {
+              "text": "นะ",
+              "at": 2.99
+            },
+            {
+              "text": "คือ",
+              "at": 3.97,
+              "zh": "是"
+            },
+            {
+              "text": "พวก",
+              "at": 4.39,
+              "zh": "众生"
+            },
+            {
+              "text": "อสุรกาย",
+              "at": 4.67,
+              "zh": "阿修罗"
+            },
+            {
+              "text": "พวก",
+              "at": 7.25,
+              "zh": "这些人"
+            },
+            {
+              "text": "นี้",
+              "at": 7.35,
+              "zh": "这些人"
+            },
+            {
+              "text": "เซลฟ์",
+              "at": 7.53,
+              "zh": "我慢"
+            },
+            {
+              "text": "จัด",
+              "at": 7.83,
+              "zh": "很强"
+            },
+            {
+              "text": "ไม่",
+              "at": 8.15,
+              "zh": "不"
+            },
+            {
+              "text": "รู้",
+              "at": 9.49,
+              "zh": "知道"
+            },
+            {
+              "text": "ผิด",
+              "at": 9.67,
+              "zh": "是非"
+            },
+            {
+              "text": "ชอบ",
+              "at": 9.93,
+              "zh": "是非"
+            },
+            {
+              "text": "ชั่ว",
+              "at": 10.18,
+              "zh": "对错"
+            },
+            {
+              "text": "ดี",
+              "at": 10.43,
+              "zh": "对错"
+            },
+            {
+              "text": "กู",
+              "at": 10.65,
+              "zh": "老子"
+            },
+            {
+              "text": "เก่ง",
+              "at": 11.31,
+              "zh": "厉害"
+            },
+            {
+              "text": "กู",
+              "at": 11.67,
+              "zh": "老子"
+            },
+            {
+              "text": "แน่",
+              "at": 11.91,
+              "zh": "牛"
+            },
+            {
+              "text": "ใคร",
+              "at": 13.33,
+              "zh": "谁"
+            },
+            {
+              "text": "ก็",
+              "at": 13.45,
+              "zh": "也"
+            },
+            {
+              "text": "โปรด",
+              "at": 13.61,
+              "zh": "帮"
+            },
+            {
+              "text": "ไม่",
+              "at": 13.85,
+              "zh": "不"
+            },
+            {
+              "text": "ไหว",
+              "at": 14.01,
+              "zh": "了"
+            },
+            {
+              "text": "นะ",
+              "at": 15.09
+            }
+          ],
+          "en": "The scary ones are the asuras.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "可怕",
+              "en": "scary"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "阿修罗",
+              "en": "asuras"
+            },
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "group-this"
+            },
+            {
+              "n": 2,
+              "zh": "我慢很强",
+              "en": "self-intense"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "知道",
+              "en": "know · be aware"
+            },
+            {
+              "n": 4,
+              "zh": "是非对错",
+              "en": "right and wrong"
+            },
+            {
+              "n": 1,
+              "zh": "老子",
+              "en": "I (crude)"
+            },
+            {
+              "n": 1,
+              "zh": "厉害",
+              "en": "skilled"
+            },
+            {
+              "n": 1,
+              "zh": "老子",
+              "en": "I (crude)"
+            },
+            {
+              "n": 1,
+              "zh": "牛",
+              "en": "sure"
+            },
+            {
+              "n": 1,
+              "zh": "谁",
+              "en": "who"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "帮",
+              "en": "help"
+            },
+            {
+              "n": 2,
+              "zh": "不了",
+              "en": "cannot"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "这些人我慢很强，不知道是非对错，",
+          "from": 4.95,
+          "to": 9.55,
+          "thai": "พวก ที่ น่า กลัว นะ คือ พวก อสุรกาย พวก นี้ เซลฟ์ จัด ไม่ รู้ ผิด ชอบ ชั่ว ดี กู เก่ง กู แน่ ใคร ก็ โปรด ไม่ ไหว นะ",
+          "beats": [
+            {
+              "text": "พวก",
+              "at": 1.61,
+              "zh": "那些"
+            },
+            {
+              "text": "ที่",
+              "at": 1.89
+            },
+            {
+              "text": "น่า",
+              "at": 2.19,
+              "zh": "可怕"
+            },
+            {
+              "text": "กลัว",
+              "at": 2.61,
+              "zh": "可怕"
+            },
+            {
+              "text": "นะ",
+              "at": 2.99
+            },
+            {
+              "text": "คือ",
+              "at": 3.97,
+              "zh": "是"
+            },
+            {
+              "text": "พวก",
+              "at": 4.39,
+              "zh": "众生"
+            },
+            {
+              "text": "อสุรกาย",
+              "at": 4.67,
+              "zh": "阿修罗"
+            },
+            {
+              "text": "พวก",
+              "at": 7.25,
+              "zh": "这些人"
+            },
+            {
+              "text": "นี้",
+              "at": 7.35,
+              "zh": "这些人"
+            },
+            {
+              "text": "เซลฟ์",
+              "at": 7.53,
+              "zh": "我慢"
+            },
+            {
+              "text": "จัด",
+              "at": 7.83,
+              "zh": "很强"
+            },
+            {
+              "text": "ไม่",
+              "at": 8.15,
+              "zh": "不"
+            },
+            {
+              "text": "รู้",
+              "at": 9.49,
+              "zh": "知道"
+            },
+            {
+              "text": "ผิด",
+              "at": 9.67,
+              "zh": "是非"
+            },
+            {
+              "text": "ชอบ",
+              "at": 9.93,
+              "zh": "是非"
+            },
+            {
+              "text": "ชั่ว",
+              "at": 10.18,
+              "zh": "对错"
+            },
+            {
+              "text": "ดี",
+              "at": 10.43,
+              "zh": "对错"
+            },
+            {
+              "text": "กู",
+              "at": 10.65,
+              "zh": "老子"
+            },
+            {
+              "text": "เก่ง",
+              "at": 11.31,
+              "zh": "厉害"
+            },
+            {
+              "text": "กู",
+              "at": 11.67,
+              "zh": "老子"
+            },
+            {
+              "text": "แน่",
+              "at": 11.91,
+              "zh": "牛"
+            },
+            {
+              "text": "ใคร",
+              "at": 13.33,
+              "zh": "谁"
+            },
+            {
+              "text": "ก็",
+              "at": 13.45,
+              "zh": "也"
+            },
+            {
+              "text": "โปรด",
+              "at": 13.61,
+              "zh": "帮"
+            },
+            {
+              "text": "ไม่",
+              "at": 13.85,
+              "zh": "不"
+            },
+            {
+              "text": "ไหว",
+              "at": 14.01,
+              "zh": "了"
+            },
+            {
+              "text": "นะ",
+              "at": 15.09
+            }
+          ],
+          "en": "They have strong conceit and don't know right and wrong.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "可怕",
+              "en": "scary"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "阿修罗",
+              "en": "asuras"
+            },
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "group-this"
+            },
+            {
+              "n": 2,
+              "zh": "我慢很强",
+              "en": "self-intense"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "知道",
+              "en": "know · be aware"
+            },
+            {
+              "n": 4,
+              "zh": "是非对错",
+              "en": "right and wrong"
+            },
+            {
+              "n": 1,
+              "zh": "老子",
+              "en": "I (crude)"
+            },
+            {
+              "n": 1,
+              "zh": "厉害",
+              "en": "skilled"
+            },
+            {
+              "n": 1,
+              "zh": "老子",
+              "en": "I (crude)"
+            },
+            {
+              "n": 1,
+              "zh": "牛",
+              "en": "sure"
+            },
+            {
+              "n": 1,
+              "zh": "谁",
+              "en": "who"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "帮",
+              "en": "help"
+            },
+            {
+              "n": 2,
+              "zh": "不了",
+              "en": "cannot"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "只是知道“老子很厉害，老子很牛”，",
+          "from": 9.55,
+          "to": 14.44,
+          "thai": "พวก ที่ น่า กลัว นะ คือ พวก อสุรกาย พวก นี้ เซลฟ์ จัด ไม่ รู้ ผิด ชอบ ชั่ว ดี กู เก่ง กู แน่ ใคร ก็ โปรด ไม่ ไหว นะ",
+          "beats": [
+            {
+              "text": "พวก",
+              "at": 1.61,
+              "zh": "那些"
+            },
+            {
+              "text": "ที่",
+              "at": 1.89
+            },
+            {
+              "text": "น่า",
+              "at": 2.19,
+              "zh": "可怕"
+            },
+            {
+              "text": "กลัว",
+              "at": 2.61,
+              "zh": "可怕"
+            },
+            {
+              "text": "นะ",
+              "at": 2.99
+            },
+            {
+              "text": "คือ",
+              "at": 3.97,
+              "zh": "是"
+            },
+            {
+              "text": "พวก",
+              "at": 4.39,
+              "zh": "众生"
+            },
+            {
+              "text": "อสุรกาย",
+              "at": 4.67,
+              "zh": "阿修罗"
+            },
+            {
+              "text": "พวก",
+              "at": 7.25,
+              "zh": "这些人"
+            },
+            {
+              "text": "นี้",
+              "at": 7.35,
+              "zh": "这些人"
+            },
+            {
+              "text": "เซลฟ์",
+              "at": 7.53,
+              "zh": "我慢"
+            },
+            {
+              "text": "จัด",
+              "at": 7.83,
+              "zh": "很强"
+            },
+            {
+              "text": "ไม่",
+              "at": 8.15,
+              "zh": "不"
+            },
+            {
+              "text": "รู้",
+              "at": 9.49,
+              "zh": "知道"
+            },
+            {
+              "text": "ผิด",
+              "at": 9.67,
+              "zh": "是非"
+            },
+            {
+              "text": "ชอบ",
+              "at": 9.93,
+              "zh": "是非"
+            },
+            {
+              "text": "ชั่ว",
+              "at": 10.18,
+              "zh": "对错"
+            },
+            {
+              "text": "ดี",
+              "at": 10.43,
+              "zh": "对错"
+            },
+            {
+              "text": "กู",
+              "at": 10.65,
+              "zh": "老子"
+            },
+            {
+              "text": "เก่ง",
+              "at": 11.31,
+              "zh": "厉害"
+            },
+            {
+              "text": "กู",
+              "at": 11.67,
+              "zh": "老子"
+            },
+            {
+              "text": "แน่",
+              "at": 11.91,
+              "zh": "牛"
+            },
+            {
+              "text": "ใคร",
+              "at": 13.33,
+              "zh": "谁"
+            },
+            {
+              "text": "ก็",
+              "at": 13.45,
+              "zh": "也"
+            },
+            {
+              "text": "โปรด",
+              "at": 13.61,
+              "zh": "帮"
+            },
+            {
+              "text": "ไม่",
+              "at": 13.85,
+              "zh": "不"
+            },
+            {
+              "text": "ไหว",
+              "at": 14.01,
+              "zh": "了"
+            },
+            {
+              "text": "นะ",
+              "at": 15.09
+            }
+          ],
+          "en": "They only know \"I'm great, I'm the best.\"",
+          "words": [
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "可怕",
+              "en": "scary"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "阿修罗",
+              "en": "asuras"
+            },
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "group-this"
+            },
+            {
+              "n": 2,
+              "zh": "我慢很强",
+              "en": "self-intense"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "知道",
+              "en": "know · be aware"
+            },
+            {
+              "n": 4,
+              "zh": "是非对错",
+              "en": "right and wrong"
+            },
+            {
+              "n": 1,
+              "zh": "老子",
+              "en": "I (crude)"
+            },
+            {
+              "n": 1,
+              "zh": "厉害",
+              "en": "skilled"
+            },
+            {
+              "n": 1,
+              "zh": "老子",
+              "en": "I (crude)"
+            },
+            {
+              "n": 1,
+              "zh": "牛",
+              "en": "sure"
+            },
+            {
+              "n": 1,
+              "zh": "谁",
+              "en": "who"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "帮",
+              "en": "help"
+            },
+            {
+              "n": 2,
+              "zh": "不了",
+              "en": "cannot"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "谁也帮不了他",
+          "from": 14.44,
+          "to": 16.17,
+          "thai": "พวก ที่ น่า กลัว นะ คือ พวก อสุรกาย พวก นี้ เซลฟ์ จัด ไม่ รู้ ผิด ชอบ ชั่ว ดี กู เก่ง กู แน่ ใคร ก็ โปรด ไม่ ไหว นะ",
+          "beats": [
+            {
+              "text": "พวก",
+              "at": 1.61,
+              "zh": "那些"
+            },
+            {
+              "text": "ที่",
+              "at": 1.89
+            },
+            {
+              "text": "น่า",
+              "at": 2.19,
+              "zh": "可怕"
+            },
+            {
+              "text": "กลัว",
+              "at": 2.61,
+              "zh": "可怕"
+            },
+            {
+              "text": "นะ",
+              "at": 2.99
+            },
+            {
+              "text": "คือ",
+              "at": 3.97,
+              "zh": "是"
+            },
+            {
+              "text": "พวก",
+              "at": 4.39,
+              "zh": "众生"
+            },
+            {
+              "text": "อสุรกาย",
+              "at": 4.67,
+              "zh": "阿修罗"
+            },
+            {
+              "text": "พวก",
+              "at": 7.25,
+              "zh": "这些人"
+            },
+            {
+              "text": "นี้",
+              "at": 7.35,
+              "zh": "这些人"
+            },
+            {
+              "text": "เซลฟ์",
+              "at": 7.53,
+              "zh": "我慢"
+            },
+            {
+              "text": "จัด",
+              "at": 7.83,
+              "zh": "很强"
+            },
+            {
+              "text": "ไม่",
+              "at": 8.15,
+              "zh": "不"
+            },
+            {
+              "text": "รู้",
+              "at": 9.49,
+              "zh": "知道"
+            },
+            {
+              "text": "ผิด",
+              "at": 9.67,
+              "zh": "是非"
+            },
+            {
+              "text": "ชอบ",
+              "at": 9.93,
+              "zh": "是非"
+            },
+            {
+              "text": "ชั่ว",
+              "at": 10.18,
+              "zh": "对错"
+            },
+            {
+              "text": "ดี",
+              "at": 10.43,
+              "zh": "对错"
+            },
+            {
+              "text": "กู",
+              "at": 10.65,
+              "zh": "老子"
+            },
+            {
+              "text": "เก่ง",
+              "at": 11.31,
+              "zh": "厉害"
+            },
+            {
+              "text": "กู",
+              "at": 11.67,
+              "zh": "老子"
+            },
+            {
+              "text": "แน่",
+              "at": 11.91,
+              "zh": "牛"
+            },
+            {
+              "text": "ใคร",
+              "at": 13.33,
+              "zh": "谁"
+            },
+            {
+              "text": "ก็",
+              "at": 13.45,
+              "zh": "也"
+            },
+            {
+              "text": "โปรด",
+              "at": 13.61,
+              "zh": "帮"
+            },
+            {
+              "text": "ไม่",
+              "at": 13.85,
+              "zh": "不"
+            },
+            {
+              "text": "ไหว",
+              "at": 14.01,
+              "zh": "了"
+            },
+            {
+              "text": "นะ",
+              "at": 15.09
+            }
+          ],
+          "en": "No one can help them.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "可怕",
+              "en": "scary"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "阿修罗",
+              "en": "asuras"
+            },
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "group-this"
+            },
+            {
+              "n": 2,
+              "zh": "我慢很强",
+              "en": "self-intense"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "知道",
+              "en": "know · be aware"
+            },
+            {
+              "n": 4,
+              "zh": "是非对错",
+              "en": "right and wrong"
+            },
+            {
+              "n": 1,
+              "zh": "老子",
+              "en": "I (crude)"
+            },
+            {
+              "n": 1,
+              "zh": "厉害",
+              "en": "skilled"
+            },
+            {
+              "n": 1,
+              "zh": "老子",
+              "en": "I (crude)"
+            },
+            {
+              "n": 1,
+              "zh": "牛",
+              "en": "sure"
+            },
+            {
+              "n": 1,
+              "zh": "谁",
+              "en": "who"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "帮",
+              "en": "help"
+            },
+            {
+              "n": 2,
+              "zh": "不了",
+              "en": "cannot"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "饿鬼是带着贪而去的，",
+          "from": 16.17,
+          "to": 18.68,
+          "thai": "พวก เปรต เนี่ย ไป ด้วย โลภะ นะ อย่าง ห่วง ลูก ห่วง หลาน ห่วง หมา ห่วง แมว อะไร ก็ ไป เป็น เปรต ได้ ห่วง สมบัติ",
+          "beats": [
+            {
+              "text": "พวก",
+              "at": 16.27
+            },
+            {
+              "text": "เปรต",
+              "at": 16.36,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "เนี่ย",
+              "at": 16.45
+            },
+            {
+              "text": "ไป",
+              "at": 16.55,
+              "zh": "去"
+            },
+            {
+              "text": "ด้วย",
+              "at": 16.97,
+              "zh": "带着"
+            },
+            {
+              "text": "โลภะ",
+              "at": 17.49,
+              "zh": "贪"
+            },
+            {
+              "text": "นะ",
+              "at": 17.81
+            },
+            {
+              "text": "อย่าง",
+              "at": 18.13,
+              "zh": "比如说"
+            },
+            {
+              "text": "ห่วง",
+              "at": 20.17,
+              "zh": "紧抓"
+            },
+            {
+              "text": "ลูก",
+              "at": 20.39,
+              "zh": "儿"
+            },
+            {
+              "text": "ห่วง",
+              "at": 20.63,
+              "zh": "紧抓"
+            },
+            {
+              "text": "หลาน",
+              "at": 20.91,
+              "zh": "孙"
+            },
+            {
+              "text": "ห่วง",
+              "at": 21.33,
+              "zh": "紧抓"
+            },
+            {
+              "text": "หมา",
+              "at": 22.45,
+              "zh": "狗"
+            },
+            {
+              "text": "ห่วง",
+              "at": 22.53,
+              "zh": "紧抓"
+            },
+            {
+              "text": "แมว",
+              "at": 22.79,
+              "zh": "猫"
+            },
+            {
+              "text": "อะไร",
+              "at": 23.07,
+              "zh": "之类"
+            },
+            {
+              "text": "ก็",
+              "at": 23.33
+            },
+            {
+              "text": "ไป",
+              "at": 23.71
+            },
+            {
+              "text": "เป็น",
+              "at": 23.83,
+              "zh": "变成"
+            },
+            {
+              "text": "เปรต",
+              "at": 24.11,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "ได้",
+              "at": 24.31,
+              "zh": "可能"
+            },
+            {
+              "text": "ห่วง",
+              "at": 24.69,
+              "zh": "紧抓"
+            },
+            {
+              "text": "สมบัติ",
+              "at": 25.01,
+              "zh": "财产"
+            }
+          ],
+          "en": "Hungry ghosts go there with greed.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "带着",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "贪",
+              "en": "greed"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "比如",
+              "en": "like"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "儿",
+              "en": "child"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "孙",
+              "en": "grandchild"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "狗",
+              "en": "dog"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "猫",
+              "en": "cat"
+            },
+            {
+              "n": 1,
+              "zh": "之类",
+              "en": "what"
+            },
+            {
+              "n": 1,
+              "zh": "都",
+              "en": "also"
+            },
+            {
+              "n": 2,
+              "zh": "变成",
+              "en": "go become"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "可能",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "财产",
+              "en": "possessions"
+            }
+          ]
+        },
+        {
+          "text": "比如说紧抓儿孙、紧抓狗猫之类的，",
+          "from": 18.68,
+          "to": 22.68,
+          "thai": "พวก เปรต เนี่ย ไป ด้วย โลภะ นะ อย่าง ห่วง ลูก ห่วง หลาน ห่วง หมา ห่วง แมว อะไร ก็ ไป เป็น เปรต ได้ ห่วง สมบัติ",
+          "beats": [
+            {
+              "text": "พวก",
+              "at": 16.27
+            },
+            {
+              "text": "เปรต",
+              "at": 16.36,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "เนี่ย",
+              "at": 16.45
+            },
+            {
+              "text": "ไป",
+              "at": 16.55,
+              "zh": "去"
+            },
+            {
+              "text": "ด้วย",
+              "at": 16.97,
+              "zh": "带着"
+            },
+            {
+              "text": "โลภะ",
+              "at": 17.49,
+              "zh": "贪"
+            },
+            {
+              "text": "นะ",
+              "at": 17.81
+            },
+            {
+              "text": "อย่าง",
+              "at": 18.13,
+              "zh": "比如说"
+            },
+            {
+              "text": "ห่วง",
+              "at": 20.17,
+              "zh": "紧抓"
+            },
+            {
+              "text": "ลูก",
+              "at": 20.39,
+              "zh": "儿"
+            },
+            {
+              "text": "ห่วง",
+              "at": 20.63,
+              "zh": "紧抓"
+            },
+            {
+              "text": "หลาน",
+              "at": 20.91,
+              "zh": "孙"
+            },
+            {
+              "text": "ห่วง",
+              "at": 21.33,
+              "zh": "紧抓"
+            },
+            {
+              "text": "หมา",
+              "at": 22.45,
+              "zh": "狗"
+            },
+            {
+              "text": "ห่วง",
+              "at": 22.53,
+              "zh": "紧抓"
+            },
+            {
+              "text": "แมว",
+              "at": 22.79,
+              "zh": "猫"
+            },
+            {
+              "text": "อะไร",
+              "at": 23.07,
+              "zh": "之类"
+            },
+            {
+              "text": "ก็",
+              "at": 23.33
+            },
+            {
+              "text": "ไป",
+              "at": 23.71
+            },
+            {
+              "text": "เป็น",
+              "at": 23.83,
+              "zh": "变成"
+            },
+            {
+              "text": "เปรต",
+              "at": 24.11,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "ได้",
+              "at": 24.31,
+              "zh": "可能"
+            },
+            {
+              "text": "ห่วง",
+              "at": 24.69,
+              "zh": "紧抓"
+            },
+            {
+              "text": "สมบัติ",
+              "at": 25.01,
+              "zh": "财产"
+            }
+          ],
+          "en": "For example, clinging to children and grandchildren, or to dogs and cats,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "带着",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "贪",
+              "en": "greed"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "比如",
+              "en": "like"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "儿",
+              "en": "child"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "孙",
+              "en": "grandchild"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "狗",
+              "en": "dog"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "猫",
+              "en": "cat"
+            },
+            {
+              "n": 1,
+              "zh": "之类",
+              "en": "what"
+            },
+            {
+              "n": 1,
+              "zh": "都",
+              "en": "also"
+            },
+            {
+              "n": 2,
+              "zh": "变成",
+              "en": "go become"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "可能",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "财产",
+              "en": "possessions"
+            }
+          ]
+        },
+        {
+          "text": "或者紧抓财产，都可能变成饿鬼",
+          "from": 22.68,
+          "to": 26.19,
+          "thai": "พวก เปรต เนี่ย ไป ด้วย โลภะ นะ อย่าง ห่วง ลูก ห่วง หลาน ห่วง หมา ห่วง แมว อะไร ก็ ไป เป็น เปรต ได้ ห่วง สมบัติ",
+          "beats": [
+            {
+              "text": "พวก",
+              "at": 16.27
+            },
+            {
+              "text": "เปรต",
+              "at": 16.36,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "เนี่ย",
+              "at": 16.45
+            },
+            {
+              "text": "ไป",
+              "at": 16.55,
+              "zh": "去"
+            },
+            {
+              "text": "ด้วย",
+              "at": 16.97,
+              "zh": "带着"
+            },
+            {
+              "text": "โลภะ",
+              "at": 17.49,
+              "zh": "贪"
+            },
+            {
+              "text": "นะ",
+              "at": 17.81
+            },
+            {
+              "text": "อย่าง",
+              "at": 18.13,
+              "zh": "比如说"
+            },
+            {
+              "text": "ห่วง",
+              "at": 20.17,
+              "zh": "紧抓"
+            },
+            {
+              "text": "ลูก",
+              "at": 20.39,
+              "zh": "儿"
+            },
+            {
+              "text": "ห่วง",
+              "at": 20.63,
+              "zh": "紧抓"
+            },
+            {
+              "text": "หลาน",
+              "at": 20.91,
+              "zh": "孙"
+            },
+            {
+              "text": "ห่วง",
+              "at": 21.33,
+              "zh": "紧抓"
+            },
+            {
+              "text": "หมา",
+              "at": 22.45,
+              "zh": "狗"
+            },
+            {
+              "text": "ห่วง",
+              "at": 22.53,
+              "zh": "紧抓"
+            },
+            {
+              "text": "แมว",
+              "at": 22.79,
+              "zh": "猫"
+            },
+            {
+              "text": "อะไร",
+              "at": 23.07,
+              "zh": "之类"
+            },
+            {
+              "text": "ก็",
+              "at": 23.33
+            },
+            {
+              "text": "ไป",
+              "at": 23.71
+            },
+            {
+              "text": "เป็น",
+              "at": 23.83,
+              "zh": "变成"
+            },
+            {
+              "text": "เปรต",
+              "at": 24.11,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "ได้",
+              "at": 24.31,
+              "zh": "可能"
+            },
+            {
+              "text": "ห่วง",
+              "at": 24.69,
+              "zh": "紧抓"
+            },
+            {
+              "text": "สมบัติ",
+              "at": 25.01,
+              "zh": "财产"
+            }
+          ],
+          "en": "or clinging to possessions—any of these can make you a hungry ghost.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "带着",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "贪",
+              "en": "greed"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "比如",
+              "en": "like"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "儿",
+              "en": "child"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "孙",
+              "en": "grandchild"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "狗",
+              "en": "dog"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "猫",
+              "en": "cat"
+            },
+            {
+              "n": 1,
+              "zh": "之类",
+              "en": "what"
+            },
+            {
+              "n": 1,
+              "zh": "都",
+              "en": "also"
+            },
+            {
+              "n": 2,
+              "zh": "变成",
+              "en": "go become"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "可能",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "紧抓",
+              "en": "worry about"
+            },
+            {
+              "n": 1,
+              "zh": "财产",
+              "en": "possessions"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 18:40–19:07"
     }
   },
   "spans": [
@@ -94243,7 +96285,7 @@
       "roman": "pròot",
       "zh": "救度",
       "en": "help",
-      "count": 2,
+      "count": 6,
       "examples": [
         {
           "clip": "67",
@@ -97155,6 +99197,340 @@
         "en": "It's really hot today.",
         "audio": "d1098e25ba85"
       }
+    },
+    {
+      "thai": "เซลฟ์จัด",
+      "roman": "seen-càt",
+      "zh": "我慢很强",
+      "en": "self-intense",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "74",
+          "line": 0
+        },
+        {
+          "clip": "74",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "thai": "กู",
+      "roman": "kuu",
+      "zh": "老子",
+      "en": "I (crude)",
+      "count": 8,
+      "examples": [
+        {
+          "clip": "74",
+          "line": 0
+        },
+        {
+          "clip": "74",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "กู",
+          "say": "กู",
+          "roman": "kuu",
+          "initial": "ก",
+          "vowel": "◌ู",
+          "sound": {
+            "initial": "k",
+            "vowel": "uu",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "uu"
+        }
+      ]
+    },
+    {
+      "thai": "แน่",
+      "roman": "nâae",
+      "zh": "牛",
+      "en": "sure",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "74",
+          "line": 0
+        },
+        {
+          "clip": "74",
+          "line": 1
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "แน่",
+            "roman": "nâae",
+            "zh": "一定",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（语气）",
+            "say": true
+          }
+        ],
+        "zh": "明天一定去寺里啊。",
+        "en": "I'm definitely going to the temple tomorrow.",
+        "audio": "40cb087919b0"
+      }
+    },
+    {
+      "thai": "ไม่ไหว",
+      "roman": "mâi-wǎi",
+      "zh": "不了",
+      "en": "cannot",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "74",
+          "line": 0
+        },
+        {
+          "clip": "74",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ไม่",
+          "say": "ไม่",
+          "roman": "mâi",
+          "initial": "ม",
+          "vowel": "ไ◌",
+          "mark": "่",
+          "note": "ไ写在前面却在后面读",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ไหว",
+          "say": "ไหว",
+          "roman": "wǎi",
+          "initial": "หว",
+          "vowel": "ไ◌",
+          "note": "ห不发音，只决定声调；ไ写在前面却在后面读",
+          "sound": {
+            "initial": "w",
+            "vowel": "a",
+            "final": "y",
+            "tone": 5
+          },
+          "noteEn": "ห is silent and only sets the tone; ไ is written before but read after",
+          "vowelKey": "ai"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ทาน",
+            "roman": "thaan",
+            "zh": "吃",
+            "say": true
+          },
+          {
+            "thai": "ไม่ไหว",
+            "roman": "mâi-wǎi",
+            "zh": "不下",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（了）",
+            "say": true
+          },
+          {
+            "thai": "ค่ะ",
+            "roman": "khâ",
+            "zh": "（礼貌语气）",
+            "say": true
+          }
+        ],
+        "zh": "我吃不下了。",
+        "en": "I can't eat any more.",
+        "audio": "6a106a7f38d5"
+      }
+    },
+    {
+      "thai": "ลูก",
+      "roman": "lûuk",
+      "zh": "儿",
+      "en": "child",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "74",
+          "line": 4
+        },
+        {
+          "clip": "74",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ลูก",
+          "say": "ลูก",
+          "roman": "lûuk",
+          "initial": "ล",
+          "vowel": "◌ู",
+          "final": "ก",
+          "sound": {
+            "initial": "l",
+            "vowel": "uu",
+            "final": "k",
+            "tone": 3
+          },
+          "vowelKey": "uu"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ลูก",
+            "roman": "lûuk",
+            "zh": "孩子",
+            "say": true
+          },
+          {
+            "thai": "กินข้าว",
+            "roman": "kin-khâao",
+            "zh": "吃饭",
+            "say": true
+          },
+          {
+            "thai": "หรือยัง",
+            "roman": "rǔue-yang",
+            "zh": "了吗",
+            "say": true
+          }
+        ],
+        "zh": "孩子，吃饭了吗？",
+        "en": "Have you eaten yet, dear?",
+        "audio": "b82dfbffe701"
+      }
+    },
+    {
+      "thai": "หลาน",
+      "roman": "lǎan",
+      "zh": "孙",
+      "en": "grandchild",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "74",
+          "line": 4
+        },
+        {
+          "clip": "74",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "หลาน",
+          "say": "หลาน",
+          "roman": "lǎan",
+          "initial": "หล",
+          "vowel": "◌า",
+          "final": "น",
+          "note": "ห不发音，只让声调变成升调",
+          "sound": {
+            "initial": "l",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 5
+          },
+          "noteEn": "ห is silent and only makes the tone rising",
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "ไปเป็น",
+      "roman": "pai-pen",
+      "zh": "变成",
+      "en": "go become",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "74",
+          "line": 4
+        },
+        {
+          "clip": "74",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ写在前面却在ป后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before but read after ป",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "เป็น",
+          "say": "เป็น",
+          "roman": "pen",
+          "initial": "ป",
+          "vowel": "เ◌็",
+          "final": "น",
+          "note": "เ写在前面却在ป后面读，็表示短音",
+          "sound": {
+            "initial": "p",
+            "vowel": "e",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "เ is written before but read after ป; ็ marks a short vowel",
+          "vowelKey": "e"
+        }
+      ]
     }
   ],
   "files": [
@@ -97371,6 +99747,10 @@
       125512
     ],
     [
+      "原话/074.mp3",
+      229445
+    ],
+    [
       "读音/กฎ.mp3",
       1292
     ],
@@ -97421,6 +99801,10 @@
     [
       "读音/กว่าจะ.mp3",
       3020
+    ],
+    [
+      "读音/กังวล.mp3",
+      3500
     ],
     [
       "读音/กัด.mp3",
@@ -97513,6 +99897,10 @@
     [
       "读音/กุศล.mp3",
       3692
+    ],
+    [
+      "读音/กู.mp3",
+      2540
     ],
     [
       "读音/ก็.mp3",
@@ -97965,6 +100353,10 @@
     [
       "读音/คุณยาย.mp3",
       4268
+    ],
+    [
+      "读音/คุณแม่.mp3",
+      3596
     ],
     [
       "读音/คุย.mp3",
@@ -98567,6 +100959,10 @@
       2828
     ],
     [
+      "读音/ทรัพย์.mp3",
+      1868
+    ],
+    [
       "读音/ทราบ.mp3",
       2732
     ],
@@ -98965,6 +101361,14 @@
     [
       "读音/น่ะ.mp3",
       1964
+    ],
+    [
+      "读音/น่า กลัว.mp3",
+      2924
+    ],
+    [
+      "读音/น่ากลัว.mp3",
+      4076
     ],
     [
       "读音/น่ารัก.mp3",
@@ -99983,6 +102387,10 @@
       4556
     ],
     [
+      "读音/สมบัติ.mp3",
+      2732
+    ],
+    [
       "读音/สมัย.mp3",
       3596
     ],
@@ -100887,6 +103295,10 @@
       3692
     ],
     [
+      "读音/เซลฟ์จัด.mp3",
+      2540
+    ],
+    [
       "读音/เดิน จงกรม.mp3",
       5036
     ],
@@ -101411,6 +103823,10 @@
       3884
     ],
     [
+      "读音/แน่.mp3",
+      2636
+    ],
+    [
       "读音/แน่นอน.mp3",
       4268
     ],
@@ -101795,6 +104211,10 @@
       2540
     ],
     [
+      "读音/ไปเป็น.mp3",
+      2828
+    ],
+    [
       "读音/ไปๆมาๆ.mp3",
       5036
     ],
@@ -101909,6 +104329,10 @@
     [
       "读音/ไม่ไป.mp3",
       3692
+    ],
+    [
+      "读音/ไม่ไหว.mp3",
+      3596
     ],
     [
       "读音/ไว ๆ.mp3",
@@ -102551,6 +104975,10 @@
       2540
     ],
     [
+      "读音/拆读/กลัว.mp3",
+      2636
+    ],
+    [
       "读音/拆读/กลาง.mp3",
       3020
     ],
@@ -102605,6 +105033,10 @@
     [
       "读音/拆读/กิน.mp3",
       2348
+    ],
+    [
+      "读音/拆读/กู.mp3",
+      2540
     ],
     [
       "读音/拆读/ก็.mp3",
@@ -103719,6 +106151,10 @@
       2924
     ],
     [
+      "读音/拆读/หลาน.mp3",
+      3020
+    ],
+    [
       "读音/拆读/หลาย.mp3",
       3116
     ],
@@ -103749,6 +106185,10 @@
     [
       "读音/拆读/หู่.mp3",
       2540
+    ],
+    [
+      "读音/拆读/ห่วง.mp3",
+      2444
     ],
     [
       "读音/拆读/ฬา.mp3",
@@ -104831,6 +107271,10 @@
       6092
     ],
     [
+      "读音/日常/3392baecb39c.mp3",
+      4460
+    ],
+    [
       "读音/日常/33c0212e5677.mp3",
       7052
     ],
@@ -104949,6 +107393,10 @@
     [
       "读音/日常/3fa208cd159b.mp3",
       7820
+    ],
+    [
+      "读音/日常/40cb087919b0.mp3",
+      5996
     ],
     [
       "读音/日常/422ac23f4a0c.mp3",
@@ -105365,6 +107813,10 @@
     [
       "读音/日常/69ffdc382989.mp3",
       5420
+    ],
+    [
+      "读音/日常/6a106a7f38d5.mp3",
+      5228
     ],
     [
       "读音/日常/6a1c3f37ec66.mp3",
@@ -105987,6 +108439,10 @@
       5900
     ],
     [
+      "读音/日常/abf953f8fe3d.mp3",
+      5804
+    ],
+    [
       "读音/日常/ac546551dbb3.mp3",
       6188
     ],
@@ -106125,6 +108581,10 @@
     [
       "读音/日常/b7fbe8066666.mp3",
       7244
+    ],
+    [
+      "读音/日常/b82dfbffe701.mp3",
+      5804
     ],
     [
       "读音/日常/b8809c9e27f5.mp3",
