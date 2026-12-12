@@ -14481,6 +14481,206 @@
       }
     },
     {
+      "thai": "งง",
+      "roman": "ngong",
+      "zh": "分不清",
+      "en": "confused",
+      "title": "分不清是人还是鬼",
+      "no": 77,
+      "titleEn": "Can't Tell If It's a Person or a Ghost: The Hidden Folk at a Funeral",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 0
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "形容词或动词，意思是弄不清楚、搞糊涂、摸不着头脑。可以是因为事情复杂，也可以是因为分不清两样东西。口语里很常用，后面常接「ว่า」引出让人糊涂的内容。",
+        "compare": [
+          {
+            "thai": "สงสัย",
+            "roman": "sǒng-sǎi",
+            "zh": "怀疑、有疑问",
+            "diff": "งง是脑子一时转不过来、搞不清楚；สงสัย是心里有疑问、想知道答案。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "分不清",
+            "use": "搞不清楚、弄混是哪一个或是什么，如 งง ว่า นี่คนหรือเปรต"
+          },
+          {
+            "zh": "糊涂",
+            "use": "听不懂、想不明白而一头雾水，如 งง มาก"
+          }
+        ],
+        "en": {
+          "meaning": "งง (ngong) means to be confused or puzzled, unable to work something out or tell things apart. It can be an adjective or a verb. It is very common in spoken Thai, and it is often followed by ว่า (\"that\") to say what is confusing.",
+          "senses": [
+            {
+              "en": "confused",
+              "use": "You can't tell which one something is, or you mix two things up, as in งง ว่า นี่คนหรือเปรต (confused whether this is a person or a hungry ghost)."
+            },
+            {
+              "en": "bewildered",
+              "use": "You can't understand something and have no idea what is going on, as in งง มาก (very confused)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "สงสัย",
+              "en": "to doubt, to wonder",
+              "diff": "งง means your mind can't make sense of something right now, while สงสัย means you have a question in mind and want to know the answer."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "งง",
+          "say": "งง",
+          "roman": "ngong",
+          "initial": "ง",
+          "final": "ง",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "ng",
+            "vowel": "o",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        }
+      ]
+    },
+    {
+      "thai": "บัง บด",
+      "roman": "bang-bòt",
+      "zh": "隐民",
+      "en": "hidden folk",
+      "title": "分不清是人还是鬼",
+      "no": 77,
+      "titleEn": "Can't Tell If It's a Person or a Ghost: The Hidden Folk at a Funeral",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "บัง",
+          "say": "บัง",
+          "roman": "bang",
+          "initial": "บ",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "sound": {
+            "initial": "b",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "บด",
+          "say": "บด",
+          "roman": "bòt",
+          "initial": "บ",
+          "final": "ด",
+          "note": "隐藏元音 o；ด 作尾音读 t",
+          "sound": {
+            "initial": "b",
+            "vowel": "o",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel o; ด as a final reads t.",
+          "vowelKey": "o"
+        }
+      ]
+    },
+    {
+      "thai": "งาน ศพ",
+      "roman": "ngaan-sòp",
+      "zh": "葬礼",
+      "en": "funeral",
+      "title": "分不清是人还是鬼",
+      "no": 77,
+      "titleEn": "Can't Tell If It's a Person or a Ghost: The Hidden Folk at a Funeral",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "งาน",
+          "say": "งาน",
+          "roman": "ngaan",
+          "initial": "ง",
+          "vowel": "◌า",
+          "final": "น",
+          "sound": {
+            "initial": "ng",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ศพ",
+          "say": "ศพ",
+          "roman": "sòp",
+          "initial": "ศ",
+          "final": "พ",
+          "note": "隐藏元音 o；พ 作尾音读 p",
+          "sound": {
+            "initial": "s",
+            "vowel": "o",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel o. พ as a final reads p.",
+          "vowelKey": "o"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "งาน ศพ",
+            "roman": "ngaan-sòp",
+            "zh": "葬礼",
+            "say": true
+          }
+        ],
+        "zh": "明天去参加葬礼。",
+        "en": "Tomorrow I'm going to a funeral.",
+        "audio": "865b79a91225"
+      }
+    },
+    {
       "thai": "ความรู้สึกตัว",
       "roman": "khwaam-rúu-sùek-tua",
       "zh": "觉知自己（名词）",
@@ -27203,6 +27403,10 @@
         {
           "clip": "26",
           "line": 2
+        },
+        {
+          "clip": "77",
+          "line": 0
         }
       ],
       "detail": {
@@ -43379,6 +43583,8 @@
       "แวด วง": 2,
       "ขอ ขมา": 4,
       "จำแนก": 2,
+      "บัง บด": 4,
+      "งาน ศพ": 2,
       "กิเลส": 29,
       "ปัญญา": 26,
       "ทำ ทาน": 2,
@@ -43602,6 +43808,7 @@
       "ทำ": 72,
       "จน": 18,
       "มี": 130,
+      "งง": 1,
       "ใจ": 26,
       "ก็": 180,
       "จะ": 114,
@@ -89075,6 +89282,1305 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 19:42–20:02"
+    },
+    "77": {
+      "v": 1,
+      "no": 77,
+      "audio": "原话/077.mp3",
+      "length": 40.08,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 20:02–20:42",
+      "lines": [
+        {
+          "text": "有时甚至分不清这究竟是人还是鬼，",
+          "from": 2.4,
+          "to": 6.92,
+          "thai": "จน บาง ที งง ว่า นี่ มัน คน หรือ มัน เปรต นะ คล้าย ๆ คล้าย ๆ คน มาก ๆ เลย",
+          "en": "Sometimes you can't even tell if it's a person or a ghost,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "甚至",
+              "en": "until"
+            },
+            {
+              "n": 2,
+              "zh": "有时",
+              "en": "sometimes"
+            },
+            {
+              "n": 1,
+              "zh": "分不清",
+              "en": "confused"
+            },
+            {
+              "n": 1,
+              "zh": "（引出内容）",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "还是",
+              "en": "or"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "像",
+              "en": "similar"
+            },
+            {
+              "n": 2,
+              "zh": "像",
+              "en": "similar"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 2,
+              "zh": "非常",
+              "en": "very much"
+            },
+            {
+              "n": 1,
+              "zh": "（加强语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "非常非常像人",
+          "from": 6.92,
+          "to": 8.62,
+          "thai": "จน บาง ที งง ว่า นี่ มัน คน หรือ มัน เปรต นะ คล้าย ๆ คล้าย ๆ คน มาก ๆ เลย",
+          "en": "It looks very, very much like a person.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "甚至",
+              "en": "until"
+            },
+            {
+              "n": 2,
+              "zh": "有时",
+              "en": "sometimes"
+            },
+            {
+              "n": 1,
+              "zh": "分不清",
+              "en": "confused"
+            },
+            {
+              "n": 1,
+              "zh": "（引出内容）",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "还是",
+              "en": "or"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "像",
+              "en": "similar"
+            },
+            {
+              "n": 2,
+              "zh": "像",
+              "en": "similar"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 2,
+              "zh": "非常",
+              "en": "very much"
+            },
+            {
+              "n": 1,
+              "zh": "（加强语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "听过“隐民”（BangBod）的名字吗？",
+          "from": 10.06,
+          "to": 14.7,
+          "thai": "เคย ได้ ยิน ชื่อ พวก บัง บด มั้ย เคย ได้ ยิน มั้ย ใคร เคย เห็น บัง บด มี มั้ย คง ไม่ เห็น นะ อื่อ",
+          "beats": [
+            {
+              "text": "เคย",
+              "at": 10.06,
+              "zh": "听过"
+            },
+            {
+              "text": "ได้",
+              "at": 10.14
+            },
+            {
+              "text": "ยิน",
+              "at": 10.28,
+              "zh": "听"
+            },
+            {
+              "text": "ชื่อ",
+              "at": 10.52,
+              "zh": "名字"
+            },
+            {
+              "text": "พวก",
+              "at": 10.88
+            },
+            {
+              "text": "บัง",
+              "at": 11.06,
+              "zh": "隐"
+            },
+            {
+              "text": "บด",
+              "at": 11.28,
+              "zh": "民"
+            },
+            {
+              "text": "มั้ย",
+              "at": 11.6
+            },
+            {
+              "text": "เคย",
+              "at": 11.92,
+              "zh": "听过"
+            },
+            {
+              "text": "ได้",
+              "at": 12.12
+            },
+            {
+              "text": "ยิน",
+              "at": 12.24,
+              "zh": "听"
+            },
+            {
+              "text": "มั้ย",
+              "at": 12.91
+            },
+            {
+              "text": "ใคร",
+              "at": 13.58,
+              "zh": "有谁"
+            },
+            {
+              "text": "เคย",
+              "at": 13.96,
+              "zh": "见过"
+            },
+            {
+              "text": "เห็น",
+              "at": 14.18
+            },
+            {
+              "text": "บัง",
+              "at": 14.42,
+              "zh": "隐"
+            },
+            {
+              "text": "บด",
+              "at": 14.6,
+              "zh": "民"
+            },
+            {
+              "text": "มี",
+              "at": 14.82
+            },
+            {
+              "text": "มั้ย",
+              "at": 15.07
+            },
+            {
+              "text": "คง",
+              "at": 15.32,
+              "zh": "大概"
+            },
+            {
+              "text": "ไม่",
+              "at": 16.84,
+              "zh": "没"
+            },
+            {
+              "text": "เห็น",
+              "at": 17.0,
+              "zh": "见过"
+            },
+            {
+              "text": "นะ",
+              "at": 17.24
+            },
+            {
+              "text": "อื่อ",
+              "at": 18.06
+            }
+          ],
+          "en": "Have you heard of the Bangbod?",
+          "words": [
+            {
+              "n": 1,
+              "zh": "曾经",
+              "en": "ever"
+            },
+            {
+              "n": 2,
+              "zh": "听见",
+              "en": "hear"
+            },
+            {
+              "n": 1,
+              "zh": "名字",
+              "en": "name"
+            },
+            {
+              "n": 1,
+              "zh": "（一类）",
+              "en": "group"
+            },
+            {
+              "n": 2,
+              "zh": "隐民",
+              "en": "Bangbod"
+            },
+            {
+              "n": 1,
+              "zh": "（吗）",
+              "en": "(question particle)"
+            },
+            {
+              "n": 1,
+              "zh": "曾经",
+              "en": "ever"
+            },
+            {
+              "n": 2,
+              "zh": "听见",
+              "en": "hear"
+            },
+            {
+              "n": 1,
+              "zh": "（吗）",
+              "en": "(question particle)"
+            },
+            {
+              "n": 1,
+              "zh": "谁",
+              "en": "who"
+            },
+            {
+              "n": 1,
+              "zh": "曾经",
+              "en": "ever"
+            },
+            {
+              "n": 1,
+              "zh": "看见",
+              "en": "see"
+            },
+            {
+              "n": 2,
+              "zh": "隐民",
+              "en": "Bangbod"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 1,
+              "zh": "（吗）",
+              "en": "(question particle)"
+            },
+            {
+              "n": 1,
+              "zh": "大概",
+              "en": "probably"
+            },
+            {
+              "n": 1,
+              "zh": "没",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "看见",
+              "en": "see"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(filler)"
+            }
+          ]
+        },
+        {
+          "text": "听过吗？有谁见过隐民吗？大概没见过吧",
+          "from": 14.7,
+          "to": 18.88,
+          "thai": "เคย ได้ ยิน ชื่อ พวก บัง บด มั้ย เคย ได้ ยิน มั้ย ใคร เคย เห็น บัง บด มี มั้ย คง ไม่ เห็น นะ อื่อ",
+          "beats": [
+            {
+              "text": "เคย",
+              "at": 10.06,
+              "zh": "听过"
+            },
+            {
+              "text": "ได้",
+              "at": 10.14
+            },
+            {
+              "text": "ยิน",
+              "at": 10.28,
+              "zh": "听"
+            },
+            {
+              "text": "ชื่อ",
+              "at": 10.52,
+              "zh": "名字"
+            },
+            {
+              "text": "พวก",
+              "at": 10.88
+            },
+            {
+              "text": "บัง",
+              "at": 11.06,
+              "zh": "隐"
+            },
+            {
+              "text": "บด",
+              "at": 11.28,
+              "zh": "民"
+            },
+            {
+              "text": "มั้ย",
+              "at": 11.6
+            },
+            {
+              "text": "เคย",
+              "at": 11.92,
+              "zh": "听过"
+            },
+            {
+              "text": "ได้",
+              "at": 12.12
+            },
+            {
+              "text": "ยิน",
+              "at": 12.24,
+              "zh": "听"
+            },
+            {
+              "text": "มั้ย",
+              "at": 12.91
+            },
+            {
+              "text": "ใคร",
+              "at": 13.58,
+              "zh": "有谁"
+            },
+            {
+              "text": "เคย",
+              "at": 13.96,
+              "zh": "见过"
+            },
+            {
+              "text": "เห็น",
+              "at": 14.18
+            },
+            {
+              "text": "บัง",
+              "at": 14.42,
+              "zh": "隐"
+            },
+            {
+              "text": "บด",
+              "at": 14.6,
+              "zh": "民"
+            },
+            {
+              "text": "มี",
+              "at": 14.82
+            },
+            {
+              "text": "มั้ย",
+              "at": 15.07
+            },
+            {
+              "text": "คง",
+              "at": 15.32,
+              "zh": "大概"
+            },
+            {
+              "text": "ไม่",
+              "at": 16.84,
+              "zh": "没"
+            },
+            {
+              "text": "เห็น",
+              "at": 17.0,
+              "zh": "见过"
+            },
+            {
+              "text": "นะ",
+              "at": 17.24
+            },
+            {
+              "text": "อื่อ",
+              "at": 18.06
+            }
+          ],
+          "en": "Have you heard of them? Has anyone ever seen a Bangbod? Probably not.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "曾经",
+              "en": "ever"
+            },
+            {
+              "n": 2,
+              "zh": "听见",
+              "en": "hear"
+            },
+            {
+              "n": 1,
+              "zh": "名字",
+              "en": "name"
+            },
+            {
+              "n": 1,
+              "zh": "（一类）",
+              "en": "group"
+            },
+            {
+              "n": 2,
+              "zh": "隐民",
+              "en": "Bangbod"
+            },
+            {
+              "n": 1,
+              "zh": "（吗）",
+              "en": "(question particle)"
+            },
+            {
+              "n": 1,
+              "zh": "曾经",
+              "en": "ever"
+            },
+            {
+              "n": 2,
+              "zh": "听见",
+              "en": "hear"
+            },
+            {
+              "n": 1,
+              "zh": "（吗）",
+              "en": "(question particle)"
+            },
+            {
+              "n": 1,
+              "zh": "谁",
+              "en": "who"
+            },
+            {
+              "n": 1,
+              "zh": "曾经",
+              "en": "ever"
+            },
+            {
+              "n": 1,
+              "zh": "看见",
+              "en": "see"
+            },
+            {
+              "n": 2,
+              "zh": "隐民",
+              "en": "Bangbod"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 1,
+              "zh": "（吗）",
+              "en": "(question particle)"
+            },
+            {
+              "n": 1,
+              "zh": "大概",
+              "en": "probably"
+            },
+            {
+              "n": 1,
+              "zh": "没",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "看见",
+              "en": "see"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(filler)"
+            }
+          ]
+        },
+        {
+          "text": "那时候有隆普贴长老的葬礼，",
+          "from": 22.22,
+          "to": 28.08,
+          "thai": "ตอน นั้น มี งาน ศพ หลวง ปู่ เทศน์ นะ สมัย หลวง ปู่ เทศน์ มี ชีวิต อยู่ เนี่ย",
+          "beats": [
+            {
+              "text": "ตอน",
+              "at": 22.22,
+              "zh": "那时候"
+            },
+            {
+              "text": "นั้น",
+              "at": 22.62
+            },
+            {
+              "text": "มี",
+              "at": 24.26,
+              "zh": "有"
+            },
+            {
+              "text": "งาน",
+              "at": 24.74,
+              "zh": "葬礼"
+            },
+            {
+              "text": "ศพ",
+              "at": 25.14
+            },
+            {
+              "text": "หลวง",
+              "at": 25.4,
+              "zh": "隆普贴"
+            },
+            {
+              "text": "ปู่",
+              "at": 25.83,
+              "zh": "长老"
+            },
+            {
+              "text": "เทศน์",
+              "at": 26.26
+            },
+            {
+              "text": "นะ",
+              "at": 26.45
+            },
+            {
+              "text": "สมัย",
+              "at": 26.64,
+              "zh": "在世"
+            },
+            {
+              "text": "หลวง",
+              "at": 28.82
+            },
+            {
+              "text": "ปู่",
+              "at": 29.12
+            },
+            {
+              "text": "เทศน์",
+              "at": 29.42
+            },
+            {
+              "text": "มี",
+              "at": 29.76
+            },
+            {
+              "text": "ชีวิต",
+              "at": 30.22
+            },
+            {
+              "text": "อยู่",
+              "at": 30.62
+            },
+            {
+              "text": "เนี่ย",
+              "at": 31.6
+            }
+          ],
+          "en": "Back then there was a funeral for Luang Pu Thet.",
+          "words": [
+            {
+              "n": 2,
+              "zh": "那时",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "葬礼",
+              "en": "funeral"
+            },
+            {
+              "n": 3,
+              "zh": "隆普贴",
+              "en": "Luang Pu Thet"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "时期",
+              "en": "time"
+            },
+            {
+              "n": 3,
+              "zh": "隆普贴",
+              "en": "Luang Pu Thet"
+            },
+            {
+              "n": 3,
+              "zh": "在世",
+              "en": "alive"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "当隆普贴长老在世时，",
+          "from": 28.08,
+          "to": 32.58,
+          "thai": "ตอน นั้น มี งาน ศพ หลวง ปู่ เทศน์ นะ สมัย หลวง ปู่ เทศน์ มี ชีวิต อยู่ เนี่ย",
+          "beats": [
+            {
+              "text": "ตอน",
+              "at": 22.22,
+              "zh": "那时候"
+            },
+            {
+              "text": "นั้น",
+              "at": 22.62
+            },
+            {
+              "text": "มี",
+              "at": 24.26,
+              "zh": "有"
+            },
+            {
+              "text": "งาน",
+              "at": 24.74,
+              "zh": "葬礼"
+            },
+            {
+              "text": "ศพ",
+              "at": 25.14
+            },
+            {
+              "text": "หลวง",
+              "at": 25.4,
+              "zh": "隆普贴"
+            },
+            {
+              "text": "ปู่",
+              "at": 25.83,
+              "zh": "长老"
+            },
+            {
+              "text": "เทศน์",
+              "at": 26.26
+            },
+            {
+              "text": "นะ",
+              "at": 26.45
+            },
+            {
+              "text": "สมัย",
+              "at": 26.64,
+              "zh": "在世"
+            },
+            {
+              "text": "หลวง",
+              "at": 28.82
+            },
+            {
+              "text": "ปู่",
+              "at": 29.12
+            },
+            {
+              "text": "เทศน์",
+              "at": 29.42
+            },
+            {
+              "text": "มี",
+              "at": 29.76
+            },
+            {
+              "text": "ชีวิต",
+              "at": 30.22
+            },
+            {
+              "text": "อยู่",
+              "at": 30.62
+            },
+            {
+              "text": "เนี่ย",
+              "at": 31.6
+            }
+          ],
+          "en": "When Luang Pu Thet was still alive,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "那时",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "葬礼",
+              "en": "funeral"
+            },
+            {
+              "n": 3,
+              "zh": "隆普贴",
+              "en": "Luang Pu Thet"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "时期",
+              "en": "time"
+            },
+            {
+              "n": 3,
+              "zh": "隆普贴",
+              "en": "Luang Pu Thet"
+            },
+            {
+              "n": 3,
+              "zh": "在世",
+              "en": "alive"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "高僧大德们说：天神什么的，围在他身边的，",
+          "from": 32.58,
+          "to": 36.76,
+          "thai": "ครู บา อาจารย์ ก็ บอก โอ้ พวก เทวดา พวก อะไร ต่อ อะไร นะ ไป แวด ล้อม เยอะ แยะ เลย ไป อยู่ ด้วย เยอะ เลย",
+          "beats": [
+            {
+              "text": "ครู",
+              "at": 32.58,
+              "zh": "高僧大德"
+            },
+            {
+              "text": "บา",
+              "at": 32.58
+            },
+            {
+              "text": "อาจารย์",
+              "at": 32.58
+            },
+            {
+              "text": "ก็",
+              "at": 33.08
+            },
+            {
+              "text": "บอก",
+              "at": 33.16,
+              "zh": "说"
+            },
+            {
+              "text": "โอ้",
+              "at": 33.35
+            },
+            {
+              "text": "พวก",
+              "at": 33.54
+            },
+            {
+              "text": "เทวดา",
+              "at": 33.84,
+              "zh": "天神"
+            },
+            {
+              "text": "พวก",
+              "at": 35.48
+            },
+            {
+              "text": "อะไร",
+              "at": 35.88,
+              "zh": "什么"
+            },
+            {
+              "text": "ต่อ",
+              "at": 36.06
+            },
+            {
+              "text": "อะไร",
+              "at": 36.28
+            },
+            {
+              "text": "นะ",
+              "at": 36.5
+            },
+            {
+              "text": "ไป",
+              "at": 36.8,
+              "zh": "围在"
+            },
+            {
+              "text": "แวด",
+              "at": 37.32
+            },
+            {
+              "text": "ล้อม",
+              "at": 37.64
+            },
+            {
+              "text": "เยอะ",
+              "at": 37.92,
+              "zh": "特别"
+            },
+            {
+              "text": "แยะ",
+              "at": 38.16
+            },
+            {
+              "text": "เลย",
+              "at": 38.2
+            },
+            {
+              "text": "ไป",
+              "at": 38.54
+            },
+            {
+              "text": "อยู่",
+              "at": 38.66
+            },
+            {
+              "text": "ด้วย",
+              "at": 38.86
+            },
+            {
+              "text": "เยอะ",
+              "at": 39.06,
+              "zh": "特别"
+            },
+            {
+              "text": "เลย",
+              "at": 39.28
+            }
+          ],
+          "en": "the revered teachers said: oh, devas and all sorts of beings were gathered around him,",
+          "words": [
+            {
+              "n": 3,
+              "zh": "高僧大德",
+              "en": "revered teachers"
+            },
+            {
+              "n": 1,
+              "zh": "（接续）",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "say"
+            },
+            {
+              "n": 1,
+              "zh": "（感叹）",
+              "en": "oh"
+            },
+            {
+              "n": 1,
+              "zh": "（一类）",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "天神",
+              "en": "devas"
+            },
+            {
+              "n": 1,
+              "zh": "（一类）",
+              "en": "group"
+            },
+            {
+              "n": 3,
+              "zh": "什么的",
+              "en": "all sorts"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 2,
+              "zh": "围",
+              "en": "surround"
+            },
+            {
+              "n": 2,
+              "zh": "特别多",
+              "en": "many"
+            },
+            {
+              "n": 1,
+              "zh": "（加强语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "待",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "一起",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "特别多",
+              "en": "many"
+            },
+            {
+              "n": 1,
+              "zh": "（加强语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "去跟他待在一起的特别特别多",
+          "from": 36.76,
+          "to": 39.48,
+          "thai": "ครู บา อาจารย์ ก็ บอก โอ้ พวก เทวดา พวก อะไร ต่อ อะไร นะ ไป แวด ล้อม เยอะ แยะ เลย ไป อยู่ ด้วย เยอะ เลย",
+          "beats": [
+            {
+              "text": "ครู",
+              "at": 32.58,
+              "zh": "高僧大德"
+            },
+            {
+              "text": "บา",
+              "at": 32.58
+            },
+            {
+              "text": "อาจารย์",
+              "at": 32.58
+            },
+            {
+              "text": "ก็",
+              "at": 33.08
+            },
+            {
+              "text": "บอก",
+              "at": 33.16,
+              "zh": "说"
+            },
+            {
+              "text": "โอ้",
+              "at": 33.35
+            },
+            {
+              "text": "พวก",
+              "at": 33.54
+            },
+            {
+              "text": "เทวดา",
+              "at": 33.84,
+              "zh": "天神"
+            },
+            {
+              "text": "พวก",
+              "at": 35.48
+            },
+            {
+              "text": "อะไร",
+              "at": 35.88,
+              "zh": "什么"
+            },
+            {
+              "text": "ต่อ",
+              "at": 36.06
+            },
+            {
+              "text": "อะไร",
+              "at": 36.28
+            },
+            {
+              "text": "นะ",
+              "at": 36.5
+            },
+            {
+              "text": "ไป",
+              "at": 36.8,
+              "zh": "围在"
+            },
+            {
+              "text": "แวด",
+              "at": 37.32
+            },
+            {
+              "text": "ล้อม",
+              "at": 37.64
+            },
+            {
+              "text": "เยอะ",
+              "at": 37.92,
+              "zh": "特别"
+            },
+            {
+              "text": "แยะ",
+              "at": 38.16
+            },
+            {
+              "text": "เลย",
+              "at": 38.2
+            },
+            {
+              "text": "ไป",
+              "at": 38.54
+            },
+            {
+              "text": "อยู่",
+              "at": 38.66
+            },
+            {
+              "text": "ด้วย",
+              "at": 38.86
+            },
+            {
+              "text": "เยอะ",
+              "at": 39.06,
+              "zh": "特别"
+            },
+            {
+              "text": "เลย",
+              "at": 39.28
+            }
+          ],
+          "en": "there were so many staying with him.",
+          "words": [
+            {
+              "n": 3,
+              "zh": "高僧大德",
+              "en": "revered teachers"
+            },
+            {
+              "n": 1,
+              "zh": "（接续）",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "say"
+            },
+            {
+              "n": 1,
+              "zh": "（感叹）",
+              "en": "oh"
+            },
+            {
+              "n": 1,
+              "zh": "（一类）",
+              "en": "group"
+            },
+            {
+              "n": 1,
+              "zh": "天神",
+              "en": "devas"
+            },
+            {
+              "n": 1,
+              "zh": "（一类）",
+              "en": "group"
+            },
+            {
+              "n": 3,
+              "zh": "什么的",
+              "en": "all sorts"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 2,
+              "zh": "围",
+              "en": "surround"
+            },
+            {
+              "n": 2,
+              "zh": "特别多",
+              "en": "many"
+            },
+            {
+              "n": 1,
+              "zh": "（加强语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "待",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "一起",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "特别多",
+              "en": "many"
+            },
+            {
+              "n": 1,
+              "zh": "（加强语气）",
+              "en": "(particle)"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 20:02–20:42"
     }
   },
   "spans": [
@@ -97125,7 +98631,7 @@
       "roman": "mái",
       "zh": "（疑问）",
       "en": "(question particle)",
-      "count": 2,
+      "count": 8,
       "examples": [
         {
           "clip": "65",
@@ -101439,11 +102945,15 @@
       "roman": "thee-wá-daa",
       "zh": "天神",
       "en": "deva",
-      "count": 1,
+      "count": 3,
       "examples": [
         {
           "clip": "75",
           "line": 1
+        },
+        {
+          "clip": "77",
+          "line": 6
         }
       ],
       "parts": [
@@ -102097,6 +103607,656 @@
           "vowelKey": "ia"
         }
       ]
+    },
+    {
+      "thai": "คล้ายๆ",
+      "roman": "khláai-khláai",
+      "zh": "像",
+      "en": "similar",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 0
+        },
+        {
+          "clip": "77",
+          "line": 1
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ยา",
+            "roman": "yaa",
+            "zh": "药",
+            "say": true
+          },
+          {
+            "thai": "นี้",
+            "roman": "níi",
+            "zh": "这",
+            "say": true
+          },
+          {
+            "thai": "คล้ายๆ",
+            "roman": "khláai-khláai",
+            "zh": "像",
+            "say": true
+          },
+          {
+            "thai": "ยา",
+            "roman": "yaa",
+            "zh": "药",
+            "say": true
+          },
+          {
+            "thai": "เดิม",
+            "roman": "doem",
+            "zh": "原来的",
+            "say": true
+          }
+        ],
+        "zh": "这药跟原来的药差不多。",
+        "en": "This medicine is similar to the old one.",
+        "audio": "8397ac2f5806"
+      }
+    },
+    {
+      "thai": "ได้ยิน",
+      "roman": "dâi-yin",
+      "zh": "听见",
+      "en": "hear",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 2
+        },
+        {
+          "clip": "77",
+          "line": 3
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ได้ยิน",
+            "roman": "dâi-yin",
+            "zh": "听到",
+            "say": true
+          },
+          {
+            "thai": "เสียง",
+            "roman": "sǐang",
+            "zh": "声音",
+            "say": true
+          },
+          {
+            "thai": "พระ",
+            "roman": "phrá",
+            "zh": "师父",
+            "say": true
+          },
+          {
+            "thai": "สวด",
+            "roman": "sùuat",
+            "zh": "念经",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（表疑问）",
+            "say": true
+          }
+        ],
+        "zh": "听到师父念经的声音了吗？",
+        "en": "Can you hear the monks chanting?",
+        "audio": "421617b29c79"
+      }
+    },
+    {
+      "thai": "ชื่อ",
+      "roman": "chûue",
+      "zh": "名字",
+      "en": "name",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 2
+        },
+        {
+          "clip": "77",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ชื่อ",
+          "say": "ชื่อ",
+          "roman": "chûue",
+          "initial": "ช",
+          "vowel": "◌ือ",
+          "mark": "่",
+          "note": "อ 是元音 ◌ือ 的一部分，不是声母",
+          "sound": {
+            "initial": "ch",
+            "vowel": "uue",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "อ is part of the vowel ◌ือ. It is not the initial consonant.",
+          "vowelKey": "uue"
+        }
+      ]
+    },
+    {
+      "thai": "คง",
+      "roman": "khong",
+      "zh": "大概",
+      "en": "probably",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 2
+        },
+        {
+          "clip": "77",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "คง",
+          "say": "คง",
+          "roman": "khong",
+          "initial": "ค",
+          "final": "ง",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "kh",
+            "vowel": "o",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ฝน",
+            "roman": "fǒn",
+            "zh": "雨",
+            "say": true
+          },
+          {
+            "thai": "คง",
+            "roman": "khong",
+            "zh": "大概",
+            "say": true
+          },
+          {
+            "thai": "ตก",
+            "roman": "tòk",
+            "zh": "下",
+            "say": true
+          }
+        ],
+        "zh": "明天大概会下雨。",
+        "en": "It will probably rain tomorrow.",
+        "audio": "0d153f88b509"
+      }
+    },
+    {
+      "thai": "อื่อ",
+      "roman": "ùue",
+      "zh": "（语气）",
+      "en": "(filler)",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 2
+        },
+        {
+          "clip": "77",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "อื่อ",
+          "say": "อื่อ",
+          "roman": "ùue",
+          "initial": "อ",
+          "vowel": "◌ือ",
+          "mark": "่",
+          "note": "前一个 อ 是声母，后一个 อ 是元音 ◌ือ 的一部分",
+          "sound": {
+            "initial": "",
+            "vowel": "uue",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "The first อ is the initial consonant. The second อ is part of the vowel ◌ือ.",
+          "vowelKey": "uue"
+        }
+      ]
+    },
+    {
+      "thai": "ตอนนั้น",
+      "roman": "tawn-nán",
+      "zh": "那时",
+      "en": "then",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 4
+        },
+        {
+          "clip": "77",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ตอน",
+          "say": "ตอน",
+          "roman": "tawn",
+          "initial": "ต",
+          "vowel": "◌อ",
+          "final": "น",
+          "note": "อ 是元音 aw",
+          "sound": {
+            "initial": "t",
+            "vowel": "aaw",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "อ is the vowel aw.",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "นั้น",
+          "say": "นั้น",
+          "roman": "nán",
+          "initial": "น",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "n",
+            "tone": 4
+          },
+          "vowelKey": "a"
+        }
+      ]
+    },
+    {
+      "thai": "หลวงปู่เทศน์",
+      "roman": "lǔang-pùu-thêet",
+      "zh": "隆普贴",
+      "en": "Luang Pu Thet",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 4
+        },
+        {
+          "clip": "77",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "หลวง",
+          "say": "หลวง",
+          "roman": "lǔang",
+          "initial": "หล",
+          "vowel": "◌ว◌",
+          "final": "ง",
+          "note": "ห 不发音，只让 ล 读升调；ว 是元音 ua 的一部分",
+          "sound": {
+            "initial": "l",
+            "vowel": "ua",
+            "final": "ng",
+            "tone": 5
+          },
+          "noteEn": "ห is silent. It only makes ล read with a rising tone. ว is part of the vowel ua.",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "ปู่",
+          "say": "ปู่",
+          "roman": "pùu",
+          "initial": "ป",
+          "vowel": "◌ู",
+          "mark": "่",
+          "sound": {
+            "initial": "p",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "uu"
+        },
+        {
+          "thai": "เทศน์",
+          "say": "เทศ",
+          "roman": "thêet",
+          "initial": "ท",
+          "vowel": "เ◌",
+          "final": "ศ",
+          "silent": "น์",
+          "note": "เ 写在前面却在后面读；ศ 作尾音读 t；น์ 不发音",
+          "sound": {
+            "initial": "th",
+            "vowel": "ee",
+            "final": "t",
+            "tone": 3
+          },
+          "noteEn": "เ is written first but read after the consonant. ศ as a final reads t. น์ is silent.",
+          "vowelKey": "ee"
+        }
+      ]
+    },
+    {
+      "thai": "มีชีวิตอยู่",
+      "roman": "mii-chii-wít-yùu",
+      "zh": "在世",
+      "en": "alive",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 4
+        },
+        {
+          "clip": "77",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "มี",
+          "say": "มี",
+          "roman": "mii",
+          "initial": "ม",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "m",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "ชี",
+          "say": "ชี",
+          "roman": "chii",
+          "initial": "ช",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "ch",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "วิต",
+          "say": "วิต",
+          "roman": "wít",
+          "initial": "ว",
+          "vowel": "◌ิ",
+          "final": "ต",
+          "sound": {
+            "initial": "w",
+            "vowel": "i",
+            "final": "t",
+            "tone": 4
+          },
+          "vowelKey": "i"
+        },
+        {
+          "thai": "อยู่",
+          "say": "อยู่",
+          "roman": "yùu",
+          "initial": "อย",
+          "vowel": "◌ู",
+          "mark": "่",
+          "note": "อ 不发音，只带 ย 读低调",
+          "sound": {
+            "initial": "y",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is silent. It only makes ย read with a low tone.",
+          "vowelKey": "uu"
+        }
+      ]
+    },
+    {
+      "thai": "โอ้",
+      "roman": "ôo",
+      "zh": "（感叹）",
+      "en": "oh",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 6
+        },
+        {
+          "clip": "77",
+          "line": 7
+        }
+      ],
+      "parts": [
+        {
+          "thai": "โอ้",
+          "say": "โอ้",
+          "roman": "ôo",
+          "initial": "อ",
+          "vowel": "โ◌",
+          "mark": "้",
+          "note": "โ 写在前面却在后面读；อ 是声母位置的空辅音",
+          "sound": {
+            "initial": "",
+            "vowel": "oo",
+            "final": "",
+            "tone": 3
+          },
+          "noteEn": "โ is written first but read after the consonant. อ is an empty consonant in the initial position.",
+          "vowelKey": "oo"
+        }
+      ]
+    },
+    {
+      "thai": "อะไรต่ออะไร",
+      "roman": "à-rai-tàw-à-rai",
+      "zh": "什么的",
+      "en": "all sorts",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 6
+        },
+        {
+          "clip": "77",
+          "line": 7
+        }
+      ],
+      "parts": [
+        {
+          "thai": "อะ",
+          "say": "อะ",
+          "roman": "à",
+          "initial": "อ",
+          "vowel": "◌ะ",
+          "note": "อ 是空辅音",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is an empty (silent) consonant.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ไร",
+          "say": "ไร",
+          "roman": "rai",
+          "initial": "ร",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ต่อ",
+          "say": "ต่อ",
+          "roman": "tàw",
+          "initial": "ต",
+          "vowel": "◌อ",
+          "mark": "่",
+          "note": "อ 是元音 aw",
+          "sound": {
+            "initial": "t",
+            "vowel": "aaw",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is the vowel aw.",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "อะ",
+          "say": "อะ",
+          "roman": "à",
+          "initial": "อ",
+          "vowel": "◌ะ",
+          "note": "อ 是空辅音",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is an empty (silent) consonant.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ไร",
+          "say": "ไร",
+          "roman": "rai",
+          "initial": "ร",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "r",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ]
+    },
+    {
+      "thai": "แวดล้อม",
+      "roman": "wâaet-láawm",
+      "zh": "围",
+      "en": "surround",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 6
+        },
+        {
+          "clip": "77",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "thai": "เยอะแยะ",
+      "roman": "yóe-yáe",
+      "zh": "特别多",
+      "en": "many",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "77",
+          "line": 6
+        },
+        {
+          "clip": "77",
+          "line": 7
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เยอะ",
+          "say": "เยอะ",
+          "roman": "yóe",
+          "initial": "ย",
+          "vowel": "เ◌อะ",
+          "note": "เ 写在前面却在后面读；อ 是元音 oe 的一部分",
+          "sound": {
+            "initial": "y",
+            "vowel": "oe",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "เ is written first but read after the consonant. อ is part of the vowel oe.",
+          "vowelKey": "oe"
+        },
+        {
+          "thai": "แยะ",
+          "say": "แยะ",
+          "roman": "yáe",
+          "initial": "ย",
+          "vowel": "แ◌ะ",
+          "note": "แ 写在前面却在后面读",
+          "sound": {
+            "initial": "y",
+            "vowel": "ae",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "แ is written before the consonant but read after it.",
+          "vowelKey": "ae"
+        }
+      ]
     }
   ],
   "files": [
@@ -102323,6 +104483,10 @@
     [
       "原话/076.mp3",
       182045
+    ],
+    [
+      "原话/077.mp3",
+      347659
     ],
     [
       "读音/กฎ.mp3",
@@ -102661,6 +104825,10 @@
       4172
     ],
     [
+      "读音/คง.mp3",
+      2636
+    ],
+    [
       "读音/คน อื่น.mp3",
       3884
     ],
@@ -102767,6 +104935,10 @@
     [
       "读音/คร่ำครวญ.mp3",
       4172
+    ],
+    [
+      "读音/คล้ายๆ.mp3",
+      4364
     ],
     [
       "读音/ควบคุม.mp3",
@@ -102961,12 +105133,20 @@
       4556
     ],
     [
+      "读音/งง.mp3",
+      2732
+    ],
+    [
       "读音/งดงาม.mp3",
       4268
     ],
     [
       "读音/งั้น.mp3",
       2636
+    ],
+    [
+      "读音/งาน ศพ.mp3",
+      2924
     ],
     [
       "读音/งู.mp3",
@@ -103153,6 +105333,10 @@
       2732
     ],
     [
+      "读音/ชื่อ.mp3",
+      2828
+    ],
+    [
       "读音/ช่วงนี้.mp3",
       3884
     ],
@@ -103315,6 +105499,10 @@
     [
       "读音/ตอน.mp3",
       2732
+    ],
+    [
+      "读音/ตอนนั้น.mp3",
+      3692
     ],
     [
       "读音/ตอนนี้.mp3",
@@ -104013,6 +106201,10 @@
       4076
     ],
     [
+      "读音/บัง บด.mp3",
+      2732
+    ],
+    [
       "读音/บาง คน.mp3",
       4172
     ],
@@ -104521,6 +106713,10 @@
       3308
     ],
     [
+      "读音/มีชีวิตอยู่.mp3",
+      5228
+    ],
+    [
       "读音/มีสติ.mp3",
       3116
     ],
@@ -104965,6 +107161,10 @@
       2348
     ],
     [
+      "读音/สงสัย.mp3",
+      4268
+    ],
+    [
       "读音/สงสาร.mp3",
       4364
     ],
@@ -105035,6 +107235,10 @@
     [
       "读音/สลับกัน.mp3",
       3308
+    ],
+    [
+      "读音/สวด.mp3",
+      2444
     ],
     [
       "读音/สวดมนต์.mp3",
@@ -105349,6 +107553,10 @@
       4748
     ],
     [
+      "读音/หลวงปู่เทศน์.mp3",
+      4940
+    ],
+    [
       "读音/หลวงพ่อ.mp3",
       4172
     ],
@@ -105601,6 +107809,10 @@
       3884
     ],
     [
+      "读音/อะไรต่ออะไร.mp3",
+      5996
+    ],
+    [
       "读音/อะไรอย่าเงี้ย.mp3",
       4556
     ],
@@ -105679,6 +107891,10 @@
     [
       "读音/อื่น.mp3",
       2540
+    ],
+    [
+      "读音/อื่อ.mp3",
+      2348
     ],
     [
       "读音/อุทิศ ส่วน กุศล.mp3",
@@ -105937,6 +108153,10 @@
       5228
     ],
     [
+      "读音/เดิม.mp3",
+      3116
+    ],
+    [
       "读音/เดียว.mp3",
       2828
     ],
@@ -106165,6 +108385,10 @@
       1868
     ],
     [
+      "读音/เยอะแยะ.mp3",
+      2828
+    ],
+    [
       "读音/เยอะๆ.mp3",
       2924
     ],
@@ -106303,6 +108527,10 @@
     [
       "读音/เสาร์นี้.mp3",
       3980
+    ],
+    [
+      "读音/เสียง.mp3",
+      3308
     ],
     [
       "读音/เสียใจ.mp3",
@@ -106585,6 +108813,10 @@
       4172
     ],
     [
+      "读音/แวดล้อม.mp3",
+      4268
+    ],
+    [
       "读音/แว่น.mp3",
       2828
     ],
@@ -106687,6 +108919,10 @@
     [
       "读音/โอกาส.mp3",
       3500
+    ],
+    [
+      "读音/โอ้.mp3",
+      2444
     ],
     [
       "读音/ใกล้.mp3",
@@ -106811,6 +109047,10 @@
     [
       "读音/ได้กลิ่น.mp3",
       3788
+    ],
+    [
+      "读音/ได้ยิน.mp3",
+      3980
     ],
     [
       "读音/ได้ไหม.mp3",
@@ -107737,6 +109977,10 @@
       2924
     ],
     [
+      "读音/拆读/คง.mp3",
+      2636
+    ],
+    [
       "读音/拆读/คน.mp3",
       2636
     ],
@@ -107809,12 +110053,20 @@
       3020
     ],
     [
+      "读音/拆读/งง.mp3",
+      2732
+    ],
+    [
       "读音/拆读/งด.mp3",
       1676
     ],
     [
       "读音/拆读/งั้น.mp3",
       2636
+    ],
+    [
+      "读音/拆读/งาน.mp3",
+      3116
     ],
     [
       "读音/拆读/งาม.mp3",
@@ -107913,8 +110165,16 @@
       2636
     ],
     [
+      "读音/拆读/ชี.mp3",
+      2924
+    ],
+    [
       "读音/拆读/ชื่น.mp3",
       2924
+    ],
+    [
+      "读音/拆读/ชื่อ.mp3",
+      2828
     ],
     [
       "读音/拆读/ช่วย.mp3",
@@ -107987,6 +110247,10 @@
     [
       "读音/拆读/ด้วย.mp3",
       2828
+    ],
+    [
+      "读音/拆读/ตอน.mp3",
+      2732
     ],
     [
       "读音/拆读/ตะ.mp3",
@@ -108217,8 +110481,16 @@
       3020
     ],
     [
+      "读音/拆读/บด.mp3",
+      1580
+    ],
+    [
       "读音/拆读/บอก.mp3",
       2348
+    ],
+    [
+      "读音/拆读/บัง.mp3",
+      2828
     ],
     [
       "读音/拆读/บัด.mp3",
@@ -108633,12 +110905,20 @@
       1676
     ],
     [
+      "读音/拆读/วิต.mp3",
+      1484
+    ],
+    [
       "读音/拆读/ว่า.mp3",
       2828
     ],
     [
       "读音/拆读/ว่าย.mp3",
       3116
+    ],
+    [
+      "读音/拆读/ศพ.mp3",
+      1676
     ],
     [
       "读音/拆读/ศัย.mp3",
@@ -108929,6 +111209,10 @@
       2540
     ],
     [
+      "读音/拆读/อื่อ.mp3",
+      2348
+    ],
+    [
       "读音/拆读/อุ.mp3",
       1388
     ],
@@ -109035,6 +111319,10 @@
     [
       "读音/拆读/เท.mp3",
       2732
+    ],
+    [
+      "读音/拆读/เทศ.mp3",
+      2444
     ],
     [
       "读音/拆读/เท่า.mp3",
@@ -109281,6 +111569,10 @@
       2828
     ],
     [
+      "读音/拆读/แยะ.mp3",
+      1868
+    ],
+    [
       "读音/拆读/แย่.mp3",
       2828
     ],
@@ -109379,6 +111671,10 @@
     [
       "读音/拆读/โอ.mp3",
       2156
+    ],
+    [
+      "读音/拆读/โอ้.mp3",
+      2444
     ],
     [
       "读音/拆读/ใกล้.mp3",
@@ -109591,6 +111887,10 @@
     [
       "读音/日常/0cea58cf01a9.mp3",
       4556
+    ],
+    [
+      "读音/日常/0d153f88b509.mp3",
+      5420
     ],
     [
       "读音/日常/0db4dacac545.mp3",
@@ -110099,6 +112399,10 @@
     [
       "读音/日常/40cb087919b0.mp3",
       5996
+    ],
+    [
+      "读音/日常/421617b29c79.mp3",
+      7916
     ],
     [
       "读音/日常/422ac23f4a0c.mp3",
@@ -110773,6 +113077,10 @@
       5996
     ],
     [
+      "读音/日常/8397ac2f5806.mp3",
+      7628
+    ],
+    [
       "读音/日常/83a4fdcedaa4.mp3",
       5900
     ],
@@ -110795,6 +113103,10 @@
     [
       "读音/日常/8513656107aa.mp3",
       7532
+    ],
+    [
+      "读音/日常/865b79a91225.mp3",
+      4940
     ],
     [
       "读音/日常/86c88e42a0cc.mp3",
