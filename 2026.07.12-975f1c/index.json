@@ -1921,11 +1921,15 @@
       "title": "让心和自己在一起",
       "no": 27,
       "titleEn": "Keep Your Mind with Yourself",
-      "count": 28,
+      "count": 27,
       "examples": [
         {
           "clip": "27",
           "line": 0
+        },
+        {
+          "clip": "76",
+          "line": 1
         }
       ],
       "kind": "常用词",
@@ -11145,7 +11149,7 @@
       "title": "业是区分众生的工具",
       "no": 64,
       "titleEn": "Whatever Kamma You Plant, You Will Receive the Result—Only When Is Uncertain",
-      "count": 81,
+      "count": 79,
       "examples": [
         {
           "clip": "64",
@@ -14198,6 +14202,283 @@
           "vowelKey": "uu"
         }
       ]
+    },
+    {
+      "thai": "แต่ง ตัว",
+      "roman": "tàeng-tua",
+      "zh": "僧服",
+      "en": "monk's robes",
+      "title": "身为僧人的饿鬼也有",
+      "no": 76,
+      "titleEn": "Hungry Ghosts Who Still Wear Monk's Robes",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "76",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "แต่ง",
+          "say": "แต่ง",
+          "roman": "tàeng",
+          "initial": "ต",
+          "vowel": "แ◌",
+          "final": "ง",
+          "mark": "่",
+          "note": "元音แ写在前面却在后面读",
+          "sound": {
+            "initial": "t",
+            "vowel": "aae",
+            "final": "ng",
+            "tone": 2
+          },
+          "noteEn": "The vowel แ is written before the consonant but read after it",
+          "vowelKey": "aae"
+        },
+        {
+          "thai": "ตัว",
+          "say": "ตัว",
+          "roman": "tua",
+          "initial": "ต",
+          "vowel": "◌ัว",
+          "note": "ว是元音的一部分",
+          "sound": {
+            "initial": "t",
+            "vowel": "ua",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "ว is part of the vowel",
+          "vowelKey": "ua"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ผม",
+            "roman": "phǒm",
+            "zh": "我",
+            "say": true
+          },
+          {
+            "thai": "แต่งตัว",
+            "roman": "tàeng-tua",
+            "zh": "穿衣打扮",
+            "say": true
+          },
+          {
+            "thai": "เสร็จ",
+            "roman": "sèt",
+            "zh": "完",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（表已经）",
+            "say": true
+          }
+        ],
+        "zh": "我衣服穿好了。",
+        "en": "I'm dressed already.",
+        "audio": "d45fcec93fd9"
+      }
+    },
+    {
+      "thai": "ความ เป็น อยู่",
+      "roman": "khwaam-pen-yùu",
+      "zh": "生活状态",
+      "en": "way of living",
+      "title": "身为僧人的饿鬼也有",
+      "no": 76,
+      "titleEn": "Hungry Ghosts Who Still Wear Monk's Robes",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "76",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ความ",
+          "say": "ความ",
+          "roman": "khwaam",
+          "initial": "คว",
+          "vowel": "◌า",
+          "final": "ม",
+          "note": "คว是复辅音",
+          "sound": {
+            "initial": "khw",
+            "vowel": "aa",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "คว is a consonant cluster: two consonants read together as one sound.",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "เป็น",
+          "say": "เป็น",
+          "roman": "pen",
+          "initial": "ป",
+          "vowel": "เ◌็",
+          "final": "น",
+          "note": "元音เ写在前面却在后面读，็表示短音",
+          "sound": {
+            "initial": "p",
+            "vowel": "e",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "The vowel เ is written before the consonant but read after it. ็ marks a short vowel.",
+          "vowelKey": "e"
+        },
+        {
+          "thai": "อยู่",
+          "say": "อยู่",
+          "roman": "yùu",
+          "initial": "อย",
+          "vowel": "◌ู",
+          "mark": "่",
+          "note": "อ不发音，只让ย读低声调",
+          "sound": {
+            "initial": "y",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is silent. It only makes ย read with a low tone.",
+          "vowelKey": "uu"
+        }
+      ]
+    },
+    {
+      "thai": "เล่า",
+      "roman": "lâo",
+      "zh": "分享",
+      "en": "tell",
+      "title": "身为僧人的饿鬼也有",
+      "no": 76,
+      "titleEn": "Hungry Ghosts Who Still Wear Monk's Robes",
+      "count": 5,
+      "examples": [
+        {
+          "clip": "76",
+          "line": 0
+        },
+        {
+          "clip": "64",
+          "line": 1
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "把经历过的事或听来的事讲给别人听，像讲故事、讲经过。后面常接「ให้ฟัง」，意思是讲给人听。",
+        "compare": [
+          {
+            "thai": "พูด",
+            "roman": "phûut",
+            "zh": "说",
+            "diff": "พูด 是一般的说话，เล่า 是把一件事的经过讲出来。",
+            "say": true
+          },
+          {
+            "thai": "บอก",
+            "roman": "bàwk",
+            "zh": "告诉",
+            "diff": "บอก 是把消息或意思告知对方，เล่า 是有头有尾地讲述。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "分享",
+            "use": "把自己知道或经历的事讲给别人听,如 เล่าให้ฟัง"
+          },
+          {
+            "zh": "讲述",
+            "use": "把一件事的经过按顺序叙述出来,如 เล่าเรื่อง"
+          }
+        ],
+        "en": {
+          "meaning": "เล่า (lâo) means to tell someone about something that happened, either to you or that you heard about. It is used for recounting events or stories in order, like telling a story or what took place. It often comes before ให้ฟัง, meaning \"tell (it) for someone to listen to.\"",
+          "senses": [
+            {
+              "en": "tell",
+              "use": "Used when you pass on something you know or experienced to someone, as in เล่าให้ฟัง (tell it to someone)."
+            },
+            {
+              "en": "recount",
+              "use": "Used when you narrate how an event unfolded from start to finish, as in เล่าเรื่อง (tell a story)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "พูด",
+              "en": "speak, talk",
+              "diff": "พูด is ordinary talking about anything, while เล่า means telling the course of an event or story."
+            },
+            {
+              "thai": "บอก",
+              "en": "tell, inform",
+              "diff": "บอก gives someone a piece of information or a message, while เล่า tells it as a story with a beginning and an end."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "เล่า",
+          "say": "เล่า",
+          "roman": "lâo",
+          "initial": "ล",
+          "vowel": "เ◌า",
+          "mark": "่",
+          "note": "元音 เ◌า 写在辅音两边，读 ao",
+          "sound": {
+            "initial": "l",
+            "vowel": "a",
+            "final": "w",
+            "tone": 3
+          },
+          "noteEn": "The vowel เ◌า is written on both sides of the consonant and read ao",
+          "vowelKey": "ao"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
+            "say": true
+          },
+          {
+            "thai": "เล่า",
+            "roman": "lâo",
+            "zh": "讲",
+            "say": true
+          },
+          {
+            "thai": "นิทาน",
+            "roman": "ní-thaan",
+            "zh": "故事",
+            "say": true
+          },
+          {
+            "thai": "ให้ฟัง",
+            "roman": "hâi-fang",
+            "zh": "给我听",
+            "say": true
+          }
+        ],
+        "zh": "妈妈讲故事给我听。",
+        "en": "Mom tells me a story.",
+        "audio": "47c637184dad"
+      }
     },
     {
       "thai": "ความรู้สึกตัว",
@@ -42897,6 +43178,7 @@
       "ไม่ รู้ เรื่อง": 9,
       "อนันตริยกรรม": 3,
       "นิโรธ สมาบัติ": 8,
+      "ความ เป็น อยู่": 6,
       "ครู บา อาจารย์": 24,
       "ความ แช่ม ชื่น": 3,
       "กิเลสคนอื่น": 6,
@@ -42980,6 +43262,7 @@
       "บิณฑบาต": 1,
       "ใส่ บาตร": 2,
       "น่า กลัว": 2,
+      "แต่ง ตัว": 2,
       "ความสงบ": 8,
       "เรื่อย ๆ": 28,
       "หลวง พ่อ": 16,
@@ -43162,22 +43445,23 @@
       "เกเร": 1,
       "อยาก": 21,
       "ผ่าน": 4,
-      "อยู่": 81,
+      "อยู่": 79,
       "ชั่ว": 13,
       "ทำ นา": 2,
       "สะสม": 6,
       "จริง": 7,
       "ห่วง": 32,
       "แปลก": 1,
+      "เล่า": 5,
       "เห็น": 36,
       "สบาย": 7,
       "แล้ว": 93,
-      "ความ": 28,
+      "ความ": 26,
       "อะไร": 37,
       "ต้อง": 34,
       "นั้น": 18,
       "ด้วย": 19,
-      "เป็น": 136,
+      "เป็น": 134,
       "เวลา": 33,
       "เดิน": 15,
       "นั่ง": 8,
@@ -43222,7 +43506,7 @@
       "โลภะ": 7,
       "สติ": 40,
       "ตึง": 0,
-      "ตัว": 28,
+      "ตัว": 27,
       "โลภ": 2,
       "หลง": 15,
       "นรก": 1,
@@ -88326,6 +88610,471 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 19:07–19:42"
+    },
+    "76": {
+      "v": 1,
+      "no": 76,
+      "audio": "原话/076.mp3",
+      "length": 20.47,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 19:42–20:02",
+      "lines": [
+        {
+          "text": "身为僧人的饿鬼也有，刚才分享的就是僧人饿鬼",
+          "from": 0.01,
+          "to": 4.27,
+          "thai": "เปรต เป็น พระ ก็ มี นะ ที่ เล่า ให้ ฟัง ตะกี้ เรื่อง เปรต พระ",
+          "beats": [
+            {
+              "text": "เปรต",
+              "at": 0.01,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "เป็น",
+              "at": 0.19,
+              "zh": "身为"
+            },
+            {
+              "text": "พระ",
+              "at": 0.37,
+              "zh": "僧人"
+            },
+            {
+              "text": "ก็",
+              "at": 0.65,
+              "zh": "也"
+            },
+            {
+              "text": "มี",
+              "at": 1.03,
+              "zh": "有"
+            },
+            {
+              "text": "นะ",
+              "at": 1.62
+            },
+            {
+              "text": "ที่",
+              "at": 2.21,
+              "zh": "刚才"
+            },
+            {
+              "text": "เล่า",
+              "at": 2.43,
+              "zh": "分享"
+            },
+            {
+              "text": "ให้",
+              "at": 2.63
+            },
+            {
+              "text": "ฟัง",
+              "at": 2.79
+            },
+            {
+              "text": "ตะกี้",
+              "at": 3.25,
+              "zh": "刚才"
+            },
+            {
+              "text": "เรื่อง",
+              "at": 3.39
+            },
+            {
+              "text": "เปรต",
+              "at": 3.65,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "พระ",
+              "at": 3.91,
+              "zh": "僧人"
+            }
+          ],
+          "en": "There are hungry ghosts who are monks too. The one I just told you about was a monk ghost.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "too"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "who"
+            },
+            {
+              "n": 3,
+              "zh": "分享",
+              "en": "told"
+            },
+            {
+              "n": 1,
+              "zh": "刚才",
+              "en": "just now"
+            },
+            {
+              "n": 1,
+              "zh": "关于",
+              "en": "story"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            }
+          ]
+        },
+        {
+          "text": "还穿着僧服呢，还以为自己是僧人呢",
+          "from": 5.81,
+          "to": 11.69,
+          "thai": "ยัง แต่ง ตัว เป็น พระ อยู่ เลย นะ แล้ว นึก ว่า ตัว เป็น พระ อยู่ เลย นะ",
+          "beats": [
+            {
+              "text": "ยัง",
+              "at": 5.89,
+              "zh": "还"
+            },
+            {
+              "text": "แต่ง",
+              "at": 5.91
+            },
+            {
+              "text": "ตัว",
+              "at": 6.13
+            },
+            {
+              "text": "เป็น",
+              "at": 6.31
+            },
+            {
+              "text": "พระ",
+              "at": 6.55,
+              "zh": "僧人"
+            },
+            {
+              "text": "อยู่",
+              "at": 6.73
+            },
+            {
+              "text": "เลย",
+              "at": 6.97
+            },
+            {
+              "text": "นะ",
+              "at": 7.05
+            },
+            {
+              "text": "แล้ว",
+              "at": 7.31
+            },
+            {
+              "text": "นึก",
+              "at": 8.01
+            },
+            {
+              "text": "ว่า",
+              "at": 8.21,
+              "zh": "以为"
+            },
+            {
+              "text": "ตัว",
+              "at": 8.35,
+              "zh": "自己"
+            },
+            {
+              "text": "เป็น",
+              "at": 8.51
+            },
+            {
+              "text": "พระ",
+              "at": 8.75,
+              "zh": "僧人"
+            },
+            {
+              "text": "อยู่",
+              "at": 8.93
+            },
+            {
+              "text": "เลย",
+              "at": 9.19
+            },
+            {
+              "text": "นะ",
+              "at": 10.44
+            }
+          ],
+          "en": "He's still dressed as a monk, and still thinks he's a monk.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "还",
+              "en": "still"
+            },
+            {
+              "n": 4,
+              "zh": "穿僧服",
+              "en": "dressed as monk"
+            },
+            {
+              "n": 1,
+              "zh": "着",
+              "en": "(continuous)"
+            },
+            {
+              "n": 1,
+              "zh": "（强调）",
+              "en": "(emphasis)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "然后",
+              "en": "and"
+            },
+            {
+              "n": 2,
+              "zh": "以为",
+              "en": "thinks"
+            },
+            {
+              "n": 1,
+              "zh": "自己",
+              "en": "oneself"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "n": 1,
+              "zh": "僧人",
+              "en": "monk"
+            },
+            {
+              "n": 1,
+              "zh": "着",
+              "en": "still"
+            },
+            {
+              "n": 1,
+              "zh": "（强调）",
+              "en": "(emphasis)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "有很多种，某些种类的饿鬼，",
+          "from": 11.69,
+          "to": 14.99,
+          "thai": "มี หลาก หลาย เปรต บาง จำพวก นะ มี ความ เป็น อยู่ ใกล้ เคียง กับ คน ใกล้ เคียง มาก ๆ เลย นะ",
+          "en": "There are many kinds of hungry ghosts. Some kinds",
+          "words": [
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "很多种",
+              "en": "many kinds"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "某些",
+              "en": "some"
+            },
+            {
+              "n": 1,
+              "zh": "种类",
+              "en": "kind"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 3,
+              "zh": "生活状态",
+              "en": "life"
+            },
+            {
+              "n": 2,
+              "zh": "接近",
+              "en": "close"
+            },
+            {
+              "n": 1,
+              "zh": "跟",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 2,
+              "zh": "接近",
+              "en": "close"
+            },
+            {
+              "n": 2,
+              "zh": "特别特别",
+              "en": "very much"
+            },
+            {
+              "n": 1,
+              "zh": "（强调）",
+              "en": "(emphasis)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "它的生活状态跟人是特别特别接近的，",
+          "from": 14.99,
+          "to": 19.31,
+          "thai": "มี หลาก หลาย เปรต บาง จำพวก นะ มี ความ เป็น อยู่ ใกล้ เคียง กับ คน ใกล้ เคียง มาก ๆ เลย นะ",
+          "en": "live a life that's very, very close to that of people.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 2,
+              "zh": "很多种",
+              "en": "many kinds"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "某些",
+              "en": "some"
+            },
+            {
+              "n": 1,
+              "zh": "种类",
+              "en": "kind"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 3,
+              "zh": "生活状态",
+              "en": "life"
+            },
+            {
+              "n": 2,
+              "zh": "接近",
+              "en": "close"
+            },
+            {
+              "n": 1,
+              "zh": "跟",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 2,
+              "zh": "接近",
+              "en": "close"
+            },
+            {
+              "n": 2,
+              "zh": "特别特别",
+              "en": "very much"
+            },
+            {
+              "n": 1,
+              "zh": "（强调）",
+              "en": "(emphasis)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 19:42–20:02"
     }
   },
   "spans": [
@@ -93090,7 +93839,7 @@
       "roman": "baang",
       "zh": "某些",
       "en": "some",
-      "count": 9,
+      "count": 11,
       "examples": [
         {
           "clip": "57",
@@ -96083,73 +96832,6 @@
         "zh": "下雨了，所以没去寺里。",
         "en": "It rained, so I didn't go to the temple.",
         "audio": "e92e9cfbe3b8"
-      }
-    },
-    {
-      "thai": "เล่า",
-      "roman": "lâo",
-      "zh": "讲",
-      "en": "tell",
-      "count": 2,
-      "examples": [
-        {
-          "clip": "64",
-          "line": 1
-        },
-        {
-          "clip": "64",
-          "line": 2
-        }
-      ],
-      "parts": [
-        {
-          "thai": "เล่า",
-          "say": "เล่า",
-          "roman": "lâo",
-          "initial": "ล",
-          "vowel": "เ◌า",
-          "mark": "่",
-          "note": "元音 เ◌า 写在辅音两边，读 ao",
-          "sound": {
-            "initial": "l",
-            "vowel": "a",
-            "final": "w",
-            "tone": 3
-          },
-          "noteEn": "The vowel เ◌า is written on both sides of the consonant and read ao",
-          "vowelKey": "ao"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "แม่",
-            "roman": "mâe",
-            "zh": "妈妈",
-            "say": true
-          },
-          {
-            "thai": "เล่า",
-            "roman": "lâo",
-            "zh": "讲",
-            "say": true
-          },
-          {
-            "thai": "นิทาน",
-            "roman": "ní-thaan",
-            "zh": "故事",
-            "say": true
-          },
-          {
-            "thai": "ให้ฟัง",
-            "roman": "hâi-fang",
-            "zh": "给我听",
-            "say": true
-          }
-        ],
-        "zh": "妈妈讲故事给我听。",
-        "en": "Mom tells me a story.",
-        "audio": "47c637184dad"
       }
     },
     {
@@ -101077,7 +101759,7 @@
       "roman": "làak-lǎai",
       "zh": "好几种",
       "en": "many kinds",
-      "count": 2,
+      "count": 4,
       "examples": [
         {
           "clip": "75",
@@ -101122,6 +101804,297 @@
           },
           "noteEn": "ห is silent and only changes the tone. Final ย reads i.",
           "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "เล่าให้ฟัง",
+      "roman": "lâo-hâi-fang",
+      "zh": "分享",
+      "en": "told",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "76",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เล่า",
+          "say": "เล่า",
+          "roman": "lâo",
+          "initial": "ล",
+          "vowel": "เ◌า",
+          "mark": "่",
+          "note": "元音เ写在前面却在后面读",
+          "sound": {
+            "initial": "l",
+            "vowel": "a",
+            "final": "w",
+            "tone": 3
+          },
+          "noteEn": "The vowel เ is written before the consonant but read after it",
+          "vowelKey": "ao"
+        },
+        {
+          "thai": "ให้",
+          "say": "ให้",
+          "roman": "hâi",
+          "initial": "ห",
+          "vowel": "ใ◌",
+          "mark": "้",
+          "note": "元音ใ写在前面却在后面读",
+          "sound": {
+            "initial": "h",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "The vowel ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ฟัง",
+          "say": "ฟัง",
+          "roman": "fang",
+          "initial": "ฟ",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "sound": {
+            "initial": "f",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        }
+      ]
+    },
+    {
+      "thai": "ตะกี้",
+      "roman": "tà-kîi",
+      "zh": "刚才",
+      "en": "just now",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "76",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ตะ",
+          "say": "ตะ",
+          "roman": "tà",
+          "initial": "ต",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "t",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "กี้",
+          "say": "กี้",
+          "roman": "kîi",
+          "initial": "ก",
+          "vowel": "◌ี",
+          "mark": "้",
+          "sound": {
+            "initial": "k",
+            "vowel": "ii",
+            "final": "",
+            "tone": 3
+          },
+          "vowelKey": "ii"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ตะกี้",
+            "roman": "tà-kîi",
+            "zh": "刚才",
+            "say": true
+          },
+          {
+            "thai": "ฝน",
+            "roman": "fǒn",
+            "zh": "雨",
+            "say": true
+          },
+          {
+            "thai": "ตก",
+            "roman": "tòk",
+            "zh": "下",
+            "say": true
+          },
+          {
+            "thai": "หนัก",
+            "roman": "nàk",
+            "zh": "大",
+            "say": true
+          }
+        ],
+        "zh": "刚才雨下得好大。",
+        "en": "It rained hard just now.",
+        "audio": "935ea59b8013"
+      }
+    },
+    {
+      "thai": "แต่งตัวเป็นพระ",
+      "roman": "tàeng-tua-pen-phrá",
+      "zh": "穿僧服",
+      "en": "dressed as monk",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "76",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "แต่ง",
+          "say": "แต่ง",
+          "roman": "tàeng",
+          "initial": "ต",
+          "vowel": "แ◌",
+          "final": "ง",
+          "mark": "่",
+          "note": "元音แ写在前面却在后面读",
+          "sound": {
+            "initial": "t",
+            "vowel": "aae",
+            "final": "ng",
+            "tone": 2
+          },
+          "noteEn": "The vowel แ is written before the consonant but read after it",
+          "vowelKey": "aae"
+        },
+        {
+          "thai": "ตัว",
+          "say": "ตัว",
+          "roman": "tua",
+          "initial": "ต",
+          "vowel": "◌ัว",
+          "note": "ว是元音的一部分",
+          "sound": {
+            "initial": "t",
+            "vowel": "ua",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "ว is part of the vowel",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "เป็น",
+          "say": "เป็น",
+          "roman": "pen",
+          "initial": "ป",
+          "vowel": "เ◌็",
+          "final": "น",
+          "note": "元音เ写在前面却在后面读，็表示短音",
+          "sound": {
+            "initial": "p",
+            "vowel": "e",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "The vowel เ is written before the consonant but read after it. ็ marks a short vowel.",
+          "vowelKey": "e"
+        },
+        {
+          "thai": "พระ",
+          "say": "พระ",
+          "roman": "phrá",
+          "initial": "พร",
+          "vowel": "◌ะ",
+          "note": "พร是复辅音",
+          "sound": {
+            "initial": "phr",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "พร is a consonant cluster",
+          "vowelKey": "a"
+        }
+      ]
+    },
+    {
+      "thai": "จำพวก",
+      "roman": "cham-phûak",
+      "zh": "种类",
+      "en": "kind",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "76",
+          "line": 2
+        },
+        {
+          "clip": "76",
+          "line": 3
+        }
+      ]
+    },
+    {
+      "thai": "ใกล้เคียง",
+      "roman": "klâi-khiang",
+      "zh": "接近",
+      "en": "close",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "76",
+          "line": 2
+        },
+        {
+          "clip": "76",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ใกล้",
+          "say": "ใกล้",
+          "roman": "klâi",
+          "initial": "กล",
+          "vowel": "ใ◌",
+          "mark": "้",
+          "note": "元音ใ写在前面却在后面读；กล是复辅音",
+          "sound": {
+            "initial": "kl",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "The vowel ใ is written before the consonant but read after it. กล is a consonant cluster.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "เคียง",
+          "say": "เคียง",
+          "roman": "khiang",
+          "initial": "ค",
+          "vowel": "เ◌ีย",
+          "final": "ง",
+          "note": "元音เ写在前面却在后面读",
+          "sound": {
+            "initial": "kh",
+            "vowel": "ia",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "The vowel เ is written before the consonant but read after it",
+          "vowelKey": "ia"
         }
       ]
     }
@@ -101346,6 +102319,10 @@
     [
       "原话/075.mp3",
       306230
+    ],
+    [
+      "原话/076.mp3",
+      182045
     ],
     [
       "读音/กฎ.mp3",
@@ -101812,6 +102789,10 @@
       5324
     ],
     [
+      "读音/ความ เป็น อยู่.mp3",
+      4364
+    ],
+    [
       "读音/ความ แช่ม ชื่น.mp3",
       5036
     ],
@@ -102054,6 +103035,10 @@
     [
       "读音/จำ.mp3",
       2540
+    ],
+    [
+      "读音/จำพวก.mp3",
+      3404
     ],
     [
       "读音/จำเป็น.mp3",
@@ -102342,6 +103327,10 @@
     [
       "读音/ตอนเช้า.mp3",
       3980
+    ],
+    [
+      "读音/ตะกี้.mp3",
+      3500
     ],
     [
       "读音/ตัณหา.mp3",
@@ -105272,6 +106261,10 @@
       2732
     ],
     [
+      "读音/เล่าให้ฟัง.mp3",
+      4268
+    ],
+    [
       "读音/เวลา.mp3",
       4076
     ],
@@ -105444,8 +106437,16 @@
       2444
     ],
     [
+      "读音/แต่ง ตัว.mp3",
+      4076
+    ],
+    [
       "读音/แต่งตัว.mp3",
       4076
+    ],
+    [
+      "读音/แต่งตัวเป็นพระ.mp3",
+      4844
     ],
     [
       "读音/แต่ละ.mp3",
@@ -105690,6 +106691,10 @@
     [
       "读音/ใกล้.mp3",
       2732
+    ],
+    [
+      "读音/ใกล้เคียง.mp3",
+      3980
     ],
     [
       "读音/ใคร.mp3",
@@ -106678,6 +107683,10 @@
     [
       "读音/拆读/กิน.mp3",
       2348
+    ],
+    [
+      "读音/拆读/กี้.mp3",
+      2636
     ],
     [
       "读音/拆读/กู.mp3",
@@ -107984,6 +108993,10 @@
       2828
     ],
     [
+      "读音/拆读/เคียง.mp3",
+      2924
+    ],
+    [
       "读音/拆读/เค้า.mp3",
       2732
     ],
@@ -108224,6 +109237,10 @@
       2444
     ],
     [
+      "读音/拆读/แต่ง.mp3",
+      2444
+    ],
+    [
       "读音/拆读/แถว.mp3",
       2924
     ],
@@ -108362,6 +109379,10 @@
     [
       "读音/拆读/โอ.mp3",
       2156
+    ],
+    [
+      "读音/拆读/ใกล้.mp3",
+      2732
     ],
     [
       "读音/拆读/ใคร.mp3",
@@ -109904,6 +110925,10 @@
       5612
     ],
     [
+      "读音/日常/935ea59b8013.mp3",
+      5324
+    ],
+    [
       "读音/日常/93faef892c6d.mp3",
       8972
     ],
@@ -110542,6 +111567,10 @@
     [
       "读音/日常/d45a1669b695.mp3",
       5324
+    ],
+    [
+      "读音/日常/d45fcec93fd9.mp3",
+      6860
     ],
     [
       "读音/日常/d49d03ec9865.mp3",
