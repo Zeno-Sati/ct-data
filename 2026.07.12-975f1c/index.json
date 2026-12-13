@@ -10743,6 +10743,10 @@
         {
           "clip": "62",
           "line": 2
+        },
+        {
+          "clip": "81",
+          "line": 2
         }
       ],
       "kind": "法义词",
@@ -12244,6 +12248,51 @@
           "line": 2
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指处事时偏向某一方，对人不公平，有人亲、有人疏。常说「ไม่ลำเอียง」，意思是一视同仁。",
+        "compare": [
+          {
+            "thai": "อคติ",
+            "roman": "à-khá-tì",
+            "zh": "偏见、偏私",
+            "diff": "อคติ是书面、较正式的词，指因喜欢、嗔恨、愚痴、恐惧而失去公正；ลำเอียง是日常口语，直接说偏向某一边。",
+            "say": true
+          },
+          {
+            "thai": "เข้าข้าง",
+            "roman": "khâo khâang",
+            "zh": "站在某一边、帮着某人",
+            "diff": "เข้าข้าง是主动站到某一方去帮他，不一定带有不公的意思；ลำเอียง则带有不公平的意思。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "Treating people unequally because you lean toward one side, so some people are favored and others are neglected. It is an everyday spoken word for unfairness. It is often used in the negative, ไม่ลำเอียง, meaning 'impartial' or 'treating everyone the same'.",
+          "senses": [
+            {
+              "en": "favoritism",
+              "use": "Being unfair by favoring some people over others, as in ไม่ได้ลำเอียงหรอก 'it's not favoritism'."
+            },
+            {
+              "en": "biased",
+              "use": "Judging or deciding with a slant toward one side."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "อคติ",
+              "en": "bias, prejudice",
+              "diff": "อคติ is a formal, written word for losing fairness through liking, hatred, delusion or fear, while ลำเอียง is plain everyday speech for leaning to one side."
+            },
+            {
+              "thai": "เข้าข้าง",
+              "en": "take sides",
+              "diff": "เข้าข้าง means actively going over to someone's side to support them and does not necessarily imply unfairness, while ลำเอียง always implies unfairness."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "ลำ",
@@ -12550,6 +12599,47 @@
           "line": 1
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "把食物放进僧人的钵里供养，通常是早上僧人托钵时做的。也可以泛指供养僧人。",
+        "compare": [
+          {
+            "thai": "ถวาย",
+            "roman": "thà-wǎai",
+            "zh": "供奉、呈献（给僧人或尊贵者）",
+            "diff": "ถวาย可以供养任何东西，如衣、药、金钱；ใส่บาตร专指把食物放进钵里。",
+            "say": true
+          },
+          {
+            "thai": "ทำบุญ",
+            "roman": "tham bun",
+            "zh": "做功德",
+            "diff": "ทำบุญ范围大得多，布施、持戒、修行都算；ใส่บาตร只是其中一种具体做法。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "To put food into a monk's alms bowl, usually in the morning when monks go on alms round. It is a specific, practical way of giving to monks. It can also be used loosely for making offerings to monks.",
+          "senses": [
+            {
+              "en": "offer alms",
+              "use": "Putting food into a monk's bowl, as in ใส่บาตรกับพระ."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ถวาย",
+              "en": "offer (to monks)",
+              "diff": "ถวาย can be used for offering anything to monks, such as robes, medicine or money, while ใส่บาตร is only for putting food into the bowl."
+            },
+            {
+              "thai": "ทำบุญ",
+              "en": "make merit",
+              "diff": "ทำบุญ is much broader and includes giving, keeping precepts and meditating, while ใส่บาตร is one specific way of making merit."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "ใส่",
@@ -12634,6 +12724,36 @@
           "line": 1
         }
       ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "arahant",
+        "meaning": "阿罗汉，指断尽一切烦恼、修行圆满的圣者，是四种圣果里最高的一果。泰语前面加「พระ」表示尊敬。",
+        "compare": [
+          {
+            "thai": "พระโสดาบัน",
+            "roman": "phrá-soo-daa-ban",
+            "zh": "须陀洹、初果圣者",
+            "diff": "须陀洹是刚入圣流的初果，还有烦恼；阿罗汉是四果，烦恼已断尽。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "A noble person who has ended all defilements and completed the path, the highest of the four stages of noble attainment. Thai puts พระ in front as a mark of respect.",
+          "senses": [
+            {
+              "en": "Arahant",
+              "use": "A fully liberated noble disciple, as in ใส่บาตรกับพระอรหันต์."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "พระโสดาบัน",
+              "en": "stream-enterer",
+              "diff": "พระโสดาบัน has only just entered the noble path at the first stage and still has defilements, while พระอรหันต์ is at the fourth stage with defilements fully ended."
+            }
+          ]
+        }
+      },
       "daily": {
         "cells": [
           {
@@ -12681,6 +12801,35 @@
           "line": 0
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "种田，特别是种水稻。「ทำ」是做，「นา」是水田。",
+        "compare": [
+          {
+            "thai": "ทำไร่",
+            "roman": "tham râi",
+            "zh": "种旱地",
+            "diff": "ทำนา是种有水的稻田；ทำไร่是种旱地作物，没有水田。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "To grow rice in a flooded field. ทำ means 'to do' and นา means 'rice paddy'. It is used for rice farming in general.",
+          "senses": [
+            {
+              "en": "farm",
+              "use": "Growing rice in paddies, as in รับจ้างทำนา 'work as a hired rice farmer'."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ทำไร่",
+              "en": "farm dry fields",
+              "diff": "ทำนา is growing rice in a flooded paddy, while ทำไร่ is growing dry-land crops in fields without standing water."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "ทำ",
@@ -12959,6 +13108,47 @@
           "line": 0
         }
       ],
+      "kind": "法义词",
+      "detail": {
+        "meaning": "下一世，指这一生结束之后再投生的那一生。「ชาติ」是一世、一生，「ต่อไป」是接下来。",
+        "compare": [
+          {
+            "thai": "ชาติหน้า",
+            "roman": "châat nâa",
+            "zh": "来世",
+            "diff": "意思几乎一样，ชาติหน้า更口语、更常用；ชาติต่อไป强调紧接着的下一世。",
+            "say": true
+          },
+          {
+            "thai": "ชาตินี้",
+            "roman": "châat níi",
+            "zh": "这一世、今生",
+            "diff": "ชาตินี้指现在这一生，ชาติต่อไป指之后的那一生。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "The next life, the one you are born into after this life ends. ชาติ means 'one life' or 'birth' and ต่อไป means 'next' or 'following'. It is used when talking about kamma that ripens in a future life.",
+          "senses": [
+            {
+              "en": "next life",
+              "use": "The life that comes right after this one, as in กรรมที่ให้ผลในชาติต่อไป."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ชาติหน้า",
+              "en": "next life",
+              "diff": "The meaning is almost the same, but ชาติหน้า is more colloquial and more common, while ชาติต่อไป stresses the life that follows directly."
+            },
+            {
+              "thai": "ชาตินี้",
+              "en": "this life",
+              "diff": "ชาตินี้ is the present life, while ชาติต่อไป is the life after it."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "ชาติ",
@@ -13299,6 +13489,47 @@
           "line": 1
         }
       ],
+      "kind": "法义词",
+      "detail": {
+        "meaning": "冤亲债主，指过去被自己伤害过、结下怨仇的众生，民间认为他们会来讨债。是由「กรรม」（业）和「เวร」（冤仇）组成的民间说法。",
+        "compare": [
+          {
+            "thai": "อโหสิกรรม",
+            "roman": "à-hǒo-sì-kam",
+            "zh": "无效业",
+            "diff": "อโหสิกรรม是已经结过果、不再有力量的业；เจ้ากรรมนายเวร是指怨仇的对象，一个讲业，一个讲人。",
+            "say": true
+          },
+          {
+            "thai": "เวรกรรม",
+            "roman": "ween-kam",
+            "zh": "冤仇与业报",
+            "diff": "เวรกรรม讲的是冤仇和业报本身；เจ้ากรรมนายเวร讲的是那个要讨债的对象。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "A popular expression for beings you harmed in the past and who are believed to come back to collect the debt. It is built from กรรม (kamma) and เวร (enmity or grudge). In the talk it is used for this popular belief, often in a skeptical tone.",
+          "senses": [
+            {
+              "en": "karmic creditor",
+              "use": "A being believed to hold a grudge from past harm and to seek payback, as in บอกว่าคนนี้เจ้ากรรมนายเวร."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "อโหสิกรรม",
+              "en": "defunct kamma",
+              "diff": "อโหสิกรรม is kamma that has already borne its result and no longer has any force, while เจ้ากรรมนายเวร refers to the person who holds the grudge, so one is about kamma and the other about a person."
+            },
+            {
+              "thai": "เวรกรรม",
+              "en": "kamma and enmity",
+              "diff": "เวรกรรม refers to the grudge and kamma result themselves, while เจ้ากรรมนายเวร refers to the being who comes to collect."
+            }
+          ]
+        }
+      },
       "daily": {
         "cells": [
           {
@@ -13346,6 +13577,48 @@
           "line": 0
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "pali": "khamā",
+        "meaning": "请求对方原谅自己的过错，向人认错、道歉，也用于向僧人、长辈或佛前忏悔。「ขอ」是请求，「ขมา」是宽恕。",
+        "compare": [
+          {
+            "thai": "ขออภัย",
+            "roman": "khǎw à-phai",
+            "zh": "抱歉、请原谅",
+            "diff": "ขออภัย是日常客气的致歉，错处较小；ขอขมา是认真认错，请求对方放下怨怪。",
+            "say": true
+          },
+          {
+            "thai": "ขออโหสิ",
+            "roman": "khǎw à-hǒo-sì",
+            "zh": "请求放下冤结",
+            "diff": "ขออโหสิ是请对方不再计较、放下冤仇；ขอขมา是先认错、赔不是。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "To admit a fault and ask the other person to forgive you. ขอ means 'to ask' and ขมา means 'forgiveness'. It is also used when apologizing to monks, elders or before a Buddha image.",
+          "senses": [
+            {
+              "en": "ask forgiveness",
+              "use": "Admitting a wrong and asking the other person to let go of resentment, as in ไปขอขมา."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ขออภัย",
+              "en": "excuse me, sorry",
+              "diff": "ขออภัย is a polite everyday apology for small mistakes, while ขอขมา is a more serious admission of fault asking the other to let go of blame."
+            },
+            {
+              "thai": "ขออโหสิ",
+              "en": "ask to be released from grudge",
+              "diff": "ขออโหสิ asks the other person to stop holding the grudge and let go of the enmity, while ขอขมา is first admitting the fault and apologizing."
+            }
+          ]
+        }
+      },
       "daily": {
         "cells": [
           {
@@ -13967,6 +14240,47 @@
           "line": 0
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "可怕的，让人看了或想到就害怕。「น่า」加动词表示值得、让人想要，「กลัว」是怕。",
+        "compare": [
+          {
+            "thai": "กลัว",
+            "roman": "klua",
+            "zh": "害怕",
+            "diff": "กลัว是自己心里感到害怕；น่ากลัว是事物本身让人害怕。",
+            "say": true
+          },
+          {
+            "thai": "อันตราย",
+            "roman": "an-tà-raai",
+            "zh": "危险",
+            "diff": "อันตราย指会造成伤害的危险；น่ากลัว指让人心里发怵，不一定真的有危险。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "Frightening, something that makes people afraid when they see it or think of it. น่า before a verb means 'worth' or 'inviting a reaction', and กลัว means 'to fear'. It describes the thing that causes fear.",
+          "senses": [
+            {
+              "en": "scary",
+              "use": "Something that causes fear, as in พวกที่น่ากลัว 'the ones that are scary'."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "กลัว",
+              "en": "afraid",
+              "diff": "กลัว is the fear felt inside a person, while น่ากลัว describes the thing that causes fear."
+            },
+            {
+              "thai": "อันตราย",
+              "en": "dangerous",
+              "diff": "อันตราย means something that can really cause harm, while น่ากลัว is about causing fear and may not be truly dangerous."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "น่า",
@@ -14322,6 +14636,36 @@
           "line": 2
         }
       ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "peta",
+        "meaning": "蛇鬼，指一种以蛇的形体出现的饿鬼。「เปรต」是饿鬼（peta），「งู」是蛇。",
+        "compare": [
+          {
+            "thai": "เปรต",
+            "roman": "prèet",
+            "zh": "饿鬼",
+            "diff": "เปรต是饿鬼的总称；เปรตงู是其中以蛇的样子出现的一种。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "A kind of hungry ghost (peta) that appears in the form of a snake. เปรต means 'hungry ghost' and งู means 'snake'. It is used for the idea of someone clinging to wealth after death and being reborn as a snake.",
+          "senses": [
+            {
+              "en": "snake ghost",
+              "use": "A hungry ghost in snake form, as in ห่วงสมบัติเป็นเปรตงู."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "เปรต",
+              "en": "hungry ghost",
+              "diff": "เปรต is the general word for hungry ghosts, while เปรตงู is one particular kind that appears as a snake."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "เปรต",
@@ -14371,6 +14715,47 @@
           "line": 1
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "穿衣打扮，把自己的衣着装扮好。例句里指穿上僧人的装束。「แต่งตัวเป็น…」是打扮成某种人的样子。",
+        "compare": [
+          {
+            "thai": "ใส่",
+            "roman": "sài",
+            "zh": "穿、戴",
+            "diff": "ใส่只是把衣服穿上或戴上；แต่งตัว包含整体装扮、打理外表的意思。",
+            "say": true
+          },
+          {
+            "thai": "นุ่งห่ม",
+            "roman": "nûng-hòm",
+            "zh": "穿着（衣物，书面）",
+            "diff": "นุ่งห่ม是较书面的说法，多用于僧人和衣服；แต่งตัว是日常口语。",
+            "say": true
+          }
+        ],
+        "en": {
+          "meaning": "To dress up and put on the full look of a role, not only to put on clothes. In the talk it means dressing in the appearance of a monk. The pattern แต่งตัวเป็น... means 'dress up as...'.",
+          "senses": [
+            {
+              "en": "dress up",
+              "use": "Putting on a full outfit and appearance, as in แต่งตัวเป็นพระ 'dressed as a monk'."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ใส่",
+              "en": "wear, put on",
+              "diff": "ใส่ only means putting on a piece of clothing, while แต่งตัว covers the whole outfit and grooming."
+            },
+            {
+              "thai": "นุ่งห่ม",
+              "en": "wear (robes)",
+              "diff": "นุ่งห่ม is a more formal word, mostly used for monks and their robes, while แต่งตัว is everyday spoken Thai."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "แต่ง",
@@ -14452,6 +14837,10 @@
         {
           "clip": "76",
           "line": 2
+        },
+        {
+          "clip": "81",
+          "line": 0
         }
       ],
       "kind": "常用词",
@@ -15128,6 +15517,10 @@
         {
           "clip": "78",
           "line": 2
+        },
+        {
+          "clip": "81",
+          "line": 2
         }
       ],
       "kind": "常用词",
@@ -15762,6 +16155,116 @@
         "zh": "多半要下雨。",
         "en": "It's probably going to rain.",
         "audio": "10f52ac52c9c"
+      }
+    },
+    {
+      "thai": "กับ",
+      "roman": "kàp",
+      "zh": "旁边",
+      "en": "beside",
+      "title": "饿鬼喜欢围着出家人",
+      "no": 81,
+      "titleEn": "Why Hungry Ghosts Like to Gather Around Monks",
+      "count": 29,
+      "examples": [],
+      "kind": "小词",
+      "detail": {
+        "meaning": "连接两个名词，表示「和」，也可以表示「与…一起」。",
+        "compare": [
+          {
+            "thai": "และ",
+            "zh": "和",
+            "diff": "และ 连接并列的成分，กับ 常指伴随或对象",
+            "roman": "láe",
+            "say": true
+          },
+          {
+            "thai": "ด้วย",
+            "zh": "一起",
+            "diff": "ด้วย 放句尾，กับ 放名词前",
+            "roman": "dûai",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "和",
+            "use": "连接两个并列的人或事物，如 A กับ B"
+          },
+          {
+            "zh": "跟",
+            "use": "表示与某人一起或对某人，如 พูดกับเขา（跟他说）"
+          }
+        ],
+        "en": {
+          "meaning": "กับ joins two nouns and means 'and' or 'with'. It can also show who or what an action is done together with or toward.",
+          "senses": [
+            {
+              "en": "and",
+              "use": "Joins two things, A กับ B, e.g. ตอนนอนหลับกับตอนทำงาน 'when sleeping and when working'."
+            },
+            {
+              "en": "with",
+              "use": "Doing something together with or toward someone, e.g. พูดกับเขา 'speak with him'."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "และ",
+              "en": "and",
+              "diff": "และ simply joins items in a list, while กับ often suggests being together with or toward something."
+            },
+            {
+              "thai": "ด้วย",
+              "en": "also · with",
+              "diff": "ด้วย usually comes at the end of the clause, while กับ comes before a noun."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "กับ",
+          "say": "กับ",
+          "roman": "kàp",
+          "initial": "ก",
+          "vowel": "◌ั◌",
+          "final": "บ",
+          "note": "尾音บ读p",
+          "sound": {
+            "initial": "k",
+            "vowel": "a",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "Final บ reads p",
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "กับ",
+            "roman": "kàp",
+            "zh": "和",
+            "say": true
+          },
+          {
+            "thai": "เพื่อน",
+            "roman": "phûean",
+            "zh": "朋友",
+            "say": true
+          }
+        ],
+        "zh": "和朋友一起去。",
+        "en": "Go with friends.",
+        "audio": "8d7e37733e26"
       }
     },
     {
@@ -21317,123 +21820,6 @@
         "zh": "这样拜对吗？",
         "en": "Is it right to pay respects like this?",
         "audio": "49e301f9af57"
-      }
-    },
-    {
-      "thai": "กับ",
-      "roman": "kàp",
-      "zh": "和",
-      "en": "with · and",
-      "title": "",
-      "kind": "小词",
-      "count": 31,
-      "examples": [
-        {
-          "clip": "1",
-          "line": 0
-        },
-        {
-          "clip": "12",
-          "line": 1
-        }
-      ],
-      "detail": {
-        "meaning": "连接两个名词，表示「和」，也可以表示「与…一起」。",
-        "compare": [
-          {
-            "thai": "และ",
-            "zh": "和",
-            "diff": "และ 连接并列的成分，กับ 常指伴随或对象",
-            "roman": "láe",
-            "say": true
-          },
-          {
-            "thai": "ด้วย",
-            "zh": "一起",
-            "diff": "ด้วย 放句尾，กับ 放名词前",
-            "roman": "dûai",
-            "say": true
-          }
-        ],
-        "senses": [
-          {
-            "zh": "和",
-            "use": "连接两个并列的人或事物，如 A กับ B"
-          },
-          {
-            "zh": "跟",
-            "use": "表示与某人一起或对某人，如 พูดกับเขา（跟他说）"
-          }
-        ],
-        "en": {
-          "meaning": "กับ joins two nouns and means 'and' or 'with'. It can also show who or what an action is done together with or toward.",
-          "senses": [
-            {
-              "en": "and",
-              "use": "Joins two things, A กับ B, e.g. ตอนนอนหลับกับตอนทำงาน 'when sleeping and when working'."
-            },
-            {
-              "en": "with",
-              "use": "Doing something together with or toward someone, e.g. พูดกับเขา 'speak with him'."
-            }
-          ],
-          "compare": [
-            {
-              "thai": "และ",
-              "en": "and",
-              "diff": "และ simply joins items in a list, while กับ often suggests being together with or toward something."
-            },
-            {
-              "thai": "ด้วย",
-              "en": "also · with",
-              "diff": "ด้วย usually comes at the end of the clause, while กับ comes before a noun."
-            }
-          ]
-        }
-      },
-      "parts": [
-        {
-          "thai": "กับ",
-          "say": "กับ",
-          "roman": "kàp",
-          "initial": "ก",
-          "vowel": "◌ั◌",
-          "final": "บ",
-          "note": "尾音บ读p",
-          "sound": {
-            "initial": "k",
-            "vowel": "a",
-            "final": "p",
-            "tone": 2
-          },
-          "noteEn": "Final บ reads p",
-          "vowelKey": "a"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ไป",
-            "roman": "pai",
-            "zh": "去",
-            "say": true
-          },
-          {
-            "thai": "กับ",
-            "roman": "kàp",
-            "zh": "和",
-            "say": true
-          },
-          {
-            "thai": "เพื่อน",
-            "roman": "phûean",
-            "zh": "朋友",
-            "say": true
-          }
-        ],
-        "zh": "和朋友一起去。",
-        "en": "Go with friends.",
-        "audio": "8d7e37733e26"
       }
     },
     {
@@ -44590,7 +44976,6 @@
       "ของ เล่น": 0,
       "ใน เมื่อ": 0,
       "อย่าง ไร": 0,
-      "กับ ข้าว": 0,
       "ต้อง การ": 0,
       "กำลัง ใจ": 0,
       "ดัง นั้น": 0,
@@ -44656,7 +45041,6 @@
       "มัน เทศ": 0,
       "ว่า ที่": 0,
       "ยัง ชีพ": 0,
-      "กับ ดัก": 0,
       "มาก มาย": 0,
       "ฉะ นั้น": 0,
       "สมาธิ": 16,
@@ -44830,6 +45214,7 @@
       "ขมา": 0,
       "ชอบ": 9,
       "เผา": 1,
+      "กับ": 29,
       "จิต": 112,
       "ขาด": 9,
       "ไม่": 102,
@@ -44846,7 +45231,6 @@
       "เอง": 15,
       "แต่": 37,
       "ยัง": 38,
-      "กับ": 29,
       "มาก": 19,
       "อีก": 20,
       "ตาย": 34,
@@ -95291,6 +95675,636 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 21:29–22:00"
+    },
+    "81": {
+      "v": 1,
+      "no": 81,
+      "audio": "原话/081.mp3",
+      "length": 17.48,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 22:00–22:17",
+      "lines": [
+        {
+          "text": "这些（饿鬼）的生活非常接近人类，",
+          "from": 0.22,
+          "to": 3.56,
+          "thai": "พวก นี้ มี ความ เป็น อยู่ ใกล้ เคียง มนุษย์ มาก นะ พวก นี้ เป็น เปรต ชนิด ที่ ใกล้ มนุษย์ ที่ สุด เลย",
+          "beats": [
+            {
+              "text": "พวก",
+              "at": 0.22,
+              "zh": "这些"
+            },
+            {
+              "text": "นี้",
+              "at": 0.54
+            },
+            {
+              "text": "มี",
+              "at": 0.64
+            },
+            {
+              "text": "ความ",
+              "at": 0.82
+            },
+            {
+              "text": "เป็น",
+              "at": 1.02,
+              "zh": "生活"
+            },
+            {
+              "text": "อยู่",
+              "at": 1.24
+            },
+            {
+              "text": "ใกล้",
+              "at": 1.42,
+              "zh": "接近"
+            },
+            {
+              "text": "เคียง",
+              "at": 1.66,
+              "zh": "接近"
+            },
+            {
+              "text": "มนุษย์",
+              "at": 1.92,
+              "zh": "人类"
+            },
+            {
+              "text": "มาก",
+              "at": 2.3,
+              "zh": "非常"
+            },
+            {
+              "text": "นะ",
+              "at": 2.85
+            },
+            {
+              "text": "พวก",
+              "at": 3.4,
+              "zh": "这些"
+            },
+            {
+              "text": "นี้",
+              "at": 3.72
+            },
+            {
+              "text": "เป็น",
+              "at": 3.9
+            },
+            {
+              "text": "เปรต",
+              "at": 4.3,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "ชนิด",
+              "at": 4.54,
+              "zh": "种类"
+            },
+            {
+              "text": "ที่",
+              "at": 4.96
+            },
+            {
+              "text": "ใกล้",
+              "at": 5.22,
+              "zh": "最近"
+            },
+            {
+              "text": "มนุษย์",
+              "at": 5.58,
+              "zh": "人类"
+            },
+            {
+              "text": "ที่",
+              "at": 5.92
+            },
+            {
+              "text": "สุด",
+              "at": 6.1,
+              "zh": "最近"
+            },
+            {
+              "text": "เลย",
+              "at": 6.19
+            }
+          ],
+          "en": "These hungry ghosts live very much like humans.",
+          "words": [
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "['these', 'this group']"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "['have']"
+            },
+            {
+              "n": 3,
+              "zh": "生活",
+              "en": "['living', 'way of being']"
+            },
+            {
+              "n": 2,
+              "zh": "接近",
+              "en": "['close to']"
+            },
+            {
+              "n": 1,
+              "zh": "人类",
+              "en": "['human']"
+            },
+            {
+              "n": 1,
+              "zh": "非常",
+              "en": "['very', 'much']"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "['(particle)']"
+            },
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "['these', 'this group']"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "['are']"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "种类",
+              "en": "['kind']"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "['that']"
+            },
+            {
+              "n": 1,
+              "zh": "近",
+              "en": "['close']"
+            },
+            {
+              "n": 1,
+              "zh": "人类",
+              "en": "['human']"
+            },
+            {
+              "n": 2,
+              "zh": "最",
+              "en": "['most']"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "['(emphasis)']"
+            }
+          ]
+        },
+        {
+          "text": "这些是离人类最近的饿鬼种类",
+          "from": 3.56,
+          "to": 6.28,
+          "thai": "พวก นี้ มี ความ เป็น อยู่ ใกล้ เคียง มนุษย์ มาก นะ พวก นี้ เป็น เปรต ชนิด ที่ ใกล้ มนุษย์ ที่ สุด เลย",
+          "beats": [
+            {
+              "text": "พวก",
+              "at": 0.22,
+              "zh": "这些"
+            },
+            {
+              "text": "นี้",
+              "at": 0.54
+            },
+            {
+              "text": "มี",
+              "at": 0.64
+            },
+            {
+              "text": "ความ",
+              "at": 0.82
+            },
+            {
+              "text": "เป็น",
+              "at": 1.02,
+              "zh": "生活"
+            },
+            {
+              "text": "อยู่",
+              "at": 1.24
+            },
+            {
+              "text": "ใกล้",
+              "at": 1.42,
+              "zh": "接近"
+            },
+            {
+              "text": "เคียง",
+              "at": 1.66,
+              "zh": "接近"
+            },
+            {
+              "text": "มนุษย์",
+              "at": 1.92,
+              "zh": "人类"
+            },
+            {
+              "text": "มาก",
+              "at": 2.3,
+              "zh": "非常"
+            },
+            {
+              "text": "นะ",
+              "at": 2.85
+            },
+            {
+              "text": "พวก",
+              "at": 3.4,
+              "zh": "这些"
+            },
+            {
+              "text": "นี้",
+              "at": 3.72
+            },
+            {
+              "text": "เป็น",
+              "at": 3.9
+            },
+            {
+              "text": "เปรต",
+              "at": 4.3,
+              "zh": "饿鬼"
+            },
+            {
+              "text": "ชนิด",
+              "at": 4.54,
+              "zh": "种类"
+            },
+            {
+              "text": "ที่",
+              "at": 4.96
+            },
+            {
+              "text": "ใกล้",
+              "at": 5.22,
+              "zh": "最近"
+            },
+            {
+              "text": "มนุษย์",
+              "at": 5.58,
+              "zh": "人类"
+            },
+            {
+              "text": "ที่",
+              "at": 5.92
+            },
+            {
+              "text": "สุด",
+              "at": 6.1,
+              "zh": "最近"
+            },
+            {
+              "text": "เลย",
+              "at": 6.19
+            }
+          ],
+          "en": "They're the kind of hungry ghost closest to humans.",
+          "words": [
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "['these', 'this group']"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "['have']"
+            },
+            {
+              "n": 3,
+              "zh": "生活",
+              "en": "['living', 'way of being']"
+            },
+            {
+              "n": 2,
+              "zh": "接近",
+              "en": "['close to']"
+            },
+            {
+              "n": 1,
+              "zh": "人类",
+              "en": "['human']"
+            },
+            {
+              "n": 1,
+              "zh": "非常",
+              "en": "['very', 'much']"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "['(particle)']"
+            },
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "['these', 'this group']"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "['are']"
+            },
+            {
+              "n": 1,
+              "zh": "饿鬼",
+              "en": "hungry ghosts"
+            },
+            {
+              "n": 1,
+              "zh": "种类",
+              "en": "['kind']"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "['that']"
+            },
+            {
+              "n": 1,
+              "zh": "近",
+              "en": "['close']"
+            },
+            {
+              "n": 1,
+              "zh": "人类",
+              "en": "['human']"
+            },
+            {
+              "n": 2,
+              "zh": "最",
+              "en": "['most']"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "['(emphasis)']"
+            }
+          ]
+        },
+        {
+          "text": "这些（饿鬼）可以接收到功德，而且喜欢，",
+          "from": 6.28,
+          "to": 11.62,
+          "thai": "พวก นี้ รับ ส่วน บุญ ได้ แล ะ ก็ ชอบ นะ",
+          "beats": [
+            {
+              "text": "พวก",
+              "at": 6.28,
+              "zh": "这些"
+            },
+            {
+              "text": "นี้",
+              "at": 7.16
+            },
+            {
+              "text": "รับ",
+              "at": 7.32,
+              "zh": "接收"
+            },
+            {
+              "text": "ส่วน",
+              "at": 7.5
+            },
+            {
+              "text": "บุญ",
+              "at": 7.82,
+              "zh": "功德"
+            },
+            {
+              "text": "ได้",
+              "at": 8.0,
+              "zh": "可以"
+            },
+            {
+              "text": "แล",
+              "at": 8.86
+            },
+            {
+              "text": "ะ",
+              "at": 9.05
+            },
+            {
+              "text": "ก็",
+              "at": 9.25
+            },
+            {
+              "text": "ชอบ",
+              "at": 9.36,
+              "zh": "喜欢"
+            },
+            {
+              "text": "นะ",
+              "at": 10.49
+            }
+          ],
+          "en": "They can receive merit, and they like it.",
+          "words": [
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "['these', 'this group']"
+            },
+            {
+              "n": 3,
+              "zh": "接收功德",
+              "en": "['receive merit', 'receive share of meri"
+            },
+            {
+              "n": 1,
+              "zh": "可以",
+              "en": "['can']"
+            },
+            {
+              "n": 2,
+              "zh": "而且",
+              "en": "['and']"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "['then', '(emphasis)']"
+            },
+            {
+              "n": 1,
+              "zh": "喜欢",
+              "en": "['like']"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "['(particle)']"
+            }
+          ]
+        },
+        {
+          "text": "喜欢围在出家人的旁边，它们觉得有快乐",
+          "from": 11.62,
+          "to": 15.44,
+          "thai": "ชอบ ไป อยู่ กับ พระ ที่ ท่าน ภาวนา อะไร เงี้ย อยู่ แล้ว มี ความ สุข",
+          "beats": [
+            {
+              "text": "ชอบ",
+              "at": 11.62,
+              "zh": "喜欢"
+            },
+            {
+              "text": "ไป",
+              "at": 11.62,
+              "zh": "围"
+            },
+            {
+              "text": "อยู่",
+              "at": 11.62
+            },
+            {
+              "text": "กับ",
+              "at": 12.0,
+              "zh": "在"
+            },
+            {
+              "text": "พระ",
+              "at": 12.2,
+              "zh": "出家人"
+            },
+            {
+              "text": "ที่",
+              "at": 12.92
+            },
+            {
+              "text": "ท่าน",
+              "at": 13.18
+            },
+            {
+              "text": "ภาวนา",
+              "at": 13.41
+            },
+            {
+              "text": "อะไร",
+              "at": 13.65
+            },
+            {
+              "text": "เงี้ย",
+              "at": 13.88
+            },
+            {
+              "text": "อยู่",
+              "at": 14.12
+            },
+            {
+              "text": "แล้ว",
+              "at": 14.66
+            },
+            {
+              "text": "มี",
+              "at": 14.78,
+              "zh": "有"
+            },
+            {
+              "text": "ความ",
+              "at": 14.94
+            },
+            {
+              "text": "สุข",
+              "at": 15.1,
+              "zh": "快乐"
+            }
+          ],
+          "en": "They like to stay near monks who meditate, because they feel happiness there.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "喜欢",
+              "en": "['like']"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "['go']"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "['stay']"
+            },
+            {
+              "n": 1,
+              "zh": "旁边",
+              "en": "['with', 'near']"
+            },
+            {
+              "n": 1,
+              "zh": "出家人",
+              "en": "['monk']"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "['who', 'that']"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "['he', 'venerable']"
+            },
+            {
+              "n": 1,
+              "zh": "修行",
+              "en": "['meditate']"
+            },
+            {
+              "n": 2,
+              "zh": "之类的",
+              "en": "['and so on', 'like that']"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "['stay']"
+            },
+            {
+              "n": 1,
+              "zh": "了",
+              "en": "['already']"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "['have']"
+            },
+            {
+              "n": 2,
+              "zh": "快乐",
+              "en": "happiness"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 22:00–22:17"
     }
   },
   "spans": [
@@ -100114,7 +101128,7 @@
       "roman": "chá-nít",
       "zh": "种类",
       "en": "kind",
-      "count": 4,
+      "count": 6,
       "examples": [
         {
           "clip": "57",
@@ -108278,7 +109292,7 @@
       "roman": "klâi-khiang",
       "zh": "接近",
       "en": "close",
-      "count": 4,
+      "count": 6,
       "examples": [
         {
           "clip": "76",
@@ -110480,6 +111494,150 @@
         "en": "I'm going to the temple in place of Mom.",
         "audio": "56a10ac2bb97"
       }
+    },
+    {
+      "thai": "มนุษย์",
+      "roman": "má-nút",
+      "zh": "人类",
+      "en": "['human']",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "81",
+          "line": 0
+        },
+        {
+          "clip": "81",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ม",
+          "say": "มะ",
+          "roman": "má",
+          "initial": "ม",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "นุษย์",
+          "say": "นุด",
+          "roman": "nút",
+          "initial": "น",
+          "vowel": "◌ุ",
+          "final": "ษ",
+          "silent": "ย์",
+          "note": "ษ 作尾音读 t，ย์ 不发音",
+          "sound": {
+            "initial": "n",
+            "vowel": "u",
+            "final": "t",
+            "tone": 4
+          },
+          "noteEn": "ษ as a final letter reads t, and ย์ is silent.",
+          "vowelKey": "u"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พ่อ",
+            "roman": "pâw",
+            "zh": "爸爸",
+            "say": true
+          },
+          {
+            "thai": "เป็น",
+            "roman": "pen",
+            "zh": "是",
+            "say": true
+          },
+          {
+            "thai": "มนุษย์เงินเดือน",
+            "roman": "má-nút-ngoen-duean",
+            "zh": "上班族",
+            "say": true
+          }
+        ],
+        "zh": "爸爸是上班族。",
+        "en": "Dad is a salaried office worker.",
+        "audio": "bd0e8ad367a8"
+      }
+    },
+    {
+      "thai": "ใกล้",
+      "roman": "klâi",
+      "zh": "近",
+      "en": "['close']",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "81",
+          "line": 0
+        },
+        {
+          "clip": "81",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ใกล้",
+          "say": "ใกล้",
+          "roman": "klâi",
+          "initial": "กล",
+          "vowel": "ใ◌",
+          "mark": "้",
+          "note": "ใ 写在前面却在后面读",
+          "sound": {
+            "initial": "kl",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺",
+            "say": true
+          },
+          {
+            "thai": "อยู่",
+            "roman": "yùu",
+            "zh": "在",
+            "say": true
+          },
+          {
+            "thai": "ใกล้",
+            "roman": "klâi",
+            "zh": "近",
+            "say": true
+          },
+          {
+            "thai": "บ้าน",
+            "roman": "bâan",
+            "zh": "家",
+            "say": true
+          }
+        ],
+        "zh": "寺离家很近。",
+        "en": "The temple is close to home.",
+        "audio": "d96697e889c9"
+      }
     }
   ],
   "files": [
@@ -110722,6 +111880,10 @@
     [
       "原话/080.mp3",
       267675
+    ],
+    [
+      "原话/081.mp3",
+      156178
     ],
     [
       "读音/กฎ.mp3",
@@ -110982,6 +112144,10 @@
     [
       "读音/ขอบคุณ.mp3",
       4076
+    ],
+    [
+      "读音/ขออภัย.mp3",
+      4652
     ],
     [
       "读音/ขออาศัย.mp3",
@@ -111580,6 +112746,10 @@
       2732
     ],
     [
+      "读音/ชาตินี้.mp3",
+      3980
+    ],
+    [
       "读音/ชาติหน้า.mp3",
       4364
     ],
@@ -111976,6 +113146,10 @@
       3500
     ],
     [
+      "读音/ถวาย.mp3",
+      3788
+    ],
+    [
       "读音/ถาม.mp3",
       3116
     ],
@@ -112178,6 +113352,10 @@
     [
       "读音/ทำไม.mp3",
       3596
+    ],
+    [
+      "读音/ทำไร่.mp3",
+      3788
     ],
     [
       "读音/ทิฐิ.mp3",
@@ -112422,6 +113600,10 @@
     [
       "读音/นึง.mp3",
       2636
+    ],
+    [
+      "读音/นุ่งห่ม.mp3",
+      2540
     ],
     [
       "读音/น่ะ.mp3",
@@ -112788,6 +113970,10 @@
       5612
     ],
     [
+      "读音/พระโสดาบัน.mp3",
+      5228
+    ],
+    [
       "读音/พริก.mp3",
       1580
     ],
@@ -112942,6 +114128,10 @@
     [
       "读音/มนุษย์.mp3",
       2540
+    ],
+    [
+      "读音/มนุษย์เงินเดือน.mp3",
+      4268
     ],
     [
       "读音/มรณภาพ.mp3",
@@ -114016,6 +115206,10 @@
       4076
     ],
     [
+      "读音/อคติ.mp3",
+      2828
+    ],
+    [
       "读音/องค์.mp3",
       2444
     ],
@@ -114370,6 +115564,10 @@
     [
       "读音/เข้า.mp3",
       2540
+    ],
+    [
+      "读音/เข้าข้าง.mp3",
+      3884
     ],
     [
       "读音/เข้าถึง.mp3",
@@ -114894,6 +116092,10 @@
     [
       "读音/เล่าให้ฟัง.mp3",
       4268
+    ],
+    [
+      "读音/เวรกรรม.mp3",
+      3020
     ],
     [
       "读音/เวลา.mp3",
@@ -116930,6 +118132,10 @@
     [
       "读音/拆读/นึง.mp3",
       2636
+    ],
+    [
+      "读音/拆读/นุด.mp3",
+      1484
     ],
     [
       "读音/拆读/น่ะ.mp3",
@@ -120272,6 +121478,10 @@
       6476
     ],
     [
+      "读音/日常/bd0e8ad367a8.mp3",
+      6956
+    ],
+    [
       "读音/日常/bdb9be1e6ae7.mp3",
       7340
     ],
@@ -120574,6 +121784,10 @@
     [
       "读音/日常/d933fb27ba52.mp3",
       6572
+    ],
+    [
+      "读音/日常/d96697e889c9.mp3",
+      4940
     ],
     [
       "读音/日常/db333deebc2d.mp3",
