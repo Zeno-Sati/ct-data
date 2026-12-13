@@ -12708,7 +12708,38 @@
           },
           "vowelKey": "aa"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ตา",
+            "roman": "taa",
+            "zh": "外公",
+            "say": true
+          },
+          {
+            "thai": "ทำนา",
+            "roman": "tham naa",
+            "zh": "种田",
+            "say": true
+          },
+          {
+            "thai": "ที่",
+            "roman": "thîi",
+            "zh": "（在）",
+            "say": true
+          },
+          {
+            "thai": "ต่างจังหวัด",
+            "roman": "tàang-jang-wàt",
+            "zh": "乡下",
+            "say": true
+          }
+        ],
+        "zh": "外公在乡下种田。",
+        "en": "Grandpa farms rice in the countryside.",
+        "audio": "ae610af15cc1"
+      }
     },
     {
       "thai": "ทอง",
@@ -12773,7 +12804,38 @@
           },
           "vowelKey": "aaw"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ทอง",
+            "roman": "thawng",
+            "zh": "金子",
+            "say": true
+          },
+          {
+            "thai": "ราคา",
+            "roman": "raa-khaa",
+            "zh": "价钱",
+            "say": true
+          },
+          {
+            "thai": "เท่าไร",
+            "roman": "thâo-rai",
+            "zh": "多少",
+            "say": true
+          }
+        ],
+        "zh": "今天金子多少钱？",
+        "en": "What's the price of gold today?",
+        "audio": "8ff23df7f086"
+      }
     },
     {
       "thai": "จน",
@@ -13056,7 +13118,32 @@
           "noteEn": "รร together read a short a",
           "vowelKey": "a"
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "อโหสิกรรม",
+            "roman": "à-hǒo-sì-kam",
+            "zh": "不记仇",
+            "say": true
+          },
+          {
+            "thai": "ให้กัน",
+            "roman": "hâi-kan",
+            "zh": "彼此",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（语气词，商量）",
+            "say": true
+          }
+        ],
+        "zh": "咱们互相原谅，别记仇了吧。",
+        "en": "Let's forgive each other and let it go.",
+        "audio": "dd83ba2bc46f"
+      }
     },
     {
       "thai": "นาน",
@@ -13207,7 +13294,38 @@
           "clip": "71",
           "line": 1
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "แผ่",
+            "roman": "phàe",
+            "zh": "分",
+            "say": true
+          },
+          {
+            "thai": "ส่วนบุญ",
+            "roman": "sùan-bun",
+            "zh": "功德",
+            "say": true
+          },
+          {
+            "thai": "ให้",
+            "roman": "hâi",
+            "zh": "（给）",
+            "say": true
+          },
+          {
+            "thai": "เจ้ากรรมนายเวร",
+            "roman": "jâo-kam-naai-ween",
+            "zh": "冤亲债主",
+            "say": true
+          }
+        ],
+        "zh": "把功德分给冤亲债主。",
+        "en": "Share the merit with one's karmic creditors.",
+        "audio": "6a9ca58e4846"
+      }
     },
     {
       "thai": "ขอ ขมา",
@@ -13223,7 +13341,38 @@
           "clip": "71",
           "line": 0
         }
-      ]
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "ขอขมา",
+            "roman": "khǎw-khà-mǎa",
+            "zh": "道歉",
+            "say": true
+          },
+          {
+            "thai": "พระ",
+            "roman": "phrá",
+            "zh": "师父",
+            "say": true
+          }
+        ],
+        "zh": "明天去跟师父道个歉。",
+        "en": "Tomorrow I'm going to apologize to the monk.",
+        "audio": "3d43f31f415e"
+      }
     },
     {
       "thai": "เข้าใจ",
@@ -14301,6 +14450,41 @@
           "line": 2
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指一个人或一类众生日常生活的样子、过日子的状况，包括住、吃、用这些方面。常说“有……的生活状态”，用来比较不同众生过得像不像。",
+        "compare": [
+          {
+            "thai": "ชีวิต",
+            "roman": "chii-wít",
+            "zh": "生命、人生",
+            "diff": "ชีวิต 讲的是生命本身或一生；ความเป็นอยู่ 讲的是日常过日子的具体状况。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "生活状态",
+            "use": "指生活的样子、生存状况，如 ความเป็นอยู่ใกล้เคียงมนุษย์"
+          }
+        ],
+        "en": {
+          "meaning": "A noun for the way a person or being lives from day to day: where they stay, what they eat, and what they use. It is often used to compare how similar or different the lives of different beings are, as in 'a way of living close to humans'.",
+          "senses": [
+            {
+              "en": "way of living",
+              "use": "The everyday conditions and manner of someone's life, as in ความเป็นอยู่ใกล้เคียงมนุษย์."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ชีวิต",
+              "en": "life",
+              "diff": "ชีวิต means life itself or a whole lifetime, while ความเป็นอยู่ means the concrete way one lives day to day."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "ความ",
@@ -14572,6 +14756,26 @@
           "line": 2
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "泰国民间传说中一类看不见的众生，据说和人住在同一处，却不让人看见。多在讲饿鬼或其他看不见的众生时提到。",
+        "senses": [
+          {
+            "zh": "隐民",
+            "use": "指一类肉眼看不见的众生（Bang Bod），常说 พวกบังบด"
+          }
+        ],
+        "en": {
+          "meaning": "In Thai folk belief, a kind of unseen being said to live in the same place as people without being seen by them. It is mentioned when talking about hungry ghosts or other beings people cannot see.",
+          "senses": [
+            {
+              "en": "hidden folk",
+              "use": "An unseen kind of being in folk belief, as in พวกบังบด."
+            }
+          ],
+          "compare": []
+        }
+      },
       "parts": [
         {
           "thai": "บัง",
@@ -14621,6 +14825,41 @@
           "line": 4
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "为亡者办的丧事、葬礼，包括诵经、供僧、火化等一整套仪式。“งาน”是事、活动，“ศพ”是遗体，合起来就是办丧事的场合。",
+        "compare": [
+          {
+            "thai": "เผา ศพ",
+            "roman": "phǎo sòp",
+            "zh": "火化遗体",
+            "diff": "เผาศพ 只是火化这一个环节；งานศพ 是整个丧事。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "葬礼",
+            "use": "指办丧事的场合、丧礼活动，如 มีงานศพ"
+          }
+        ],
+        "en": {
+          "meaning": "The whole event held for someone who has died, including chanting, offerings to monks and cremation. It is made of งาน (event, work) and ศพ (corpse).",
+          "senses": [
+            {
+              "en": "funeral",
+              "use": "The occasion or ceremonies for the dead, as in มีงานศพ."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "เผา ศพ",
+              "en": "to cremate a corpse",
+              "diff": "เผาศพ is only the cremation step, while งานศพ is the whole funeral."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "งาน",
@@ -14694,6 +14933,83 @@
           "clip": "78",
           "line": 0
         }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "mettā",
+        "meaning": "希望众生都快乐、平安的心，是对别人的善意和慈爱。也用作敬语：请长辈或出家人“慈悲”帮忙、指点时说 เมตตา。",
+        "compare": [
+          {
+            "thai": "กรุณา",
+            "roman": "kà-rú-naa",
+            "zh": "悲、怜悯",
+            "diff": "เมตตา 是愿人快乐；กรุณา 是见人受苦，愿他脱离痛苦。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "慈悲",
+            "use": "指对众生的善意、慈爱与怜悯，如 ความเมตตา"
+          },
+          {
+            "zh": "请求垂怜",
+            "use": "晚辈请尊者施予帮助、指导时的敬语，如 ขอหลวงปู่เมตตาแนะนำ"
+          }
+        ],
+        "en": {
+          "meaning": "Goodwill and kindness: the wish that all beings be happy and safe. It is also a polite word used when asking an elder or monk for kind help or guidance.",
+          "senses": [
+            {
+              "en": "compassion",
+              "use": "Kindly goodwill toward beings, as in ความเมตตา."
+            },
+            {
+              "en": "kind help",
+              "use": "A polite request to a respected person to kindly help or advise, as in ขอหลวงปู่เมตตาแนะนำ."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "กรุณา",
+              "en": "compassion for suffering",
+              "diff": "เมตตา is wishing someone happiness, while กรุณา is wishing someone free from suffering when seeing them suffer."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "เมต",
+          "say": "เมต",
+          "roman": "mêet",
+          "initial": "ม",
+          "vowel": "เ◌",
+          "final": "ต",
+          "note": "เ 写在前面却在后面读；ต 作尾音读 t",
+          "sound": {
+            "initial": "m",
+            "vowel": "ee",
+            "final": "t",
+            "tone": 3
+          },
+          "noteEn": "เ is written first but read after the consonant; ต as a final reads t",
+          "vowelKey": "ee"
+        },
+        {
+          "thai": "ตา",
+          "say": "ตา",
+          "roman": "taa",
+          "initial": "ต",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "t",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
       ]
     },
     {
@@ -14709,6 +15025,85 @@
         {
           "clip": "78",
           "line": 0
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "原指有树荫遮着、凉爽舒服。引申为心里安稳、清凉、没有烦躁，也可指人让人靠近觉得安心。",
+        "compare": [
+          {
+            "thai": "เย็น",
+            "roman": "yen",
+            "zh": "凉、冷",
+            "diff": "เย็น 只是温度凉；ร่มเย็น 带有荫庇、安稳舒服的意思。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "清凉",
+            "use": "形容心或人让人感到平静安宁，如 จิตร่มเย็น"
+          },
+          {
+            "zh": "阴凉",
+            "use": "指有树荫、不晒不热的地方，如 ที่ร่มเย็น"
+          }
+        ],
+        "en": {
+          "meaning": "Originally, shaded and pleasantly cool. By extension it describes a mind that is calm, peaceful and not agitated, or a person whose presence feels safe and comforting.",
+          "senses": [
+            {
+              "en": "cool",
+              "use": "A mind or person that feels calm and peaceful, as in จิตร่มเย็น."
+            },
+            {
+              "en": "shady",
+              "use": "A place with shade that is not hot, as in ที่ร่มเย็น."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "เย็น",
+              "en": "cool, cold",
+              "diff": "เย็น only describes low temperature, while ร่มเย็น also carries a sense of shelter and comfortable peace."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ร่ม",
+          "say": "ร่ม",
+          "roman": "rôm",
+          "initial": "ร",
+          "final": "ม",
+          "mark": "่",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "r",
+            "vowel": "o",
+            "final": "m",
+            "tone": 3
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "เย็น",
+          "say": "เย็น",
+          "roman": "yen",
+          "initial": "ย",
+          "vowel": "เ◌็",
+          "final": "น",
+          "note": "เ 写在前面却在后面读；็ 表示短音",
+          "sound": {
+            "initial": "y",
+            "vowel": "e",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "เ is written first but read after the consonant; ็ marks a short vowel",
+          "vowelKey": "e"
         }
       ]
     },
@@ -14726,7 +15121,400 @@
           "clip": "78",
           "line": 2
         }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "作动词是“喜欢、喜爱”。另一个用法是“对、正当”，如 ผิดชอบชั่วดี 里的 ชอบ 就是“对、正确”，与 ผิด（错）相对，合起来指是非对错。",
+        "compare": [
+          {
+            "thai": "รัก",
+            "roman": "rák",
+            "zh": "爱",
+            "diff": "ชอบ 是一般的喜欢；รัก 是更深的爱。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "喜欢",
+            "use": "对人事物有好感、爱好，如 ชอบกิน"
+          },
+          {
+            "zh": "对的",
+            "use": "指正当、合宜，多在 ผิดชอบ（是非对错）里出现"
+          }
+        ],
+        "en": {
+          "meaning": "As a verb it means to like or be fond of something. It also has an older meaning of 'right, proper', as in ผิดชอบชั่วดี, where ชอบ is the opposite of ผิด (wrong).",
+          "senses": [
+            {
+              "en": "right",
+              "use": "Proper or correct, mostly in ผิดชอบ (right and wrong), as in this talk."
+            },
+            {
+              "en": "like",
+              "use": "To be fond of something, as in ชอบกิน."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "รัก",
+              "en": "love",
+              "diff": "ชอบ is ordinary liking, while รัก is a deeper love."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ชอบ",
+          "say": "ชอบ",
+          "roman": "châwp",
+          "initial": "ช",
+          "vowel": "◌อ",
+          "final": "บ",
+          "note": "บ 作尾音读 p",
+          "sound": {
+            "initial": "ch",
+            "vowel": "aaw",
+            "final": "p",
+            "tone": 3
+          },
+          "noteEn": "บ as a final reads p",
+          "vowelKey": "aaw"
+        }
       ]
+    },
+    {
+      "thai": "ศพ",
+      "roman": "sòp",
+      "zh": "葬礼",
+      "en": "corpse",
+      "title": "心清凉众生喜欢靠近",
+      "no": 79,
+      "titleEn": "After His Cremation, a Monk Hears Crowds on the Mountain",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "79",
+          "line": 0
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指死去的人的遗体、尸体。注意它本身是“尸体”，不是“葬礼”；说葬礼要用 งานศพ。",
+        "compare": [
+          {
+            "thai": "งาน ศพ",
+            "roman": "ngaan sòp",
+            "zh": "葬礼",
+            "diff": "ศพ 是遗体本身；งานศพ 是办丧事这件事。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "遗体",
+            "use": "指死者的尸体，如 เผาศพ"
+          },
+          {
+            "zh": "葬礼",
+            "use": "指丧事场合，如 งานศพ"
+          }
+        ],
+        "en": {
+          "meaning": "A dead person's body, a corpse. It is the body itself, not the funeral; to say 'funeral' you use งานศพ.",
+          "senses": [
+            {
+              "en": "corpse",
+              "use": "The body of a dead person, as in เผาศพ."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "งาน ศพ",
+              "en": "funeral",
+              "diff": "ศพ is the body itself, while งานศพ is the funeral event."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ศพ",
+          "say": "ศพ",
+          "roman": "sòp",
+          "initial": "ศ",
+          "final": "พ",
+          "note": "隐藏元音 o；ศ 读 s；พ 作尾音读 p",
+          "sound": {
+            "initial": "s",
+            "vowel": "o",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel o; ศ reads s; พ as a final reads p",
+          "vowelKey": "o"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "งานศพ",
+            "roman": "ngaan-sòp",
+            "zh": "葬礼",
+            "say": true
+          },
+          {
+            "thai": "ที่",
+            "roman": "thîi",
+            "zh": "（在）",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          }
+        ],
+        "zh": "明天去寺里参加葬礼。",
+        "en": "Tomorrow I'm going to a funeral at the temple.",
+        "audio": "375148e4d2c9"
+      }
+    },
+    {
+      "thai": "ศาลา",
+      "roman": "sǎa-laa",
+      "zh": "禅堂",
+      "en": "hall",
+      "title": "心清凉众生喜欢靠近",
+      "no": 79,
+      "titleEn": "After His Cremation, a Monk Hears Crowds on the Mountain",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "79",
+          "line": 1
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "泰国寺院里供大家集会、听法、坐禅、用斋的开放式大厅或凉亭。不一定专指禅堂，通常叫“法堂、大殿旁的集会厅”都可以。",
+        "senses": [
+          {
+            "zh": "禅堂",
+            "use": "寺院里供集会、禅修的开放式厅堂，如 นั่งภาวนาบนศาลา"
+          },
+          {
+            "zh": "凉亭",
+            "use": "指路边或庭院里供歇脚的亭子"
+          }
+        ],
+        "en": {
+          "meaning": "An open hall or pavilion in a Thai temple where people gather, listen to talks, meditate and eat. It is not only for meditation; it can be any open gathering hall.",
+          "senses": [
+            {
+              "en": "hall",
+              "use": "A temple's open hall for gatherings, talks and meditation, as in นั่งภาวนาบนศาลา."
+            },
+            {
+              "en": "pavilion",
+              "use": "A small open shelter for resting, by a road or in a garden."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "ศา",
+          "say": "ศา",
+          "roman": "sǎa",
+          "initial": "ศ",
+          "vowel": "◌า",
+          "note": "ศ 读 s",
+          "sound": {
+            "initial": "s",
+            "vowel": "aa",
+            "final": "",
+            "tone": 5
+          },
+          "noteEn": "ศ reads s",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ลา",
+          "say": "ลา",
+          "roman": "laa",
+          "initial": "ล",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "l",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "นั่ง",
+            "roman": "nâng",
+            "zh": "坐",
+            "say": true
+          },
+          {
+            "thai": "พัก",
+            "roman": "phák",
+            "zh": "歇",
+            "say": true
+          },
+          {
+            "thai": "ที่",
+            "roman": "thîi",
+            "zh": "在",
+            "say": true
+          },
+          {
+            "thai": "ศาลา",
+            "roman": "sǎa-laa",
+            "zh": "凉亭",
+            "say": true
+          },
+          {
+            "thai": "ก่อน",
+            "roman": "kàwn",
+            "zh": "先",
+            "say": true
+          }
+        ],
+        "zh": "先在凉亭里坐着歇一会儿",
+        "en": "Let's sit and rest at the pavilion first.",
+        "audio": "224371caad17"
+      }
+    },
+    {
+      "thai": "เผา",
+      "roman": "phǎo",
+      "zh": "火化",
+      "en": "cremate",
+      "title": "心清凉众生喜欢靠近",
+      "no": 79,
+      "titleEn": "After His Cremation, a Monk Hears Crowds on the Mountain",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "79",
+          "line": 0
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "用火烧。用在 เผาศพ 里就是火化遗体；也可指烧东西、烧垃圾。",
+        "compare": [
+          {
+            "thai": "ไหม้",
+            "roman": "mâi",
+            "zh": "烧着、烧焦",
+            "diff": "เผา 是人有意去烧；ไหม้ 是自己着火、被烧坏。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "火化",
+            "use": "指火葬遗体，如 เผาศพ"
+          },
+          {
+            "zh": "烧",
+            "use": "指点火焚烧东西，如 เผาขยะ"
+          }
+        ],
+        "en": {
+          "meaning": "To burn something with fire. With ศพ, as in เผาศพ, it means to cremate a body; it can also mean burning things like rubbish.",
+          "senses": [
+            {
+              "en": "cremate",
+              "use": "To burn a dead body, as in เผาศพ."
+            },
+            {
+              "en": "burn",
+              "use": "To set something on fire on purpose, as in เผาขยะ."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ไหม้",
+              "en": "to burn, be burnt",
+              "diff": "เผา is burning something on purpose, while ไหม้ is something catching fire or being burnt."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "เผา",
+          "say": "เผา",
+          "roman": "phǎo",
+          "initial": "ผ",
+          "vowel": "เ◌า",
+          "note": "เ 写在前面却在后面读",
+          "sound": {
+            "initial": "ph",
+            "vowel": "a",
+            "final": "w",
+            "tone": 5
+          },
+          "noteEn": "เ is written before the letter but read after it",
+          "vowelKey": "ao"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พ่อ",
+            "roman": "phâw",
+            "zh": "爸爸",
+            "say": true
+          },
+          {
+            "thai": "เผา",
+            "roman": "phǎo",
+            "zh": "烧",
+            "say": true
+          },
+          {
+            "thai": "ขยะ",
+            "roman": "khà-yà",
+            "zh": "垃圾",
+            "say": true
+          },
+          {
+            "thai": "หลังบ้าน",
+            "roman": "lǎng-bân",
+            "zh": "屋后",
+            "say": true
+          }
+        ],
+        "zh": "爸爸在屋后烧垃圾。",
+        "en": "Dad is burning trash behind the house.",
+        "audio": "8aeded323e51"
+      }
     },
     {
       "thai": "ความรู้สึกตัว",
@@ -33176,6 +33964,10 @@
         {
           "clip": "15",
           "line": 2
+        },
+        {
+          "clip": "79",
+          "line": 0
         }
       ],
       "detail": {
@@ -42274,6 +43066,10 @@
         {
           "clip": "53",
           "line": 0
+        },
+        {
+          "clip": "79",
+          "line": 1
         }
       ],
       "detail": {
@@ -43709,6 +44505,7 @@
       "ห่วง": 32,
       "แปลก": 1,
       "เล่า": 5,
+      "ศาลา": 4,
       "เห็น": 36,
       "สบาย": 7,
       "แล้ว": 93,
@@ -43782,6 +44579,7 @@
       "นาน": 10,
       "ขมา": 0,
       "ชอบ": 9,
+      "เผา": 1,
       "จิต": 112,
       "ขาด": 9,
       "ไม่": 102,
@@ -43860,6 +44658,7 @@
       "จน": 18,
       "มี": 130,
       "งง": 1,
+      "ศพ": 1,
       "ใจ": 26,
       "ก็": 180,
       "จะ": 114,
@@ -90648,19 +91447,23 @@
           "beats": [
             {
               "text": "เพราะ",
-              "at": 0.36
+              "at": 0.36,
+              "zh": "因为"
             },
             {
               "text": "จิต",
-              "at": 0.76
+              "at": 0.76,
+              "zh": "心"
             },
             {
               "text": "ของ",
-              "at": 0.98
+              "at": 0.98,
+              "zh": "的"
             },
             {
               "text": "ท่าน",
-              "at": 1.2
+              "at": 1.2,
+              "zh": "他"
             },
             {
               "text": "นะ",
@@ -90668,7 +91471,8 @@
             },
             {
               "text": "เต็ม",
-              "at": 1.42
+              "at": 1.42,
+              "zh": "充满"
             },
             {
               "text": "ไป",
@@ -90684,31 +91488,38 @@
             },
             {
               "text": "เมตตา",
-              "at": 2.28
+              "at": 2.28,
+              "zh": "慈悲"
             },
             {
               "text": "ร่ม",
-              "at": 3.0
+              "at": 3.0,
+              "zh": "清凉"
             },
             {
               "text": "เย็น",
-              "at": 3.56
+              "at": 3.56,
+              "zh": "清凉"
             },
             {
               "text": "เข้า",
-              "at": 4.88
+              "at": 4.88,
+              "zh": "靠近"
             },
             {
               "text": "ใกล้",
-              "at": 5.14
+              "at": 5.14,
+              "zh": "靠近"
             },
             {
               "text": "ก็",
-              "at": 5.46
+              "at": 5.46,
+              "zh": "就"
             },
             {
               "text": "มี",
-              "at": 5.6
+              "at": 5.6,
+              "zh": "有"
             },
             {
               "text": "ความ",
@@ -90716,7 +91527,8 @@
             },
             {
               "text": "สุข",
-              "at": 5.98
+              "at": 5.98,
+              "zh": "快乐"
             },
             {
               "text": "ละ",
@@ -90727,70 +91539,87 @@
               "at": 6.35
             }
           ],
+          "en": "Because his mind was full of compassion, cool and shady,",
           "words": [
             {
               "n": 1,
-              "zh": "因为"
+              "zh": "因为",
+              "en": "because"
             },
             {
               "n": 1,
-              "zh": "心"
+              "zh": "心",
+              "en": "mind"
             },
             {
               "n": 1,
-              "zh": "的"
+              "zh": "的",
+              "en": "of"
             },
             {
               "n": 1,
-              "zh": "他"
+              "zh": "他",
+              "en": "he/him (monk)"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             },
             {
               "n": 3,
-              "zh": "充满"
+              "zh": "充满",
+              "en": "full of"
             },
             {
               "n": 1,
-              "zh": "（名词词头）"
+              "zh": "（名词词头）",
+              "en": "(makes a noun)"
             },
             {
               "n": 1,
-              "zh": "慈悲"
+              "zh": "慈悲",
+              "en": "compassion"
             },
             {
               "n": 2,
-              "zh": "清凉"
+              "zh": "清凉",
+              "en": "cool and shady"
             },
             {
               "n": 2,
-              "zh": "靠近"
+              "zh": "靠近",
+              "en": "approach"
             },
             {
               "n": 1,
-              "zh": "就"
+              "zh": "就",
+              "en": "then"
             },
             {
               "n": 1,
-              "zh": "有"
+              "zh": "有",
+              "en": "have"
             },
             {
               "n": 1,
-              "zh": "（名词词头）"
+              "zh": "（名词词头）",
+              "en": "(makes a noun)"
             },
             {
               "n": 1,
-              "zh": "快乐"
+              "zh": "快乐",
+              "en": "happiness"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             }
           ]
         },
@@ -90802,19 +91631,23 @@
           "beats": [
             {
               "text": "เพราะ",
-              "at": 0.36
+              "at": 0.36,
+              "zh": "因为"
             },
             {
               "text": "จิต",
-              "at": 0.76
+              "at": 0.76,
+              "zh": "心"
             },
             {
               "text": "ของ",
-              "at": 0.98
+              "at": 0.98,
+              "zh": "的"
             },
             {
               "text": "ท่าน",
-              "at": 1.2
+              "at": 1.2,
+              "zh": "他"
             },
             {
               "text": "นะ",
@@ -90822,7 +91655,8 @@
             },
             {
               "text": "เต็ม",
-              "at": 1.42
+              "at": 1.42,
+              "zh": "充满"
             },
             {
               "text": "ไป",
@@ -90838,31 +91672,38 @@
             },
             {
               "text": "เมตตา",
-              "at": 2.28
+              "at": 2.28,
+              "zh": "慈悲"
             },
             {
               "text": "ร่ม",
-              "at": 3.0
+              "at": 3.0,
+              "zh": "清凉"
             },
             {
               "text": "เย็น",
-              "at": 3.56
+              "at": 3.56,
+              "zh": "清凉"
             },
             {
               "text": "เข้า",
-              "at": 4.88
+              "at": 4.88,
+              "zh": "靠近"
             },
             {
               "text": "ใกล้",
-              "at": 5.14
+              "at": 5.14,
+              "zh": "靠近"
             },
             {
               "text": "ก็",
-              "at": 5.46
+              "at": 5.46,
+              "zh": "就"
             },
             {
               "text": "มี",
-              "at": 5.6
+              "at": 5.6,
+              "zh": "有"
             },
             {
               "text": "ความ",
@@ -90870,7 +91711,8 @@
             },
             {
               "text": "สุข",
-              "at": 5.98
+              "at": 5.98,
+              "zh": "快乐"
             },
             {
               "text": "ละ",
@@ -90881,70 +91723,87 @@
               "at": 6.35
             }
           ],
+          "en": "just being near him made you happy,",
           "words": [
             {
               "n": 1,
-              "zh": "因为"
+              "zh": "因为",
+              "en": "because"
             },
             {
               "n": 1,
-              "zh": "心"
+              "zh": "心",
+              "en": "mind"
             },
             {
               "n": 1,
-              "zh": "的"
+              "zh": "的",
+              "en": "of"
             },
             {
               "n": 1,
-              "zh": "他"
+              "zh": "他",
+              "en": "he/him (monk)"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             },
             {
               "n": 3,
-              "zh": "充满"
+              "zh": "充满",
+              "en": "full of"
             },
             {
               "n": 1,
-              "zh": "（名词词头）"
+              "zh": "（名词词头）",
+              "en": "(makes a noun)"
             },
             {
               "n": 1,
-              "zh": "慈悲"
+              "zh": "慈悲",
+              "en": "compassion"
             },
             {
               "n": 2,
-              "zh": "清凉"
+              "zh": "清凉",
+              "en": "cool and shady"
             },
             {
               "n": 2,
-              "zh": "靠近"
+              "zh": "靠近",
+              "en": "approach"
             },
             {
               "n": 1,
-              "zh": "就"
+              "zh": "就",
+              "en": "then"
             },
             {
               "n": 1,
-              "zh": "有"
+              "zh": "有",
+              "en": "have"
             },
             {
               "n": 1,
-              "zh": "（名词词头）"
+              "zh": "（名词词头）",
+              "en": "(makes a noun)"
             },
             {
               "n": 1,
-              "zh": "快乐"
+              "zh": "快乐",
+              "en": "happiness"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             }
           ]
         },
@@ -90956,15 +91815,18 @@
           "beats": [
             {
               "text": "พวก",
-              "at": 7.5
+              "at": 7.5,
+              "zh": "众生"
             },
             {
               "text": "กาย",
-              "at": 7.82
+              "at": 7.82,
+              "zh": "众生"
             },
             {
               "text": "ทิพย์",
-              "at": 8.08
+              "at": 8.08,
+              "zh": "众生"
             },
             {
               "text": "ก็",
@@ -90980,19 +91842,23 @@
             },
             {
               "text": "อยู่",
-              "at": 8.76
+              "at": 8.76,
+              "zh": "待在"
             },
             {
               "text": "กับ",
-              "at": 9.06
+              "at": 9.06,
+              "zh": "跟"
             },
             {
               "text": "ท่าน",
-              "at": 9.2
+              "at": 9.2,
+              "zh": "他"
             },
             {
               "text": "เยอะ",
-              "at": 9.36
+              "at": 9.36,
+              "zh": "很多"
             },
             {
               "text": "เลย",
@@ -91000,7 +91866,8 @@
             },
             {
               "text": "ชอบ",
-              "at": 10.02
+              "at": 10.02,
+              "zh": "喜欢"
             },
             {
               "text": "มี",
@@ -91012,57 +91879,71 @@
             },
             {
               "text": "สุข",
-              "at": 11.3
+              "at": 11.3,
+              "zh": "快乐"
             }
           ],
+          "en": "so many beings liked to stay with him,",
           "words": [
             {
               "n": 1,
-              "zh": "一群"
+              "zh": "一群",
+              "en": "group of"
             },
             {
               "n": 2,
-              "zh": "灵体"
+              "zh": "灵体",
+              "en": "subtle-body beings"
             },
             {
               "n": 2,
-              "zh": "所以"
+              "zh": "所以",
+              "en": "so"
             },
             {
               "n": 1,
-              "zh": "去"
+              "zh": "去",
+              "en": "go"
             },
             {
               "n": 1,
-              "zh": "待"
+              "zh": "待",
+              "en": "stay"
             },
             {
               "n": 1,
-              "zh": "跟"
+              "zh": "跟",
+              "en": "with"
             },
             {
               "n": 1,
-              "zh": "他"
+              "zh": "他",
+              "en": "he/him (monk)"
             },
             {
               "n": 2,
-              "zh": "很多"
+              "zh": "很多",
+              "en": "a lot"
             },
             {
               "n": 1,
-              "zh": "喜欢"
+              "zh": "喜欢",
+              "en": "like"
             },
             {
               "n": 1,
-              "zh": "有"
+              "zh": "有",
+              "en": "have"
             },
             {
               "n": 1,
-              "zh": "（名词词头）"
+              "zh": "（名词词头）",
+              "en": "(makes a noun)"
             },
             {
               "n": 1,
-              "zh": "快乐"
+              "zh": "快乐",
+              "en": "happiness"
             }
           ]
         },
@@ -91074,15 +91955,18 @@
           "beats": [
             {
               "text": "พวก",
-              "at": 7.5
+              "at": 7.5,
+              "zh": "众生"
             },
             {
               "text": "กาย",
-              "at": 7.82
+              "at": 7.82,
+              "zh": "众生"
             },
             {
               "text": "ทิพย์",
-              "at": 8.08
+              "at": 8.08,
+              "zh": "众生"
             },
             {
               "text": "ก็",
@@ -91098,19 +91982,23 @@
             },
             {
               "text": "อยู่",
-              "at": 8.76
+              "at": 8.76,
+              "zh": "待在"
             },
             {
               "text": "กับ",
-              "at": 9.06
+              "at": 9.06,
+              "zh": "跟"
             },
             {
               "text": "ท่าน",
-              "at": 9.2
+              "at": 9.2,
+              "zh": "他"
             },
             {
               "text": "เยอะ",
-              "at": 9.36
+              "at": 9.36,
+              "zh": "很多"
             },
             {
               "text": "เลย",
@@ -91118,7 +92006,8 @@
             },
             {
               "text": "ชอบ",
-              "at": 10.02
+              "at": 10.02,
+              "zh": "喜欢"
             },
             {
               "text": "มี",
@@ -91130,57 +92019,71 @@
             },
             {
               "text": "สุข",
-              "at": 11.3
+              "at": 11.3,
+              "zh": "快乐"
             }
           ],
+          "en": "because they loved that happiness.",
           "words": [
             {
               "n": 1,
-              "zh": "一群"
+              "zh": "一群",
+              "en": "group of"
             },
             {
               "n": 2,
-              "zh": "灵体"
+              "zh": "灵体",
+              "en": "subtle-body beings"
             },
             {
               "n": 2,
-              "zh": "所以"
+              "zh": "所以",
+              "en": "so"
             },
             {
               "n": 1,
-              "zh": "去"
+              "zh": "去",
+              "en": "go"
             },
             {
               "n": 1,
-              "zh": "待"
+              "zh": "待",
+              "en": "stay"
             },
             {
               "n": 1,
-              "zh": "跟"
+              "zh": "跟",
+              "en": "with"
             },
             {
               "n": 1,
-              "zh": "他"
+              "zh": "他",
+              "en": "he/him (monk)"
             },
             {
               "n": 2,
-              "zh": "很多"
+              "zh": "很多",
+              "en": "a lot"
             },
             {
               "n": 1,
-              "zh": "喜欢"
+              "zh": "喜欢",
+              "en": "like"
             },
             {
               "n": 1,
-              "zh": "有"
+              "zh": "有",
+              "en": "have"
             },
             {
               "n": 1,
-              "zh": "（名词词头）"
+              "zh": "（名词词头）",
+              "en": "(makes a noun)"
             },
             {
               "n": 1,
-              "zh": "快乐"
+              "zh": "快乐",
+              "en": "happiness"
             }
           ]
         },
@@ -91192,11 +92095,13 @@
           "beats": [
             {
               "text": "ท่าน",
-              "at": 13.4
+              "at": 13.4,
+              "zh": "他"
             },
             {
               "text": "มรณภาพ",
-              "at": 13.54
+              "at": 13.54,
+              "zh": "圆寂"
             },
             {
               "text": "นะ",
@@ -91204,11 +92109,13 @@
             },
             {
               "text": "พวก",
-              "at": 17.02
+              "at": 17.02,
+              "zh": "这些人"
             },
             {
               "text": "นี้",
-              "at": 17.4
+              "at": 17.4,
+              "zh": "这些人"
             },
             {
               "text": "เค้า",
@@ -91216,15 +92123,18 @@
             },
             {
               "text": "ก็",
-              "at": 17.71
+              "at": 17.71,
+              "zh": "也"
             },
             {
               "text": "ยัง",
-              "at": 17.9
+              "at": 17.9,
+              "zh": "还"
             },
             {
               "text": "อยู่",
-              "at": 18.08
+              "at": 18.08,
+              "zh": "在"
             },
             {
               "text": "นะ",
@@ -91232,77 +92142,96 @@
             },
             {
               "text": "พวก",
-              "at": 18.44
-            },
-            {
-              "text": "กาย",
-              "at": 19.9
-            },
-            {
-              "text": "ละเอียด",
-              "at": 20.2
-            },
-            {
-              "text": "พวก",
-              "at": 20.74
-            },
-            {
-              "text": "เนี้ย",
-              "at": 21.1
-            }
-          ],
-          "words": [
-            {
-              "n": 1,
-              "zh": "他"
-            },
-            {
-              "n": 1,
-              "zh": "圆寂"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）"
-            },
-            {
-              "n": 2,
-              "zh": "这些"
-            },
-            {
-              "n": 1,
-              "zh": "他们"
-            },
-            {
-              "n": 1,
-              "zh": "也"
-            },
-            {
-              "n": 1,
-              "zh": "还"
-            },
-            {
-              "n": 1,
-              "zh": "在"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）"
-            },
-            {
-              "n": 1,
-              "zh": "那些"
-            },
-            {
-              "n": 1,
-              "zh": "身体"
-            },
-            {
-              "n": 1,
+              "at": 18.44,
               "zh": "微细"
             },
             {
+              "text": "กาย",
+              "at": 19.9,
+              "zh": "身体"
+            },
+            {
+              "text": "ละเอียด",
+              "at": 20.2,
+              "zh": "微细"
+            },
+            {
+              "text": "พวก",
+              "at": 20.74,
+              "zh": "众生"
+            },
+            {
+              "text": "เนี้ย",
+              "at": 21.1,
+              "zh": "那些"
+            }
+          ],
+          "en": "He has passed away, but these beings (hungry ghosts) are still there,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he"
+            },
+            {
+              "n": 1,
+              "zh": "圆寂",
+              "en": "pass away"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
               "n": 2,
-              "zh": "这些"
+              "zh": "这些",
+              "en": "these ones"
+            },
+            {
+              "n": 1,
+              "zh": "他们",
+              "en": "they"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "还",
+              "en": "still"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "those"
+            },
+            {
+              "n": 1,
+              "zh": "身体",
+              "en": "body"
+            },
+            {
+              "n": 1,
+              "zh": "微细",
+              "en": "subtle"
+            },
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "these ones"
             }
           ]
         },
@@ -91314,11 +92243,13 @@
           "beats": [
             {
               "text": "ท่าน",
-              "at": 13.4
+              "at": 13.4,
+              "zh": "他"
             },
             {
               "text": "มรณภาพ",
-              "at": 13.54
+              "at": 13.54,
+              "zh": "圆寂"
             },
             {
               "text": "นะ",
@@ -91326,11 +92257,13 @@
             },
             {
               "text": "พวก",
-              "at": 17.02
+              "at": 17.02,
+              "zh": "这些人"
             },
             {
               "text": "นี้",
-              "at": 17.4
+              "at": 17.4,
+              "zh": "这些人"
             },
             {
               "text": "เค้า",
@@ -91338,15 +92271,18 @@
             },
             {
               "text": "ก็",
-              "at": 17.71
+              "at": 17.71,
+              "zh": "也"
             },
             {
               "text": "ยัง",
-              "at": 17.9
+              "at": 17.9,
+              "zh": "还"
             },
             {
               "text": "อยู่",
-              "at": 18.08
+              "at": 18.08,
+              "zh": "在"
             },
             {
               "text": "นะ",
@@ -91354,83 +92290,984 @@
             },
             {
               "text": "พวก",
-              "at": 18.44
-            },
-            {
-              "text": "กาย",
-              "at": 19.9
-            },
-            {
-              "text": "ละเอียด",
-              "at": 20.2
-            },
-            {
-              "text": "พวก",
-              "at": 20.74
-            },
-            {
-              "text": "เนี้ย",
-              "at": 21.1
-            }
-          ],
-          "words": [
-            {
-              "n": 1,
-              "zh": "他"
-            },
-            {
-              "n": 1,
-              "zh": "圆寂"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）"
-            },
-            {
-              "n": 2,
-              "zh": "这些"
-            },
-            {
-              "n": 1,
-              "zh": "他们"
-            },
-            {
-              "n": 1,
-              "zh": "也"
-            },
-            {
-              "n": 1,
-              "zh": "还"
-            },
-            {
-              "n": 1,
-              "zh": "在"
-            },
-            {
-              "n": 1,
-              "zh": "（语气）"
-            },
-            {
-              "n": 1,
-              "zh": "那些"
-            },
-            {
-              "n": 1,
-              "zh": "身体"
-            },
-            {
-              "n": 1,
+              "at": 18.44,
               "zh": "微细"
             },
             {
+              "text": "กาย",
+              "at": 19.9,
+              "zh": "身体"
+            },
+            {
+              "text": "ละเอียด",
+              "at": 20.2,
+              "zh": "微细"
+            },
+            {
+              "text": "พวก",
+              "at": 20.74,
+              "zh": "众生"
+            },
+            {
+              "text": "เนี้ย",
+              "at": 21.1,
+              "zh": "那些"
+            }
+          ],
+          "en": "those beings with very subtle bodies are still around.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he"
+            },
+            {
+              "n": 1,
+              "zh": "圆寂",
+              "en": "pass away"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
               "n": 2,
-              "zh": "这些"
+              "zh": "这些",
+              "en": "these ones"
+            },
+            {
+              "n": 1,
+              "zh": "他们",
+              "en": "they"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "还",
+              "en": "still"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "那些",
+              "en": "those"
+            },
+            {
+              "n": 1,
+              "zh": "身体",
+              "en": "body"
+            },
+            {
+              "n": 1,
+              "zh": "微细",
+              "en": "subtle"
+            },
+            {
+              "n": 2,
+              "zh": "这些",
+              "en": "these ones"
             }
           ]
         }
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 20:42–21:05"
+    },
+    "79": {
+      "v": 1,
+      "no": 79,
+      "audio": "原话/079.mp3",
+      "length": 24.05,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 21:05–21:29",
+      "lines": [
+        {
+          "text": "在葬礼火化结束之后，有的人就去修行，",
+          "from": 0.12,
+          "to": 5.34,
+          "thai": "ตอน เผา ศพ ท่าน เสร็จ ่ะ มี คน นึง เขา ก็ ไป ภาวนา มา",
+          "beats": [
+            {
+              "text": "ตอน",
+              "at": 0.28
+            },
+            {
+              "text": "เผา",
+              "at": 0.3,
+              "zh": "火化"
+            },
+            {
+              "text": "ศพ",
+              "at": 0.62,
+              "zh": "葬礼"
+            },
+            {
+              "text": "ท่าน",
+              "at": 0.84
+            },
+            {
+              "text": "เสร็จ",
+              "at": 1.1,
+              "zh": "结束"
+            },
+            {
+              "text": "่ะ",
+              "at": 1.8
+            },
+            {
+              "text": "มี",
+              "at": 2.5,
+              "zh": "有"
+            },
+            {
+              "text": "คน",
+              "at": 2.94,
+              "zh": "人"
+            },
+            {
+              "text": "นึง",
+              "at": 3.19
+            },
+            {
+              "text": "เขา",
+              "at": 3.46
+            },
+            {
+              "text": "ก็",
+              "at": 3.59,
+              "zh": "就"
+            },
+            {
+              "text": "ไป",
+              "at": 3.86,
+              "zh": "去"
+            },
+            {
+              "text": "ภาวนา",
+              "at": 4.44,
+              "zh": "修行"
+            },
+            {
+              "text": "มา",
+              "at": 4.89
+            }
+          ],
+          "en": "After the funeral cremation was over, one person went off to practice,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "时候",
+              "en": "time"
+            },
+            {
+              "n": 1,
+              "zh": "火化",
+              "en": "cremate"
+            },
+            {
+              "n": 1,
+              "zh": "葬礼",
+              "en": "corpse"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he/him (monk)"
+            },
+            {
+              "n": 1,
+              "zh": "结束",
+              "en": "finish"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "一",
+              "en": "one"
+            },
+            {
+              "n": 1,
+              "zh": "他",
+              "en": "he"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "修行",
+              "en": "practice meditation"
+            },
+            {
+              "n": 1,
+              "zh": "来",
+              "en": "come"
+            }
+          ]
+        },
+        {
+          "text": "在隆普贴长老的下院修行，去到禅堂，",
+          "from": 5.34,
+          "to": 12.06,
+          "thai": "อยู่ ใน วัด สาขา ของ หลวง ปู่ เทศน์ ภาวนา ก็ ไป อยู่ บน ศาลา ศาลา อยู่ บน เขา นั่ง ภาวนา ไป",
+          "beats": [
+            {
+              "text": "อยู่",
+              "at": 5.34
+            },
+            {
+              "text": "ใน",
+              "at": 6.42,
+              "zh": "在"
+            },
+            {
+              "text": "วัด",
+              "at": 6.54,
+              "zh": "下院"
+            },
+            {
+              "text": "สาขา",
+              "at": 6.72,
+              "zh": "下院"
+            },
+            {
+              "text": "ของ",
+              "at": 7.4,
+              "zh": "的"
+            },
+            {
+              "text": "หลวง",
+              "at": 7.68,
+              "zh": "隆"
+            },
+            {
+              "text": "ปู่",
+              "at": 7.96,
+              "zh": "普"
+            },
+            {
+              "text": "เทศน์",
+              "at": 8.24,
+              "zh": "贴"
+            },
+            {
+              "text": "ภาวนา",
+              "at": 10.18,
+              "zh": "修行"
+            },
+            {
+              "text": "ก็",
+              "at": 10.51
+            },
+            {
+              "text": "ไป",
+              "at": 10.84,
+              "zh": "去"
+            },
+            {
+              "text": "อยู่",
+              "at": 10.84
+            },
+            {
+              "text": "บน",
+              "at": 11.14
+            },
+            {
+              "text": "ศาลา",
+              "at": 11.95,
+              "zh": "禅堂"
+            },
+            {
+              "text": "ศาลา",
+              "at": 12.76,
+              "zh": "禅堂"
+            },
+            {
+              "text": "อยู่",
+              "at": 12.98,
+              "zh": "在"
+            },
+            {
+              "text": "บน",
+              "at": 13.22
+            },
+            {
+              "text": "เขา",
+              "at": 13.38,
+              "zh": "山"
+            },
+            {
+              "text": "นั่ง",
+              "at": 13.84,
+              "zh": "坐着"
+            },
+            {
+              "text": "ภาวนา",
+              "at": 15.6,
+              "zh": "修行"
+            },
+            {
+              "text": "ไป",
+              "at": 15.84
+            }
+          ],
+          "en": "staying at one of Luang Pu Tet's branch monasteries, and went up to the hall.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "里",
+              "en": "in"
+            },
+            {
+              "n": 2,
+              "zh": "下院",
+              "en": "branch monastery"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "of"
+            },
+            {
+              "n": 3,
+              "zh": "隆普贴",
+              "en": "Luang Pu Tet"
+            },
+            {
+              "n": 1,
+              "zh": "修行",
+              "en": "practice meditation"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "上",
+              "en": "on"
+            },
+            {
+              "n": 1,
+              "zh": "禅堂",
+              "en": "hall"
+            },
+            {
+              "n": 1,
+              "zh": "禅堂",
+              "en": "hall"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "be located"
+            },
+            {
+              "n": 1,
+              "zh": "上",
+              "en": "on"
+            },
+            {
+              "n": 1,
+              "zh": "山",
+              "en": "hill"
+            },
+            {
+              "n": 1,
+              "zh": "坐",
+              "en": "sit"
+            },
+            {
+              "n": 1,
+              "zh": "修行",
+              "en": "practice meditation"
+            },
+            {
+              "n": 1,
+              "zh": "（持续）",
+              "en": "continuing"
+            }
+          ]
+        },
+        {
+          "text": "禅堂在山上，坐着修行",
+          "from": 12.06,
+          "to": 16.02,
+          "thai": "อยู่ ใน วัด สาขา ของ หลวง ปู่ เทศน์ ภาวนา ก็ ไป อยู่ บน ศาลา ศาลา อยู่ บน เขา นั่ง ภาวนา ไป",
+          "beats": [
+            {
+              "text": "อยู่",
+              "at": 5.34
+            },
+            {
+              "text": "ใน",
+              "at": 6.42,
+              "zh": "在"
+            },
+            {
+              "text": "วัด",
+              "at": 6.54,
+              "zh": "下院"
+            },
+            {
+              "text": "สาขา",
+              "at": 6.72,
+              "zh": "下院"
+            },
+            {
+              "text": "ของ",
+              "at": 7.4,
+              "zh": "的"
+            },
+            {
+              "text": "หลวง",
+              "at": 7.68,
+              "zh": "隆"
+            },
+            {
+              "text": "ปู่",
+              "at": 7.96,
+              "zh": "普"
+            },
+            {
+              "text": "เทศน์",
+              "at": 8.24,
+              "zh": "贴"
+            },
+            {
+              "text": "ภาวนา",
+              "at": 10.18,
+              "zh": "修行"
+            },
+            {
+              "text": "ก็",
+              "at": 10.51
+            },
+            {
+              "text": "ไป",
+              "at": 10.84,
+              "zh": "去"
+            },
+            {
+              "text": "อยู่",
+              "at": 10.84
+            },
+            {
+              "text": "บน",
+              "at": 11.14
+            },
+            {
+              "text": "ศาลา",
+              "at": 11.95,
+              "zh": "禅堂"
+            },
+            {
+              "text": "ศาลา",
+              "at": 12.76,
+              "zh": "禅堂"
+            },
+            {
+              "text": "อยู่",
+              "at": 12.98,
+              "zh": "在"
+            },
+            {
+              "text": "บน",
+              "at": 13.22
+            },
+            {
+              "text": "เขา",
+              "at": 13.38,
+              "zh": "山"
+            },
+            {
+              "text": "นั่ง",
+              "at": 13.84,
+              "zh": "坐着"
+            },
+            {
+              "text": "ภาวนา",
+              "at": 15.6,
+              "zh": "修行"
+            },
+            {
+              "text": "ไป",
+              "at": 15.84
+            }
+          ],
+          "en": "The hall was up on a hill, and he sat practicing.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "里",
+              "en": "in"
+            },
+            {
+              "n": 2,
+              "zh": "下院",
+              "en": "branch monastery"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "of"
+            },
+            {
+              "n": 3,
+              "zh": "隆普贴",
+              "en": "Luang Pu Tet"
+            },
+            {
+              "n": 1,
+              "zh": "修行",
+              "en": "practice meditation"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "stay"
+            },
+            {
+              "n": 1,
+              "zh": "上",
+              "en": "on"
+            },
+            {
+              "n": 1,
+              "zh": "禅堂",
+              "en": "hall"
+            },
+            {
+              "n": 1,
+              "zh": "禅堂",
+              "en": "hall"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "be located"
+            },
+            {
+              "n": 1,
+              "zh": "上",
+              "en": "on"
+            },
+            {
+              "n": 1,
+              "zh": "山",
+              "en": "hill"
+            },
+            {
+              "n": 1,
+              "zh": "坐",
+              "en": "sit"
+            },
+            {
+              "n": 1,
+              "zh": "修行",
+              "en": "practice meditation"
+            },
+            {
+              "n": 1,
+              "zh": "（持续）",
+              "en": "continuing"
+            }
+          ]
+        },
+        {
+          "text": "就在白天，听到声音，诶！人的声音，",
+          "from": 16.02,
+          "to": 20.89,
+          "thai": "กลาง วัน นี่ แหละ ได้ ยิน เสียง เอ๊ะ เสียง คน นะ เสียง ชาว บ้าน นะ เยอะ แยะ เลย",
+          "beats": [
+            {
+              "text": "กลาง",
+              "at": 16.02,
+              "zh": "白"
+            },
+            {
+              "text": "วัน",
+              "at": 16.74,
+              "zh": "天"
+            },
+            {
+              "text": "นี่",
+              "at": 16.95
+            },
+            {
+              "text": "แหละ",
+              "at": 17.16
+            },
+            {
+              "text": "ได้",
+              "at": 17.36
+            },
+            {
+              "text": "ยิน",
+              "at": 18.62,
+              "zh": "听到"
+            },
+            {
+              "text": "เสียง",
+              "at": 18.82,
+              "zh": "声音"
+            },
+            {
+              "text": "เอ๊ะ",
+              "at": 19.34,
+              "zh": "诶"
+            },
+            {
+              "text": "เสียง",
+              "at": 20.03,
+              "zh": "声音"
+            },
+            {
+              "text": "คน",
+              "at": 21.58,
+              "zh": "人"
+            },
+            {
+              "text": "นะ",
+              "at": 22.06
+            },
+            {
+              "text": "เสียง",
+              "at": 22.08,
+              "zh": "声音"
+            },
+            {
+              "text": "ชาว",
+              "at": 22.56
+            },
+            {
+              "text": "บ้าน",
+              "at": 22.78
+            },
+            {
+              "text": "นะ",
+              "at": 22.91
+            },
+            {
+              "text": "เยอะ",
+              "at": 23.04,
+              "zh": "很多"
+            },
+            {
+              "text": "แยะ",
+              "at": 23.42,
+              "zh": "很多"
+            },
+            {
+              "text": "เลย",
+              "at": 23.58
+            }
+          ],
+          "en": "In the middle of the day, he heard a sound. Huh! The sound of people,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "白天",
+              "en": "daytime"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "正是",
+              "en": "precisely"
+            },
+            {
+              "n": 2,
+              "zh": "听到",
+              "en": "hear"
+            },
+            {
+              "n": 1,
+              "zh": "声音",
+              "en": "sound"
+            },
+            {
+              "n": 1,
+              "zh": "诶",
+              "en": "huh"
+            },
+            {
+              "n": 1,
+              "zh": "声音",
+              "en": "sound"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "声音",
+              "en": "sound"
+            },
+            {
+              "n": 2,
+              "zh": "村民",
+              "en": "villager"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "很多",
+              "en": "many"
+            },
+            {
+              "n": 1,
+              "zh": "真的",
+              "en": "really"
+            }
+          ]
+        },
+        {
+          "text": "很多人的声音，很多，",
+          "from": 20.89,
+          "to": 23.76,
+          "thai": "กลาง วัน นี่ แหละ ได้ ยิน เสียง เอ๊ะ เสียง คน นะ เสียง ชาว บ้าน นะ เยอะ แยะ เลย",
+          "beats": [
+            {
+              "text": "กลาง",
+              "at": 16.02,
+              "zh": "白"
+            },
+            {
+              "text": "วัน",
+              "at": 16.74,
+              "zh": "天"
+            },
+            {
+              "text": "นี่",
+              "at": 16.95
+            },
+            {
+              "text": "แหละ",
+              "at": 17.16
+            },
+            {
+              "text": "ได้",
+              "at": 17.36
+            },
+            {
+              "text": "ยิน",
+              "at": 18.62,
+              "zh": "听到"
+            },
+            {
+              "text": "เสียง",
+              "at": 18.82,
+              "zh": "声音"
+            },
+            {
+              "text": "เอ๊ะ",
+              "at": 19.34,
+              "zh": "诶"
+            },
+            {
+              "text": "เสียง",
+              "at": 20.03,
+              "zh": "声音"
+            },
+            {
+              "text": "คน",
+              "at": 21.58,
+              "zh": "人"
+            },
+            {
+              "text": "นะ",
+              "at": 22.06
+            },
+            {
+              "text": "เสียง",
+              "at": 22.08,
+              "zh": "声音"
+            },
+            {
+              "text": "ชาว",
+              "at": 22.56
+            },
+            {
+              "text": "บ้าน",
+              "at": 22.78
+            },
+            {
+              "text": "นะ",
+              "at": 22.91
+            },
+            {
+              "text": "เยอะ",
+              "at": 23.04,
+              "zh": "很多"
+            },
+            {
+              "text": "แยะ",
+              "at": 23.42,
+              "zh": "很多"
+            },
+            {
+              "text": "เลย",
+              "at": 23.58
+            }
+          ],
+          "en": "the sound of many villagers, a great many,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "白天",
+              "en": "daytime"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "正是",
+              "en": "precisely"
+            },
+            {
+              "n": 2,
+              "zh": "听到",
+              "en": "hear"
+            },
+            {
+              "n": 1,
+              "zh": "声音",
+              "en": "sound"
+            },
+            {
+              "n": 1,
+              "zh": "诶",
+              "en": "huh"
+            },
+            {
+              "n": 1,
+              "zh": "声音",
+              "en": "sound"
+            },
+            {
+              "n": 1,
+              "zh": "人",
+              "en": "person"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "声音",
+              "en": "sound"
+            },
+            {
+              "n": 2,
+              "zh": "村民",
+              "en": "villager"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "很多",
+              "en": "many"
+            },
+            {
+              "n": 1,
+              "zh": "真的",
+              "en": "really"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 21:05–21:29"
     }
   },
   "spans": [
@@ -96945,7 +98782,7 @@
       "roman": "làe",
       "zh": "（语气，强调）",
       "en": "(emphasis)",
-      "count": 4,
+      "count": 6,
       "examples": [
         {
           "clip": "59",
@@ -102198,7 +104035,7 @@
       "roman": "sèt",
       "zh": "完",
       "en": "finish",
-      "count": 3,
+      "count": 4,
       "examples": [
         {
           "clip": "70",
@@ -103754,11 +105591,15 @@
       "roman": "klaang-wan",
       "zh": "白天",
       "en": "daytime",
-      "count": 1,
+      "count": 3,
       "examples": [
         {
           "clip": "75",
           "line": 1
+        },
+        {
+          "clip": "79",
+          "line": 3
         }
       ],
       "parts": [
@@ -104521,7 +106362,7 @@
       "roman": "dâi-yin",
       "zh": "听见",
       "en": "hear",
-      "count": 4,
+      "count": 6,
       "examples": [
         {
           "clip": "77",
@@ -104765,7 +106606,7 @@
       "roman": "lǔang-pùu-thêet",
       "zh": "隆普贴",
       "en": "Luang Pu Thet",
-      "count": 4,
+      "count": 6,
       "examples": [
         {
           "clip": "77",
@@ -105066,7 +106907,7 @@
       "roman": "yóe-yáe",
       "zh": "特别多",
       "en": "many",
-      "count": 2,
+      "count": 4,
       "examples": [
         {
           "clip": "77",
@@ -105116,7 +106957,7 @@
       "thai": "เต็มไปด้วย",
       "roman": "tem-pai-dûai",
       "zh": "充满",
-      "en": "",
+      "en": "full of",
       "count": 2,
       "examples": [
         {
@@ -105126,6 +106967,59 @@
         {
           "clip": "78",
           "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เต็ม",
+          "say": "เต็ม",
+          "roman": "tem",
+          "initial": "ต",
+          "vowel": "เ◌็",
+          "final": "ม",
+          "note": "เ 写在前面却在后面读；็ 表示短音",
+          "sound": {
+            "initial": "t",
+            "vowel": "e",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "เ is written first but read after the consonant; ็ marks a short vowel",
+          "vowelKey": "e"
+        },
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ด้วย",
+          "say": "ด้วย",
+          "roman": "dûai",
+          "initial": "ด",
+          "vowel": "◌ว",
+          "final": "ย",
+          "mark": "้",
+          "note": "ว 当元音读 ua；ย 作尾音读 i",
+          "sound": {
+            "initial": "d",
+            "vowel": "ua",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ว as a vowel reads ua; ย as a final reads i",
+          "vowelKey": "ua"
         }
       ]
     },
@@ -105133,7 +107027,7 @@
       "thai": "เข้าใกล้",
       "roman": "khâo-klâi",
       "zh": "靠近",
-      "en": "",
+      "en": "approach",
       "count": 2,
       "examples": [
         {
@@ -105144,13 +107038,49 @@
           "clip": "78",
           "line": 1
         }
+      ],
+      "parts": [
+        {
+          "thai": "เข้า",
+          "say": "เข้า",
+          "roman": "khâo",
+          "initial": "ข",
+          "vowel": "เ◌า",
+          "mark": "้",
+          "note": "เ 写在前面，在 ข 后面读",
+          "sound": {
+            "initial": "kh",
+            "vowel": "a",
+            "final": "w",
+            "tone": 3
+          },
+          "noteEn": "เ is written first but read after ข",
+          "vowelKey": "ao"
+        },
+        {
+          "thai": "ใกล้",
+          "say": "ใกล้",
+          "roman": "klâi",
+          "initial": "กล",
+          "vowel": "ใ◌",
+          "mark": "้",
+          "note": "ใ 写在前面，在 กล 后面读 ai",
+          "sound": {
+            "initial": "kl",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ใ is written first but read after กล, as ai",
+          "vowelKey": "ai"
+        }
       ]
     },
     {
       "thai": "กายทิพย์",
       "roman": "kaa",
       "zh": "灵体",
-      "en": "",
+      "en": "subtle-body beings",
       "count": 2,
       "examples": [
         {
@@ -105160,6 +107090,25 @@
         {
           "clip": "78",
           "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "กายทิพย์",
+          "say": "กา",
+          "roman": "kaa",
+          "initial": "ก",
+          "vowel": "◌า",
+          "silent": "ยทิพย์",
+          "note": "这个词只读 กา，ย ทิพย์ 都不读",
+          "sound": {
+            "initial": "k",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "This word is read only as กา; ย and ทิพย์ are silent",
+          "vowelKey": "aa"
         }
       ]
     },
@@ -105167,7 +107116,7 @@
       "thai": "เยอะเลย",
       "roman": "yóe-loei",
       "zh": "很多",
-      "en": "",
+      "en": "a lot",
       "count": 2,
       "examples": [
         {
@@ -105178,13 +107127,48 @@
           "clip": "78",
           "line": 3
         }
+      ],
+      "parts": [
+        {
+          "thai": "เยอะ",
+          "say": "เยอะ",
+          "roman": "yóe",
+          "initial": "ย",
+          "vowel": "เ◌อะ",
+          "note": "เ 写在前面，在 ย 后面读",
+          "sound": {
+            "initial": "y",
+            "vowel": "oe",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "เ is written first but read after ย",
+          "vowelKey": "oe"
+        },
+        {
+          "thai": "เลย",
+          "say": "เลย",
+          "roman": "loei",
+          "initial": "ล",
+          "vowel": "เ◌",
+          "final": "ย",
+          "note": "เ◌ย 读 oe，ย 不是 i 尾音",
+          "sound": {
+            "initial": "l",
+            "vowel": "ooe",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "เ◌ย reads oe; ย is not an i final",
+          "vowelKey": "ooe"
+        }
       ]
     },
     {
       "thai": "มรณภาพ",
       "roman": "maw-rá-ná-phâap",
       "zh": "圆寂",
-      "en": "",
+      "en": "pass away",
       "count": 2,
       "examples": [
         {
@@ -105194,6 +107178,70 @@
         {
           "clip": "78",
           "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ม",
+          "say": "มอ",
+          "roman": "maw",
+          "initial": "ม",
+          "note": "隐藏元音 aw",
+          "sound": {
+            "initial": "m",
+            "vowel": "aaw",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel aw",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "ร",
+          "say": "ระ",
+          "roman": "rá",
+          "initial": "ร",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "r",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ณ",
+          "say": "ณะ",
+          "roman": "ná",
+          "initial": "ณ",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ภาพ",
+          "say": "ภาพ",
+          "roman": "phâap",
+          "initial": "ภ",
+          "vowel": "◌า",
+          "final": "พ",
+          "note": "พ 作尾音读 p",
+          "sound": {
+            "initial": "ph",
+            "vowel": "aa",
+            "final": "p",
+            "tone": 3
+          },
+          "noteEn": "พ as a final reads p",
+          "vowelKey": "aa"
         }
       ]
     },
@@ -105201,7 +107249,7 @@
       "thai": "กาย",
       "roman": "kaai",
       "zh": "身体",
-      "en": "",
+      "en": "body",
       "count": 2,
       "examples": [
         {
@@ -105212,13 +107260,32 @@
           "clip": "78",
           "line": 5
         }
+      ],
+      "parts": [
+        {
+          "thai": "กาย",
+          "say": "กาย",
+          "roman": "kaai",
+          "initial": "ก",
+          "vowel": "◌า",
+          "final": "ย",
+          "note": "ย 作尾音读 i",
+          "sound": {
+            "initial": "k",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "Final ย reads i.",
+          "vowelKey": "aa"
+        }
       ]
     },
     {
       "thai": "ละเอียด",
       "roman": "lá-ìat",
       "zh": "微细",
-      "en": "",
+      "en": "subtle",
       "count": 2,
       "examples": [
         {
@@ -105235,7 +107302,7 @@
       "thai": "พวกเนี้ย",
       "roman": "phûak-níia",
       "zh": "这些",
-      "en": "",
+      "en": "these ones",
       "count": 2,
       "examples": [
         {
@@ -105247,6 +107314,427 @@
           "line": 5
         }
       ]
+    },
+    {
+      "thai": "ตอน",
+      "roman": "tawn",
+      "zh": "时候",
+      "en": "time",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "79",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ตอน",
+          "say": "ตอน",
+          "roman": "tawn",
+          "initial": "ต",
+          "vowel": "◌อ",
+          "final": "น",
+          "sound": {
+            "initial": "t",
+            "vowel": "aaw",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "aaw"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ตอนเช้า",
+            "roman": "tawn-cháao",
+            "zh": "早上",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "ใส่บาตร",
+            "roman": "sài bàat",
+            "zh": "布施",
+            "say": true
+          }
+        ],
+        "zh": "早上去布施",
+        "en": "In the morning, go and offer alms food to the monks.",
+        "audio": "73f3dc2b4d03"
+      }
+    },
+    {
+      "thai": "วัดสาขา",
+      "roman": "wát-sǎa-khǎa",
+      "zh": "下院",
+      "en": "branch monastery",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "79",
+          "line": 1
+        },
+        {
+          "clip": "79",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "วัด",
+          "say": "วัด",
+          "roman": "wát",
+          "initial": "ว",
+          "vowel": "◌ั◌",
+          "final": "ด",
+          "note": "ด 作尾音读 t",
+          "sound": {
+            "initial": "w",
+            "vowel": "a",
+            "final": "t",
+            "tone": 4
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "สา",
+          "say": "สา",
+          "roman": "sǎa",
+          "initial": "ส",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "s",
+            "vowel": "aa",
+            "final": "",
+            "tone": 5
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "ขา",
+          "say": "ขา",
+          "roman": "khǎa",
+          "initial": "ข",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "kh",
+            "vowel": "aa",
+            "final": "",
+            "tone": 5
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วัดสาขา",
+            "roman": "wát-sǎa-khǎa",
+            "zh": "分寺",
+            "say": true
+          },
+          {
+            "thai": "อยู่",
+            "roman": "yùu",
+            "zh": "在",
+            "say": true
+          },
+          {
+            "thai": "ที่ไหน",
+            "roman": "thîi-nǎi",
+            "zh": "哪儿",
+            "say": true
+          }
+        ],
+        "zh": "分寺在哪儿？",
+        "en": "Where is the branch temple?",
+        "audio": "641584f7e41e"
+      }
+    },
+    {
+      "thai": "บน",
+      "roman": "bon",
+      "zh": "上",
+      "en": "on",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "79",
+          "line": 1
+        },
+        {
+          "clip": "79",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "บน",
+          "say": "บน",
+          "roman": "bon",
+          "initial": "บ",
+          "final": "น",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "b",
+            "vowel": "o",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ผลไม้",
+            "roman": "phǒn-lá-máai",
+            "zh": "水果",
+            "say": true
+          },
+          {
+            "thai": "อยู่",
+            "roman": "yùu",
+            "zh": "在",
+            "say": true
+          },
+          {
+            "thai": "บน",
+            "roman": "bon",
+            "zh": "上面",
+            "say": true
+          },
+          {
+            "thai": "โต๊ะ",
+            "roman": "tó",
+            "zh": "桌子",
+            "say": true
+          }
+        ],
+        "zh": "水果在桌子上",
+        "en": "The fruit is on the table.",
+        "audio": "82dd3dc13c4d"
+      }
+    },
+    {
+      "thai": "เสียง",
+      "roman": "sǐang",
+      "zh": "声音",
+      "en": "sound",
+      "count": 6,
+      "examples": [
+        {
+          "clip": "79",
+          "line": 3
+        },
+        {
+          "clip": "79",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เสียง",
+          "say": "เสียง",
+          "roman": "sǐang",
+          "initial": "ส",
+          "vowel": "เ◌ีย",
+          "final": "ง",
+          "note": "เ 写在前面却在后面读，ย 是元音的一部分",
+          "sound": {
+            "initial": "s",
+            "vowel": "ia",
+            "final": "ng",
+            "tone": 5
+          },
+          "noteEn": "เ is written first but read after the consonant; ย is part of the vowel",
+          "vowelKey": "ia"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ได้ยิน",
+            "roman": "dâi-yin",
+            "zh": "听到",
+            "say": true
+          },
+          {
+            "thai": "เสียง",
+            "roman": "sǐang",
+            "zh": "声音",
+            "say": true
+          },
+          {
+            "thai": "ระฆัง",
+            "roman": "rá-khang",
+            "zh": "钟",
+            "say": true
+          }
+        ],
+        "zh": "听到钟声了",
+        "en": "I can hear the sound of the bell.",
+        "audio": "f44468dd3fae"
+      }
+    },
+    {
+      "thai": "เอ๊ะ",
+      "roman": "é",
+      "zh": "诶",
+      "en": "huh",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "79",
+          "line": 3
+        },
+        {
+          "clip": "79",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เอ๊ะ",
+          "say": "เอ๊ะ",
+          "roman": "é",
+          "initial": "อ",
+          "vowel": "เ◌ะ",
+          "mark": "๊",
+          "note": "เ 写在前面却在后面读，อ 只是占位的声母",
+          "sound": {
+            "initial": "",
+            "vowel": "e",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "เ is written first but read after the consonant; อ is just a placeholder initial",
+          "vowelKey": "e"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เอ๊ะ",
+            "roman": "é",
+            "zh": "诶",
+            "say": true
+          },
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "วันอะไร",
+            "roman": "wan-à-rai",
+            "zh": "星期几",
+            "say": true
+          }
+        ],
+        "zh": "诶，今天星期几？",
+        "en": "Huh, what day is it today?",
+        "audio": "bddb63013977"
+      }
+    },
+    {
+      "thai": "ชาวบ้าน",
+      "roman": "chaao-bâan",
+      "zh": "村民",
+      "en": "villager",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "79",
+          "line": 3
+        },
+        {
+          "clip": "79",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ชาว",
+          "say": "ชาว",
+          "roman": "chaao",
+          "initial": "ช",
+          "vowel": "◌า",
+          "final": "ว",
+          "note": "ว 作尾音读 o",
+          "sound": {
+            "initial": "ch",
+            "vowel": "aa",
+            "final": "w",
+            "tone": 1
+          },
+          "noteEn": "ว as a final reads o",
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "บ้าน",
+          "say": "บ้าน",
+          "roman": "bâan",
+          "initial": "บ",
+          "vowel": "◌า",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "b",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 3
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ชาวบ้าน",
+            "roman": "chaao-bâan",
+            "zh": "村里人",
+            "say": true
+          },
+          {
+            "thai": "มา",
+            "roman": "maa",
+            "zh": "来",
+            "say": true
+          },
+          {
+            "thai": "ทำบุญ",
+            "roman": "tham-bun",
+            "zh": "做功德",
+            "say": true
+          },
+          {
+            "thai": "ที่",
+            "roman": "thîi",
+            "zh": "在（地点）",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          }
+        ],
+        "zh": "村里人来寺里做功德。",
+        "en": "The villagers come to the temple to make merit.",
+        "audio": "038c7d9ab84e"
+      }
     }
   ],
   "files": [
@@ -105483,6 +107971,10 @@
       201787
     ],
     [
+      "原话/079.mp3",
+      211360
+    ],
+    [
       "读音/กฎ.mp3",
       1292
     ],
@@ -105493,6 +107985,10 @@
     [
       "读音/กราบ.mp3",
       2540
+    ],
+    [
+      "读音/กรุณา.mp3",
+      4172
     ],
     [
       "读音/กลม.mp3",
@@ -105675,6 +108171,10 @@
       2348
     ],
     [
+      "读音/ขยะ.mp3",
+      2540
+    ],
+    [
       "读音/ขอ ขมา.mp3",
       3212
     ],
@@ -105685,6 +108185,10 @@
     [
       "读音/ขอ.mp3",
       2924
+    ],
+    [
+      "读音/ขอขมา.mp3",
+      4844
     ],
     [
       "读音/ของ กิน.mp3",
@@ -106147,6 +108651,10 @@
       2924
     ],
     [
+      "读音/งานศพ.mp3",
+      2924
+    ],
+    [
       "读音/งู.mp3",
       2540
     ],
@@ -106320,6 +108828,10 @@
     ],
     [
       "读音/ชาติหน้า.mp3",
+      4364
+    ],
+    [
+      "读音/ชาวบ้าน.mp3",
       4364
     ],
     [
@@ -106587,6 +109099,10 @@
       3884
     ],
     [
+      "读音/ตา.mp3",
+      2828
+    ],
+    [
       "读音/ตาก.mp3",
       2156
     ],
@@ -106673,6 +109189,10 @@
     [
       "读音/ต่อสู้.mp3",
       3980
+    ],
+    [
+      "读音/ต่างจังหวัด.mp3",
+      3596
     ],
     [
       "读音/ต่างประเทศ.mp3",
@@ -106857,6 +109377,10 @@
     [
       "读音/ทำทาน.mp3",
       4172
+    ],
+    [
+      "读音/ทำนา.mp3",
+      3980
     ],
     [
       "读音/ทำบุญ.mp3",
@@ -107543,6 +110067,10 @@
       3980
     ],
     [
+      "读音/พัก.mp3",
+      1772
+    ],
+    [
       "读音/พัฒนา.mp3",
       3980
     ],
@@ -107867,6 +110395,10 @@
       4172
     ],
     [
+      "读音/ระฆัง.mp3",
+      3692
+    ],
+    [
       "读音/ระวัง.mp3",
       3596
     ],
@@ -108115,6 +110647,10 @@
       4172
     ],
     [
+      "读音/วัดสาขา.mp3",
+      5420
+    ],
+    [
       "读音/วัน.mp3",
       2636
     ],
@@ -108129,6 +110665,10 @@
     [
       "读音/วันพระ.mp3",
       3404
+    ],
+    [
+      "读音/วันอะไร.mp3",
+      4172
     ],
     [
       "读音/วันเกิด.mp3",
@@ -108163,8 +110703,16 @@
       3116
     ],
     [
+      "读音/ศพ.mp3",
+      1676
+    ],
+    [
       "读音/ศักดิ์สิทธิ์.mp3",
       2828
+    ],
+    [
+      "读音/ศาลา.mp3",
+      4364
     ],
     [
       "读音/ศีล.mp3",
@@ -108435,6 +110983,10 @@
       4076
     ],
     [
+      "读音/ส่วนบุญ.mp3",
+      4076
+    ],
+    [
       "读音/ส่วนใหญ่.mp3",
       4076
     ],
@@ -108581,6 +111133,10 @@
     [
       "读音/หลัง.mp3",
       2924
+    ],
+    [
+      "读音/หลังบ้าน.mp3",
+      4172
     ],
     [
       "读音/หลับ.mp3",
@@ -109119,6 +111675,10 @@
       2636
     ],
     [
+      "读音/เจ้ากรรมนายเวร.mp3",
+      6092
+    ],
+    [
       "读音/เจ้าอาวาส.mp3",
       4556
     ],
@@ -109321,6 +111881,14 @@
     [
       "读音/เผลอๆ.mp3",
       4172
+    ],
+    [
+      "读音/เผา ศพ.mp3",
+      3020
+    ],
+    [
+      "读音/เผา.mp3",
+      2828
     ],
     [
       "读音/เผ็ด.mp3",
@@ -109657,6 +112225,10 @@
     [
       "读音/เอาไว้.mp3",
       3500
+    ],
+    [
+      "读音/เอ๊ะ.mp3",
+      1484
     ],
     [
       "读音/เฮ้ย.mp3",
@@ -110035,6 +112607,10 @@
       2636
     ],
     [
+      "读音/ให้กัน.mp3",
+      3692
+    ],
+    [
       "读音/ให้ข้าว.mp3",
       3884
     ],
@@ -110265,6 +112841,10 @@
     [
       "读音/ไหม.mp3",
       2732
+    ],
+    [
+      "读音/ไหม้.mp3",
+      2828
     ],
     [
       "读音/ไหล.mp3",
@@ -110927,6 +113507,10 @@
       2444
     ],
     [
+      "读音/拆读/กา.mp3",
+      2828
+    ],
+    [
       "读音/拆读/กาย.mp3",
       2828
     ],
@@ -110981,6 +113565,10 @@
     [
       "读音/拆读/ขะ.mp3",
       1964
+    ],
+    [
+      "读音/拆读/ขา.mp3",
+      3116
     ],
     [
       "读音/拆读/ขาด.mp3",
@@ -111187,6 +113775,10 @@
       2732
     ],
     [
+      "读音/拆读/ชาว.mp3",
+      3020
+    ],
+    [
       "读音/拆读/ชิน.mp3",
       2636
     ],
@@ -111237,6 +113829,10 @@
     [
       "读音/拆读/ฒะ.mp3",
       2060
+    ],
+    [
+      "读音/拆读/ณะ.mp3",
+      1868
     ],
     [
       "读音/拆读/ดวง.mp3",
@@ -111511,6 +114107,10 @@
       1580
     ],
     [
+      "读音/拆读/บน.mp3",
+      2828
+    ],
+    [
       "读音/拆读/บอก.mp3",
       2348
     ],
@@ -111715,6 +114315,10 @@
       2636
     ],
     [
+      "读音/拆读/มอ.mp3",
+      2540
+    ],
+    [
       "读音/拆读/มะ.mp3",
       1868
     ],
@@ -111851,6 +114455,10 @@
       2732
     ],
     [
+      "读音/拆读/ร่ม.mp3",
+      2732
+    ],
+    [
       "读音/拆读/ร่าง.mp3",
       3212
     ],
@@ -111949,6 +114557,10 @@
     [
       "读音/拆读/ศัย.mp3",
       3020
+    ],
+    [
+      "读音/拆读/ศา.mp3",
+      3308
     ],
     [
       "读音/拆读/ศีล.mp3",
@@ -112343,6 +114955,10 @@
       2828
     ],
     [
+      "读音/拆读/เต็ม.mp3",
+      2348
+    ],
+    [
       "读音/拆读/เท.mp3",
       2732
     ],
@@ -112391,6 +115007,10 @@
       2828
     ],
     [
+      "读音/拆读/เผา.mp3",
+      2828
+    ],
+    [
       "读音/拆读/เพราะ.mp3",
       2060
     ],
@@ -112407,6 +115027,10 @@
       2828
     ],
     [
+      "读音/拆读/เมต.mp3",
+      2348
+    ],
+    [
       "读音/拆读/เมีย.mp3",
       2732
     ],
@@ -112417,6 +115041,10 @@
     [
       "读音/拆读/เยอะ.mp3",
       1868
+    ],
+    [
+      "读音/拆读/เย็น.mp3",
+      2636
     ],
     [
       "读音/拆读/เร.mp3",
@@ -112487,6 +115115,10 @@
       1676
     ],
     [
+      "读音/拆读/เสียง.mp3",
+      3308
+    ],
+    [
       "读音/拆读/เสื้อ.mp3",
       3116
     ],
@@ -112537,6 +115169,10 @@
     [
       "读音/拆读/เอียง.mp3",
       2636
+    ],
+    [
+      "读音/拆读/เอ๊ะ.mp3",
+      1484
     ],
     [
       "读音/拆读/เฮ้ย.mp3",
@@ -112843,6 +115479,10 @@
       7916
     ],
     [
+      "读音/日常/038c7d9ab84e.mp3",
+      7244
+    ],
+    [
       "读音/日常/03f4ed866088.mp3",
       8492
     ],
@@ -113103,6 +115743,10 @@
       6380
     ],
     [
+      "读音/日常/224371caad17.mp3",
+      7436
+    ],
+    [
       "读音/日常/2248e26f7d7d.mp3",
       6092
     ],
@@ -113343,6 +115987,10 @@
       6764
     ],
     [
+      "读音/日常/375148e4d2c9.mp3",
+      6956
+    ],
+    [
       "读音/日常/37aaf5ca68f8.mp3",
       5228
     ],
@@ -113405,6 +116053,10 @@
     [
       "读音/日常/3c826874f384.mp3",
       6380
+    ],
+    [
+      "读音/日常/3d43f31f415e.mp3",
+      7340
     ],
     [
       "读音/日常/3d65f6ad9506.mp3",
@@ -113783,6 +116435,10 @@
       5420
     ],
     [
+      "读音/日常/641584f7e41e.mp3",
+      7340
+    ],
+    [
       "读音/日常/649e2e4c0b17.mp3",
       5228
     ],
@@ -113863,6 +116519,10 @@
       6764
     ],
     [
+      "读音/日常/6a9ca58e4846.mp3",
+      10028
+    ],
+    [
       "读音/日常/6b61e32ac4b9.mp3",
       8396
     ],
@@ -113941,6 +116601,10 @@
     [
       "读音/日常/733bd6ccf1fd.mp3",
       7244
+    ],
+    [
+      "读音/日常/73f3dc2b4d03.mp3",
+      5996
     ],
     [
       "读音/日常/741fffdda2a0.mp3",
@@ -114091,6 +116755,10 @@
       6092
     ],
     [
+      "读音/日常/82dd3dc13c4d.mp3",
+      6188
+    ],
+    [
       "读音/日常/830a9b820390.mp3",
       7916
     ],
@@ -114171,6 +116839,10 @@
       5612
     ],
     [
+      "读音/日常/8aeded323e51.mp3",
+      7628
+    ],
+    [
       "读音/日常/8af43e41864e.mp3",
       7340
     ],
@@ -114213,6 +116885,10 @@
     [
       "读音/日常/8fbc9f621154.mp3",
       6476
+    ],
+    [
+      "读音/日常/8ff23df7f086.mp3",
+      7916
     ],
     [
       "读音/日常/90577936ca27.mp3",
@@ -114499,6 +117175,10 @@
       6956
     ],
     [
+      "读音/日常/ae610af15cc1.mp3",
+      7148
+    ],
+    [
       "读音/日常/ae888a6f16a8.mp3",
       8972
     ],
@@ -114685,6 +117365,10 @@
     [
       "读音/日常/bdb9be1e6ae7.mp3",
       7340
+    ],
+    [
+      "读音/日常/bddb63013977.mp3",
+      6188
     ],
     [
       "读音/日常/bddc53737e32.mp3",
@@ -115019,6 +117703,10 @@
       5612
     ],
     [
+      "读音/日常/dd83ba2bc46f.mp3",
+      6476
+    ],
+    [
       "读音/日常/de62fec31891.mp3",
       4844
     ],
@@ -115245,6 +117933,10 @@
     [
       "读音/日常/f43992c9bef3.mp3",
       4940
+    ],
+    [
+      "读音/日常/f44468dd3fae.mp3",
+      6956
     ],
     [
       "读音/日常/f48c9cd0744a.mp3",
