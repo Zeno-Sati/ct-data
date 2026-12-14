@@ -3882,7 +3882,7 @@
       "title": "畜生因痴而生",
       "no": 36,
       "titleEn": "Animals Are Born from Delusion",
-      "count": 1,
+      "count": 0,
       "examples": [],
       "kind": "法义词",
       "detail": {
@@ -11729,7 +11729,7 @@
       "title": "业是区分众生的工具",
       "no": 65,
       "titleEn": "Whatever Kamma You Plant, You Will Receive the Result—Only When Is Uncertain",
-      "count": 71,
+      "count": 67,
       "examples": [
         {
           "clip": "65",
@@ -16737,6 +16737,346 @@
       }
     },
     {
+      "thai": "โสดาบัน",
+      "roman": "sǒo-daa-ban",
+      "zh": "须陀洹",
+      "en": "stream-enterer",
+      "title": "须陀洹不再去恶道",
+      "no": 83,
+      "titleEn": "Stream-Enterers Avoid the Woeful Realms, Yet Bad Kamma Can Still Arise",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 2
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "sotāpanna",
+        "meaning": "初果圣者，指第一次亲见涅槃、入了圣者之流的人。已经断掉了身见（以为身心是“我”）、对法的怀疑、以及执着仪式戒条这三种烦恼，不会再堕入恶道。常写作“พระโสดาบัน”，“พระ”是对圣者、出家人的尊称。",
+        "compare": [
+          {
+            "thai": "สกิทาคา",
+            "roman": "sà-kìt-thaa-khaa",
+            "zh": "斯陀含",
+            "diff": "斯陀含是二果，在初果之上，贪嗔痴进一步变淡；须陀洹是第一个果位。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "须陀洹",
+            "use": "指证得初果的圣者，也叫入流者，如 พระโสดาบัน"
+          }
+        ],
+        "en": {
+          "meaning": "Stream-enterer: the first level of noble attainment, a person who has seen nirvana for the first time and entered the stream of the noble ones. Such a person has cut off the view of self (taking body and mind as 'I'), doubt about the Dhamma, and clinging to rites and rituals, and will not fall into the lower realms again. It is often written พระโสดาบัน, where พระ is an honorific for noble ones and monastics.",
+          "senses": [
+            {
+              "en": "stream-enterer",
+              "use": "A noble one who has attained the first stage of awakening, as in พระโสดาบัน."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "สกิทาคา",
+              "en": "once-returner",
+              "diff": "The once-returner is the second stage, above the stream-enterer, where greed, hatred and delusion have grown thinner."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "โส",
+          "say": "โส",
+          "roman": "sǒo",
+          "initial": "ส",
+          "vowel": "โ◌",
+          "note": "โ 写在前面，却在 ส 后面读",
+          "sound": {
+            "initial": "s",
+            "vowel": "oo",
+            "final": "",
+            "tone": 5
+          },
+          "noteEn": "โ is written before ส but read after it",
+          "vowelKey": "oo"
+        },
+        {
+          "thai": "ดา",
+          "say": "ดา",
+          "roman": "daa",
+          "initial": "ด",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "บัน",
+          "say": "บัน",
+          "roman": "ban",
+          "initial": "บ",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "sound": {
+            "initial": "b",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "ฟังเทศน์",
+            "roman": "fang-thêet",
+            "zh": "听开示",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "（引出内容）",
+            "say": true
+          },
+          {
+            "thai": "พระโสดาบัน",
+            "roman": "phrá-sǒo-daa-ban",
+            "zh": "须陀洹",
+            "say": true
+          }
+        ],
+        "zh": "今天去听讲须陀洹的开示",
+        "en": "Today I'm going to listen to a sermon about the stream-enterer.",
+        "audio": "ed62193a7224"
+      }
+    },
+    {
+      "thai": "อนาคา",
+      "roman": "à-naa-khaa",
+      "zh": "阿那含",
+      "en": "non-returner",
+      "title": "须陀洹不再去恶道",
+      "no": 83,
+      "titleEn": "Stream-Enterers Avoid the Woeful Realms, Yet Bad Kamma Can Still Arise",
+      "count": 5,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 2
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "anāgāmī",
+        "meaning": "三果圣者，已经断掉了对欲乐的贪着和嗔恨，死后不会再回到欲界（人间）来投生。这里是“อนาคามี”的简写读法，前面常带“พระ”表示尊称。",
+        "compare": [
+          {
+            "thai": "สกิทาคา",
+            "roman": "sà-kìt-thaa-khaa",
+            "zh": "斯陀含",
+            "diff": "斯陀含是二果，还要回来人间一次；阿那含是三果，不再回来。",
+            "say": true
+          },
+          {
+            "thai": "อรหันต์",
+            "roman": "à-rá-han",
+            "zh": "阿罗汉",
+            "diff": "阿罗汉是四果，烦恼断尽；阿那含还留有对色界无色界的贪着和我慢等细的烦恼。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "阿那含",
+            "use": "指证得三果、不再回来投生欲界的圣者（อนาคามี 的简写）"
+          }
+        ],
+        "en": {
+          "meaning": "Non-returner: the third level of noble attainment, a person who has cut off attachment to sensual pleasure and ill will and will not be reborn in the sensual realm (the human world) again. It is a shortened form of อนาคามี and is often preceded by พระ as an honorific.",
+          "senses": [
+            {
+              "en": "non-returner",
+              "use": "A noble one who has attained the third stage and will not return to the sensual realm, as in พระอนาคา."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "สกิทาคา",
+              "en": "once-returner",
+              "diff": "The once-returner is the second stage and still comes back once more, while the non-returner does not return."
+            },
+            {
+              "thai": "อรหันต์",
+              "en": "arahant",
+              "diff": "The arahant is the fourth stage with defilements fully ended, while the non-returner still has subtle defilements such as conceit and attachment to the fine-material and immaterial realms."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "อ",
+          "say": "อะ",
+          "roman": "à",
+          "initial": "อ",
+          "note": "隐藏元音 a，อ 只是占位的声母",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a; อ is just a placeholder initial",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "นา",
+          "say": "นา",
+          "roman": "naa",
+          "initial": "น",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "n",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "คา",
+          "say": "คา",
+          "roman": "khaa",
+          "initial": "ค",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "kh",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听法",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "（引出内容）关于",
+            "say": true
+          },
+          {
+            "thai": "พระอนาคามี",
+            "roman": "phrá-à-naa-khaa-mii",
+            "zh": "阿那含",
+            "say": true
+          }
+        ],
+        "zh": "今天听法，讲的是阿那含。",
+        "en": "Today I listened to a Dhamma talk about the Anagami.",
+        "audio": "e5957b4a133d"
+      }
+    },
+    {
+      "thai": "สกิทาคา",
+      "roman": "sà-kìt-thaa-khaa",
+      "zh": "斯陀含",
+      "en": "once-returner",
+      "title": "须陀洹不再去恶道",
+      "no": 83,
+      "titleEn": "Stream-Enterers Avoid the Woeful Realms, Yet Bad Kamma Can Still Arise",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 2
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "sakadāgāmī",
+        "meaning": "二果圣者，贪嗔痴已经变得很淡薄，最多再回到欲界投生一次。这里是“สกิทาคามี”的简写读法，前面常带“พระ”表示尊称。",
+        "compare": [
+          {
+            "thai": "โสดาบัน",
+            "roman": "sǒo-daa-ban",
+            "zh": "须陀洹",
+            "diff": "须陀洹是初果，斯陀含是二果，烦恼比初果更淡薄。",
+            "say": true
+          },
+          {
+            "thai": "อนาคา",
+            "roman": "à-naa-khaa",
+            "zh": "阿那含",
+            "diff": "阿那含是三果，不再回欲界；斯陀含还要回来一次。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "斯陀含",
+            "use": "指证得二果、只再回来一次的圣者（สกทาคามี 的简写）"
+          }
+        ],
+        "en": {
+          "meaning": "Once-returner: the second level of noble attainment, a person whose greed, hatred and delusion have become very thin and who will return to the sensual realm at most one more time. It is a shortened form of สกิทาคามี and is often preceded by พระ as an honorific.",
+          "senses": [
+            {
+              "en": "once-returner",
+              "use": "A noble one who has attained the second stage and will be reborn in the sensual realm at most once more, as in พระสกิทาคา."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "โสดาบัน",
+              "en": "stream-enterer",
+              "diff": "The stream-enterer is the first stage, with defilements less thin than those of the once-returner."
+            },
+            {
+              "thai": "อนาคา",
+              "en": "non-returner",
+              "diff": "The non-returner is the third stage and does not return to the sensual realm, while the once-returner comes back once more."
+            }
+          ]
+        }
+      }
+    },
+    {
       "thai": "ความรู้สึกตัว",
       "roman": "khwaam-rúu-sùek-tua",
       "zh": "觉知自己（名词）",
@@ -19940,6 +20280,346 @@
         "en": "Before bed, Mom tells a story about a wolf.",
         "audio": "3e0c9ba69c9b"
       }
+    },
+    {
+      "thai": "ทำ ผิด",
+      "roman": "tham phìt",
+      "zh": "犯过错",
+      "en": "",
+      "title": "其他",
+      "titleEn": "Other",
+      "count": 2,
+      "examples": [],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "做错事，犯了过错。“ทำ”是做，“ผิด”是错、不对，合起来指做了不应该做的事，或做错了。范围比较宽，可以只是一般的过错，不一定是很重的恶业。",
+        "compare": [
+          {
+            "thai": "ทำ บาป",
+            "roman": "tham bàap",
+            "zh": "造恶",
+            "diff": "ทำ บาป专指造下会带来恶果的恶业；ทำ ผิด只是做错，范围更宽、语气更轻。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "犯过错",
+            "use": "做了不对的事、犯错，如 ทำผิดศีล"
+          },
+          {
+            "zh": "做错",
+            "use": "把事情做得不正确、出差错，如 ทำผิดวิธี"
+          }
+        ],
+        "en": {
+          "meaning": "To do wrong or make a mistake. ทำ means 'to do' and ผิด means 'wrong', so it refers to doing something that should not be done or doing it incorrectly. It is a broad, fairly mild expression and does not have to mean serious unwholesome kamma.",
+          "senses": [
+            {
+              "en": "do wrong",
+              "use": "Doing something improper or making a fault, as in ทำผิดศีล."
+            },
+            {
+              "en": "do incorrectly",
+              "use": "Doing a task the wrong way or making an error, as in ทำผิดวิธี."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ทำ บาป",
+              "en": "do evil",
+              "diff": "ทำบาป means specifically creating unwholesome kamma that brings bad results, while ทำผิด is broader and milder, just doing wrong."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ทำ",
+          "say": "ทำ",
+          "roman": "tham",
+          "initial": "ท",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "ำ reads am",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "ผิด",
+          "say": "ผิด",
+          "roman": "phìt",
+          "initial": "ผ",
+          "vowel": "◌ิ",
+          "final": "ด",
+          "note": "ด 作尾音读 t",
+          "sound": {
+            "initial": "ph",
+            "vowel": "i",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "i"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เขา",
+            "roman": "khǎo",
+            "zh": "他",
+            "say": true
+          },
+          {
+            "thai": "ทำผิด",
+            "roman": "tham phìt",
+            "zh": "违反",
+            "say": true
+          },
+          {
+            "thai": "กฎจราจร",
+            "roman": "kòt-jà-raa-jawn",
+            "zh": "交通规则",
+            "say": true
+          }
+        ],
+        "zh": "他违反交通规则了",
+        "en": "He broke a traffic rule.",
+        "audio": "90dfa6c288b9"
+      }
+    },
+    {
+      "thai": "ทำ บาป",
+      "roman": "tham bàap",
+      "zh": "造恶",
+      "en": "",
+      "title": "其他",
+      "titleEn": "Other",
+      "count": 2,
+      "examples": [],
+      "kind": "法义词",
+      "detail": {
+        "pali": "pāpa",
+        "meaning": "造恶，做了会带来苦果的不善之事，如杀生、偷盗、说谎等。“ทำ”是做，“บาป”是恶业、罪恶。",
+        "compare": [
+          {
+            "thai": "ทำ ผิด",
+            "roman": "tham phìt",
+            "zh": "犯过错",
+            "diff": "ทำ ผิด是一般的做错事；ทำ บาป强调造下的是不善业，会有果报。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "造恶",
+            "use": "造作恶业、做坏事，会带来不好的果报"
+          }
+        ],
+        "en": {
+          "meaning": "To do evil: to commit unwholesome actions that bring painful results, such as killing, stealing or lying. ทำ means 'to do' and บาป means 'evil, unwholesome kamma'.",
+          "senses": [
+            {
+              "en": "do evil",
+              "use": "Committing unwholesome deeds that lead to bad results."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ทำ ผิด",
+              "en": "do wrong",
+              "diff": "ทำผิด is simply doing something wrong, while ทำบาป stresses that the act is unwholesome kamma with consequences."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ทำ",
+          "say": "ทำ",
+          "roman": "tham",
+          "initial": "ท",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "ำ reads am",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "บาป",
+          "say": "บาป",
+          "roman": "bàap",
+          "initial": "บ",
+          "vowel": "◌า",
+          "final": "ป",
+          "note": "ป 作尾音读 p",
+          "sound": {
+            "initial": "b",
+            "vowel": "aa",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "ป as a final reads p",
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ยาย",
+            "roman": "yaai",
+            "zh": "外婆",
+            "say": true
+          },
+          {
+            "thai": "ไม่",
+            "roman": "mâi",
+            "zh": "不",
+            "say": true
+          },
+          {
+            "thai": "ฆ่า",
+            "roman": "khâa",
+            "zh": "杀",
+            "say": true
+          },
+          {
+            "thai": "ปลา",
+            "roman": "plaa",
+            "zh": "鱼",
+            "say": true
+          },
+          {
+            "thai": "กลัว",
+            "roman": "klua",
+            "zh": "怕",
+            "say": true
+          },
+          {
+            "thai": "ทำบาป",
+            "roman": "tham bàap",
+            "zh": "造业",
+            "say": true
+          }
+        ],
+        "zh": "外婆不杀鱼，怕造业",
+        "en": "Grandma doesn't kill fish; she's afraid of making bad karma.",
+        "audio": "c35cabecac7e"
+      }
+    },
+    {
+      "thai": "ตก นรก",
+      "roman": "tòk ná-rók",
+      "zh": "堕过地狱",
+      "en": "",
+      "title": "其他",
+      "titleEn": "Other",
+      "count": 1,
+      "examples": [],
+      "kind": "法义词",
+      "detail": {
+        "pali": "niraya",
+        "meaning": "堕入地狱，指造了重的恶业之后，死后到地狱受苦。“ตก”是掉落、堕，“นรก”是地狱，合起来就是掉进地狱。",
+        "compare": [
+          {
+            "thai": "เกิด",
+            "roman": "kòet",
+            "zh": "出生、投生",
+            "diff": "เกิด只是出生、投生，哪一道都可以；ตก นรก专指堕到地狱道。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "堕地狱",
+            "use": "因恶业而投生到地狱受苦"
+          },
+          {
+            "zh": "受大苦",
+            "use": "比喻陷入极大的痛苦或糟糕处境"
+          }
+        ],
+        "en": {
+          "meaning": "To fall into hell: after doing heavy unwholesome kamma, to be reborn in hell and suffer there. ตก means 'to fall' and นรก means 'hell', so together they mean falling into hell. It can also be used figuratively for being in terrible suffering or a dreadful situation.",
+          "senses": [
+            {
+              "en": "fall into hell",
+              "use": "Being reborn in the hell realm because of unwholesome kamma."
+            },
+            {
+              "en": "suffer terribly",
+              "use": "Figuratively, being in great suffering or a very bad situation."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "เกิด",
+              "en": "to be born",
+              "diff": "เกิด just means being born or reborn in any realm, while ตกนรก refers specifically to falling into the hell realm."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ตก",
+          "say": "ตก",
+          "roman": "tòk",
+          "initial": "ต",
+          "final": "ก",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "t",
+            "vowel": "o",
+            "final": "k",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "น",
+          "say": "นะ",
+          "roman": "ná",
+          "initial": "น",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "รก",
+          "say": "รก",
+          "roman": "rók",
+          "initial": "ร",
+          "final": "ก",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "r",
+            "vowel": "o",
+            "final": "k",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        }
+      ]
     },
     {
       "thai": "ไม่",
@@ -24819,7 +25499,7 @@
           },
           {
             "thai": "ปลอดภัย",
-            "roman": "bplàawt-phai",
+            "roman": "plàwt-phai",
             "zh": "平安",
             "say": true
           },
@@ -33605,6 +34285,10 @@
       "examples": [
         {
           "clip": "8",
+          "line": 0
+        },
+        {
+          "clip": "83",
           "line": 0
         }
       ],
@@ -46002,6 +46686,8 @@
       "น่า กลัว": 2,
       "แต่ง ตัว": 2,
       "ร่ม เย็น": 4,
+      "โสดาบัน": 2,
+      "สกิทาคา": 1,
       "ความสงบ": 8,
       "เรื่อย ๆ": 28,
       "หลวง พ่อ": 16,
@@ -46121,9 +46807,13 @@
       "งาน ศพ": 2,
       "เมตตา": 2,
       "สงสัย": 2,
+      "อนาคา": 5,
       "กิเลส": 29,
       "ปัญญา": 26,
       "ทำ ทาน": 2,
+      "ทำ ผิด": 4,
+      "ทำ บาป": 4,
+      "ตก นรก": 2,
       "อย่าง": 20,
       "เพราะ": 17,
       "กำลัง": 14,
@@ -46253,7 +46943,7 @@
       "ตัว": 27,
       "โลภ": 2,
       "หลง": 15,
-      "นรก": 1,
+      "นรก": 0,
       "ติด": 10,
       "โทษ": 2,
       "รู้": 83,
@@ -46345,7 +47035,7 @@
       "ผล": 40,
       "คน": 43,
       "ภพ": 5,
-      "ทำ": 71,
+      "ทำ": 67,
       "จน": 18,
       "มี": 130,
       "งง": 1,
@@ -97898,6 +98588,597 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 22:19–22:34"
+    },
+    "83": {
+      "v": 1,
+      "no": 83,
+      "audio": "原话/083.mp3",
+      "length": 19.72,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 22:34–22:54",
+      "lines": [
+        {
+          "text": "也要证得法，证得初果的须陀洹就安全了，",
+          "from": 0.0,
+          "to": 3.79,
+          "thai": "ก็ ให้ ได้ ธรรมะ ได้ โสดา ก็ ปลอด ภัย ไม่ ไป ทุคติ",
+          "beats": [
+            {
+              "text": "ก็",
+              "at": 0.0
+            },
+            {
+              "text": "ให้",
+              "at": 0.32
+            },
+            {
+              "text": "ได้",
+              "at": 0.7,
+              "zh": "证得"
+            },
+            {
+              "text": "ธรรมะ",
+              "at": 0.96,
+              "zh": "法"
+            },
+            {
+              "text": "ได้",
+              "at": 1.54,
+              "zh": "证得"
+            },
+            {
+              "text": "โสดา",
+              "at": 2.66,
+              "zh": "须陀洹"
+            },
+            {
+              "text": "ก็",
+              "at": 3.01
+            },
+            {
+              "text": "ปลอด",
+              "at": 3.36,
+              "zh": "安全"
+            },
+            {
+              "text": "ภัย",
+              "at": 3.7,
+              "zh": "安全"
+            },
+            {
+              "text": "ไม่",
+              "at": 4.02,
+              "zh": "不用"
+            },
+            {
+              "text": "ไป",
+              "at": 4.4,
+              "zh": "去"
+            },
+            {
+              "text": "ทุคติ",
+              "at": 4.5,
+              "zh": "恶道"
+            }
+          ],
+          "en": "You must also attain the Dhamma. Reach stream-entry, and you're safe.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 2,
+              "zh": "要证得",
+              "en": "must attain"
+            },
+            {
+              "n": 1,
+              "zh": "法",
+              "en": "Dhamma"
+            },
+            {
+              "n": 1,
+              "zh": "证得",
+              "en": "attain"
+            },
+            {
+              "n": 1,
+              "zh": "须陀洹",
+              "en": "stream-entry"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 2,
+              "zh": "安全",
+              "en": "safe"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "恶道",
+              "en": "woeful realm"
+            }
+          ]
+        },
+        {
+          "text": "不用再去恶道了",
+          "from": 3.79,
+          "to": 5.18,
+          "thai": "ก็ ให้ ได้ ธรรมะ ได้ โสดา ก็ ปลอด ภัย ไม่ ไป ทุคติ",
+          "beats": [
+            {
+              "text": "ก็",
+              "at": 0.0
+            },
+            {
+              "text": "ให้",
+              "at": 0.32
+            },
+            {
+              "text": "ได้",
+              "at": 0.7,
+              "zh": "证得"
+            },
+            {
+              "text": "ธรรมะ",
+              "at": 0.96,
+              "zh": "法"
+            },
+            {
+              "text": "ได้",
+              "at": 1.54,
+              "zh": "证得"
+            },
+            {
+              "text": "โสดา",
+              "at": 2.66,
+              "zh": "须陀洹"
+            },
+            {
+              "text": "ก็",
+              "at": 3.01
+            },
+            {
+              "text": "ปลอด",
+              "at": 3.36,
+              "zh": "安全"
+            },
+            {
+              "text": "ภัย",
+              "at": 3.7,
+              "zh": "安全"
+            },
+            {
+              "text": "ไม่",
+              "at": 4.02,
+              "zh": "不用"
+            },
+            {
+              "text": "ไป",
+              "at": 4.4,
+              "zh": "去"
+            },
+            {
+              "text": "ทุคติ",
+              "at": 4.5,
+              "zh": "恶道"
+            }
+          ],
+          "en": "You won't go to the woeful realms anymore.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 2,
+              "zh": "要证得",
+              "en": "must attain"
+            },
+            {
+              "n": 1,
+              "zh": "法",
+              "en": "Dhamma"
+            },
+            {
+              "n": 1,
+              "zh": "证得",
+              "en": "attain"
+            },
+            {
+              "n": 1,
+              "zh": "须陀洹",
+              "en": "stream-entry"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 2,
+              "zh": "安全",
+              "en": "safe"
+            },
+            {
+              "n": 1,
+              "zh": "不",
+              "en": "not"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "恶道",
+              "en": "woeful realm"
+            }
+          ]
+        },
+        {
+          "text": "但是，初果须陀洹、二果阿那含、三果斯陀含，",
+          "from": 7.4,
+          "to": 14.29,
+          "thai": "แต่ พระ โสดาบัน หรือ พระ อนาคา พระ สกิทาคา นะ กระทั่ง พระ อรหันต์ นะ วิบาก มัน ก็ ตาม ได้ นะ",
+          "beats": [
+            {
+              "text": "แต่",
+              "at": 7.4,
+              "zh": "但是"
+            },
+            {
+              "text": "พระ",
+              "at": 7.74
+            },
+            {
+              "text": "โสดาบัน",
+              "at": 7.94,
+              "zh": "须陀洹"
+            },
+            {
+              "text": "หรือ",
+              "at": 8.76
+            },
+            {
+              "text": "พระ",
+              "at": 9.74
+            },
+            {
+              "text": "อนาคา",
+              "at": 9.94,
+              "zh": "阿那含"
+            },
+            {
+              "text": "พระ",
+              "at": 10.62
+            },
+            {
+              "text": "สกิทาคา",
+              "at": 10.94,
+              "zh": "斯陀含"
+            },
+            {
+              "text": "นะ",
+              "at": 13.0
+            },
+            {
+              "text": "กระทั่ง",
+              "at": 15.06,
+              "zh": "甚至"
+            },
+            {
+              "text": "พระ",
+              "at": 15.32
+            },
+            {
+              "text": "อรหันต์",
+              "at": 15.5,
+              "zh": "阿罗汉"
+            },
+            {
+              "text": "นะ",
+              "at": 16.62
+            },
+            {
+              "text": "วิบาก",
+              "at": 16.7,
+              "zh": "恶业"
+            },
+            {
+              "text": "มัน",
+              "at": 17.38
+            },
+            {
+              "text": "ก็",
+              "at": 17.56,
+              "zh": "也"
+            },
+            {
+              "text": "ตาม",
+              "at": 17.68,
+              "zh": "有可能"
+            },
+            {
+              "text": "ได้",
+              "at": 17.9,
+              "zh": "有可能"
+            },
+            {
+              "text": "นะ",
+              "at": 18.88
+            }
+          ],
+          "en": "But stream-enterers, once-returners, non-returners,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "但是",
+              "en": "but"
+            },
+            {
+              "n": 2,
+              "zh": "须陀洹",
+              "en": "stream-enterer"
+            },
+            {
+              "n": 1,
+              "zh": "或",
+              "en": "or"
+            },
+            {
+              "n": 2,
+              "zh": "阿那含",
+              "en": "non-returner"
+            },
+            {
+              "n": 2,
+              "zh": "斯陀含",
+              "en": "once-returner"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "甚至",
+              "en": "even"
+            },
+            {
+              "n": 2,
+              "zh": "阿罗汉",
+              "en": "arahant"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "恶业",
+              "en": "result of kamma"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "跟来",
+              "en": "follow"
+            },
+            {
+              "n": 1,
+              "zh": "能",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "甚至是阿罗汉，恶业也有可能会现前，",
+          "from": 14.29,
+          "to": 19.87,
+          "thai": "แต่ พระ โสดาบัน หรือ พระ อนาคา พระ สกิทาคา นะ กระทั่ง พระ อรหันต์ นะ วิบาก มัน ก็ ตาม ได้ นะ",
+          "beats": [
+            {
+              "text": "แต่",
+              "at": 7.4,
+              "zh": "但是"
+            },
+            {
+              "text": "พระ",
+              "at": 7.74
+            },
+            {
+              "text": "โสดาบัน",
+              "at": 7.94,
+              "zh": "须陀洹"
+            },
+            {
+              "text": "หรือ",
+              "at": 8.76
+            },
+            {
+              "text": "พระ",
+              "at": 9.74
+            },
+            {
+              "text": "อนาคา",
+              "at": 9.94,
+              "zh": "阿那含"
+            },
+            {
+              "text": "พระ",
+              "at": 10.62
+            },
+            {
+              "text": "สกิทาคา",
+              "at": 10.94,
+              "zh": "斯陀含"
+            },
+            {
+              "text": "นะ",
+              "at": 13.0
+            },
+            {
+              "text": "กระทั่ง",
+              "at": 15.06,
+              "zh": "甚至"
+            },
+            {
+              "text": "พระ",
+              "at": 15.32
+            },
+            {
+              "text": "อรหันต์",
+              "at": 15.5,
+              "zh": "阿罗汉"
+            },
+            {
+              "text": "นะ",
+              "at": 16.62
+            },
+            {
+              "text": "วิบาก",
+              "at": 16.7,
+              "zh": "恶业"
+            },
+            {
+              "text": "มัน",
+              "at": 17.38
+            },
+            {
+              "text": "ก็",
+              "at": 17.56,
+              "zh": "也"
+            },
+            {
+              "text": "ตาม",
+              "at": 17.68,
+              "zh": "有可能"
+            },
+            {
+              "text": "ได้",
+              "at": 17.9,
+              "zh": "有可能"
+            },
+            {
+              "text": "นะ",
+              "at": 18.88
+            }
+          ],
+          "en": "even arahants can still meet the results of past bad kamma.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "但是",
+              "en": "but"
+            },
+            {
+              "n": 2,
+              "zh": "须陀洹",
+              "en": "stream-enterer"
+            },
+            {
+              "n": 1,
+              "zh": "或",
+              "en": "or"
+            },
+            {
+              "n": 2,
+              "zh": "阿那含",
+              "en": "non-returner"
+            },
+            {
+              "n": 2,
+              "zh": "斯陀含",
+              "en": "once-returner"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "甚至",
+              "en": "even"
+            },
+            {
+              "n": 2,
+              "zh": "阿罗汉",
+              "en": "arahant"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "恶业",
+              "en": "result of kamma"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "跟来",
+              "en": "follow"
+            },
+            {
+              "n": 1,
+              "zh": "能",
+              "en": "can"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 22:34–22:54"
     }
   },
   "spans": [
@@ -109932,7 +111213,7 @@
       "roman": "thúk-khá-tì",
       "zh": "恶道",
       "en": "woeful realm",
-      "count": 5,
+      "count": 7,
       "examples": [
         {
           "clip": "73",
@@ -113446,7 +114727,7 @@
       "roman": "hâi-dâai",
       "zh": "为了得到",
       "en": "so as to get",
-      "count": 2,
+      "count": 4,
       "examples": [
         {
           "clip": "82",
@@ -113665,6 +114946,590 @@
         "zh": "到家了吗？",
         "en": "Have you got home yet?",
         "audio": "edbb514eb259"
+      }
+    },
+    {
+      "thai": "โสดา",
+      "roman": "sǒo-daa",
+      "zh": "须陀洹",
+      "en": "stream-entry",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 0
+        },
+        {
+          "clip": "83",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "โส",
+          "say": "โส",
+          "roman": "sǒo",
+          "initial": "ส",
+          "vowel": "โ◌",
+          "note": "โ 写在前面，却在 ส 后面读",
+          "sound": {
+            "initial": "s",
+            "vowel": "oo",
+            "final": "",
+            "tone": 5
+          },
+          "noteEn": "โ is written before ส but read after it",
+          "vowelKey": "oo"
+        },
+        {
+          "thai": "ดา",
+          "say": "ดา",
+          "roman": "daa",
+          "initial": "ด",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "หลวงพ่อ",
+            "roman": "lǔang-phâw",
+            "zh": "师父",
+            "say": true
+          },
+          {
+            "thai": "เล่า",
+            "roman": "lâo",
+            "zh": "讲",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "（引出内容）",
+            "say": true
+          },
+          {
+            "thai": "พระโสดา",
+            "roman": "phrá-sǒo-daa",
+            "zh": "须陀洹",
+            "say": true
+          }
+        ],
+        "zh": "师父讲了须陀洹的事",
+        "en": "The monk told a story about the stream-enterer.",
+        "audio": "248951adfee5"
+      }
+    },
+    {
+      "thai": "ปลอดภัย",
+      "roman": "plàwt-phai",
+      "zh": "安全",
+      "en": "safe",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 0
+        },
+        {
+          "clip": "83",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ปลอด",
+          "say": "ปลอด",
+          "roman": "plàwt",
+          "initial": "ปล",
+          "vowel": "◌อ",
+          "final": "ด",
+          "note": "ด作尾音读 t",
+          "sound": {
+            "initial": "pl",
+            "vowel": "aaw",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "ภัย",
+          "say": "ภัย",
+          "roman": "phai",
+          "initial": "ภ",
+          "vowel": "◌ั◌",
+          "final": "ย",
+          "note": "ัย读 ai，ย是尾音",
+          "sound": {
+            "initial": "ph",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ัย reads ai; ย is the final",
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เดินทาง",
+            "roman": "doen-thaang",
+            "zh": "路上",
+            "say": true
+          },
+          {
+            "thai": "ปลอดภัย",
+            "roman": "plàwt-phai",
+            "zh": "平安",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（叮嘱语气）",
+            "say": true
+          }
+        ],
+        "zh": "路上平安啊",
+        "en": "Have a safe trip.",
+        "audio": "3e2baf867380"
+      }
+    },
+    {
+      "thai": "พระโสดาบัน",
+      "roman": "phrá-sǒo-daa-ban",
+      "zh": "须陀洹",
+      "en": "stream-enterer",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 2
+        },
+        {
+          "clip": "83",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "พระ",
+          "say": "พระ",
+          "roman": "phrá",
+          "initial": "พร",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "phr",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "โส",
+          "say": "โส",
+          "roman": "sǒo",
+          "initial": "ส",
+          "vowel": "โ◌",
+          "note": "โ写在前面，在后面读",
+          "sound": {
+            "initial": "s",
+            "vowel": "oo",
+            "final": "",
+            "tone": 5
+          },
+          "noteEn": "โ is written before but read after",
+          "vowelKey": "oo"
+        },
+        {
+          "thai": "ดา",
+          "say": "ดา",
+          "roman": "daa",
+          "initial": "ด",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "บัน",
+          "say": "บัน",
+          "roman": "ban",
+          "initial": "บ",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "sound": {
+            "initial": "b",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听法",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "关于",
+            "say": true
+          },
+          {
+            "thai": "พระโสดาบัน",
+            "roman": "phrá-sǒo-daa-ban",
+            "zh": "须陀洹",
+            "say": true
+          }
+        ],
+        "zh": "今天听法，讲的是须陀洹。",
+        "en": "Today I listened to a Dhamma talk about the stream-enterer.",
+        "audio": "ca674e2abf11"
+      }
+    },
+    {
+      "thai": "พระอนาคา",
+      "roman": "phrá-à-naa-khaa",
+      "zh": "阿那含",
+      "en": "non-returner",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 2
+        },
+        {
+          "clip": "83",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "พระ",
+          "say": "พระ",
+          "roman": "phrá",
+          "initial": "พร",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "phr",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "อ",
+          "say": "อะ",
+          "roman": "à",
+          "initial": "อ",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "นา",
+          "say": "นา",
+          "roman": "naa",
+          "initial": "น",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "n",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "คา",
+          "say": "คา",
+          "roman": "khaa",
+          "initial": "ค",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "kh",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听法",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "讲的是",
+            "say": true
+          },
+          {
+            "thai": "พระอนาคามี",
+            "roman": "phrá-à-naa-khaa-mii",
+            "zh": "阿那含",
+            "say": true
+          }
+        ],
+        "zh": "今天听法，讲的是阿那含。",
+        "en": "Today's Dhamma talk is about the Anagami.",
+        "audio": "e5957b4a133d"
+      }
+    },
+    {
+      "thai": "พระสกิทาคา",
+      "roman": "phrá-sà-kìt-thaa-khaa",
+      "zh": "斯陀含",
+      "en": "once-returner",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 2
+        },
+        {
+          "clip": "83",
+          "line": 3
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听法",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "讲的是",
+            "say": true
+          },
+          {
+            "thai": "พระสกิทาคามี",
+            "roman": "phrá-sà-kìt-thaa-khaa-mii",
+            "zh": "斯陀含",
+            "say": true
+          }
+        ],
+        "zh": "明天听法，讲的是斯陀含。",
+        "en": "Tomorrow's Dhamma talk is about the Sakadagami.",
+        "audio": "e7c588f59d71"
+      }
+    },
+    {
+      "thai": "กระทั่ง",
+      "roman": "krà-thâng",
+      "zh": "甚至",
+      "en": "even",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 2
+        },
+        {
+          "clip": "83",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "กระ",
+          "say": "กระ",
+          "roman": "krà",
+          "initial": "กร",
+          "vowel": "◌ะ",
+          "sound": {
+            "initial": "kr",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ทั่ง",
+          "say": "ทั่ง",
+          "roman": "thâng",
+          "initial": "ท",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "mark": "่",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 3
+          },
+          "vowelKey": "a"
+        }
+      ]
+    },
+    {
+      "thai": "วิบาก",
+      "roman": "wí-bàak",
+      "zh": "恶业",
+      "en": "result of kamma",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 2
+        },
+        {
+          "clip": "83",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "วิ",
+          "say": "วิ",
+          "roman": "wí",
+          "initial": "ว",
+          "vowel": "◌ิ",
+          "sound": {
+            "initial": "w",
+            "vowel": "i",
+            "final": "",
+            "tone": 4
+          },
+          "vowelKey": "i"
+        },
+        {
+          "thai": "บาก",
+          "say": "บาก",
+          "roman": "bàak",
+          "initial": "บ",
+          "vowel": "◌า",
+          "final": "ก",
+          "sound": {
+            "initial": "b",
+            "vowel": "aa",
+            "final": "k",
+            "tone": 2
+          },
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "ตาม",
+      "roman": "taam",
+      "zh": "跟来",
+      "en": "follow",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "83",
+          "line": 2
+        },
+        {
+          "clip": "83",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ตาม",
+          "say": "ตาม",
+          "roman": "taam",
+          "initial": "ต",
+          "vowel": "◌า",
+          "final": "ม",
+          "sound": {
+            "initial": "t",
+            "vowel": "aa",
+            "final": "m",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขอ",
+            "roman": "khǎw",
+            "zh": "让我",
+            "say": true
+          },
+          {
+            "thai": "ตามไป",
+            "roman": "taam-pai",
+            "zh": "跟去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ด้วย",
+            "roman": "dûai",
+            "zh": "（也一起）",
+            "say": true
+          }
+        ],
+        "zh": "让我也跟去寺里吧。",
+        "en": "Let me come along to the temple too.",
+        "audio": "0fc805b0a0fb"
       }
     }
   ],
@@ -113918,12 +115783,24 @@
       137736
     ],
     [
+      "原话/083.mp3",
+      173864
+    ],
+    [
       "读音/กฎ.mp3",
       1292
     ],
     [
+      "读音/กฎจราจร.mp3",
+      5420
+    ],
+    [
       "读音/กรรม.mp3",
       2540
+    ],
+    [
+      "读音/กระทั่ง.mp3",
+      2252
     ],
     [
       "读音/กราบ.mp3",
@@ -114590,6 +116467,10 @@
       4556
     ],
     [
+      "读音/ฆ่า.mp3",
+      2924
+    ],
+    [
       "读音/งง.mp3",
       2732
     ],
@@ -114946,6 +116827,10 @@
       4748
     ],
     [
+      "读音/ตก นรก.mp3",
+      3308
+    ],
+    [
       "读音/ตก.mp3",
       1292
     ],
@@ -115083,6 +116968,10 @@
     ],
     [
       "读音/ตามทัน.mp3",
+      3980
+    ],
+    [
+      "读音/ตามไป.mp3",
       3980
     ],
     [
@@ -115322,8 +117211,16 @@
       5324
     ],
     [
+      "读音/ทำ บาป.mp3",
+      3404
+    ],
+    [
       "读音/ทำ บุญ.mp3",
       3692
+    ],
+    [
+      "读音/ทำ ผิด.mp3",
+      2540
     ],
     [
       "读音/ทำ ร้าย.mp3",
@@ -115362,8 +117259,16 @@
       3980
     ],
     [
+      "读音/ทำบาป.mp3",
+      3404
+    ],
+    [
       "读音/ทำบุญ.mp3",
       3692
+    ],
+    [
+      "读音/ทำผิด.mp3",
+      2540
     ],
     [
       "读音/ทำร้าย.mp3",
@@ -115830,6 +117735,10 @@
       4076
     ],
     [
+      "读音/ปลา.mp3",
+      2924
+    ],
+    [
       "读音/ปลูก.mp3",
       2060
     ],
@@ -116022,8 +117931,28 @@
       5036
     ],
     [
+      "读音/พระสกิทาคา.mp3",
+      7532
+    ],
+    [
+      "读音/พระสกิทาคามี.mp3",
+      7148
+    ],
+    [
+      "读音/พระอนาคา.mp3",
+      4844
+    ],
+    [
+      "读音/พระอนาคามี.mp3",
+      6380
+    ],
+    [
       "读音/พระอรหันต์.mp3",
       5612
+    ],
+    [
+      "读音/พระโสดา.mp3",
+      4940
     ],
     [
       "读音/พระโสดาบัน.mp3",
@@ -116770,6 +118699,10 @@
       3308
     ],
     [
+      "读音/สกิทาคา.mp3",
+      5804
+    ],
+    [
       "读音/สงบ.mp3",
       2348
     ],
@@ -117318,6 +119251,10 @@
       5804
     ],
     [
+      "读音/อนาคา.mp3",
+      3116
+    ],
+    [
       "读音/อบาย ภูมิ.mp3",
       4556
     ],
@@ -117400,6 +119337,10 @@
     [
       "读音/อย่างเนี้ย.mp3",
       4076
+    ],
+    [
+      "读音/อรหันต์.mp3",
+      3980
     ],
     [
       "读音/อร่อย.mp3",
@@ -118648,6 +120589,14 @@
     [
       "读音/โลภะ.mp3",
       3308
+    ],
+    [
+      "读音/โสดา.mp3",
+      4172
+    ],
+    [
+      "读音/โสดาบัน.mp3",
+      3596
     ],
     [
       "读音/โอกาส.mp3",
@@ -119982,6 +121931,10 @@
       2252
     ],
     [
+      "读音/意思中文/ตก นรก.mp3",
+      5276
+    ],
+    [
       "读音/意思中文/ตัว อื่น.mp3",
       3404
     ],
@@ -120094,8 +122047,16 @@
       3980
     ],
     [
+      "读音/意思中文/ทำ บาป.mp3",
+      3404
+    ],
+    [
       "读音/意思中文/ทำ บุญ.mp3",
       5132
+    ],
+    [
+      "读音/意思中文/ทำ ผิด.mp3",
+      4700
     ],
     [
       "读音/意思中文/ทำ ร้าย.mp3",
@@ -120598,6 +122559,10 @@
       2396
     ],
     [
+      "读音/意思中文/สกิทาคา.mp3",
+      5420
+    ],
+    [
       "读音/意思中文/สงบ.mp3",
       8300
     ],
@@ -120800,6 +122765,10 @@
     [
       "读音/意思中文/อนันตริยกรรม.mp3",
       5708
+    ],
+    [
+      "读音/意思中文/อนาคา.mp3",
+      4556
     ],
     [
       "读音/意思中文/อบาย ภูมิ.mp3",
@@ -121296,6 +123265,10 @@
     [
       "读音/意思中文/โลภะ.mp3",
       2396
+    ],
+    [
+      "读音/意思中文/โสดาบัน.mp3",
+      5420
     ],
     [
       "读音/意思中文/โอกาส.mp3",
@@ -122342,6 +124315,10 @@
       4700
     ],
     [
+      "读音/意思英文/สกิทาคา.mp3",
+      5420
+    ],
+    [
       "读音/意思英文/สงบ.mp3",
       2828
     ],
@@ -122544,6 +124521,10 @@
     [
       "读音/意思英文/อนันตริยกรรม.mp3",
       7724
+    ],
+    [
+      "读音/意思英文/อนาคา.mp3",
+      5276
     ],
     [
       "读音/意思英文/อบาย ภูมิ.mp3",
@@ -123042,6 +125023,10 @@
       3116
     ],
     [
+      "读音/意思英文/โสดาบัน.mp3",
+      5276
+    ],
+    [
       "读音/意思英文/โอกาส.mp3",
       3548
     ],
@@ -123140,6 +125125,10 @@
     [
       "读音/拆读/กรรม.mp3",
       2540
+    ],
+    [
+      "读音/拆读/กระ.mp3",
+      1868
     ],
     [
       "读音/拆读/กลัว.mp3",
@@ -123300,6 +125289,10 @@
     [
       "读音/拆读/คัญ.mp3",
       2636
+    ],
+    [
+      "读音/拆读/คา.mp3",
+      2828
     ],
     [
       "读音/拆读/คำ.mp3",
@@ -123550,6 +125543,10 @@
       2828
     ],
     [
+      "读音/拆读/ตก.mp3",
+      1292
+    ],
+    [
       "读音/拆读/ตอน.mp3",
       2732
     ],
@@ -123568,6 +125565,10 @@
     [
       "读音/拆读/ตา.mp3",
       2828
+    ],
+    [
+      "读音/拆读/ตาม.mp3",
+      2732
     ],
     [
       "读音/拆读/ตาย.mp3",
@@ -123631,6 +125632,10 @@
     ],
     [
       "读音/拆读/ทัน.mp3",
+      2636
+    ],
+    [
+      "读音/拆读/ทั่ง.mp3",
       2636
     ],
     [
@@ -123810,6 +125815,10 @@
       1580
     ],
     [
+      "读音/拆读/บัน.mp3",
+      2828
+    ],
+    [
       "读音/拆读/บา.mp3",
       3020
     ],
@@ -123828,6 +125837,10 @@
     [
       "读音/拆读/บาน.mp3",
       3212
+    ],
+    [
+      "读音/拆读/บาป.mp3",
+      2540
     ],
     [
       "读音/拆读/บาย.mp3",
@@ -123852,6 +125865,10 @@
     [
       "读音/拆读/บ้าน.mp3",
       3212
+    ],
+    [
+      "读音/拆读/ปลอด.mp3",
+      2348
     ],
     [
       "读音/拆读/ปะ.mp3",
@@ -123992,6 +126009,10 @@
     [
       "读音/拆读/ภะ.mp3",
       2060
+    ],
+    [
+      "读音/拆读/ภัย.mp3",
+      2636
     ],
     [
       "读音/拆读/ภา.mp3",
@@ -125050,6 +127071,10 @@
       2444
     ],
     [
+      "读音/拆读/โส.mp3",
+      3116
+    ],
+    [
       "读音/拆读/โห.mp3",
       2828
     ],
@@ -125314,6 +127339,10 @@
       7820
     ],
     [
+      "读音/日常/0fc805b0a0fb.mp3",
+      6476
+    ],
+    [
       "读音/日常/0fd63233fbb2.mp3",
       5420
     ],
@@ -125536,6 +127565,10 @@
     [
       "读音/日常/244e2f1e746b.mp3",
       7724
+    ],
+    [
+      "读音/日常/248951adfee5.mp3",
+      9260
     ],
     [
       "读音/日常/24a89e6b7dee.mp3",
@@ -126750,6 +128783,10 @@
       6956
     ],
     [
+      "读音/日常/90dfa6c288b9.mp3",
+      7820
+    ],
+    [
       "读音/日常/912f2337ce41.mp3",
       7628
     ],
@@ -127314,6 +129351,10 @@
       4652
     ],
     [
+      "读音/日常/c35cabecac7e.mp3",
+      7916
+    ],
+    [
       "读音/日常/c45426fbef2e.mp3",
       5036
     ],
@@ -127376,6 +129417,10 @@
     [
       "读音/日常/ca38e5424ae6.mp3",
       6572
+    ],
+    [
+      "读音/日常/ca674e2abf11.mp3",
+      9932
     ],
     [
       "读音/日常/cab643d8f876.mp3",
@@ -127662,6 +129707,10 @@
       8108
     ],
     [
+      "读音/日常/e5957b4a133d.mp3",
+      10892
+    ],
+    [
       "读音/日常/e6319ae65355.mp3",
       9836
     ],
@@ -127684,6 +129733,10 @@
     [
       "读音/日常/e760b326123d.mp3",
       5996
+    ],
+    [
+      "读音/日常/e7c588f59d71.mp3",
+      11852
     ],
     [
       "读音/日常/e85c8519ecd0.mp3",
@@ -127744,6 +129797,10 @@
     [
       "读音/日常/ecaef5052969.mp3",
       5228
+    ],
+    [
+      "读音/日常/ed62193a7224.mp3",
+      10892
     ],
     [
       "读音/日常/ed672e02713f.mp3",
