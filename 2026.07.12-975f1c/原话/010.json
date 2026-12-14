@@ -107,7 +107,7 @@
           "zh": "对"
         }
       ],
-      "en": "Knowing it but not doing it won't get you far."
+      "en": "If you know it but don't actually do it, you won't gain much."
     },
     {
       "text": "所以，第一点是必须要知道修行的方法，",
@@ -211,7 +211,7 @@
           "zh": "对"
         }
       ],
-      "en": "So first, you must know how to practice,"
+      "en": "So the first point is to know the method of practice,"
     },
     {
       "text": "然后修对",
@@ -321,7 +321,7 @@
       "text": "知道了正确的方法，修对了，然后多多地去修，",
       "from": 15.69,
       "to": 21.29,
-      "thai": "รู้ วิธี ทำ ให้ ถูก แล้ว ก็ ทำ ไม่ใช่ ว่า นั่ง สมาธิ เยอะ ๆ เดิน จงกรม เยอะ ๆ แล้ว จะ ดี เสมอ ไป นะ",
+      "thai": "รู้ วิธี ทำ ให้ ถูก แล้ว ก็ ทำ ให้ มาก ไม่ใช่ ว่า นั่ง สมาธิ เยอะ ๆ เดิน จงกรม เยอะ ๆ แล้ว จะ ดี เสมอ ไป นะ",
       "beats": [
         {
           "text": "รู้",
@@ -362,9 +362,18 @@
           "zh": "修"
         },
         {
+          "text": "ให้",
+          "at": 17.63
+        },
+        {
+          "text": "มาก",
+          "at": 17.85,
+          "zh": "多多"
+        },
+        {
           "text": "ไม่ใช่",
           "at": 22.37,
-          "zh": "不是"
+          "zh": "而不是"
         },
         {
           "text": "ว่า",
@@ -383,12 +392,11 @@
         {
           "text": "เยอะ",
           "at": 23.79,
-          "zh": "多"
+          "zh": "多多"
         },
         {
           "text": "ๆ",
-          "at": 24.07,
-          "zh": "多"
+          "at": 24.07
         },
         {
           "text": "เดิน",
@@ -403,12 +411,11 @@
         {
           "text": "เยอะ",
           "at": 25.13,
-          "zh": "多"
+          "zh": "多多"
         },
         {
           "text": "ๆ",
-          "at": 25.39,
-          "zh": "多"
+          "at": 25.39
         },
         {
           "text": "แล้ว",
@@ -438,13 +445,13 @@
           "at": 26.63
         }
       ],
-      "en": "Know the right way, do it right, then practise a lot —"
+      "en": "Once you know how to do it right, then do it a lot."
     },
     {
       "text": "而不是多多地去打坐、多多地去经行就都会很好",
       "from": 21.29,
       "to": 26.89,
-      "thai": "รู้ วิธี ทำ ให้ ถูก แล้ว ก็ ทำ ไม่ใช่ ว่า นั่ง สมาธิ เยอะ ๆ เดิน จงกรม เยอะ ๆ แล้ว จะ ดี เสมอ ไป นะ",
+      "thai": "รู้ วิธี ทำ ให้ ถูก แล้ว ก็ ทำ ให้ มาก ไม่ใช่ ว่า นั่ง สมาธิ เยอะ ๆ เดิน จงกรม เยอะ ๆ แล้ว จะ ดี เสมอ ไป นะ",
       "beats": [
         {
           "text": "รู้",
@@ -485,9 +492,18 @@
           "zh": "修"
         },
         {
+          "text": "ให้",
+          "at": 17.63
+        },
+        {
+          "text": "มาก",
+          "at": 17.85,
+          "zh": "多多"
+        },
+        {
           "text": "ไม่ใช่",
           "at": 22.37,
-          "zh": "不是"
+          "zh": "而不是"
         },
         {
           "text": "ว่า",
@@ -506,12 +522,11 @@
         {
           "text": "เยอะ",
           "at": 23.79,
-          "zh": "多"
+          "zh": "多多"
         },
         {
           "text": "ๆ",
-          "at": 24.07,
-          "zh": "多"
+          "at": 24.07
         },
         {
           "text": "เดิน",
@@ -526,12 +541,11 @@
         {
           "text": "เยอะ",
           "at": 25.13,
-          "zh": "多"
+          "zh": "多多"
         },
         {
           "text": "ๆ",
-          "at": 25.39,
-          "zh": "多"
+          "at": 25.39
         },
         {
           "text": "แล้ว",
@@ -561,7 +575,7 @@
           "at": 26.63
         }
       ],
-      "en": "It's not that meditating a lot and walking meditation a lot will always be good."
+      "en": "It's not that if you meditate a lot and do a lot of walking meditation, it will always be good."
     }
   ],
   "splitChecked": true
