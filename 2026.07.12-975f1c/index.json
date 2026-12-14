@@ -2748,7 +2748,7 @@
           },
           {
             "thai": "พ้น",
-            "roman": "phón",
+            "roman": "phóon",
             "zh": "脱离",
             "say": true
           },
@@ -6660,7 +6660,7 @@
           },
           {
             "thai": "กัน",
-            "roman": "gan",
+            "roman": "kan",
             "zh": "（一起，邀请）",
             "say": true
           }
@@ -7110,6 +7110,10 @@
       "examples": [
         {
           "clip": "50",
+          "line": 0
+        },
+        {
+          "clip": "85",
           "line": 0
         }
       ],
@@ -14359,6 +14363,10 @@
         {
           "clip": "73",
           "line": 1
+        },
+        {
+          "clip": "85",
+          "line": 4
         }
       ],
       "kind": "原话词",
@@ -17074,6 +17082,639 @@
             }
           ]
         }
+      }
+    },
+    {
+      "thai": "ทำ ผิด",
+      "roman": "tham phìt",
+      "zh": "犯过错",
+      "en": "make mistakes",
+      "title": "佛陀也曾堕过地狱",
+      "no": 84,
+      "titleEn": "The Buddha Also Made Mistakes and Fell into Hell Before Rising Above",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "84",
+          "line": 2
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "做错事，犯了过错。“ทำ”是做，“ผิด”是错、不对，合起来指做了不应该做的事，或做错了。范围比较宽，可以只是一般的过错，不一定是很重的恶业。",
+        "compare": [
+          {
+            "thai": "ทำ บาป",
+            "roman": "tham bàap",
+            "zh": "造恶",
+            "diff": "ทำ บาป专指造下会带来恶果的恶业；ทำ ผิด只是做错，范围更宽、语气更轻。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "犯过错",
+            "use": "做了不对的事、犯错，如 ทำผิดศีล"
+          },
+          {
+            "zh": "做错",
+            "use": "把事情做得不正确、出差错，如 ทำผิดวิธี"
+          }
+        ],
+        "en": {
+          "meaning": "To do wrong or make a mistake. ทำ means 'to do' and ผิด means 'wrong', so it refers to doing something that should not be done or doing it incorrectly. It is a broad, fairly mild expression and does not have to mean serious unwholesome kamma.",
+          "senses": [
+            {
+              "en": "do wrong",
+              "use": "Doing something improper or making a fault, as in ทำผิดศีล."
+            },
+            {
+              "en": "do incorrectly",
+              "use": "Doing a task the wrong way or making an error, as in ทำผิดวิธี."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ทำ บาป",
+              "en": "do evil",
+              "diff": "ทำบาป means specifically creating unwholesome kamma that brings bad results, while ทำผิด is broader and milder, just doing wrong."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ทำ",
+          "say": "ทำ",
+          "roman": "tham",
+          "initial": "ท",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "ำ reads am",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "ผิด",
+          "say": "ผิด",
+          "roman": "phìt",
+          "initial": "ผ",
+          "vowel": "◌ิ",
+          "final": "ด",
+          "note": "ด 作尾音读 t",
+          "sound": {
+            "initial": "ph",
+            "vowel": "i",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ด as a final reads t",
+          "vowelKey": "i"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เขา",
+            "roman": "khǎo",
+            "zh": "他",
+            "say": true
+          },
+          {
+            "thai": "ทำผิด",
+            "roman": "tham phìt",
+            "zh": "违反",
+            "say": true
+          },
+          {
+            "thai": "กฎจราจร",
+            "roman": "kòt-jà-raa-jawn",
+            "zh": "交通规则",
+            "say": true
+          }
+        ],
+        "zh": "他违反交通规则了",
+        "en": "He broke a traffic rule.",
+        "audio": "90dfa6c288b9"
+      }
+    },
+    {
+      "thai": "ทำ บาป",
+      "roman": "tham bàap",
+      "zh": "造恶",
+      "en": "do bad deeds",
+      "title": "佛陀也曾堕过地狱",
+      "no": 84,
+      "titleEn": "The Buddha Also Made Mistakes and Fell into Hell Before Rising Above",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "84",
+          "line": 2
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "pāpa",
+        "meaning": "造恶，做了会带来苦果的不善之事，如杀生、偷盗、说谎等。“ทำ”是做，“บาป”是恶业、罪恶。",
+        "compare": [
+          {
+            "thai": "ทำ ผิด",
+            "roman": "tham phìt",
+            "zh": "犯过错",
+            "diff": "ทำ ผิด是一般的做错事；ทำ บาป强调造下的是不善业，会有果报。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "造恶",
+            "use": "造作恶业、做坏事，会带来不好的果报"
+          }
+        ],
+        "en": {
+          "meaning": "To do evil: to commit unwholesome actions that bring painful results, such as killing, stealing or lying. ทำ means 'to do' and บาป means 'evil, unwholesome kamma'.",
+          "senses": [
+            {
+              "en": "do evil",
+              "use": "Committing unwholesome deeds that lead to bad results."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ทำ ผิด",
+              "en": "do wrong",
+              "diff": "ทำผิด is simply doing something wrong, while ทำบาป stresses that the act is unwholesome kamma with consequences."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ทำ",
+          "say": "ทำ",
+          "roman": "tham",
+          "initial": "ท",
+          "vowel": "◌ำ",
+          "note": "ำ 读 am",
+          "sound": {
+            "initial": "th",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "ำ reads am",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "บาป",
+          "say": "บาป",
+          "roman": "bàap",
+          "initial": "บ",
+          "vowel": "◌า",
+          "final": "ป",
+          "note": "ป 作尾音读 p",
+          "sound": {
+            "initial": "b",
+            "vowel": "aa",
+            "final": "p",
+            "tone": 2
+          },
+          "noteEn": "ป as a final reads p",
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ยาย",
+            "roman": "yaai",
+            "zh": "外婆",
+            "say": true
+          },
+          {
+            "thai": "ไม่",
+            "roman": "mâi",
+            "zh": "不",
+            "say": true
+          },
+          {
+            "thai": "ฆ่า",
+            "roman": "khâa",
+            "zh": "杀",
+            "say": true
+          },
+          {
+            "thai": "ปลา",
+            "roman": "plaa",
+            "zh": "鱼",
+            "say": true
+          },
+          {
+            "thai": "กลัว",
+            "roman": "klua",
+            "zh": "怕",
+            "say": true
+          },
+          {
+            "thai": "ทำบาป",
+            "roman": "tham bàap",
+            "zh": "造业",
+            "say": true
+          }
+        ],
+        "zh": "外婆不杀鱼，怕造业",
+        "en": "Grandma doesn't kill fish; she's afraid of making bad karma.",
+        "audio": "c35cabecac7e"
+      }
+    },
+    {
+      "thai": "ตก นรก",
+      "roman": "tòk ná-rók",
+      "zh": "堕过地狱",
+      "en": "fall into hell",
+      "title": "佛陀也曾堕过地狱",
+      "no": 84,
+      "titleEn": "The Buddha Also Made Mistakes and Fell into Hell Before Rising Above",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "84",
+          "line": 4
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "niraya",
+        "meaning": "堕入地狱，指造了重的恶业之后，死后到地狱受苦。“ตก”是掉落、堕，“นรก”是地狱，合起来就是掉进地狱。",
+        "compare": [
+          {
+            "thai": "เกิด",
+            "roman": "kòet",
+            "zh": "出生、投生",
+            "diff": "เกิด只是出生、投生，哪一道都可以；ตก นรก专指堕到地狱道。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "堕地狱",
+            "use": "因恶业而投生到地狱受苦"
+          },
+          {
+            "zh": "受大苦",
+            "use": "比喻陷入极大的痛苦或糟糕处境"
+          }
+        ],
+        "en": {
+          "meaning": "To fall into hell: after doing heavy unwholesome kamma, to be reborn in hell and suffer there. ตก means 'to fall' and นรก means 'hell', so together they mean falling into hell. It can also be used figuratively for being in terrible suffering or a dreadful situation.",
+          "senses": [
+            {
+              "en": "fall into hell",
+              "use": "Being reborn in the hell realm because of unwholesome kamma."
+            },
+            {
+              "en": "suffer terribly",
+              "use": "Figuratively, being in great suffering or a very bad situation."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "เกิด",
+              "en": "to be born",
+              "diff": "เกิด just means being born or reborn in any realm, while ตกนรก refers specifically to falling into the hell realm."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ตก",
+          "say": "ตก",
+          "roman": "tòk",
+          "initial": "ต",
+          "final": "ก",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "t",
+            "vowel": "o",
+            "final": "k",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "น",
+          "say": "นะ",
+          "roman": "ná",
+          "initial": "น",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "n",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "รก",
+          "say": "รก",
+          "roman": "rók",
+          "initial": "ร",
+          "final": "ก",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "r",
+            "vowel": "o",
+            "final": "k",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        }
+      ]
+    },
+    {
+      "thai": "ตาม มา",
+      "roman": "taam-maa",
+      "zh": "追随",
+      "en": "follow",
+      "title": "业能伤身不伤心",
+      "no": 85,
+      "titleEn": "Kamma Can Hurt the Body, Not the Mind That Has Gone Beyond",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "85",
+          "line": 0
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ตาม",
+          "say": "ตาม",
+          "roman": "taam",
+          "initial": "ต",
+          "vowel": "◌า",
+          "final": "ม",
+          "sound": {
+            "initial": "t",
+            "vowel": "aa",
+            "final": "m",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        },
+        {
+          "thai": "มา",
+          "say": "มา",
+          "roman": "maa",
+          "initial": "ม",
+          "vowel": "◌า",
+          "sound": {
+            "initial": "m",
+            "vowel": "aa",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ตามมา",
+            "roman": "taam-maa",
+            "zh": "跟来",
+            "say": true
+          },
+          {
+            "thai": "ทางนี้",
+            "roman": "thaang-níi",
+            "zh": "这边",
+            "say": true
+          },
+          {
+            "thai": "ค่ะ",
+            "roman": "khâ",
+            "zh": "（客气语气，女生用）",
+            "say": true
+          }
+        ],
+        "zh": "请跟我来这边。",
+        "en": "Please follow me this way.",
+        "audio": "01a8156e947d"
+      }
+    },
+    {
+      "thai": "ไป",
+      "roman": "pai",
+      "zh": "彻底",
+      "en": "completely",
+      "title": "业能伤身不伤心",
+      "no": 85,
+      "titleEn": "Kamma Can Hurt the Body, Not the Mind That Has Gone Beyond",
+      "count": 168,
+      "examples": [
+        {
+          "clip": "85",
+          "line": 2
+        }
+      ],
+      "kind": "原话词",
+      "detail": {
+        "meaning": "去",
+        "senses": [
+          {
+            "zh": "去",
+            "use": "表示离开说话者往别处移动，如 ไปวัด"
+          },
+          {
+            "zh": "下去",
+            "use": "放在动词后表示动作持续进行，如 รู้สึกไปเรื่อยๆ"
+          }
+        ],
+        "en": {
+          "meaning": "A verb meaning to go, moving away from the speaker. After another verb, it shows the action keeps going on, as in 'รู้สึกไปเรื่อยๆ' (keep being aware on and on).",
+          "senses": [
+            {
+              "en": "keep on",
+              "use": "After a verb, shows the action continues, as in 'รู้สึกไปเรื่อยๆ' (keep feeling on and on)."
+            },
+            {
+              "en": "go",
+              "use": "Moves away from the speaker to another place, as in 'ไปวัด' (go to the temple)."
+            }
+          ],
+          "compare": []
+        }
+      },
+      "parts": [
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在辅音后读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺庙",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "一起",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
+            "say": true
+          }
+        ],
+        "zh": "一起去寺里吗？",
+        "en": "Shall we go to the temple together?",
+        "audio": "e8bf6e240579"
+      }
+    },
+    {
+      "thai": "พ้น",
+      "roman": "phóon",
+      "zh": "超越",
+      "en": "go beyond",
+      "title": "业能伤身不伤心",
+      "no": 85,
+      "titleEn": "Kamma Can Hurt the Body, Not the Mind That Has Gone Beyond",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "85",
+          "line": 2
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "脱离、越过、摆脱，指从某个范围、束缚或境况里出来，不再受它影响。后面常接 จาก（从），如“พ้นจากกาม”是摆脱欲望；也可单独用，如“พ้นโลก”是超出世间。",
+        "compare": [
+          {
+            "thai": "หลุด",
+            "roman": "lùt",
+            "zh": "脱落、挣脱",
+            "diff": "หลุด 是从抓着、束缚中松脱掉出来，多指具体的东西；พ้น 是越过、脱离某个范围或境况，也可用于抽象的事。",
+            "say": true
+          },
+          {
+            "thai": "ผ่าน",
+            "roman": "phàan",
+            "zh": "经过、通过",
+            "diff": "ผ่าน 是走过、经过某处或某阶段，不一定脱离；พ้น 强调已经出了那个范围，不再在里面。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "超越",
+            "use": "指心超出、脱离世间或烦恼束缚，如 พ้นโลก、พ้นทุกข์"
+          },
+          {
+            "zh": "摆脱",
+            "use": "指脱离某种东西或状态，如 พ้นจากกาม"
+          },
+          {
+            "zh": "过去",
+            "use": "指期限、时间、范围已经过了，如 พ้นกำหนด"
+          }
+        ],
+        "en": {
+          "meaning": "พ้น means to get out of, get past, or be free from some range, bond, or condition so that it no longer affects you. It is often followed by จาก (from), as in พ้นจากกาม (free from sensual desire), but it can also stand alone, as in พ้นโลก (go beyond the world). It can also mean that a time limit or boundary has already passed.",
+          "senses": [
+            {
+              "en": "go beyond",
+              "use": "Describes the mind passing beyond the world, suffering, or defilements, as in พ้นโลก or พ้นทุกข์."
+            },
+            {
+              "en": "be free of",
+              "use": "Means getting free from something that held or bound you, usually with จาก, as in พ้นจากกาม."
+            },
+            {
+              "en": "pass (a limit)",
+              "use": "Means a deadline, period, or range has already been passed, as in พ้นกำหนด."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "หลุด",
+              "en": "slip free, come loose",
+              "diff": "หลุด is coming loose from something gripping or binding, usually a concrete thing, while พ้น is getting past or out of a range or condition and also works for abstract things."
+            },
+            {
+              "thai": "ผ่าน",
+              "en": "pass through, go by",
+              "diff": "ผ่าน is passing through a place or stage without necessarily leaving it behind for good, while พ้น stresses that you are already outside it and no longer in it."
+            }
+          ]
+        }
+      },
+      "daily": {
+        "cells": [
+          {
+            "thai": "พ้น",
+            "roman": "phóon",
+            "zh": "过了",
+            "say": true
+          },
+          {
+            "thai": "สี่แยก",
+            "roman": "sìi-yâek",
+            "zh": "路口",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "之后",
+            "say": true
+          },
+          {
+            "thai": "เลี้ยวซ้าย",
+            "roman": "líao-sáai",
+            "zh": "左转",
+            "say": true
+          }
+        ],
+        "zh": "过了路口就左转。",
+        "en": "Once you're past the intersection, turn left.",
+        "audio": "5a5a4ce3ddc4"
       }
     },
     {
@@ -20280,346 +20921,6 @@
         "en": "Before bed, Mom tells a story about a wolf.",
         "audio": "3e0c9ba69c9b"
       }
-    },
-    {
-      "thai": "ทำ ผิด",
-      "roman": "tham phìt",
-      "zh": "犯过错",
-      "en": "",
-      "title": "其他",
-      "titleEn": "Other",
-      "count": 2,
-      "examples": [],
-      "kind": "常用词",
-      "detail": {
-        "meaning": "做错事，犯了过错。“ทำ”是做，“ผิด”是错、不对，合起来指做了不应该做的事，或做错了。范围比较宽，可以只是一般的过错，不一定是很重的恶业。",
-        "compare": [
-          {
-            "thai": "ทำ บาป",
-            "roman": "tham bàap",
-            "zh": "造恶",
-            "diff": "ทำ บาป专指造下会带来恶果的恶业；ทำ ผิด只是做错，范围更宽、语气更轻。",
-            "say": true
-          }
-        ],
-        "senses": [
-          {
-            "zh": "犯过错",
-            "use": "做了不对的事、犯错，如 ทำผิดศีล"
-          },
-          {
-            "zh": "做错",
-            "use": "把事情做得不正确、出差错，如 ทำผิดวิธี"
-          }
-        ],
-        "en": {
-          "meaning": "To do wrong or make a mistake. ทำ means 'to do' and ผิด means 'wrong', so it refers to doing something that should not be done or doing it incorrectly. It is a broad, fairly mild expression and does not have to mean serious unwholesome kamma.",
-          "senses": [
-            {
-              "en": "do wrong",
-              "use": "Doing something improper or making a fault, as in ทำผิดศีล."
-            },
-            {
-              "en": "do incorrectly",
-              "use": "Doing a task the wrong way or making an error, as in ทำผิดวิธี."
-            }
-          ],
-          "compare": [
-            {
-              "thai": "ทำ บาป",
-              "en": "do evil",
-              "diff": "ทำบาป means specifically creating unwholesome kamma that brings bad results, while ทำผิด is broader and milder, just doing wrong."
-            }
-          ]
-        }
-      },
-      "parts": [
-        {
-          "thai": "ทำ",
-          "say": "ทำ",
-          "roman": "tham",
-          "initial": "ท",
-          "vowel": "◌ำ",
-          "note": "ำ 读 am",
-          "sound": {
-            "initial": "th",
-            "vowel": "a",
-            "final": "m",
-            "tone": 1
-          },
-          "noteEn": "ำ reads am",
-          "vowelKey": "am"
-        },
-        {
-          "thai": "ผิด",
-          "say": "ผิด",
-          "roman": "phìt",
-          "initial": "ผ",
-          "vowel": "◌ิ",
-          "final": "ด",
-          "note": "ด 作尾音读 t",
-          "sound": {
-            "initial": "ph",
-            "vowel": "i",
-            "final": "t",
-            "tone": 2
-          },
-          "noteEn": "ด as a final reads t",
-          "vowelKey": "i"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "เขา",
-            "roman": "khǎo",
-            "zh": "他",
-            "say": true
-          },
-          {
-            "thai": "ทำผิด",
-            "roman": "tham phìt",
-            "zh": "违反",
-            "say": true
-          },
-          {
-            "thai": "กฎจราจร",
-            "roman": "kòt-jà-raa-jawn",
-            "zh": "交通规则",
-            "say": true
-          }
-        ],
-        "zh": "他违反交通规则了",
-        "en": "He broke a traffic rule.",
-        "audio": "90dfa6c288b9"
-      }
-    },
-    {
-      "thai": "ทำ บาป",
-      "roman": "tham bàap",
-      "zh": "造恶",
-      "en": "",
-      "title": "其他",
-      "titleEn": "Other",
-      "count": 2,
-      "examples": [],
-      "kind": "法义词",
-      "detail": {
-        "pali": "pāpa",
-        "meaning": "造恶，做了会带来苦果的不善之事，如杀生、偷盗、说谎等。“ทำ”是做，“บาป”是恶业、罪恶。",
-        "compare": [
-          {
-            "thai": "ทำ ผิด",
-            "roman": "tham phìt",
-            "zh": "犯过错",
-            "diff": "ทำ ผิด是一般的做错事；ทำ บาป强调造下的是不善业，会有果报。",
-            "say": true
-          }
-        ],
-        "senses": [
-          {
-            "zh": "造恶",
-            "use": "造作恶业、做坏事，会带来不好的果报"
-          }
-        ],
-        "en": {
-          "meaning": "To do evil: to commit unwholesome actions that bring painful results, such as killing, stealing or lying. ทำ means 'to do' and บาป means 'evil, unwholesome kamma'.",
-          "senses": [
-            {
-              "en": "do evil",
-              "use": "Committing unwholesome deeds that lead to bad results."
-            }
-          ],
-          "compare": [
-            {
-              "thai": "ทำ ผิด",
-              "en": "do wrong",
-              "diff": "ทำผิด is simply doing something wrong, while ทำบาป stresses that the act is unwholesome kamma with consequences."
-            }
-          ]
-        }
-      },
-      "parts": [
-        {
-          "thai": "ทำ",
-          "say": "ทำ",
-          "roman": "tham",
-          "initial": "ท",
-          "vowel": "◌ำ",
-          "note": "ำ 读 am",
-          "sound": {
-            "initial": "th",
-            "vowel": "a",
-            "final": "m",
-            "tone": 1
-          },
-          "noteEn": "ำ reads am",
-          "vowelKey": "am"
-        },
-        {
-          "thai": "บาป",
-          "say": "บาป",
-          "roman": "bàap",
-          "initial": "บ",
-          "vowel": "◌า",
-          "final": "ป",
-          "note": "ป 作尾音读 p",
-          "sound": {
-            "initial": "b",
-            "vowel": "aa",
-            "final": "p",
-            "tone": 2
-          },
-          "noteEn": "ป as a final reads p",
-          "vowelKey": "aa"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ยาย",
-            "roman": "yaai",
-            "zh": "外婆",
-            "say": true
-          },
-          {
-            "thai": "ไม่",
-            "roman": "mâi",
-            "zh": "不",
-            "say": true
-          },
-          {
-            "thai": "ฆ่า",
-            "roman": "khâa",
-            "zh": "杀",
-            "say": true
-          },
-          {
-            "thai": "ปลา",
-            "roman": "plaa",
-            "zh": "鱼",
-            "say": true
-          },
-          {
-            "thai": "กลัว",
-            "roman": "klua",
-            "zh": "怕",
-            "say": true
-          },
-          {
-            "thai": "ทำบาป",
-            "roman": "tham bàap",
-            "zh": "造业",
-            "say": true
-          }
-        ],
-        "zh": "外婆不杀鱼，怕造业",
-        "en": "Grandma doesn't kill fish; she's afraid of making bad karma.",
-        "audio": "c35cabecac7e"
-      }
-    },
-    {
-      "thai": "ตก นรก",
-      "roman": "tòk ná-rók",
-      "zh": "堕过地狱",
-      "en": "",
-      "title": "其他",
-      "titleEn": "Other",
-      "count": 1,
-      "examples": [],
-      "kind": "法义词",
-      "detail": {
-        "pali": "niraya",
-        "meaning": "堕入地狱，指造了重的恶业之后，死后到地狱受苦。“ตก”是掉落、堕，“นรก”是地狱，合起来就是掉进地狱。",
-        "compare": [
-          {
-            "thai": "เกิด",
-            "roman": "kòet",
-            "zh": "出生、投生",
-            "diff": "เกิด只是出生、投生，哪一道都可以；ตก นรก专指堕到地狱道。",
-            "say": true
-          }
-        ],
-        "senses": [
-          {
-            "zh": "堕地狱",
-            "use": "因恶业而投生到地狱受苦"
-          },
-          {
-            "zh": "受大苦",
-            "use": "比喻陷入极大的痛苦或糟糕处境"
-          }
-        ],
-        "en": {
-          "meaning": "To fall into hell: after doing heavy unwholesome kamma, to be reborn in hell and suffer there. ตก means 'to fall' and นรก means 'hell', so together they mean falling into hell. It can also be used figuratively for being in terrible suffering or a dreadful situation.",
-          "senses": [
-            {
-              "en": "fall into hell",
-              "use": "Being reborn in the hell realm because of unwholesome kamma."
-            },
-            {
-              "en": "suffer terribly",
-              "use": "Figuratively, being in great suffering or a very bad situation."
-            }
-          ],
-          "compare": [
-            {
-              "thai": "เกิด",
-              "en": "to be born",
-              "diff": "เกิด just means being born or reborn in any realm, while ตกนรก refers specifically to falling into the hell realm."
-            }
-          ]
-        }
-      },
-      "parts": [
-        {
-          "thai": "ตก",
-          "say": "ตก",
-          "roman": "tòk",
-          "initial": "ต",
-          "final": "ก",
-          "note": "隐藏元音 o",
-          "sound": {
-            "initial": "t",
-            "vowel": "o",
-            "final": "k",
-            "tone": 2
-          },
-          "noteEn": "Hidden vowel o.",
-          "vowelKey": "o"
-        },
-        {
-          "thai": "น",
-          "say": "นะ",
-          "roman": "ná",
-          "initial": "น",
-          "note": "隐藏元音 a",
-          "sound": {
-            "initial": "n",
-            "vowel": "a",
-            "final": "",
-            "tone": 4
-          },
-          "noteEn": "Hidden vowel a.",
-          "vowelKey": "a"
-        },
-        {
-          "thai": "รก",
-          "say": "รก",
-          "roman": "rók",
-          "initial": "ร",
-          "final": "ก",
-          "note": "隐藏元音 o",
-          "sound": {
-            "initial": "r",
-            "vowel": "o",
-            "final": "k",
-            "tone": 4
-          },
-          "noteEn": "Hidden vowel o.",
-          "vowelKey": "o"
-        }
-      ]
     },
     {
       "thai": "ไม่",
@@ -24033,7 +24334,7 @@
           },
           {
             "thai": "กัน",
-            "roman": "gan",
+            "roman": "kan",
             "zh": "（一起，表示大家一块儿）",
             "say": true
           },
@@ -24145,101 +24446,6 @@
         "zh": "你没事吧？",
         "en": "Are you alright?",
         "audio": "250872f1e407"
-      }
-    },
-    {
-      "thai": "ไป",
-      "roman": "pai",
-      "zh": "去",
-      "en": "go",
-      "title": "",
-      "kind": "原话词",
-      "count": 179,
-      "examples": [
-        {
-          "clip": "3",
-          "line": 2
-        },
-        {
-          "clip": "5",
-          "line": 1
-        }
-      ],
-      "detail": {
-        "meaning": "去",
-        "senses": [
-          {
-            "zh": "去",
-            "use": "表示离开说话者往别处移动，如 ไปวัด"
-          },
-          {
-            "zh": "下去",
-            "use": "放在动词后表示动作持续进行，如 รู้สึกไปเรื่อยๆ"
-          }
-        ],
-        "en": {
-          "meaning": "A verb meaning to go, moving away from the speaker. After another verb, it shows the action keeps going on, as in 'รู้สึกไปเรื่อยๆ' (keep being aware on and on).",
-          "senses": [
-            {
-              "en": "keep on",
-              "use": "After a verb, shows the action continues, as in 'รู้สึกไปเรื่อยๆ' (keep feeling on and on)."
-            },
-            {
-              "en": "go",
-              "use": "Moves away from the speaker to another place, as in 'ไปวัด' (go to the temple)."
-            }
-          ],
-          "compare": []
-        }
-      },
-      "parts": [
-        {
-          "thai": "ไป",
-          "say": "ไป",
-          "roman": "pai",
-          "initial": "ป",
-          "vowel": "ไ◌",
-          "note": "ไ 写在前面却在辅音后读",
-          "sound": {
-            "initial": "p",
-            "vowel": "a",
-            "final": "y",
-            "tone": 1
-          },
-          "noteEn": "ไ is written before the consonant but read after it.",
-          "vowelKey": "ai"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ไป",
-            "roman": "pai",
-            "zh": "去",
-            "say": true
-          },
-          {
-            "thai": "วัด",
-            "roman": "wát",
-            "zh": "寺庙",
-            "say": true
-          },
-          {
-            "thai": "กัน",
-            "roman": "kan",
-            "zh": "一起",
-            "say": true
-          },
-          {
-            "thai": "ไหม",
-            "roman": "mǎi",
-            "zh": "（吗）",
-            "say": true
-          }
-        ],
-        "zh": "一起去寺里吗？",
-        "en": "Shall we go to the temple together?",
-        "audio": "e8bf6e240579"
       }
     },
     {
@@ -25322,7 +25528,7 @@
           },
           {
             "thai": "กัน",
-            "roman": "gan",
+            "roman": "kan",
             "zh": "（一起）",
             "say": true
           }
@@ -26331,7 +26537,7 @@
           },
           {
             "thai": "กัน",
-            "roman": "gan",
+            "roman": "kan",
             "zh": "（一起）",
             "say": true
           }
@@ -27208,7 +27414,7 @@
           },
           {
             "thai": "กัน",
-            "roman": "gan",
+            "roman": "kan",
             "zh": "（一起）",
             "say": true
           },
@@ -33760,6 +33966,10 @@
         {
           "clip": "6",
           "line": 3
+        },
+        {
+          "clip": "84",
+          "line": 2
         }
       ],
       "detail": {
@@ -35590,6 +35800,10 @@
         {
           "clip": "12",
           "line": 1
+        },
+        {
+          "clip": "84",
+          "line": 0
         }
       ],
       "detail": {
@@ -35831,6 +36045,10 @@
         {
           "clip": "15",
           "line": 0
+        },
+        {
+          "clip": "85",
+          "line": 2
         }
       ],
       "detail": {
@@ -39753,7 +39971,7 @@
           },
           {
             "thai": "กัน",
-            "roman": "gan",
+            "roman": "kan",
             "zh": "彼此",
             "say": true
           },
@@ -41843,7 +42061,7 @@
           },
           {
             "thai": "กัน",
-            "roman": "gan",
+            "roman": "kan",
             "zh": "（一起，邀约语气）",
             "say": true
           }
@@ -45513,7 +45731,7 @@
           },
           {
             "thai": "กัน",
-            "roman": "gan",
+            "roman": "kan",
             "zh": "一起",
             "say": true
           },
@@ -46808,12 +47026,13 @@
       "เมตตา": 2,
       "สงสัย": 2,
       "อนาคา": 5,
-      "กิเลส": 29,
-      "ปัญญา": 26,
-      "ทำ ทาน": 2,
       "ทำ ผิด": 4,
       "ทำ บาป": 4,
       "ตก นรก": 2,
+      "ตาม มา": 4,
+      "กิเลส": 29,
+      "ปัญญา": 26,
+      "ทำ ทาน": 2,
       "อย่าง": 20,
       "เพราะ": 17,
       "กำลัง": 14,
@@ -46962,6 +47181,7 @@
       "ชอบ": 9,
       "เผา": 1,
       "กับ": 29,
+      "พ้น": 2,
       "จิต": 112,
       "ขาด": 9,
       "ไม่": 102,
@@ -47040,13 +47260,13 @@
       "มี": 130,
       "งง": 1,
       "ศพ": 1,
+      "ไป": 168,
       "ใจ": 26,
       "ก็": 180,
       "จะ": 114,
       "ใน": 46,
       "นะ": 312,
-      "ไป": 168,
-      "มา": 51,
+      "มา": 49,
       "ดี": 49,
       "พอ": 24,
       "จำ": 3,
@@ -99179,6 +99399,1992 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 22:34–22:54"
+    },
+    "84": {
+      "v": 1,
+      "no": 84,
+      "audio": "原话/084.mp3",
+      "length": 26.08,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 22:54–23:20",
+      "lines": [
+        {
+          "text": "也可以波及到身体，比如我们的佛陀，",
+          "from": 0.15,
+          "to": 5.09,
+          "thai": "ตาม มา ที่ ร่าง กาย อย่าง พระ พุทธเจ้า เรา สมัย ยัง ไม่ ได้ ตรัสรู้",
+          "beats": [
+            {
+              "text": "ตาม",
+              "at": 0.24,
+              "zh": "波及"
+            },
+            {
+              "text": "มา",
+              "at": 0.34
+            },
+            {
+              "text": "ที่",
+              "at": 0.5
+            },
+            {
+              "text": "ร่าง",
+              "at": 0.68,
+              "zh": "身体"
+            },
+            {
+              "text": "กาย",
+              "at": 0.88,
+              "zh": "身体"
+            },
+            {
+              "text": "อย่าง",
+              "at": 2.66,
+              "zh": "比如"
+            },
+            {
+              "text": "พระ",
+              "at": 3.06,
+              "zh": "佛陀"
+            },
+            {
+              "text": "พุทธเจ้า",
+              "at": 3.2,
+              "zh": "佛陀"
+            },
+            {
+              "text": "เรา",
+              "at": 3.78,
+              "zh": "我们"
+            },
+            {
+              "text": "สมัย",
+              "at": 4.12
+            },
+            {
+              "text": "ยัง",
+              "at": 5.6,
+              "zh": "还"
+            },
+            {
+              "text": "ไม่",
+              "at": 6.24,
+              "zh": "没"
+            },
+            {
+              "text": "ได้",
+              "at": 6.4
+            },
+            {
+              "text": "ตรัสรู้",
+              "at": 6.56,
+              "zh": "证悟"
+            }
+          ],
+          "en": "It can reach the body too, like our Buddha,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "波及"
+            },
+            {
+              "n": 1,
+              "zh": "到"
+            },
+            {
+              "n": 2,
+              "zh": "身体"
+            },
+            {
+              "n": 1,
+              "zh": "比如"
+            },
+            {
+              "n": 2,
+              "zh": "佛陀"
+            },
+            {
+              "n": 1,
+              "zh": "我们"
+            },
+            {
+              "n": 1,
+              "zh": "时期"
+            },
+            {
+              "n": 3,
+              "zh": "还没"
+            },
+            {
+              "n": 1,
+              "zh": "证悟"
+            }
+          ]
+        },
+        {
+          "text": "在还没证悟前，",
+          "from": 5.09,
+          "to": 7.12,
+          "thai": "ตาม มา ที่ ร่าง กาย อย่าง พระ พุทธเจ้า เรา สมัย ยัง ไม่ ได้ ตรัสรู้",
+          "beats": [
+            {
+              "text": "ตาม",
+              "at": 0.24,
+              "zh": "波及"
+            },
+            {
+              "text": "มา",
+              "at": 0.34
+            },
+            {
+              "text": "ที่",
+              "at": 0.5
+            },
+            {
+              "text": "ร่าง",
+              "at": 0.68,
+              "zh": "身体"
+            },
+            {
+              "text": "กาย",
+              "at": 0.88,
+              "zh": "身体"
+            },
+            {
+              "text": "อย่าง",
+              "at": 2.66,
+              "zh": "比如"
+            },
+            {
+              "text": "พระ",
+              "at": 3.06,
+              "zh": "佛陀"
+            },
+            {
+              "text": "พุทธเจ้า",
+              "at": 3.2,
+              "zh": "佛陀"
+            },
+            {
+              "text": "เรา",
+              "at": 3.78,
+              "zh": "我们"
+            },
+            {
+              "text": "สมัย",
+              "at": 4.12
+            },
+            {
+              "text": "ยัง",
+              "at": 5.6,
+              "zh": "还"
+            },
+            {
+              "text": "ไม่",
+              "at": 6.24,
+              "zh": "没"
+            },
+            {
+              "text": "ได้",
+              "at": 6.4
+            },
+            {
+              "text": "ตรัสรู้",
+              "at": 6.56,
+              "zh": "证悟"
+            }
+          ],
+          "en": "before he was enlightened,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "波及"
+            },
+            {
+              "n": 1,
+              "zh": "到"
+            },
+            {
+              "n": 2,
+              "zh": "身体"
+            },
+            {
+              "n": 1,
+              "zh": "比如"
+            },
+            {
+              "n": 2,
+              "zh": "佛陀"
+            },
+            {
+              "n": 1,
+              "zh": "我们"
+            },
+            {
+              "n": 1,
+              "zh": "时期"
+            },
+            {
+              "n": 3,
+              "zh": "还没"
+            },
+            {
+              "n": 1,
+              "zh": "证悟"
+            }
+          ]
+        },
+        {
+          "text": "他也曾犯过错，他也曾造过恶业，",
+          "from": 8.08,
+          "to": 11.14,
+          "thai": "ท่าน เคย ทำ ผิด ท่าน ก็ เคย ทำ บาป นะ เหมือน อย่าง ที่ พวก เรา ก็ ทำ ผิด ทำ บาป กัน นะ",
+          "beats": [
+            {
+              "text": "ท่าน",
+              "at": 8.08,
+              "zh": "他"
+            },
+            {
+              "text": "เคย",
+              "at": 8.56,
+              "zh": "曾"
+            },
+            {
+              "text": "ทำ",
+              "at": 8.76,
+              "zh": "犯"
+            },
+            {
+              "text": "ผิด",
+              "at": 8.9,
+              "zh": "错"
+            },
+            {
+              "text": "ท่าน",
+              "at": 9.34,
+              "zh": "他"
+            },
+            {
+              "text": "ก็",
+              "at": 9.54,
+              "zh": "也"
+            },
+            {
+              "text": "เคย",
+              "at": 9.74,
+              "zh": "曾"
+            },
+            {
+              "text": "ทำ",
+              "at": 9.9,
+              "zh": "造"
+            },
+            {
+              "text": "บาป",
+              "at": 10.06,
+              "zh": "恶业"
+            },
+            {
+              "text": "นะ",
+              "at": 10.76
+            },
+            {
+              "text": "เหมือน",
+              "at": 11.46,
+              "zh": "就像"
+            },
+            {
+              "text": "อย่าง",
+              "at": 11.9
+            },
+            {
+              "text": "ที่",
+              "at": 12.04
+            },
+            {
+              "text": "พวก",
+              "at": 12.22
+            },
+            {
+              "text": "เรา",
+              "at": 12.42,
+              "zh": "我们"
+            },
+            {
+              "text": "ก็",
+              "at": 12.55,
+              "zh": "也"
+            },
+            {
+              "text": "ทำ",
+              "at": 12.76,
+              "zh": "做"
+            },
+            {
+              "text": "ผิด",
+              "at": 12.98,
+              "zh": "错"
+            },
+            {
+              "text": "ทำ",
+              "at": 13.28,
+              "zh": "造"
+            },
+            {
+              "text": "บาป",
+              "at": 13.42,
+              "zh": "恶"
+            },
+            {
+              "text": "กัน",
+              "at": 13.74
+            },
+            {
+              "text": "นะ",
+              "at": 13.87
+            }
+          ],
+          "en": "he also made mistakes, and he also did bad deeds,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "曾经"
+            },
+            {
+              "n": 2,
+              "zh": "犯错"
+            },
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "也"
+            },
+            {
+              "n": 1,
+              "zh": "曾经"
+            },
+            {
+              "n": 2,
+              "zh": "造恶"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            },
+            {
+              "n": 3,
+              "zh": "就像"
+            },
+            {
+              "n": 2,
+              "zh": "我们"
+            },
+            {
+              "n": 1,
+              "zh": "也"
+            },
+            {
+              "n": 2,
+              "zh": "犯错"
+            },
+            {
+              "n": 2,
+              "zh": "造恶"
+            },
+            {
+              "n": 1,
+              "zh": "（大家一样）"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            }
+          ]
+        },
+        {
+          "text": "就像我们也做错、也造恶一样，",
+          "from": 11.14,
+          "to": 14.0,
+          "thai": "ท่าน เคย ทำ ผิด ท่าน ก็ เคย ทำ บาป นะ เหมือน อย่าง ที่ พวก เรา ก็ ทำ ผิด ทำ บาป กัน นะ",
+          "beats": [
+            {
+              "text": "ท่าน",
+              "at": 8.08,
+              "zh": "他"
+            },
+            {
+              "text": "เคย",
+              "at": 8.56,
+              "zh": "曾"
+            },
+            {
+              "text": "ทำ",
+              "at": 8.76,
+              "zh": "犯"
+            },
+            {
+              "text": "ผิด",
+              "at": 8.9,
+              "zh": "错"
+            },
+            {
+              "text": "ท่าน",
+              "at": 9.34,
+              "zh": "他"
+            },
+            {
+              "text": "ก็",
+              "at": 9.54,
+              "zh": "也"
+            },
+            {
+              "text": "เคย",
+              "at": 9.74,
+              "zh": "曾"
+            },
+            {
+              "text": "ทำ",
+              "at": 9.9,
+              "zh": "造"
+            },
+            {
+              "text": "บาป",
+              "at": 10.06,
+              "zh": "恶业"
+            },
+            {
+              "text": "นะ",
+              "at": 10.76
+            },
+            {
+              "text": "เหมือน",
+              "at": 11.46,
+              "zh": "就像"
+            },
+            {
+              "text": "อย่าง",
+              "at": 11.9
+            },
+            {
+              "text": "ที่",
+              "at": 12.04
+            },
+            {
+              "text": "พวก",
+              "at": 12.22
+            },
+            {
+              "text": "เรา",
+              "at": 12.42,
+              "zh": "我们"
+            },
+            {
+              "text": "ก็",
+              "at": 12.55,
+              "zh": "也"
+            },
+            {
+              "text": "ทำ",
+              "at": 12.76,
+              "zh": "做"
+            },
+            {
+              "text": "ผิด",
+              "at": 12.98,
+              "zh": "错"
+            },
+            {
+              "text": "ทำ",
+              "at": 13.28,
+              "zh": "造"
+            },
+            {
+              "text": "บาป",
+              "at": 13.42,
+              "zh": "恶"
+            },
+            {
+              "text": "กัน",
+              "at": 13.74
+            },
+            {
+              "text": "นะ",
+              "at": 13.87
+            }
+          ],
+          "en": "just like we make mistakes and do bad deeds.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "曾经"
+            },
+            {
+              "n": 2,
+              "zh": "犯错"
+            },
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "也"
+            },
+            {
+              "n": 1,
+              "zh": "曾经"
+            },
+            {
+              "n": 2,
+              "zh": "造恶"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            },
+            {
+              "n": 3,
+              "zh": "就像"
+            },
+            {
+              "n": 2,
+              "zh": "我们"
+            },
+            {
+              "n": 1,
+              "zh": "也"
+            },
+            {
+              "n": 2,
+              "zh": "犯错"
+            },
+            {
+              "n": 2,
+              "zh": "造恶"
+            },
+            {
+              "n": 1,
+              "zh": "（大家一样）"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            }
+          ]
+        },
+        {
+          "text": "他也曾做过，他也堕过地狱，",
+          "from": 14.0,
+          "to": 19.42,
+          "thai": "ท่าน ก็ เคย ทำ แล้ว ท่าน ก็ ตก นรก นะ จน พัฒนา ตัว เอง ขึ้น มา จน เป็น พระ พุทธเจ้า เป็น พระ อรหันต์",
+          "beats": [
+            {
+              "text": "ท่าน",
+              "at": 14.0,
+              "zh": "他"
+            },
+            {
+              "text": "ก็",
+              "at": 14.56,
+              "zh": "也"
+            },
+            {
+              "text": "เคย",
+              "at": 15.12,
+              "zh": "曾"
+            },
+            {
+              "text": "ทำ",
+              "at": 15.32,
+              "zh": "做"
+            },
+            {
+              "text": "แล้ว",
+              "at": 15.51,
+              "zh": "过"
+            },
+            {
+              "text": "ท่าน",
+              "at": 15.7,
+              "zh": "他"
+            },
+            {
+              "text": "ก็",
+              "at": 16.98,
+              "zh": "也"
+            },
+            {
+              "text": "ตก",
+              "at": 17.14,
+              "zh": "堕"
+            },
+            {
+              "text": "นรก",
+              "at": 17.36,
+              "zh": "地狱"
+            },
+            {
+              "text": "นะ",
+              "at": 18.4
+            },
+            {
+              "text": "จน",
+              "at": 19.44,
+              "zh": "直到"
+            },
+            {
+              "text": "พัฒนา",
+              "at": 20.06,
+              "zh": "提升"
+            },
+            {
+              "text": "ตัว",
+              "at": 20.7,
+              "zh": "自己"
+            },
+            {
+              "text": "เอง",
+              "at": 21.02,
+              "zh": "自己"
+            },
+            {
+              "text": "ขึ้น",
+              "at": 21.22
+            },
+            {
+              "text": "มา",
+              "at": 21.52
+            },
+            {
+              "text": "จน",
+              "at": 21.66
+            },
+            {
+              "text": "เป็น",
+              "at": 21.98,
+              "zh": "成为"
+            },
+            {
+              "text": "พระ",
+              "at": 22.3,
+              "zh": "佛陀"
+            },
+            {
+              "text": "พุทธเจ้า",
+              "at": 22.46,
+              "zh": "佛陀"
+            },
+            {
+              "text": "เป็น",
+              "at": 23.18
+            },
+            {
+              "text": "พระ",
+              "at": 24.66,
+              "zh": "阿罗汉"
+            },
+            {
+              "text": "อรหันต์",
+              "at": 24.86,
+              "zh": "阿罗汉"
+            }
+          ],
+          "en": "He did them too, and he fell into hell,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "也"
+            },
+            {
+              "n": 1,
+              "zh": "曾经"
+            },
+            {
+              "n": 1,
+              "zh": "做"
+            },
+            {
+              "n": 1,
+              "zh": "已经"
+            },
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "也"
+            },
+            {
+              "n": 2,
+              "zh": "堕地狱"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            },
+            {
+              "n": 1,
+              "zh": "直到"
+            },
+            {
+              "n": 1,
+              "zh": "提升"
+            },
+            {
+              "n": 2,
+              "zh": "自己"
+            },
+            {
+              "n": 2,
+              "zh": "起来"
+            },
+            {
+              "n": 1,
+              "zh": "直到"
+            },
+            {
+              "n": 1,
+              "zh": "成为"
+            },
+            {
+              "n": 2,
+              "zh": "佛陀"
+            },
+            {
+              "n": 1,
+              "zh": "成为"
+            },
+            {
+              "n": 2,
+              "zh": "阿罗汉"
+            }
+          ]
+        },
+        {
+          "text": "直到提升自己成为佛陀、证悟阿罗汉",
+          "from": 19.42,
+          "to": 26.08,
+          "thai": "ท่าน ก็ เคย ทำ แล้ว ท่าน ก็ ตก นรก นะ จน พัฒนา ตัว เอง ขึ้น มา จน เป็น พระ พุทธเจ้า เป็น พระ อรหันต์",
+          "beats": [
+            {
+              "text": "ท่าน",
+              "at": 14.0,
+              "zh": "他"
+            },
+            {
+              "text": "ก็",
+              "at": 14.56,
+              "zh": "也"
+            },
+            {
+              "text": "เคย",
+              "at": 15.12,
+              "zh": "曾"
+            },
+            {
+              "text": "ทำ",
+              "at": 15.32,
+              "zh": "做"
+            },
+            {
+              "text": "แล้ว",
+              "at": 15.51,
+              "zh": "过"
+            },
+            {
+              "text": "ท่าน",
+              "at": 15.7,
+              "zh": "他"
+            },
+            {
+              "text": "ก็",
+              "at": 16.98,
+              "zh": "也"
+            },
+            {
+              "text": "ตก",
+              "at": 17.14,
+              "zh": "堕"
+            },
+            {
+              "text": "นรก",
+              "at": 17.36,
+              "zh": "地狱"
+            },
+            {
+              "text": "นะ",
+              "at": 18.4
+            },
+            {
+              "text": "จน",
+              "at": 19.44,
+              "zh": "直到"
+            },
+            {
+              "text": "พัฒนา",
+              "at": 20.06,
+              "zh": "提升"
+            },
+            {
+              "text": "ตัว",
+              "at": 20.7,
+              "zh": "自己"
+            },
+            {
+              "text": "เอง",
+              "at": 21.02,
+              "zh": "自己"
+            },
+            {
+              "text": "ขึ้น",
+              "at": 21.22
+            },
+            {
+              "text": "มา",
+              "at": 21.52
+            },
+            {
+              "text": "จน",
+              "at": 21.66
+            },
+            {
+              "text": "เป็น",
+              "at": 21.98,
+              "zh": "成为"
+            },
+            {
+              "text": "พระ",
+              "at": 22.3,
+              "zh": "佛陀"
+            },
+            {
+              "text": "พุทธเจ้า",
+              "at": 22.46,
+              "zh": "佛陀"
+            },
+            {
+              "text": "เป็น",
+              "at": 23.18
+            },
+            {
+              "text": "พระ",
+              "at": 24.66,
+              "zh": "阿罗汉"
+            },
+            {
+              "text": "อรหันต์",
+              "at": 24.86,
+              "zh": "阿罗汉"
+            }
+          ],
+          "en": "until he developed himself and became a Buddha, an arahant.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "也"
+            },
+            {
+              "n": 1,
+              "zh": "曾经"
+            },
+            {
+              "n": 1,
+              "zh": "做"
+            },
+            {
+              "n": 1,
+              "zh": "已经"
+            },
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "也"
+            },
+            {
+              "n": 2,
+              "zh": "堕地狱"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            },
+            {
+              "n": 1,
+              "zh": "直到"
+            },
+            {
+              "n": 1,
+              "zh": "提升"
+            },
+            {
+              "n": 2,
+              "zh": "自己"
+            },
+            {
+              "n": 2,
+              "zh": "起来"
+            },
+            {
+              "n": 1,
+              "zh": "直到"
+            },
+            {
+              "n": 1,
+              "zh": "成为"
+            },
+            {
+              "n": 2,
+              "zh": "佛陀"
+            },
+            {
+              "n": 1,
+              "zh": "成为"
+            },
+            {
+              "n": 2,
+              "zh": "阿罗汉"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 22:54–23:20"
+    },
+    "85": {
+      "v": 1,
+      "no": 85,
+      "audio": "原话/085.mp3",
+      "length": 21.8,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 23:20–23:42",
+      "lines": [
+        {
+          "text": "但是业的果报，曾经造下的恶业，",
+          "from": 0.0,
+          "to": 2.91,
+          "thai": "ผล กรรม ที่ ทำ ไว้ ยัง ตาม มา ทำ ร้าย ร่าง กาย ท่าน ได้ นะ",
+          "beats": [
+            {
+              "text": "ผล",
+              "at": 0.0,
+              "zh": "果报"
+            },
+            {
+              "text": "กรรม",
+              "at": 0.56,
+              "zh": "业"
+            },
+            {
+              "text": "ที่",
+              "at": 1.06
+            },
+            {
+              "text": "ทำ",
+              "at": 1.74,
+              "zh": "造下"
+            },
+            {
+              "text": "ไว้",
+              "at": 1.92
+            },
+            {
+              "text": "ยัง",
+              "at": 2.36,
+              "zh": "依然"
+            },
+            {
+              "text": "ตาม",
+              "at": 2.66,
+              "zh": "追随"
+            },
+            {
+              "text": "มา",
+              "at": 3.62,
+              "zh": "来"
+            },
+            {
+              "text": "ทำ",
+              "at": 3.88,
+              "zh": "伤害"
+            },
+            {
+              "text": "ร้าย",
+              "at": 4.1,
+              "zh": "伤害"
+            },
+            {
+              "text": "ร่าง",
+              "at": 4.4,
+              "zh": "身体"
+            },
+            {
+              "text": "กาย",
+              "at": 4.58,
+              "zh": "身体"
+            },
+            {
+              "text": "ท่าน",
+              "at": 4.88,
+              "zh": "他"
+            },
+            {
+              "text": "ได้",
+              "at": 5.08,
+              "zh": "能"
+            },
+            {
+              "text": "นะ",
+              "at": 5.36
+            }
+          ],
+          "en": "But the results of kamma, the bad kamma he once made,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "果报"
+            },
+            {
+              "n": 1,
+              "zh": "业"
+            },
+            {
+              "n": 1,
+              "zh": "的"
+            },
+            {
+              "n": 1,
+              "zh": "造"
+            },
+            {
+              "n": 1,
+              "zh": "下"
+            },
+            {
+              "n": 1,
+              "zh": "依然"
+            },
+            {
+              "n": 2,
+              "zh": "追随来"
+            },
+            {
+              "n": 2,
+              "zh": "伤害"
+            },
+            {
+              "n": 2,
+              "zh": "身体"
+            },
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "能"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            }
+          ]
+        },
+        {
+          "text": "依然能追随来伤害他的身体，",
+          "from": 2.91,
+          "to": 5.44,
+          "thai": "ผล กรรม ที่ ทำ ไว้ ยัง ตาม มา ทำ ร้าย ร่าง กาย ท่าน ได้ นะ",
+          "beats": [
+            {
+              "text": "ผล",
+              "at": 0.0,
+              "zh": "果报"
+            },
+            {
+              "text": "กรรม",
+              "at": 0.56,
+              "zh": "业"
+            },
+            {
+              "text": "ที่",
+              "at": 1.06
+            },
+            {
+              "text": "ทำ",
+              "at": 1.74,
+              "zh": "造下"
+            },
+            {
+              "text": "ไว้",
+              "at": 1.92
+            },
+            {
+              "text": "ยัง",
+              "at": 2.36,
+              "zh": "依然"
+            },
+            {
+              "text": "ตาม",
+              "at": 2.66,
+              "zh": "追随"
+            },
+            {
+              "text": "มา",
+              "at": 3.62,
+              "zh": "来"
+            },
+            {
+              "text": "ทำ",
+              "at": 3.88,
+              "zh": "伤害"
+            },
+            {
+              "text": "ร้าย",
+              "at": 4.1,
+              "zh": "伤害"
+            },
+            {
+              "text": "ร่าง",
+              "at": 4.4,
+              "zh": "身体"
+            },
+            {
+              "text": "กาย",
+              "at": 4.58,
+              "zh": "身体"
+            },
+            {
+              "text": "ท่าน",
+              "at": 4.88,
+              "zh": "他"
+            },
+            {
+              "text": "ได้",
+              "at": 5.08,
+              "zh": "能"
+            },
+            {
+              "text": "นะ",
+              "at": 5.36
+            }
+          ],
+          "en": "can still follow and harm his body.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "果报"
+            },
+            {
+              "n": 1,
+              "zh": "业"
+            },
+            {
+              "n": 1,
+              "zh": "的"
+            },
+            {
+              "n": 1,
+              "zh": "造"
+            },
+            {
+              "n": 1,
+              "zh": "下"
+            },
+            {
+              "n": 1,
+              "zh": "依然"
+            },
+            {
+              "n": 2,
+              "zh": "追随来"
+            },
+            {
+              "n": 2,
+              "zh": "伤害"
+            },
+            {
+              "n": 2,
+              "zh": "身体"
+            },
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "能"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            }
+          ]
+        },
+        {
+          "text": "但是，已经伤害不了他的心了，",
+          "from": 5.52,
+          "to": 8.08,
+          "thai": "เออ แต่ ทำ ร้าย จิต ใจ ไม่ ได้ แล้ว จิต ใจ ท่าน พ้น โลก ไป แล้ว นะ",
+          "beats": [
+            {
+              "text": "เออ",
+              "at": 5.52
+            },
+            {
+              "text": "แต่",
+              "at": 5.52,
+              "zh": "但是"
+            },
+            {
+              "text": "ทำ",
+              "at": 7.16,
+              "zh": "伤害"
+            },
+            {
+              "text": "ร้าย",
+              "at": 7.28,
+              "zh": "伤害"
+            },
+            {
+              "text": "จิต",
+              "at": 7.56,
+              "zh": "心"
+            },
+            {
+              "text": "ใจ",
+              "at": 7.78,
+              "zh": "心"
+            },
+            {
+              "text": "ไม่",
+              "at": 7.98,
+              "zh": "不"
+            },
+            {
+              "text": "ได้",
+              "at": 8.22
+            },
+            {
+              "text": "แล้ว",
+              "at": 8.3,
+              "zh": "已经"
+            },
+            {
+              "text": "จิต",
+              "at": 8.38,
+              "zh": "心"
+            },
+            {
+              "text": "ใจ",
+              "at": 8.76,
+              "zh": "心"
+            },
+            {
+              "text": "ท่าน",
+              "at": 8.94,
+              "zh": "他"
+            },
+            {
+              "text": "พ้น",
+              "at": 9.18,
+              "zh": "超越"
+            },
+            {
+              "text": "โลก",
+              "at": 9.34
+            },
+            {
+              "text": "ไป",
+              "at": 9.7
+            },
+            {
+              "text": "แล้ว",
+              "at": 9.78,
+              "zh": "已经"
+            },
+            {
+              "text": "นะ",
+              "at": 9.94
+            }
+          ],
+          "en": "But they can no longer harm his mind.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "嗯"
+            },
+            {
+              "n": 1,
+              "zh": "但是"
+            },
+            {
+              "n": 2,
+              "zh": "伤害"
+            },
+            {
+              "n": 2,
+              "zh": "心"
+            },
+            {
+              "n": 2,
+              "zh": "不能"
+            },
+            {
+              "n": 1,
+              "zh": "已经"
+            },
+            {
+              "n": 2,
+              "zh": "心"
+            },
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "超越"
+            },
+            {
+              "n": 1,
+              "zh": "世间"
+            },
+            {
+              "n": 1,
+              "zh": "彻底"
+            },
+            {
+              "n": 1,
+              "zh": "了"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            }
+          ]
+        },
+        {
+          "text": "他的心已经彻底地超越了",
+          "from": 8.08,
+          "to": 10.1,
+          "thai": "เออ แต่ ทำ ร้าย จิต ใจ ไม่ ได้ แล้ว จิต ใจ ท่าน พ้น โลก ไป แล้ว นะ",
+          "beats": [
+            {
+              "text": "เออ",
+              "at": 5.52
+            },
+            {
+              "text": "แต่",
+              "at": 5.52,
+              "zh": "但是"
+            },
+            {
+              "text": "ทำ",
+              "at": 7.16,
+              "zh": "伤害"
+            },
+            {
+              "text": "ร้าย",
+              "at": 7.28,
+              "zh": "伤害"
+            },
+            {
+              "text": "จิต",
+              "at": 7.56,
+              "zh": "心"
+            },
+            {
+              "text": "ใจ",
+              "at": 7.78,
+              "zh": "心"
+            },
+            {
+              "text": "ไม่",
+              "at": 7.98,
+              "zh": "不"
+            },
+            {
+              "text": "ได้",
+              "at": 8.22
+            },
+            {
+              "text": "แล้ว",
+              "at": 8.3,
+              "zh": "已经"
+            },
+            {
+              "text": "จิต",
+              "at": 8.38,
+              "zh": "心"
+            },
+            {
+              "text": "ใจ",
+              "at": 8.76,
+              "zh": "心"
+            },
+            {
+              "text": "ท่าน",
+              "at": 8.94,
+              "zh": "他"
+            },
+            {
+              "text": "พ้น",
+              "at": 9.18,
+              "zh": "超越"
+            },
+            {
+              "text": "โลก",
+              "at": 9.34
+            },
+            {
+              "text": "ไป",
+              "at": 9.7
+            },
+            {
+              "text": "แล้ว",
+              "at": 9.78,
+              "zh": "已经"
+            },
+            {
+              "text": "นะ",
+              "at": 9.94
+            }
+          ],
+          "en": "His mind has gone completely beyond",
+          "words": [
+            {
+              "n": 1,
+              "zh": "嗯"
+            },
+            {
+              "n": 1,
+              "zh": "但是"
+            },
+            {
+              "n": 2,
+              "zh": "伤害"
+            },
+            {
+              "n": 2,
+              "zh": "心"
+            },
+            {
+              "n": 2,
+              "zh": "不能"
+            },
+            {
+              "n": 1,
+              "zh": "已经"
+            },
+            {
+              "n": 2,
+              "zh": "心"
+            },
+            {
+              "n": 1,
+              "zh": "他"
+            },
+            {
+              "n": 1,
+              "zh": "超越"
+            },
+            {
+              "n": 1,
+              "zh": "世间"
+            },
+            {
+              "n": 1,
+              "zh": "彻底"
+            },
+            {
+              "n": 1,
+              "zh": "了"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            }
+          ]
+        },
+        {
+          "text": "业只能伤害活在世间的众生，这具身体还存在，",
+          "from": 10.96,
+          "to": 17.48,
+          "thai": "กรรม มัน เล่น งาน ได้ เฉพาะ สัตว์ ที่ อยู่ ใน โลก เท่านั้น นี่ ร่าง กาย ยัง มี อยู่ นะ ก็ ยัง รับ ผล ของ กรรม ได้",
+          "beats": [
+            {
+              "text": "กรรม",
+              "at": 10.96,
+              "zh": "业"
+            },
+            {
+              "text": "มัน",
+              "at": 11.5
+            },
+            {
+              "text": "เล่น",
+              "at": 11.7,
+              "zh": "伤害"
+            },
+            {
+              "text": "งาน",
+              "at": 12.52,
+              "zh": "伤害"
+            },
+            {
+              "text": "ได้",
+              "at": 12.72,
+              "zh": "能"
+            },
+            {
+              "text": "เฉพาะ",
+              "at": 12.96,
+              "zh": "只"
+            },
+            {
+              "text": "สัตว์",
+              "at": 13.38,
+              "zh": "众生"
+            },
+            {
+              "text": "ที่",
+              "at": 13.7
+            },
+            {
+              "text": "อยู่",
+              "at": 13.82,
+              "zh": "活"
+            },
+            {
+              "text": "ใน",
+              "at": 14.0,
+              "zh": "在"
+            },
+            {
+              "text": "โลก",
+              "at": 14.12,
+              "zh": "世间"
+            },
+            {
+              "text": "เท่านั้น",
+              "at": 14.4,
+              "zh": "只"
+            },
+            {
+              "text": "นี่",
+              "at": 15.88,
+              "zh": "这"
+            },
+            {
+              "text": "ร่าง",
+              "at": 16.26,
+              "zh": "身体"
+            },
+            {
+              "text": "กาย",
+              "at": 16.44,
+              "zh": "身体"
+            },
+            {
+              "text": "ยัง",
+              "at": 16.72,
+              "zh": "还"
+            },
+            {
+              "text": "มี",
+              "at": 16.88,
+              "zh": "存在"
+            },
+            {
+              "text": "อยู่",
+              "at": 17.08
+            },
+            {
+              "text": "นะ",
+              "at": 17.3
+            },
+            {
+              "text": "ก็",
+              "at": 17.52,
+              "zh": "就"
+            },
+            {
+              "text": "ยัง",
+              "at": 18.72,
+              "zh": "还"
+            },
+            {
+              "text": "รับ",
+              "at": 19.0,
+              "zh": "接受"
+            },
+            {
+              "text": "ผล",
+              "at": 19.46
+            },
+            {
+              "text": "ของ",
+              "at": 19.78
+            },
+            {
+              "text": "กรรม",
+              "at": 19.96,
+              "zh": "业"
+            },
+            {
+              "text": "ได้",
+              "at": 20.2,
+              "zh": "能"
+            }
+          ],
+          "en": "Kamma can only harm beings who live in the world. This body still exists,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "业"
+            },
+            {
+              "n": 1,
+              "zh": "它"
+            },
+            {
+              "n": 2,
+              "zh": "伤害"
+            },
+            {
+              "n": 1,
+              "zh": "能"
+            },
+            {
+              "n": 1,
+              "zh": "只"
+            },
+            {
+              "n": 1,
+              "zh": "众生"
+            },
+            {
+              "n": 1,
+              "zh": "的"
+            },
+            {
+              "n": 1,
+              "zh": "活着"
+            },
+            {
+              "n": 1,
+              "zh": "在"
+            },
+            {
+              "n": 1,
+              "zh": "世间"
+            },
+            {
+              "n": 1,
+              "zh": "而已"
+            },
+            {
+              "n": 1,
+              "zh": "这"
+            },
+            {
+              "n": 2,
+              "zh": "身体"
+            },
+            {
+              "n": 1,
+              "zh": "还"
+            },
+            {
+              "n": 2,
+              "zh": "存在"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            },
+            {
+              "n": 1,
+              "zh": "就"
+            },
+            {
+              "n": 1,
+              "zh": "还"
+            },
+            {
+              "n": 1,
+              "zh": "接受"
+            },
+            {
+              "n": 1,
+              "zh": "果报"
+            },
+            {
+              "n": 1,
+              "zh": "的"
+            },
+            {
+              "n": 1,
+              "zh": "业"
+            },
+            {
+              "n": 1,
+              "zh": "能"
+            }
+          ]
+        },
+        {
+          "text": "就还能接受到恶业现前",
+          "from": 17.48,
+          "to": 20.58,
+          "thai": "กรรม มัน เล่น งาน ได้ เฉพาะ สัตว์ ที่ อยู่ ใน โลก เท่านั้น นี่ ร่าง กาย ยัง มี อยู่ นะ ก็ ยัง รับ ผล ของ กรรม ได้",
+          "beats": [
+            {
+              "text": "กรรม",
+              "at": 10.96,
+              "zh": "业"
+            },
+            {
+              "text": "มัน",
+              "at": 11.5
+            },
+            {
+              "text": "เล่น",
+              "at": 11.7,
+              "zh": "伤害"
+            },
+            {
+              "text": "งาน",
+              "at": 12.52,
+              "zh": "伤害"
+            },
+            {
+              "text": "ได้",
+              "at": 12.72,
+              "zh": "能"
+            },
+            {
+              "text": "เฉพาะ",
+              "at": 12.96,
+              "zh": "只"
+            },
+            {
+              "text": "สัตว์",
+              "at": 13.38,
+              "zh": "众生"
+            },
+            {
+              "text": "ที่",
+              "at": 13.7
+            },
+            {
+              "text": "อยู่",
+              "at": 13.82,
+              "zh": "活"
+            },
+            {
+              "text": "ใน",
+              "at": 14.0,
+              "zh": "在"
+            },
+            {
+              "text": "โลก",
+              "at": 14.12,
+              "zh": "世间"
+            },
+            {
+              "text": "เท่านั้น",
+              "at": 14.4,
+              "zh": "只"
+            },
+            {
+              "text": "นี่",
+              "at": 15.88,
+              "zh": "这"
+            },
+            {
+              "text": "ร่าง",
+              "at": 16.26,
+              "zh": "身体"
+            },
+            {
+              "text": "กาย",
+              "at": 16.44,
+              "zh": "身体"
+            },
+            {
+              "text": "ยัง",
+              "at": 16.72,
+              "zh": "还"
+            },
+            {
+              "text": "มี",
+              "at": 16.88,
+              "zh": "存在"
+            },
+            {
+              "text": "อยู่",
+              "at": 17.08
+            },
+            {
+              "text": "นะ",
+              "at": 17.3
+            },
+            {
+              "text": "ก็",
+              "at": 17.52,
+              "zh": "就"
+            },
+            {
+              "text": "ยัง",
+              "at": 18.72,
+              "zh": "还"
+            },
+            {
+              "text": "รับ",
+              "at": 19.0,
+              "zh": "接受"
+            },
+            {
+              "text": "ผล",
+              "at": 19.46
+            },
+            {
+              "text": "ของ",
+              "at": 19.78
+            },
+            {
+              "text": "กรรม",
+              "at": 19.96,
+              "zh": "业"
+            },
+            {
+              "text": "ได้",
+              "at": 20.2,
+              "zh": "能"
+            }
+          ],
+          "en": "so it can still receive the results of kamma.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "业"
+            },
+            {
+              "n": 1,
+              "zh": "它"
+            },
+            {
+              "n": 2,
+              "zh": "伤害"
+            },
+            {
+              "n": 1,
+              "zh": "能"
+            },
+            {
+              "n": 1,
+              "zh": "只"
+            },
+            {
+              "n": 1,
+              "zh": "众生"
+            },
+            {
+              "n": 1,
+              "zh": "的"
+            },
+            {
+              "n": 1,
+              "zh": "活着"
+            },
+            {
+              "n": 1,
+              "zh": "在"
+            },
+            {
+              "n": 1,
+              "zh": "世间"
+            },
+            {
+              "n": 1,
+              "zh": "而已"
+            },
+            {
+              "n": 1,
+              "zh": "这"
+            },
+            {
+              "n": 2,
+              "zh": "身体"
+            },
+            {
+              "n": 1,
+              "zh": "还"
+            },
+            {
+              "n": 2,
+              "zh": "存在"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）"
+            },
+            {
+              "n": 1,
+              "zh": "就"
+            },
+            {
+              "n": 1,
+              "zh": "还"
+            },
+            {
+              "n": 1,
+              "zh": "接受"
+            },
+            {
+              "n": 1,
+              "zh": "果报"
+            },
+            {
+              "n": 1,
+              "zh": "的"
+            },
+            {
+              "n": 1,
+              "zh": "业"
+            },
+            {
+              "n": 1,
+              "zh": "能"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 23:20–23:42"
     }
   },
   "spans": [
@@ -105930,10 +108136,14 @@
       "roman": "thâo-nán",
       "zh": "只有",
       "en": "only",
-      "count": 1,
+      "count": 3,
       "examples": [
         {
           "clip": "62",
+          "line": 4
+        },
+        {
+          "clip": "85",
           "line": 4
         }
       ],
@@ -107540,7 +109750,7 @@
       "roman": "ráp",
       "zh": "承受",
       "en": "receive",
-      "count": 6,
+      "count": 8,
       "examples": [
         {
           "clip": "65",
@@ -115531,6 +117741,453 @@
         "en": "Let me come along to the temple too.",
         "audio": "0fc805b0a0fb"
       }
+    },
+    {
+      "thai": "ยังไม่ได้",
+      "roman": "yang-mâi-dâai",
+      "zh": "还没",
+      "en": "",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "84",
+          "line": 0
+        },
+        {
+          "clip": "84",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ยัง",
+          "say": "ยัง",
+          "roman": "yang",
+          "initial": "ย",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "sound": {
+            "initial": "y",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ไม่",
+          "say": "ไม่",
+          "roman": "mâi",
+          "initial": "ม",
+          "vowel": "ไ◌",
+          "mark": "่",
+          "note": "ไ 写在前面，在后面读",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面，在后面读",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it",
+          "vowelKey": "ai"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ผม",
+            "roman": "phǒm",
+            "zh": "我（男生用）",
+            "say": true
+          },
+          {
+            "thai": "ยังไม่ได้",
+            "roman": "yang-mâi-dâai",
+            "zh": "还没",
+            "say": true
+          },
+          {
+            "thai": "กินข้าว",
+            "roman": "kin-khâao",
+            "zh": "吃饭",
+            "say": true
+          }
+        ],
+        "zh": "我还没吃饭。",
+        "en": "I haven't eaten yet.",
+        "audio": "80a209b11d66"
+      }
+    },
+    {
+      "thai": "ตรัสรู้",
+      "roman": "tràt-sà-rúu",
+      "zh": "证悟",
+      "en": "",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "84",
+          "line": 0
+        },
+        {
+          "clip": "84",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ตรัส",
+          "say": "ตรัส",
+          "roman": "tràt",
+          "initial": "ตร",
+          "vowel": "◌ั◌",
+          "final": "ส",
+          "note": "尾音 ส 读 t",
+          "sound": {
+            "initial": "tr",
+            "vowel": "a",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ส as a final reads t.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ส",
+          "say": "สะ",
+          "roman": "sà",
+          "initial": "ส",
+          "note": "隐藏元音 a；ส 同时是前一音节的尾音",
+          "sound": {
+            "initial": "s",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a. ส is also the final sound of the previous syllable.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "รู้",
+          "say": "รู้",
+          "roman": "rúu",
+          "initial": "ร",
+          "vowel": "◌ู",
+          "mark": "้",
+          "sound": {
+            "initial": "r",
+            "vowel": "uu",
+            "final": "",
+            "tone": 4
+          },
+          "vowelKey": "uu"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พระพุทธเจ้า",
+            "roman": "phrá-phút-thá-jâo",
+            "zh": "佛陀",
+            "say": true
+          },
+          {
+            "thai": "ตรัสรู้",
+            "roman": "tràt-sà-rúu",
+            "zh": "证悟",
+            "say": true
+          },
+          {
+            "thai": "ที่ไหน",
+            "roman": "thîi-nǎi",
+            "zh": "在哪里",
+            "say": true
+          }
+        ],
+        "zh": "佛陀是在哪里证悟的？",
+        "en": "Where did the Buddha attain enlightenment?",
+        "audio": "1ec3c9a762e3"
+      }
+    },
+    {
+      "thai": "เหมือนอย่างที่",
+      "roman": "mǔuean-yàang-thîi",
+      "zh": "就像",
+      "en": "",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "84",
+          "line": 2
+        },
+        {
+          "clip": "84",
+          "line": 3
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ฝนตก",
+            "roman": "fǒn-tòk",
+            "zh": "下雨",
+            "say": true
+          },
+          {
+            "thai": "เหมือนอย่างที่",
+            "roman": "mǔuean-yàang-thîi",
+            "zh": "跟…一样",
+            "say": true
+          },
+          {
+            "thai": "ข่าว",
+            "roman": "kàao",
+            "zh": "新闻",
+            "say": true
+          },
+          {
+            "thai": "บอก",
+            "roman": "bàwk",
+            "zh": "说",
+            "say": true
+          }
+        ],
+        "zh": "下雨了，跟新闻说的一样。",
+        "en": "It's raining, just like the news said.",
+        "audio": "4f9c6ee98ba4"
+      }
+    },
+    {
+      "thai": "กัน",
+      "roman": "kan",
+      "zh": "（大家一样）",
+      "en": "",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "84",
+          "line": 2
+        },
+        {
+          "clip": "84",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "กัน",
+          "say": "กัน",
+          "roman": "kan",
+          "initial": "ก",
+          "vowel": "◌ั◌",
+          "final": "น",
+          "sound": {
+            "initial": "k",
+            "vowel": "a",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "（一起，邀人的语气）",
+            "say": true
+          }
+        ],
+        "zh": "明天一起去寺里吧。",
+        "en": "Let's go to the temple tomorrow.",
+        "audio": "5fa67708f989"
+      }
+    },
+    {
+      "thai": "เออ",
+      "roman": "oe",
+      "zh": "嗯",
+      "en": "",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "85",
+          "line": 2
+        },
+        {
+          "clip": "85",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เออ",
+          "say": "เออ",
+          "roman": "oe",
+          "initial": "อ",
+          "vowel": "เ◌อ",
+          "note": "เ 写在前面，在后面读；后面的 อ 是元音的一部分",
+          "sound": {
+            "initial": "",
+            "vowel": "ooe",
+            "final": "",
+            "tone": 1
+          },
+          "noteEn": "เ is written first but read after the consonant. The อ after it is part of the vowel.",
+          "vowelKey": "ooe"
+        }
+      ]
+    },
+    {
+      "thai": "เล่นงาน",
+      "roman": "lên-ngaan",
+      "zh": "伤害",
+      "en": "",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "85",
+          "line": 4
+        },
+        {
+          "clip": "85",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "thai": "เฉพาะ",
+      "roman": "chà-phó",
+      "zh": "只",
+      "en": "",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "85",
+          "line": 4
+        },
+        {
+          "clip": "85",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "thai": "มีอยู่",
+      "roman": "mii-yùu",
+      "zh": "存在",
+      "en": "",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "85",
+          "line": 4
+        },
+        {
+          "clip": "85",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "มี",
+          "say": "มี",
+          "roman": "mii",
+          "initial": "ม",
+          "vowel": "◌ี",
+          "sound": {
+            "initial": "m",
+            "vowel": "ii",
+            "final": "",
+            "tone": 1
+          },
+          "vowelKey": "ii"
+        },
+        {
+          "thai": "อยู่",
+          "say": "อยู่",
+          "roman": "yùu",
+          "initial": "อย",
+          "vowel": "◌ู",
+          "mark": "่",
+          "note": "อ不发音，只让ย读低声调字母的声调",
+          "sound": {
+            "initial": "y",
+            "vowel": "uu",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "อ is silent. It only lets ย take the tone of a low-class letter.",
+          "vowelKey": "uu"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ของ",
+            "roman": "khǎwng",
+            "zh": "东西",
+            "say": true
+          },
+          {
+            "thai": "ยัง",
+            "roman": "yang",
+            "zh": "还",
+            "say": true
+          },
+          {
+            "thai": "มีอยู่",
+            "roman": "mii-yùu",
+            "zh": "有",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗，表疑问）",
+            "say": true
+          }
+        ],
+        "zh": "东西还有吗？",
+        "en": "Is there still some left?",
+        "audio": "04ef75808911"
+      }
     }
   ],
   "files": [
@@ -115785,6 +118442,14 @@
     [
       "原话/083.mp3",
       173864
+    ],
+    [
+      "原话/084.mp3",
+      234611
+    ],
+    [
+      "原话/085.mp3",
+      198578
     ],
     [
       "读音/กฎ.mp3",
@@ -116125,6 +118790,10 @@
     [
       "读音/ขโมย.mp3",
       3692
+    ],
+    [
+      "读音/ข่าว.mp3",
+      1868
     ],
     [
       "读音/ข้อ.mp3",
@@ -116859,6 +119528,10 @@
       3788
     ],
     [
+      "读音/ตรัสรู้.mp3",
+      3500
+    ],
+    [
       "读音/ตลาด.mp3",
       2924
     ],
@@ -116963,11 +119636,19 @@
       2156
     ],
     [
+      "读音/ตาม มา.mp3",
+      3980
+    ],
+    [
       "读音/ตาม.mp3",
       2732
     ],
     [
       "读音/ตามทัน.mp3",
+      3980
+    ],
+    [
+      "读音/ตามมา.mp3",
       3980
     ],
     [
@@ -118219,6 +120900,10 @@
       6188
     ],
     [
+      "读音/มีอยู่.mp3",
+      3596
+    ],
+    [
       "读音/มีเหตุผล.mp3",
       4844
     ],
@@ -118257,6 +120942,10 @@
     [
       "读音/ยังไง.mp3",
       3788
+    ],
+    [
+      "读音/ยังไม่ได้.mp3",
+      3404
     ],
     [
       "读音/ยา.mp3",
@@ -118935,6 +121624,10 @@
       3116
     ],
     [
+      "读音/สี่แยก.mp3",
+      4076
+    ],
+    [
       "读音/สุข.mp3",
       1580
     ],
@@ -119149,6 +121842,10 @@
     [
       "读音/หลาย.mp3",
       3116
+    ],
+    [
+      "读音/หลุด.mp3",
+      1388
     ],
     [
       "读音/หลุม.mp3",
@@ -119711,6 +122408,10 @@
       4556
     ],
     [
+      "读音/เฉพาะ.mp3",
+      2924
+    ],
+    [
       "读音/เชิญ.mp3",
       3020
     ],
@@ -120119,12 +122820,20 @@
       3884
     ],
     [
+      "读音/เลี้ยวซ้าย.mp3",
+      4076
+    ],
+    [
       "读音/เลือก.mp3",
       2252
     ],
     [
       "读音/เล่น.mp3",
       2636
+    ],
+    [
+      "读音/เล่นงาน.mp3",
+      3980
     ],
     [
       "读音/เล่า.mp3",
@@ -120239,6 +122948,10 @@
       3884
     ],
     [
+      "读音/เหมือนอย่างที่.mp3",
+      4748
+    ],
+    [
       "读音/เหรอ.mp3",
       2732
     ],
@@ -120261,6 +122974,10 @@
     [
       "读音/เอง.mp3",
       2732
+    ],
+    [
+      "读音/เออ.mp3",
+      2540
     ],
     [
       "读音/เอา มา.mp3",
@@ -121967,6 +124684,10 @@
       7868
     ],
     [
+      "读音/意思中文/ตาม มา.mp3",
+      4124
+    ],
+    [
       "读音/意思中文/ตาย.mp3",
       3116
     ],
@@ -122345,6 +125066,10 @@
     [
       "读音/意思中文/พิสดาร.mp3",
       6572
+    ],
+    [
+      "读音/意思中文/พ้น.mp3",
+      3980
     ],
     [
       "读音/意思中文/ฟุ้งซ่าน.mp3",
@@ -123312,7 +126037,7 @@
     ],
     [
       "读音/意思中文/ไป.mp3",
-      2684
+      4124
     ],
     [
       "读音/意思中文/ไม่ กัด.mp3",
@@ -123699,6 +126424,10 @@
       6572
     ],
     [
+      "读音/意思英文/ตก นรก.mp3",
+      5564
+    ],
+    [
       "读音/意思英文/ตัว อื่น.mp3",
       5276
     ],
@@ -123728,6 +126457,10 @@
     ],
     [
       "读音/意思英文/ตั้งมั่น.mp3",
+      3836
+    ],
+    [
+      "读音/意思英文/ตาม มา.mp3",
       3836
     ],
     [
@@ -123811,8 +126544,16 @@
       3116
     ],
     [
+      "读音/意思英文/ทำ บาป.mp3",
+      6284
+    ],
+    [
       "读音/意思英文/ทำ บุญ.mp3",
       4988
+    ],
+    [
+      "读音/意思英文/ทำ ผิด.mp3",
+      6284
     ],
     [
       "读音/意思英文/ทำ ร้าย.mp3",
@@ -124101,6 +126842,10 @@
     [
       "读音/意思英文/พิสดาร.mp3",
       4700
+    ],
+    [
+      "读音/意思英文/พ้น.mp3",
+      4844
     ],
     [
       "读音/意思英文/ฟุ้งซ่าน.mp3",
@@ -125068,7 +127813,7 @@
     ],
     [
       "读音/意思英文/ไป.mp3",
-      2828
+      4700
     ],
     [
       "读音/意思英文/ไม่ กัด.mp3",
@@ -125545,6 +128290,10 @@
     [
       "读音/拆读/ตก.mp3",
       1292
+    ],
+    [
+      "读音/拆读/ตรัส.mp3",
+      1676
     ],
     [
       "读音/拆读/ตอน.mp3",
@@ -126899,6 +129648,10 @@
       2732
     ],
     [
+      "读音/拆读/เออ.mp3",
+      2540
+    ],
+    [
       "读音/拆读/เอา.mp3",
       2540
     ],
@@ -127211,6 +129964,10 @@
       6380
     ],
     [
+      "读音/日常/01a8156e947d.mp3",
+      5612
+    ],
+    [
       "读音/日常/0245ee7259ea.mp3",
       8684
     ],
@@ -127249,6 +130006,10 @@
     [
       "读音/日常/04b44d5aaeb6.mp3",
       9356
+    ],
+    [
+      "读音/日常/04ef75808911.mp3",
+      5132
     ],
     [
       "读音/日常/04ff20e82a3d.mp3",
@@ -127477,6 +130238,10 @@
     [
       "读音/日常/1e9b80891e30.mp3",
       9260
+    ],
+    [
+      "读音/日常/1ec3c9a762e3.mp3",
+      7340
     ],
     [
       "读音/日常/1ecd948538c4.mp3",
@@ -128087,6 +130852,10 @@
       8588
     ],
     [
+      "读音/日常/4f9c6ee98ba4.mp3",
+      6380
+    ],
+    [
       "读音/日常/5054837ce859.mp3",
       6764
     ],
@@ -128207,6 +130976,10 @@
       7340
     ],
     [
+      "读音/日常/5a5a4ce3ddc4.mp3",
+      8012
+    ],
+    [
       "读音/日常/5a957e12fa3f.mp3",
       7052
     ],
@@ -128241,6 +131014,10 @@
     [
       "读音/日常/5ee50f398d71.mp3",
       5900
+    ],
+    [
+      "读音/日常/5fa67708f989.mp3",
+      5324
     ],
     [
       "读音/日常/5fc7781579ed.mp3",
@@ -128597,6 +131374,10 @@
     [
       "读音/日常/8096246df564.mp3",
       5132
+    ],
+    [
+      "读音/日常/80a209b11d66.mp3",
+      6092
     ],
     [
       "读音/日常/80eb00f3e98b.mp3",
