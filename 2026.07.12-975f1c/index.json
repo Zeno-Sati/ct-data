@@ -12883,6 +12883,10 @@
         {
           "clip": "68",
           "line": 1
+        },
+        {
+          "clip": "82",
+          "line": 1
         }
       ],
       "kind": "法义词",
@@ -16463,6 +16467,273 @@
         "zh": "和朋友一起去。",
         "en": "Go with friends.",
         "audio": "8d7e37733e26"
+      }
+    },
+    {
+      "thai": "มรรค",
+      "roman": "mák",
+      "zh": "道",
+      "en": "path",
+      "title": "训练自己证道果涅槃",
+      "no": 82,
+      "titleEn": "Train Your Mind for a Good Rebirth, or Better, Nirvana",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "82",
+          "line": 1
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "magga",
+        "meaning": "「道」，指通向解脱的道路，在这套开示里特指修行到觉知清楚、烦恼被断除时所证的圣道心。常和「果」（ผล）连着说成「道果」，表示证到圣道、随后得到圣果。",
+        "compare": [
+          {
+            "thai": "ผล",
+            "roman": "phǒn",
+            "zh": "果",
+            "diff": "มรรค是证悟的道，ผล是道之后紧接而来的果，两者常并列。",
+            "say": true
+          },
+          {
+            "thai": "ทาง",
+            "roman": "thaang",
+            "zh": "路",
+            "diff": "ทาง是日常说的路、方法，มรรค是专指解脱烦恼的圣道。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "道",
+            "use": "佛法里指通往证悟的圣道，常与果、涅槃连用，如 มรรค ผล นิพพาน"
+          },
+          {
+            "zh": "道路",
+            "use": "泛指路、途径、方法，如 มรรคา"
+          }
+        ],
+        "en": {
+          "meaning": "The path to liberation, meaning the noble path. In these talks it refers to the moment practice has made awareness clear and defilements are cut off. It is often paired with ผล (fruit) as มรรค ผล, meaning the path and its result.",
+          "senses": [
+            {
+              "en": "path",
+              "use": "The noble path to awakening, often said together with fruit and nirvana, as in มรรค ผล นิพพาน."
+            },
+            {
+              "en": "road, way",
+              "use": "A road, route or method in general, as in the literary word มรรคา."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ผล",
+              "en": "fruit, result",
+              "diff": "มรรค is the path that is realized, while ผล is the result that follows right after it, and the two are often said together."
+            },
+            {
+              "thai": "ทาง",
+              "en": "road, way",
+              "diff": "ทาง is an everyday word for a road or method, while มรรค specifically means the noble path that ends defilements."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "มรรค",
+          "say": "มัก",
+          "roman": "mák",
+          "initial": "ม",
+          "vowel": "◌รร◌",
+          "final": "ค",
+          "note": "รร 合起来读短 a；ค 做尾音读 k",
+          "sound": {
+            "initial": "m",
+            "vowel": "a",
+            "final": "k",
+            "tone": 4
+          },
+          "noteEn": "รร together read as a short a; ค as a final consonant reads k",
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听开示",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "讲",
+            "say": true
+          },
+          {
+            "thai": "มรรค",
+            "roman": "mák",
+            "zh": "道",
+            "say": true
+          }
+        ],
+        "zh": "明天去听讲「道」的开示。",
+        "en": "Tomorrow I'm going to listen to a Dhamma talk about the Path.",
+        "audio": "83a774969469"
+      }
+    },
+    {
+      "thai": "นิพพาน",
+      "roman": "níp-phaan",
+      "zh": "涅槃",
+      "en": "nirvana",
+      "title": "训练自己证道果涅槃",
+      "no": 82,
+      "titleEn": "Train Your Mind for a Good Rebirth, or Better, Nirvana",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "82",
+          "line": 1
+        }
+      ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "nibbāna",
+        "meaning": "「涅槃」，指烦恼和苦完全止息、心不再被烦恼牵着走的究竟境界。是修行要证到的最终目标，证到之后不再有新的出生。",
+        "compare": [
+          {
+            "thai": "มรรค",
+            "roman": "mák",
+            "zh": "道",
+            "diff": "มรรค是通往解脱的道，นิพพาน是走到尽头所证的终点。",
+            "say": true
+          },
+          {
+            "thai": "ผล",
+            "roman": "phǒn",
+            "zh": "果",
+            "diff": "ผล是证道之后得到的圣果，นิพพาน是果所亲证的所缘，即烦恼止息的究竟。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "涅槃",
+            "use": "佛法里指烦恼熄灭、脱离轮回的究竟解脱境界，也指阿罗汉入灭，如 ท่านนิพพาน"
+          }
+        ],
+        "en": {
+          "meaning": "The complete ending of defilements and suffering, where the mind is no longer pulled around by defilements. It is the final goal of practice, and after reaching it there is no new birth. It is also used to say that an arahant has passed away.",
+          "senses": [
+            {
+              "en": "nirvana",
+              "use": "The final liberation where defilements are extinguished and rebirth ends, as in มรรค ผล นิพพาน."
+            },
+            {
+              "en": "pass away (of an arahant)",
+              "use": "Said of an arahant's death, as in ท่านนิพพาน."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "มรรค",
+              "en": "path",
+              "diff": "มรรค is the path that leads to liberation, while นิพพาน is the end point reached."
+            },
+            {
+              "thai": "ผล",
+              "en": "fruit, result",
+              "diff": "ผล is the fruit gained after the path, while นิพพาน is what that fruit realizes, the complete ending of defilements."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "นิพ",
+          "say": "นิพ",
+          "roman": "níp",
+          "initial": "น",
+          "vowel": "◌ิ",
+          "final": "พ",
+          "note": "พ 做尾音读 p",
+          "sound": {
+            "initial": "n",
+            "vowel": "i",
+            "final": "p",
+            "tone": 4
+          },
+          "noteEn": "พ as a final consonant reads p",
+          "vowelKey": "i"
+        },
+        {
+          "thai": "พาน",
+          "say": "พาน",
+          "roman": "phaan",
+          "initial": "พ",
+          "vowel": "◌า",
+          "final": "น",
+          "sound": {
+            "initial": "ph",
+            "vowel": "aa",
+            "final": "n",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "วันนี้",
+            "roman": "wan-níi",
+            "zh": "今天",
+            "say": true
+          },
+          {
+            "thai": "พระ",
+            "roman": "phrá",
+            "zh": "师父",
+            "say": true
+          },
+          {
+            "thai": "เทศน์",
+            "roman": "thêet",
+            "zh": "讲经",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "（引出内容）",
+            "say": true
+          },
+          {
+            "thai": "นิพพาน",
+            "roman": "níp-phaan",
+            "zh": "涅槃",
+            "say": true
+          }
+        ],
+        "zh": "今天师父讲涅槃的事",
+        "en": "Today the monk is giving a talk about nirvana.",
+        "audio": "2f8d6a34aa53"
       }
     },
     {
@@ -39172,7 +39443,7 @@
           },
           {
             "thai": "ถึง",
-            "roman": "tǔeng",
+            "roman": "thǔeng",
             "zh": "到",
             "say": true
           },
@@ -44074,6 +44345,10 @@
         {
           "clip": "52",
           "line": 3
+        },
+        {
+          "clip": "82",
+          "line": 1
         }
       ],
       "detail": {
@@ -45774,6 +46049,7 @@
       "พยายาม": 13,
       "สมบัติ": 2,
       "เปรต งู": 4,
+      "นิพพาน": 2,
       "หมาป่า": 2,
       "รู้ สึก": 64,
       "แล้ว ก็": 42,
@@ -45920,6 +46196,7 @@
       "แปลก": 1,
       "เล่า": 5,
       "ศาลา": 4,
+      "มรรค": 3,
       "เห็น": 36,
       "สบาย": 7,
       "แล้ว": 93,
@@ -97099,6 +97376,528 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 22:00–22:17"
+    },
+    "82": {
+      "v": 1,
+      "no": 82,
+      "audio": "原话/082.mp3",
+      "length": 15.44,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 22:19–22:34",
+      "lines": [
+        {
+          "text": "我们要用心去训练自己，让自己去投生到善道",
+          "from": -0.02,
+          "to": 6.42,
+          "thai": "เพราะ เรา ตั้ง ใจ นะ ฝึก ตัว เอง ที่ จะ ไป สู่ สุคติ",
+          "beats": [
+            {
+              "text": "เพราะ",
+              "at": 0.13
+            },
+            {
+              "text": "เรา",
+              "at": 0.28,
+              "zh": "我们"
+            },
+            {
+              "text": "ตั้ง",
+              "at": 0.4
+            },
+            {
+              "text": "ใจ",
+              "at": 0.68,
+              "zh": "用心"
+            },
+            {
+              "text": "นะ",
+              "at": 0.84
+            },
+            {
+              "text": "ฝึก",
+              "at": 1.0,
+              "zh": "训练"
+            },
+            {
+              "text": "ตัว",
+              "at": 3.14,
+              "zh": "自己"
+            },
+            {
+              "text": "เอง",
+              "at": 3.5
+            },
+            {
+              "text": "ที่",
+              "at": 3.86
+            },
+            {
+              "text": "จะ",
+              "at": 5.26,
+              "zh": "去"
+            },
+            {
+              "text": "ไป",
+              "at": 5.36,
+              "zh": "投生"
+            },
+            {
+              "text": "สู่",
+              "at": 5.54,
+              "zh": "到"
+            },
+            {
+              "text": "สุคติ",
+              "at": 5.84,
+              "zh": "善道"
+            }
+          ],
+          "en": "We're setting our hearts on training ourselves to be born in the happy realms.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "因为",
+              "en": "because"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 2,
+              "zh": "用心",
+              "en": "intend"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "训练",
+              "en": "train"
+            },
+            {
+              "n": 2,
+              "zh": "自己",
+              "en": "oneself"
+            },
+            {
+              "n": 2,
+              "zh": "要",
+              "en": "that will"
+            },
+            {
+              "n": 1,
+              "zh": "去",
+              "en": "go"
+            },
+            {
+              "n": 1,
+              "zh": "到",
+              "en": "to"
+            },
+            {
+              "n": 1,
+              "zh": "善道",
+              "en": "happy realms"
+            }
+          ]
+        },
+        {
+          "text": "如果能训练到直接证得道、果、涅槃，",
+          "from": 6.46,
+          "to": 10.37,
+          "thai": "ถ้า ฝึก ให้ ได้ มรรค ผล นิพพาน ไป เลย ก็ ดี นะ ไม่ ได้ ถึง พระ อรหันต์ ยัง ต้อง เกิด อีก",
+          "beats": [
+            {
+              "text": "ถ้า",
+              "at": 6.46,
+              "zh": "如果"
+            },
+            {
+              "text": "ฝึก",
+              "at": 8.5,
+              "zh": "训练"
+            },
+            {
+              "text": "ให้",
+              "at": 8.82
+            },
+            {
+              "text": "ได้",
+              "at": 9.08,
+              "zh": "证得"
+            },
+            {
+              "text": "มรรค",
+              "at": 9.2,
+              "zh": "道"
+            },
+            {
+              "text": "ผล",
+              "at": 9.34,
+              "zh": "果"
+            },
+            {
+              "text": "นิพพาน",
+              "at": 9.6,
+              "zh": "涅槃"
+            },
+            {
+              "text": "ไป",
+              "at": 10.04
+            },
+            {
+              "text": "เลย",
+              "at": 10.12,
+              "zh": "直接"
+            },
+            {
+              "text": "ก็",
+              "at": 10.28
+            },
+            {
+              "text": "ดี",
+              "at": 10.5,
+              "zh": "更好"
+            },
+            {
+              "text": "นะ",
+              "at": 11.62
+            },
+            {
+              "text": "ไม่",
+              "at": 12.74,
+              "zh": "没有"
+            },
+            {
+              "text": "ได้",
+              "at": 13.14
+            },
+            {
+              "text": "ถึง",
+              "at": 13.44,
+              "zh": "来到"
+            },
+            {
+              "text": "พระ",
+              "at": 13.82
+            },
+            {
+              "text": "อรหันต์",
+              "at": 14.04,
+              "zh": "阿罗汉"
+            },
+            {
+              "text": "ยัง",
+              "at": 14.71,
+              "zh": "还"
+            },
+            {
+              "text": "ต้อง",
+              "at": 14.74,
+              "zh": "要"
+            },
+            {
+              "text": "เกิด",
+              "at": 14.92,
+              "zh": "出生"
+            },
+            {
+              "text": "อีก",
+              "at": 15.14,
+              "zh": "再"
+            }
+          ],
+          "en": "If you can train all the way to path, fruit, and nibbana,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "训练",
+              "en": "train"
+            },
+            {
+              "n": 2,
+              "zh": "为了得到",
+              "en": "so as to get"
+            },
+            {
+              "n": 1,
+              "zh": "道",
+              "en": "path"
+            },
+            {
+              "n": 1,
+              "zh": "果",
+              "en": "fruit"
+            },
+            {
+              "n": 1,
+              "zh": "涅槃",
+              "en": "nibbana"
+            },
+            {
+              "n": 2,
+              "zh": "直接",
+              "en": "all the way"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "好",
+              "en": "good"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "没有",
+              "en": "have not"
+            },
+            {
+              "n": 1,
+              "zh": "来到",
+              "en": "reach"
+            },
+            {
+              "n": 2,
+              "zh": "阿罗汉",
+              "en": "arahant"
+            },
+            {
+              "n": 1,
+              "zh": "还",
+              "en": "still"
+            },
+            {
+              "n": 1,
+              "zh": "必须",
+              "en": "must"
+            },
+            {
+              "n": 1,
+              "zh": "出生",
+              "en": "be born"
+            },
+            {
+              "n": 1,
+              "zh": "再",
+              "en": "again"
+            }
+          ]
+        },
+        {
+          "text": "那就更好了，如果没有来到阿罗汉，还要再出生，",
+          "from": 10.37,
+          "to": 15.44,
+          "thai": "ถ้า ฝึก ให้ ได้ มรรค ผล นิพพาน ไป เลย ก็ ดี นะ ไม่ ได้ ถึง พระ อรหันต์ ยัง ต้อง เกิด อีก",
+          "beats": [
+            {
+              "text": "ถ้า",
+              "at": 6.46,
+              "zh": "如果"
+            },
+            {
+              "text": "ฝึก",
+              "at": 8.5,
+              "zh": "训练"
+            },
+            {
+              "text": "ให้",
+              "at": 8.82
+            },
+            {
+              "text": "ได้",
+              "at": 9.08,
+              "zh": "证得"
+            },
+            {
+              "text": "มรรค",
+              "at": 9.2,
+              "zh": "道"
+            },
+            {
+              "text": "ผล",
+              "at": 9.34,
+              "zh": "果"
+            },
+            {
+              "text": "นิพพาน",
+              "at": 9.6,
+              "zh": "涅槃"
+            },
+            {
+              "text": "ไป",
+              "at": 10.04
+            },
+            {
+              "text": "เลย",
+              "at": 10.12,
+              "zh": "直接"
+            },
+            {
+              "text": "ก็",
+              "at": 10.28
+            },
+            {
+              "text": "ดี",
+              "at": 10.5,
+              "zh": "更好"
+            },
+            {
+              "text": "นะ",
+              "at": 11.62
+            },
+            {
+              "text": "ไม่",
+              "at": 12.74,
+              "zh": "没有"
+            },
+            {
+              "text": "ได้",
+              "at": 13.14
+            },
+            {
+              "text": "ถึง",
+              "at": 13.44,
+              "zh": "来到"
+            },
+            {
+              "text": "พระ",
+              "at": 13.82
+            },
+            {
+              "text": "อรหันต์",
+              "at": 14.04,
+              "zh": "阿罗汉"
+            },
+            {
+              "text": "ยัง",
+              "at": 14.71,
+              "zh": "还"
+            },
+            {
+              "text": "ต้อง",
+              "at": 14.74,
+              "zh": "要"
+            },
+            {
+              "text": "เกิด",
+              "at": 14.92,
+              "zh": "出生"
+            },
+            {
+              "text": "อีก",
+              "at": 15.14,
+              "zh": "再"
+            }
+          ],
+          "en": "that's even better. If you haven't reached arahant, you still have to be born again,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "训练",
+              "en": "train"
+            },
+            {
+              "n": 2,
+              "zh": "为了得到",
+              "en": "so as to get"
+            },
+            {
+              "n": 1,
+              "zh": "道",
+              "en": "path"
+            },
+            {
+              "n": 1,
+              "zh": "果",
+              "en": "fruit"
+            },
+            {
+              "n": 1,
+              "zh": "涅槃",
+              "en": "nibbana"
+            },
+            {
+              "n": 2,
+              "zh": "直接",
+              "en": "all the way"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "好",
+              "en": "good"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "没有",
+              "en": "have not"
+            },
+            {
+              "n": 1,
+              "zh": "来到",
+              "en": "reach"
+            },
+            {
+              "n": 2,
+              "zh": "阿罗汉",
+              "en": "arahant"
+            },
+            {
+              "n": 1,
+              "zh": "还",
+              "en": "still"
+            },
+            {
+              "n": 1,
+              "zh": "必须",
+              "en": "must"
+            },
+            {
+              "n": 1,
+              "zh": "出生",
+              "en": "be born"
+            },
+            {
+              "n": 1,
+              "zh": "再",
+              "en": "again"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 22:19–22:34"
     }
   },
   "spans": [
@@ -98730,7 +99529,7 @@
       "roman": "thîi-jà",
       "zh": "于去",
       "en": "to",
-      "count": 2,
+      "count": 3,
       "examples": [
         {
           "clip": "33",
@@ -102482,11 +103281,15 @@
       "roman": "sùu",
       "zh": "到",
       "en": "to",
-      "count": 1,
+      "count": 2,
       "examples": [
         {
           "clip": "58",
           "line": 5
+        },
+        {
+          "clip": "82",
+          "line": 0
         }
       ],
       "parts": [
@@ -112637,6 +113440,232 @@
         "en": "The temple is close to home.",
         "audio": "d96697e889c9"
       }
+    },
+    {
+      "thai": "ให้ได้",
+      "roman": "hâi-dâai",
+      "zh": "为了得到",
+      "en": "so as to get",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "82",
+          "line": 1
+        },
+        {
+          "clip": "82",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ให้",
+          "say": "ให้",
+          "roman": "hâi",
+          "initial": "ห",
+          "vowel": "ใ◌",
+          "mark": "้",
+          "note": "ใ 写在前面却在后面读",
+          "sound": {
+            "initial": "h",
+            "vowel": "a",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ใ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "ได้",
+          "say": "ได้",
+          "roman": "dâai",
+          "initial": "ด",
+          "vowel": "ไ◌",
+          "mark": "้",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "d",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 3
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ต้อง",
+            "roman": "tâwng",
+            "zh": "得",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ให้ได้",
+            "roman": "hâi-dâai",
+            "zh": "要做到",
+            "say": true
+          }
+        ],
+        "zh": "明天我一定要去寺里。",
+        "en": "I have to make it to the temple tomorrow.",
+        "audio": "7ad383c16de1"
+      }
+    },
+    {
+      "thai": "ไปเลย",
+      "roman": "pai-loei",
+      "zh": "直接",
+      "en": "all the way",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "82",
+          "line": 1
+        },
+        {
+          "clip": "82",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ 写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        },
+        {
+          "thai": "เลย",
+          "say": "เลย",
+          "roman": "loei",
+          "initial": "ล",
+          "vowel": "เ◌",
+          "final": "ย",
+          "note": "เ 写在前面却在后面读；เ◌ย 合起来读 oe",
+          "sound": {
+            "initial": "l",
+            "vowel": "ooe",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the consonant but read after it; เ◌ย together read oe",
+          "vowelKey": "ooe"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พร้อมแล้ว",
+            "roman": "phráwm-láeo",
+            "zh": "准备好了",
+            "say": true
+          },
+          {
+            "thai": "ก็",
+            "roman": "kâw",
+            "zh": "就",
+            "say": true
+          },
+          {
+            "thai": "ไปเลย",
+            "roman": "pai-loei",
+            "zh": "直接走",
+            "say": true
+          }
+        ],
+        "zh": "准备好了就走吧。",
+        "en": "If you're ready, just go.",
+        "audio": "1c8cdb671753"
+      }
+    },
+    {
+      "thai": "ถึง",
+      "roman": "thǔeng",
+      "zh": "来到",
+      "en": "reach",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "82",
+          "line": 1
+        },
+        {
+          "clip": "82",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ถึง",
+          "say": "ถึง",
+          "roman": "thǔeng",
+          "initial": "ถ",
+          "vowel": "◌ึ",
+          "final": "ง",
+          "sound": {
+            "initial": "th",
+            "vowel": "ue",
+            "final": "ng",
+            "tone": 5
+          },
+          "vowelKey": "ue"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ถึง",
+            "roman": "thǔeng",
+            "zh": "到",
+            "say": true
+          },
+          {
+            "thai": "บ้าน",
+            "roman": "bâan",
+            "zh": "家",
+            "say": true
+          },
+          {
+            "thai": "หรือยัง",
+            "roman": "rǔue-yang",
+            "zh": "了吗",
+            "say": true
+          }
+        ],
+        "zh": "到家了吗？",
+        "en": "Have you got home yet?",
+        "audio": "edbb514eb259"
+      }
     }
   ],
   "files": [
@@ -112883,6 +113912,10 @@
     [
       "原话/081.mp3",
       156178
+    ],
+    [
+      "原话/082.mp3",
+      137736
     ],
     [
       "读音/กฎ.mp3",
@@ -114585,6 +115618,10 @@
       3980
     ],
     [
+      "读音/นิพพาน.mp3",
+      3404
+    ],
+    [
       "读音/นิโรธ สมาบัติ.mp3",
       4748
     ],
@@ -115005,6 +116042,10 @@
       4748
     ],
     [
+      "读音/พร้อมแล้ว.mp3",
+      3884
+    ],
+    [
       "读音/พลาด.mp3",
       2732
     ],
@@ -115155,6 +116196,10 @@
     [
       "读音/มรณภาพ.mp3",
       4940
+    ],
+    [
+      "读音/มรรค.mp3",
+      1580
     ],
     [
       "读音/มอง.mp3",
@@ -117729,6 +118774,10 @@
       4940
     ],
     [
+      "读音/ให้ได้.mp3",
+      3692
+    ],
+    [
       "读音/ไกล.mp3",
       2732
     ],
@@ -117803,6 +118852,10 @@
     [
       "读音/ไปเป็น.mp3",
       2828
+    ],
+    [
+      "读音/ไปเลย.mp3",
+      3596
     ],
     [
       "读音/ไปๆมาๆ.mp3",
@@ -119153,6 +120206,10 @@
       4700
     ],
     [
+      "读音/意思中文/นิพพาน.mp3",
+      3836
+    ],
+    [
       "读音/意思中文/นิโรธ สมาบัติ.mp3",
       4844
     ],
@@ -119343,6 +120400,10 @@
     [
       "读音/意思中文/ภาษา ไทย.mp3",
       3692
+    ],
+    [
+      "读音/意思中文/มรรค.mp3",
+      2252
     ],
     [
       "读音/意思中文/มัน.mp3",
@@ -120889,6 +121950,10 @@
       3548
     ],
     [
+      "读音/意思英文/นิพพาน.mp3",
+      4124
+    ],
+    [
       "读音/意思英文/นิโรธ สมาบัติ.mp3",
       7868
     ],
@@ -121079,6 +122144,10 @@
     [
       "读音/意思英文/ภาษา ไทย.mp3",
       5996
+    ],
+    [
+      "读音/意思英文/มรรค.mp3",
+      3260
     ],
     [
       "读音/意思英文/มัน.mp3",
@@ -122681,6 +123750,10 @@
       1580
     ],
     [
+      "读音/拆读/นิพ.mp3",
+      1388
+    ],
+    [
       "读音/拆读/นิ่ง.mp3",
       2540
     ],
@@ -122889,6 +123962,10 @@
       2924
     ],
     [
+      "读音/拆读/พาน.mp3",
+      2252
+    ],
+    [
       "读音/拆读/พิด.mp3",
       1580
     ],
@@ -122939,6 +124016,10 @@
     [
       "读音/拆读/มะ.mp3",
       1868
+    ],
+    [
+      "读音/拆读/มัก.mp3",
+      1580
     ],
     [
       "读音/拆读/มัน.mp3",
@@ -124345,6 +125426,10 @@
       8492
     ],
     [
+      "读音/日常/1c8cdb671753.mp3",
+      5516
+    ],
+    [
       "读音/日常/1cf983a49bf3.mp3",
       8780
     ],
@@ -124594,6 +125679,10 @@
     ],
     [
       "读音/日常/2ee89d148f62.mp3",
+      7340
+    ],
+    [
+      "读音/日常/2f8d6a34aa53.mp3",
       7340
     ],
     [
@@ -125393,6 +126482,10 @@
       9836
     ],
     [
+      "读音/日常/7ad383c16de1.mp3",
+      7148
+    ],
+    [
       "读音/日常/7adb6b277eb0.mp3",
       9260
     ],
@@ -125515,6 +126608,10 @@
     [
       "读音/日常/83a4fdcedaa4.mp3",
       5900
+    ],
+    [
+      "读音/日常/83a774969469.mp3",
+      6860
     ],
     [
       "读音/日常/843ff8fcbc52.mp3",
@@ -126659,6 +127756,10 @@
     [
       "读音/日常/ed6a948eab97.mp3",
       4460
+    ],
+    [
+      "读音/日常/edbb514eb259.mp3",
+      5708
     ],
     [
       "读音/日常/ee07ac74de57.mp3",
