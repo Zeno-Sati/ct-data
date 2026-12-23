@@ -24392,6 +24392,49 @@
           "line": 1
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指对某件事、某种状态因为常常接触而熟悉、习惯，不觉得陌生。可以说习惯做某事，也可以说心习惯于某种状态。常接「กับ」引出所习惯的对象。",
+        "compare": [
+          {
+            "thai": "ชิน",
+            "roman": "chin",
+            "zh": "习惯、惯了",
+            "diff": "ชิน 强调久了成自然、不再有感觉；คุ้นเคย 偏重熟悉、不陌生。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "习惯",
+            "use": "对某事熟悉而成了惯常，如 คุ้นเคยกับกุศล（习惯于善法）"
+          },
+          {
+            "zh": "熟悉",
+            "use": "对人、地方、事物很熟，不陌生，如 คุ้นเคยกัน（彼此熟识）"
+          }
+        ],
+        "en": {
+          "meaning": "To be familiar with something, or to be used to it, because you have met or practised it often. It can describe a person doing something habitually, or the mind settling into a certain state. The thing it is familiar with is usually introduced by กับ (with/to).",
+          "senses": [
+            {
+              "en": "get used to",
+              "use": "When repeated contact makes something a normal habit, as in คุ้นเคยกับกุศล (used to wholesome states)."
+            },
+            {
+              "en": "familiar",
+              "use": "When a person, place or thing is well known and feels not strange, as in คุ้นเคยกัน (know each other well)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ชิน",
+              "en": "accustomed",
+              "diff": "ชิน stresses that something has become so natural you no longer react to it, while คุ้นเคย stresses being familiar and not strange."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "คุ้น",
@@ -24479,6 +24522,41 @@
           "line": 4
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指一个人身上的美好品德和善行，是值得称赞的好的方面。常与「ความดี」连用，说「คุณงามความดี」，意思是美德善行。",
+        "compare": [
+          {
+            "thai": "ความ ดี",
+            "roman": "khwaam dii",
+            "zh": "善、好的行为",
+            "diff": "ความดี 泛指善与好；คุณงาม 更偏指人身上值得称道的美德。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "美德",
+            "use": "指良好的品德与善行，如 คุณงามความดี（美德善行）"
+          }
+        ],
+        "en": {
+          "meaning": "The good qualities and good deeds found in a person, the things about them worthy of praise. It is usually paired with ความดี as คุณงามความดี, meaning virtue and good deeds.",
+          "senses": [
+            {
+              "en": "virtue",
+              "use": "Good character and good deeds worth praising, as in คุณงามความดี (virtue and good deeds)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ความ ดี",
+              "en": "goodness",
+              "diff": "ความดี is goodness or good in a general sense, while คุณงาม points more to praiseworthy virtue in a person."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "คุณ",
@@ -155308,6 +155386,10 @@
       2924
     ],
     [
+      "读音/ความ ดี.mp3",
+      3980
+    ],
+    [
       "读音/ความ พอ ใจ.mp3",
       4844
     ],
@@ -155790,6 +155872,10 @@
     [
       "读音/ชาวพุทธ.mp3",
       3212
+    ],
+    [
+      "读音/ชิน.mp3",
+      2156
     ],
     [
       "读音/ชิม.mp3",
