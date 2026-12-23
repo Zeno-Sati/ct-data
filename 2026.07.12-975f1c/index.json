@@ -5878,6 +5878,10 @@
         {
           "clip": "51",
           "line": 2
+        },
+        {
+          "clip": "109",
+          "line": 4
         }
       ],
       "kind": "法义词",
@@ -11265,7 +11269,7 @@
       "title": "业是区分众生的工具",
       "no": 64,
       "titleEn": "Whatever Kamma You Plant, You Will Receive the Result—Only When Is Uncertain",
-      "count": 18,
+      "count": 15,
       "examples": [
         {
           "clip": "64",
@@ -12222,6 +12226,10 @@
         {
           "clip": "66",
           "line": 2
+        },
+        {
+          "clip": "108",
+          "line": 0
         }
       ],
       "kind": "常用词",
@@ -18661,6 +18669,10 @@
         {
           "clip": "87",
           "line": 5
+        },
+        {
+          "clip": "107",
+          "line": 6
         }
       ],
       "kind": "常用词",
@@ -19620,6 +19632,43 @@
           "line": 2
         }
       ],
+      "kind": "法义词",
+      "detail": {
+        "meaning": "原意是果实、谷穗熟透、饱满，用来形容觉性、智慧等修行的力量成熟、够力。觉性和智慧够圆满了，才看得见实相，也才能慢慢断烦恼。",
+        "compare": [
+          {
+            "thai": "เข้ม แข็ง",
+            "roman": "khêm khǎeng",
+            "zh": "坚强、强健",
+            "diff": "เข้มแข็ง说的是强壮、有力量；แก่กล้า说的是像果实一样熟透、成熟。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "圆满",
+            "use": "指觉性、智慧等修习到成熟充分，如 สติปัญญาแก่กล้า"
+          },
+          {
+            "zh": "强盛",
+            "use": "指力量、程度很强很猛，如烦恼或欲望强盛"
+          }
+        ],
+        "en": {
+          "meaning": "Literally, this describes fruit or grain that is fully ripe and strong. In Dhamma talks it describes qualities such as awareness and wisdom that have been developed until they are mature and powerful enough to see things as they are and to cut defilements. It can also describe strong force or intensity in general.",
+          "senses": [
+            {
+              "en": "fully ripe",
+              "use": "Describes awareness, wisdom or practice that has matured enough to do its work, as in สติปัญญาแก่กล้า."
+            },
+            {
+              "en": "intense",
+              "use": "Describes force or degree that is very strong, such as strong defilements or desire."
+            }
+          ],
+          "compare": []
+        }
+      },
       "parts": [
         {
           "thai": "แก่",
@@ -19635,6 +19684,7 @@
             "final": "",
             "tone": 2
           },
+          "noteEn": "The vowel is written before the consonant but read after it",
           "vowelKey": "aae"
         },
         {
@@ -20091,7 +20141,8 @@
           }
         ],
         "zh": "医生说膝盖退化了",
-        "en": "The doctor says the knee joint has degenerated."
+        "en": "The doctor says the knee joint has degenerated.",
+        "audio": "2bd12ca73f48"
       }
     },
     {
@@ -20107,8 +20158,47 @@
         {
           "clip": "93",
           "line": 4
+        },
+        {
+          "clip": "107",
+          "line": 4
         }
       ],
+      "kind": "法义词",
+      "detail": {
+        "meaning": "生起又灭去。身、心、感受、念头等一切现象都是生起之后就会消失，没有一样能够常住。也用来说心识（如死亡心、投生心）的生起与灭去。",
+        "compare": [
+          {
+            "thai": "เกิด",
+            "roman": "kòet",
+            "zh": "生、出生、生起",
+            "diff": "เกิด只说生起一边；เกิดดับ是生和灭连在一起，强调变化无常。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "生灭",
+            "use": "指法生起又消失，无常变化，如心、感受的生灭"
+          }
+        ],
+        "en": {
+          "meaning": "This means to arise and then pass away. It describes body, mind, feelings and thoughts, which appear and then vanish and so cannot last. It is also used for moments of consciousness, such as the death consciousness passing away and the rebirth consciousness arising.",
+          "senses": [
+            {
+              "en": "arise and pass away",
+              "use": "Describes any phenomenon that appears and then disappears, showing impermanence, as in จิตเกิดดับ."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "เกิด",
+              "en": "to arise, be born",
+              "diff": "เกิด names only the arising, while เกิดดับ joins arising and passing away to stress impermanence."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "เกิด",
@@ -20124,6 +20214,7 @@
             "final": "t",
             "tone": 2
           },
+          "noteEn": "The vowel is written before the consonant but read after it; ด as a final reads t",
           "vowelKey": "ooe"
         },
         {
@@ -20140,6 +20231,7 @@
             "final": "p",
             "tone": 2
           },
+          "noteEn": "บ as a final reads p",
           "vowelKey": "a"
         }
       ]
@@ -20623,6 +20715,41 @@
           "line": 4
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指脾气很坏、很容易发怒、爆发。โมโห是发火、生气，ร้าย是凶、坏，合起来形容容易暴怒的脾气。",
+        "compare": [
+          {
+            "thai": "โกรธ",
+            "roman": "kròot",
+            "zh": "生气、嗔",
+            "diff": "โกรธ是一般的生气，也是佛法里的嗔；โมโหร้าย是形容一个人脾气暴躁、容易发火。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "脾气坏",
+            "use": "指容易发怒、暴躁的性情"
+          }
+        ],
+        "en": {
+          "meaning": "This describes a person who has a bad temper and easily flares up in anger. โมโห means to get angry and ร้าย means fierce or bad. Together they describe a hot-tempered nature.",
+          "senses": [
+            {
+              "en": "bad-tempered",
+              "use": "Describes a person with a quick, explosive temper, as in เป็นคนโมโหร้าย."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "โกรธ",
+              "en": "angry",
+              "diff": "โกรธ is ordinary anger in the moment, while โมโหร้ายdescribes a person's tendency to blow up easily."
+            }
+          ]
+        }
+      },
       "parts": [
         {
           "thai": "โม",
@@ -20695,6 +20822,35 @@
           "line": 2
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指情绪很糟、心情很差、容易烦躁。อารมณ์在日常泰语里是情绪、心情，ร้าย是坏、凶，合起来说情绪恶劣。",
+        "compare": [
+          {
+            "thai": "โมโห ร้าย",
+            "roman": "moo-hǒo ráai",
+            "zh": "脾气坏",
+            "diff": "อารมณ์ร้าย偏指当下情绪差；โมโหร้าย偏指容易发火的脾气。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "情绪糟",
+            "use": "指心情恶劣、情绪不好"
+          }
+        ],
+        "en": {
+          "meaning": "This describes a bad mood, where the mind feels poor, irritable or on edge. In everyday Thai อารมณ์ means mood or emotion and ร้าย means bad or fierce.",
+          "senses": [
+            {
+              "en": "foul mood",
+              "use": "Describes a bad or irritable mood, as in วันนี้อารมณ์ร้าย."
+            }
+          ],
+          "compare": []
+        }
+      },
       "parts": [
         {
           "thai": "อา",
@@ -22011,6 +22167,27 @@
           "line": 1
         }
       ],
+      "kind": "法义词",
+      "detail": {
+        "pali": "Tipiṭaka",
+        "meaning": "佛陀教法的经典总集，分律藏、经藏、论藏三部分，所以叫三藏。泰语里在前面加พระ表示尊敬，常用来说「经典里面是这样说的」。",
+        "senses": [
+          {
+            "zh": "三藏经典",
+            "use": "指记载佛陀教法的巴利经典总集"
+          }
+        ],
+        "en": {
+          "meaning": "This is the collected body of scriptures recording the Buddha's teachings. It has three divisions: the discipline, the discourses and the higher teachings, which is why it is called the Tipitaka (three baskets). The word พระ shows respect, and people often use it to say that something is stated in the scriptures.",
+          "senses": [
+            {
+              "en": "the Tipitaka",
+              "use": "Refers to the Pali scriptures that record the Buddha's teachings, as in ในพระไตรปิฎกบอกว่า..."
+            }
+          ],
+          "compare": []
+        }
+      },
       "daily": {
         "cells": [
           {
@@ -22169,6 +22346,41 @@
           "line": 0
         }
       ],
+      "kind": "小词",
+      "detail": {
+        "meaning": "一般、普通、大多数的意思，放在名词前后，说的是通常的情形，不是特别的个例。ทั่ว本来是遍、到处，重复说ทั่วๆ使语气更随和。",
+        "compare": [
+          {
+            "thai": "ธรรมดา",
+            "roman": "tham-ma-daa",
+            "zh": "平常、普通",
+            "diff": "ธรรมดา说的是平凡、不特别、本来如此；ทั่วๆไป说的是范围上普遍、一般人都这样。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "一般",
+            "use": "指普通、通常的，如 คนทั่วๆไป 一般人"
+          }
+        ],
+        "en": {
+          "meaning": "This means general, ordinary or usual. It describes what is true for most cases rather than a special case. Repeating ทั่ว makes the tone more casual.",
+          "senses": [
+            {
+              "en": "in general",
+              "use": "Describes what is usual or common, as in คนทั่วๆไป (ordinary people)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ธรรมดา",
+              "en": "ordinary, natural",
+              "diff": "ธรรมดา means plain, not special or naturally so, while ทั่วๆไป means common across the board, what most people do."
+            }
+          ]
+        }
+      },
       "daily": {
         "cells": [
           {
@@ -22226,6 +22438,26 @@
           "line": 0
         }
       ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "指灵体、神明等附到人的身上，借这个人说话行事，也就是上身、附身、乩身。เข้า是进入，ทรง在这里指被附身的人（媒介）。",
+        "senses": [
+          {
+            "zh": "附身",
+            "use": "指神灵、鬼魂等附在人身上，通过人说话行事"
+          }
+        ],
+        "en": {
+          "meaning": "This describes a spirit or deity entering a person's body and speaking or acting through them. เข้า means to enter, and ทรง here refers to the person who serves as the medium.",
+          "senses": [
+            {
+              "en": "possess",
+              "use": "Describes a spirit or deity taking over a medium's body to speak or act, as in เทวดามาเข้าทรง."
+            }
+          ],
+          "compare": []
+        }
+      },
       "parts": [
         {
           "thai": "เข้า",
@@ -22607,7 +22839,36 @@
           "clip": "103",
           "line": 0
         }
-      ]
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "口语，原意是对某人动手整治，引申为找麻烦、修理、报复，也可以说业或鬼神来为难、伤害人。带有被针对、被整的意味。",
+        "compare": [
+          {
+            "thai": "แก้ แค้น",
+            "roman": "kæ̂-khæ̂n",
+            "zh": "报仇",
+            "diff": "แก้แค้น是明确为了报复；เล่นงาน是动手整治、找麻烦，不一定有深仇，口气更口语。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "麻烦",
+            "use": "指找碴、对人加以报复或伤害，如被鬼神、业力整治"
+          }
+        ],
+        "en": {
+          "meaning": "This is a spoken word meaning to go after someone and give them trouble, punish or take revenge. It can also describe karma, spirits or ghosts causing someone harm. It carries a sense of being targeted.",
+          "senses": [
+            {
+              "en": "make trouble",
+              "use": "Describes going after someone to harm or punish them, including by karma or spirits, as in เดี๋ยวเขาเล่นงานเอา."
+            }
+          ],
+          "compare": []
+        }
+      }
     },
     {
       "thai": "พลัง",
@@ -23508,6 +23769,10 @@
         {
           "clip": "106",
           "line": 3
+        },
+        {
+          "clip": "107",
+          "line": 2
         }
       ],
       "kind": "法义词",
@@ -23602,6 +23867,624 @@
         "zh": "界石就在大殿四周。",
         "en": "The boundary stones are around the ordination hall.",
         "audio": "24568e5268f3"
+      }
+    },
+    {
+      "thai": "กำลัง",
+      "roman": "kam-lang",
+      "zh": "力量",
+      "en": "power",
+      "title": "死前心善出生善道",
+      "no": 107,
+      "titleEn": "The Power of a Good Mind Before Death: Rebirth in a Happy Realm",
+      "count": 14,
+      "examples": [
+        {
+          "clip": "107",
+          "line": 2
+        }
+      ],
+      "kind": "小词",
+      "detail": {
+        "meaning": "放在动词前，表示动作正在进行。也可以当名词表示「力量」。",
+        "compare": [
+          {
+            "thai": "อยู่",
+            "zh": "着",
+            "diff": "อยู่ 放动词后，กำลัง 放动词前，常常一起用",
+            "roman": "yùu",
+            "say": true
+          },
+          {
+            "thai": "จะ",
+            "zh": "要",
+            "diff": "จะ 是将要做，กำลัง 是正在做",
+            "roman": "jà",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "正在",
+            "use": "表示动作进行中，如 กำลังหลง（正在迷失）"
+          },
+          {
+            "zh": "力量",
+            "use": "作名词，指力气、能力，如 กำลังของโทสะ（嗔的力量）"
+          }
+        ],
+        "en": {
+          "meaning": "กำลัง goes before a verb to show that the action is happening right now. As a noun it means 'strength' or 'power', for example the power of a defilement over the mind.",
+          "senses": [
+            {
+              "en": "in progress",
+              "use": "Before a verb, the action is happening now, e.g. กำลังหลง 'is being lost'."
+            },
+            {
+              "en": "strength",
+              "use": "As a noun, power or force, e.g. กำลังของโทสะ 'the power of aversion'."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "อยู่",
+              "en": "is -ing",
+              "diff": "อยู่ goes after the verb while กำลัง goes before it, and they are often used together."
+            },
+            {
+              "thai": "จะ",
+              "en": "will",
+              "diff": "จะ is for what is going to happen, while กำลัง is for what is happening now."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "กำ",
+          "say": "กำ",
+          "roman": "kam",
+          "initial": "ก",
+          "vowel": "◌ำ",
+          "note": "◌ำ 读 am，带 m 尾音",
+          "sound": {
+            "initial": "k",
+            "vowel": "a",
+            "final": "m",
+            "tone": 1
+          },
+          "noteEn": "◌ำ is read am, with a final m",
+          "vowelKey": "am"
+        },
+        {
+          "thai": "ลัง",
+          "say": "ลัง",
+          "roman": "lang",
+          "initial": "ล",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "sound": {
+            "initial": "l",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ฉัน",
+            "roman": "chǎn",
+            "zh": "我",
+            "say": true
+          },
+          {
+            "thai": "กำลัง",
+            "roman": "kam-lang",
+            "zh": "正在",
+            "say": true
+          },
+          {
+            "thai": "กิน",
+            "roman": "kin",
+            "zh": "吃",
+            "say": true
+          },
+          {
+            "thai": "ข้าว",
+            "roman": "khâao",
+            "zh": "饭",
+            "say": true
+          }
+        ],
+        "zh": "我正在吃饭。",
+        "en": "I'm eating right now.",
+        "audio": "d5ae42502ce8"
+      }
+    },
+    {
+      "thai": "ปุ๊บ",
+      "roman": "púp",
+      "zh": "瞬间",
+      "en": "instant",
+      "title": "死前心善出生善道",
+      "no": 107,
+      "titleEn": "The Power of a Good Mind Before Death: Rebirth in a Happy Realm",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "107",
+          "line": 4
+        }
+      ],
+      "kind": "小词",
+      "detail": {
+        "meaning": "口语里的拟声副词，表示一下子、一瞬间，动作发生得又快又紧接着。常和 ปั๊บ 连着说成 ปุ๊บปั๊บ，指「马上」。",
+        "compare": [
+          {
+            "thai": "ทันที",
+            "roman": "than-thii",
+            "zh": "立刻",
+            "diff": "ทันที 是中性、通用的「立刻」；ปุ๊บ 是口语、带拟声色彩，强调那一下接得很快。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "瞬间",
+            "use": "表示一发生马上接着发生，如 …ปุ๊บ（一…就…）"
+          }
+        ],
+        "en": {
+          "meaning": "ปุ๊บ is a casual sound-word meaning \"the instant\" something happens, with the next thing following right away. It is often paired as ปุ๊บปั๊บ, meaning \"immediately\". It gives a feeling of two things happening one right after the other.",
+          "senses": [
+            {
+              "en": "instantly",
+              "use": "One thing follows another at once, as in …ปุ๊บ (as soon as... then...)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ทันที",
+              "en": "immediately",
+              "diff": "ทันที is the neutral, general word for \"at once\", while ปุ๊บ is colloquial and sound-like, stressing how fast the next thing follows."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "ปุ๊บ",
+          "say": "ปุ๊บ",
+          "roman": "púp",
+          "initial": "ป",
+          "vowel": "◌ุ",
+          "final": "บ",
+          "mark": "๊",
+          "note": "บ做尾音读p",
+          "sound": {
+            "initial": "p",
+            "vowel": "u",
+            "final": "p",
+            "tone": 4
+          },
+          "noteEn": "บ as a final reads p.",
+          "vowelKey": "u"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ถึง",
+            "roman": "thǔeng",
+            "zh": "到",
+            "say": true
+          },
+          {
+            "thai": "ปุ๊บ",
+            "roman": "púp",
+            "zh": "马上",
+            "say": true
+          },
+          {
+            "thai": "โทร",
+            "roman": "thoo",
+            "zh": "打电话",
+            "say": true
+          },
+          {
+            "thai": "บอก",
+            "roman": "bàwk",
+            "zh": "告诉",
+            "say": true
+          },
+          {
+            "thai": "นะ",
+            "roman": "ná",
+            "zh": "（语气词，叮嘱）",
+            "say": true
+          }
+        ],
+        "zh": "一到就打个电话说一声啊。",
+        "en": "Call and let me know as soon as you arrive.",
+        "audio": "e51484163446"
+      }
+    },
+    {
+      "thai": "ตลอด",
+      "roman": "tà-lâwt",
+      "zh": "一辈子",
+      "en": "all through",
+      "title": "临终最后一念产生果报",
+      "no": 108,
+      "titleEn": "The Last Thought Before Death Shapes Your Next Life",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "108",
+          "line": 1
+        }
+      ],
+      "kind": "小词",
+      "detail": {
+        "meaning": "自始至终、一直、从头到尾。后面接时间时表示整段时间都持续，如一辈子（ตลอดชีวิต）、一直（ตลอดเวลา）；单独用在动词后也可以表示一路到底。",
+        "compare": [
+          {
+            "thai": "ทั้ง",
+            "roman": "tháng",
+            "zh": "整个、全部",
+            "diff": "ทั้ง是整个、全部都；ตลอด强调从头到尾没有间断地持续。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "一辈子",
+            "use": "指贯穿整段时间，如 ตลอดชีวิต，做了一辈子"
+          },
+          {
+            "zh": "一直",
+            "use": "指持续不断，如 ตลอดเวลา 一直、始终"
+          }
+        ],
+        "en": {
+          "meaning": "This means from beginning to end, throughout. After a time word it shows the whole period continuing, such as all one's life or all the time. After a verb it can mean all the way through.",
+          "senses": [
+            {
+              "en": "all through",
+              "use": "Describes something lasting the whole of a period, as in ตลอดชีวิต (all one's life)."
+            },
+            {
+              "en": "constantly",
+              "use": "Describes something that goes on without a break, as in ตลอดเวลา (all the time)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "ทั้ง",
+              "en": "whole, all",
+              "diff": "ทั้ง means the whole of something, while ตลอด stresses continuing from start to finish without a break."
+            }
+          ]
+        }
+      },
+      "daily": {
+        "cells": [
+          {
+            "thai": "ฝน",
+            "roman": "fǒn",
+            "zh": "雨",
+            "say": true
+          },
+          {
+            "thai": "ตก",
+            "roman": "tòk",
+            "zh": "下",
+            "say": true
+          },
+          {
+            "thai": "ตลอด",
+            "roman": "tà-lâwt",
+            "zh": "整个",
+            "say": true
+          },
+          {
+            "thai": "วัน",
+            "roman": "wan",
+            "zh": "天",
+            "say": true
+          }
+        ],
+        "zh": "下了一整天的雨。",
+        "en": "It rained all day.",
+        "audio": "294cefbc82e4"
+      }
+    },
+    {
+      "thai": "เลือก",
+      "roman": "lûueak",
+      "zh": "选择",
+      "en": "choose",
+      "title": "训练心习惯善法",
+      "no": 109,
+      "titleEn": "Train the Mind to Think and Speak Wholesomely",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "109",
+          "line": 0
+        },
+        {
+          "clip": "67",
+          "line": 2
+        }
+      ],
+      "kind": "常用词",
+      "detail": {
+        "meaning": "从几样东西里挑出一个，选择、挑选。可以选东西，也可以选做法、选人，常带有按自己意愿决定的意思。",
+        "compare": [
+          {
+            "thai": "คัด",
+            "roman": "khát",
+            "zh": "挑出、筛选",
+            "diff": "คัด是把合适或不合适的一个个挑出来、筛选；เลือก是在几个里面选定自己要的。",
+            "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "选择",
+            "use": "指从几个中挑出一个来取，如 เลือกไม่ได้ 没法选"
+          }
+        ],
+        "en": {
+          "meaning": "This means to pick one from several things. It can be used for things, methods or people, and often suggests deciding by one's own wish.",
+          "senses": [
+            {
+              "en": "choose",
+              "use": "Describes picking one from several options, as in เลือกไม่ได้ (cannot choose)."
+            }
+          ],
+          "compare": [
+            {
+              "thai": "คัด",
+              "en": "select, screen out",
+              "diff": "คัด means sorting items out one by one, picking the suitable or removing the unsuitable, while เลือกmeans choosing the one you want from a few."
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "thai": "เลือก",
+          "say": "เลือก",
+          "roman": "lûeak",
+          "initial": "ล",
+          "vowel": "เ◌ือ",
+          "final": "ก",
+          "note": "เ 写在前面却在后面读；ก 尾音读 k",
+          "sound": {
+            "initial": "l",
+            "vowel": "uea",
+            "final": "k",
+            "tone": 3
+          },
+          "noteEn": "เ is written before the consonant but read after it; ก as a final reads k",
+          "vowelKey": "uea"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "แม่",
+            "roman": "mâe",
+            "zh": "妈妈",
+            "say": true
+          },
+          {
+            "thai": "เลือก",
+            "roman": "lûueak",
+            "zh": "挑",
+            "say": true
+          },
+          {
+            "thai": "ผัก",
+            "roman": "phàk",
+            "zh": "菜",
+            "say": true
+          },
+          {
+            "thai": "ที่",
+            "roman": "thîi",
+            "zh": "（在）",
+            "say": true
+          },
+          {
+            "thai": "ตลาด",
+            "roman": "tà-làat",
+            "zh": "市场",
+            "say": true
+          }
+        ],
+        "zh": "妈妈在市场挑菜。",
+        "en": "Mom is picking out vegetables at the market.",
+        "audio": "828e4dbc301d"
+      }
+    },
+    {
+      "thai": "คุ้น เคย",
+      "roman": "khún-khoei",
+      "zh": "习惯",
+      "en": "get used to",
+      "title": "训练心习惯善法",
+      "no": 109,
+      "titleEn": "Train the Mind to Think and Speak Wholesomely",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "109",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "คุ้น",
+          "say": "คุ้น",
+          "roman": "khún",
+          "initial": "ค",
+          "vowel": "◌ุ",
+          "final": "น",
+          "mark": "้",
+          "sound": {
+            "initial": "kh",
+            "vowel": "u",
+            "final": "n",
+            "tone": 4
+          },
+          "vowelKey": "u"
+        },
+        {
+          "thai": "เคย",
+          "say": "เคย",
+          "roman": "khoei",
+          "initial": "ค",
+          "vowel": "เ◌ย",
+          "note": "เ 写在前面却在后面读；ย 是元音的一部分",
+          "sound": {
+            "initial": "kh",
+            "vowel": "ooe",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the consonant but read after it; ย is part of the vowel",
+          "vowelKey": "ooe"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ผม",
+            "roman": "phǒm",
+            "zh": "我（男）",
+            "say": true
+          },
+          {
+            "thai": "คุ้นเคย",
+            "roman": "khún-khoei",
+            "zh": "熟",
+            "say": true
+          },
+          {
+            "thai": "กับ",
+            "roman": "kàp",
+            "zh": "（引出对象）",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺",
+            "say": true
+          },
+          {
+            "thai": "นี้",
+            "roman": "níi",
+            "zh": "这",
+            "say": true
+          }
+        ],
+        "zh": "这座寺我很熟。",
+        "en": "I'm familiar with this temple.",
+        "audio": "eb1847290230"
+      }
+    },
+    {
+      "thai": "คุณ งาม",
+      "roman": "khun-ngaam",
+      "zh": "美德",
+      "en": "virtue",
+      "title": "训练心习惯善法",
+      "no": 109,
+      "titleEn": "Train the Mind to Think and Speak Wholesomely",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "109",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "คุณ",
+          "say": "คุณ",
+          "roman": "khun",
+          "initial": "ค",
+          "vowel": "◌ุ",
+          "final": "ณ",
+          "note": "ณ 作尾音读 n",
+          "sound": {
+            "initial": "kh",
+            "vowel": "u",
+            "final": "n",
+            "tone": 1
+          },
+          "noteEn": "ณ as a final reads n",
+          "vowelKey": "u"
+        },
+        {
+          "thai": "งาม",
+          "say": "งาม",
+          "roman": "ngaam",
+          "initial": "ง",
+          "vowel": "◌า",
+          "final": "ม",
+          "sound": {
+            "initial": "ng",
+            "vowel": "aa",
+            "final": "m",
+            "tone": 1
+          },
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "คุณงาม",
+            "roman": "khun-ngaam",
+            "zh": "（人名）",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "วัด",
+            "roman": "wát",
+            "zh": "寺里",
+            "say": true
+          },
+          {
+            "thai": "ไหม",
+            "roman": "mǎi",
+            "zh": "（吗）",
+            "say": true
+          }
+        ],
+        "zh": "Ngam 女士，明天去寺里吗？",
+        "en": "Khun Ngam, are you going to the temple tomorrow?",
+        "audio": "2c6adec822ee"
       }
     },
     {
@@ -26829,237 +27712,6 @@
         "zh": "睡觉前妈妈讲狼的故事。",
         "en": "Before bed, Mom tells a story about a wolf.",
         "audio": "3e0c9ba69c9b"
-      }
-    },
-    {
-      "thai": "กำลัง",
-      "roman": "kam-lang",
-      "zh": "力量",
-      "en": "",
-      "title": "其他",
-      "titleEn": "Other",
-      "count": 14,
-      "examples": [],
-      "kind": "小词",
-      "detail": {
-        "meaning": "放在动词前，表示动作正在进行。也可以当名词表示「力量」。",
-        "compare": [
-          {
-            "thai": "อยู่",
-            "zh": "着",
-            "diff": "อยู่ 放动词后，กำลัง 放动词前，常常一起用",
-            "roman": "yùu",
-            "say": true
-          },
-          {
-            "thai": "จะ",
-            "zh": "要",
-            "diff": "จะ 是将要做，กำลัง 是正在做",
-            "roman": "jà",
-            "say": true
-          }
-        ],
-        "senses": [
-          {
-            "zh": "正在",
-            "use": "表示动作进行中，如 กำลังหลง（正在迷失）"
-          },
-          {
-            "zh": "力量",
-            "use": "作名词，指力气、能力，如 กำลังของโทสะ（嗔的力量）"
-          }
-        ],
-        "en": {
-          "meaning": "กำลัง goes before a verb to show that the action is happening right now. As a noun it means 'strength' or 'power', for example the power of a defilement over the mind.",
-          "senses": [
-            {
-              "en": "in progress",
-              "use": "Before a verb, the action is happening now, e.g. กำลังหลง 'is being lost'."
-            },
-            {
-              "en": "strength",
-              "use": "As a noun, power or force, e.g. กำลังของโทสะ 'the power of aversion'."
-            }
-          ],
-          "compare": [
-            {
-              "thai": "อยู่",
-              "en": "is -ing",
-              "diff": "อยู่ goes after the verb while กำลัง goes before it, and they are often used together."
-            },
-            {
-              "thai": "จะ",
-              "en": "will",
-              "diff": "จะ is for what is going to happen, while กำลัง is for what is happening now."
-            }
-          ]
-        }
-      },
-      "parts": [
-        {
-          "thai": "กำ",
-          "say": "กำ",
-          "roman": "kam",
-          "initial": "ก",
-          "vowel": "◌ำ",
-          "note": "◌ำ 读 am，带 m 尾音",
-          "sound": {
-            "initial": "k",
-            "vowel": "a",
-            "final": "m",
-            "tone": 1
-          },
-          "noteEn": "◌ำ is read am, with a final m",
-          "vowelKey": "am"
-        },
-        {
-          "thai": "ลัง",
-          "say": "ลัง",
-          "roman": "lang",
-          "initial": "ล",
-          "vowel": "◌ั◌",
-          "final": "ง",
-          "sound": {
-            "initial": "l",
-            "vowel": "a",
-            "final": "ng",
-            "tone": 1
-          },
-          "vowelKey": "a"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ฉัน",
-            "roman": "chǎn",
-            "zh": "我",
-            "say": true
-          },
-          {
-            "thai": "กำลัง",
-            "roman": "kam-lang",
-            "zh": "正在",
-            "say": true
-          },
-          {
-            "thai": "กิน",
-            "roman": "kin",
-            "zh": "吃",
-            "say": true
-          },
-          {
-            "thai": "ข้าว",
-            "roman": "khâao",
-            "zh": "饭",
-            "say": true
-          }
-        ],
-        "zh": "我正在吃饭。",
-        "en": "I'm eating right now.",
-        "audio": "d5ae42502ce8"
-      }
-    },
-    {
-      "thai": "ปุ๊บ",
-      "roman": "púp",
-      "zh": "瞬间",
-      "en": "",
-      "title": "其他",
-      "titleEn": "Other",
-      "count": 1,
-      "examples": [],
-      "kind": "小词",
-      "detail": {
-        "meaning": "口语里的拟声副词，表示一下子、一瞬间，动作发生得又快又紧接着。常和 ปั๊บ 连着说成 ปุ๊บปั๊บ，指「马上」。",
-        "compare": [
-          {
-            "thai": "ทันที",
-            "roman": "than-thii",
-            "zh": "立刻",
-            "diff": "ทันที 是中性、通用的「立刻」；ปุ๊บ 是口语、带拟声色彩，强调那一下接得很快。",
-            "say": true
-          }
-        ],
-        "senses": [
-          {
-            "zh": "瞬间",
-            "use": "表示一发生马上接着发生，如 …ปุ๊บ（一…就…）"
-          }
-        ],
-        "en": {
-          "meaning": "ปุ๊บ is a casual sound-word meaning \"the instant\" something happens, with the next thing following right away. It is often paired as ปุ๊บปั๊บ, meaning \"immediately\". It gives a feeling of two things happening one right after the other.",
-          "senses": [
-            {
-              "en": "instantly",
-              "use": "One thing follows another at once, as in …ปุ๊บ (as soon as... then...)."
-            }
-          ],
-          "compare": [
-            {
-              "thai": "ทันที",
-              "en": "immediately",
-              "diff": "ทันที is the neutral, general word for \"at once\", while ปุ๊บ is colloquial and sound-like, stressing how fast the next thing follows."
-            }
-          ]
-        }
-      },
-      "parts": [
-        {
-          "thai": "ปุ๊บ",
-          "say": "ปุ๊บ",
-          "roman": "púp",
-          "initial": "ป",
-          "vowel": "◌ุ",
-          "final": "บ",
-          "mark": "๊",
-          "note": "บ做尾音读p",
-          "sound": {
-            "initial": "p",
-            "vowel": "u",
-            "final": "p",
-            "tone": 4
-          },
-          "noteEn": "บ as a final reads p.",
-          "vowelKey": "u"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "ถึง",
-            "roman": "thǔeng",
-            "zh": "到",
-            "say": true
-          },
-          {
-            "thai": "ปุ๊บ",
-            "roman": "púp",
-            "zh": "马上",
-            "say": true
-          },
-          {
-            "thai": "โทร",
-            "roman": "thoo",
-            "zh": "打电话",
-            "say": true
-          },
-          {
-            "thai": "บอก",
-            "roman": "bàwk",
-            "zh": "告诉",
-            "say": true
-          },
-          {
-            "thai": "นะ",
-            "roman": "ná",
-            "zh": "（语气词，叮嘱）",
-            "say": true
-          }
-        ],
-        "zh": "一到就打个电话说一声啊。",
-        "en": "Call and let me know as soon as you arrive.",
-        "audio": "e51484163446"
       }
     },
     {
@@ -31248,6 +31900,10 @@
       "examples": [
         {
           "clip": "1",
+          "line": 0
+        },
+        {
+          "clip": "109",
           "line": 0
         }
       ],
@@ -52403,6 +53059,7 @@
       "เยอะ แยะ": 10,
       "เรื่อย ๆ": 28,
       "อยู่ ที่": 8,
+      "คุ้น เคย": 6,
       "ความสงบ": 8,
       "หลวง พ่อ": 16,
       "เบิก บาน": 4,
@@ -52457,6 +53114,7 @@
       "ตั้ง ใจ": 20,
       "ดอก ไม้": 4,
       "ไม่ แน่": 2,
+      "คุณ งาม": 2,
       "หมาป่า": 2,
       "รู้ สึก": 64,
       "แล้ว ก็": 42,
@@ -52536,10 +53194,11 @@
       "เหม็น": 3,
       "เชื่อ": 5,
       "นิมิต": 5,
+      "กำลัง": 14,
+      "เลือก": 2,
       "กิเลส": 29,
       "ปัญญา": 26,
       "ทำ ทาน": 2,
-      "กำลัง": 14,
       "อย่าง": 20,
       "เพราะ": 17,
       "บาง คน": 14,
@@ -52623,9 +53282,10 @@
       "อะไร": 37,
       "ใหม่": 3,
       "จุติ": 3,
+      "ปุ๊บ": 1,
+      "ตลอด": 2,
       "เห็น": 36,
       "สบาย": 7,
-      "ปุ๊บ": 1,
       "แล้ว": 93,
       "ความ": 26,
       "ต้อง": 34,
@@ -52691,7 +53351,7 @@
       "ป่า": 5,
       "หิว": 3,
       "พระ": 28,
-      "เคย": 18,
+      "เคย": 15,
       "ทอง": 2,
       "นาน": 10,
       "ขมา": 0,
@@ -120364,71 +121024,88 @@
           "words": [
             {
               "n": 1,
-              "zh": "让"
+              "zh": "让",
+              "en": "make"
             },
             {
               "n": 1,
-              "zh": "我们"
+              "zh": "我们",
+              "en": "we"
             },
             {
               "n": 1,
-              "zh": "走"
+              "zh": "走",
+              "en": "walk"
             },
             {
               "n": 1,
-              "zh": "去"
+              "zh": "去",
+              "en": "go"
             },
             {
               "n": 1,
-              "zh": "在"
+              "zh": "在",
+              "en": "(continuous)"
             },
             {
               "n": 1,
-              "zh": "里"
+              "zh": "里",
+              "en": "in"
             },
             {
               "n": 2,
-              "zh": "茅坑"
+              "zh": "茅坑",
+              "en": "latrine pit"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             },
             {
               "n": 1,
-              "zh": "然后"
+              "zh": "然后",
+              "en": "then"
             },
             {
               "n": 1,
-              "zh": "去"
+              "zh": "去",
+              "en": "go"
             },
             {
               "n": 1,
-              "zh": "睡"
+              "zh": "睡",
+              "en": "lie down"
             },
             {
               "n": 1,
-              "zh": "泡着"
+              "zh": "泡着",
+              "en": "soak"
             },
             {
               "n": 1,
-              "zh": "坐"
+              "zh": "坐",
+              "en": "sit"
             },
             {
               "n": 1,
-              "zh": "泡着"
+              "zh": "泡着",
+              "en": "soak"
             },
             {
               "n": 1,
-              "zh": "在"
+              "zh": "在",
+              "en": "(continuous)"
             },
             {
               "n": 2,
-              "zh": "里面"
+              "zh": "里面",
+              "en": "in there"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             }
           ]
         },
@@ -120531,71 +121208,88 @@
           "words": [
             {
               "n": 1,
-              "zh": "让"
+              "zh": "让",
+              "en": "make"
             },
             {
               "n": 1,
-              "zh": "我们"
+              "zh": "我们",
+              "en": "we"
             },
             {
               "n": 1,
-              "zh": "走"
+              "zh": "走",
+              "en": "walk"
             },
             {
               "n": 1,
-              "zh": "去"
+              "zh": "去",
+              "en": "go"
             },
             {
               "n": 1,
-              "zh": "在"
+              "zh": "在",
+              "en": "(continuous)"
             },
             {
               "n": 1,
-              "zh": "里"
+              "zh": "里",
+              "en": "in"
             },
             {
               "n": 2,
-              "zh": "茅坑"
+              "zh": "茅坑",
+              "en": "latrine pit"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             },
             {
               "n": 1,
-              "zh": "然后"
+              "zh": "然后",
+              "en": "then"
             },
             {
               "n": 1,
-              "zh": "去"
+              "zh": "去",
+              "en": "go"
             },
             {
               "n": 1,
-              "zh": "睡"
+              "zh": "睡",
+              "en": "lie down"
             },
             {
               "n": 1,
-              "zh": "泡着"
+              "zh": "泡着",
+              "en": "soak"
             },
             {
               "n": 1,
-              "zh": "坐"
+              "zh": "坐",
+              "en": "sit"
             },
             {
               "n": 1,
-              "zh": "泡着"
+              "zh": "泡着",
+              "en": "soak"
             },
             {
               "n": 1,
-              "zh": "在"
+              "zh": "在",
+              "en": "(continuous)"
             },
             {
               "n": 2,
-              "zh": "里面"
+              "zh": "里面",
+              "en": "in there"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             }
           ]
         },
@@ -120675,51 +121369,63 @@
           "words": [
             {
               "n": 1,
-              "zh": "当"
+              "zh": "当",
+              "en": "be"
             },
             {
               "n": 2,
-              "zh": "祖公"
+              "zh": "祖公",
+              "en": "grandfather spirit"
             },
             {
               "n": 2,
-              "zh": "大爷"
+              "zh": "大爷",
+              "en": "lord"
             },
             {
               "n": 1,
-              "zh": "什么"
+              "zh": "什么的",
+              "en": "and such"
             },
             {
               "n": 1,
-              "zh": "（表正在）"
+              "zh": "着",
+              "en": "(continuous)"
             },
             {
               "n": 1,
-              "zh": "你"
+              "zh": "你（泛指）",
+              "en": "you (one)"
             },
             {
               "n": 1,
-              "zh": "要"
+              "zh": "会",
+              "en": "would"
             },
             {
               "n": 1,
-              "zh": "要"
+              "zh": "要",
+              "en": "want"
             },
             {
               "n": 1,
-              "zh": "（疑问，吗）"
+              "zh": "吗",
+              "en": "(question)"
             },
             {
               "n": 1,
-              "zh": "不"
+              "zh": "不",
+              "en": "not"
             },
             {
               "n": 1,
-              "zh": "要"
+              "zh": "要",
+              "en": "want"
             },
             {
               "n": 1,
-              "zh": "（语气，让话柔和）"
+              "zh": "啊",
+              "en": "(particle)"
             }
           ]
         }
@@ -120850,71 +121556,88 @@
           "words": [
             {
               "n": 1,
-              "zh": "别"
+              "zh": "别",
+              "en": "don't"
             },
             {
               "n": 1,
-              "zh": "（加强语气）"
+              "zh": "（加强语气）",
+              "en": "(get to)"
             },
             {
               "n": 2,
-              "zh": "附身"
+              "zh": "附身",
+              "en": "spirit-possessed"
             },
             {
               "n": 2,
-              "zh": "附身"
+              "zh": "附身",
+              "en": "spirit possession"
             },
             {
               "n": 1,
-              "zh": "什么"
+              "zh": "什么",
+              "en": "what"
             },
             {
               "n": 4,
-              "zh": "姑且听之"
+              "zh": "姑且听之",
+              "en": "listen, let go"
             },
             {
               "n": 1,
-              "zh": "别"
+              "zh": "别",
+              "en": "don't"
             },
             {
               "n": 1,
-              "zh": "去"
+              "zh": "去",
+              "en": "go"
             },
             {
               "n": 1,
-              "zh": "指责"
+              "zh": "指责",
+              "en": "criticize"
             },
             {
               "n": 1,
-              "zh": "他们"
+              "zh": "他们",
+              "en": "they"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "啊",
+              "en": "(particle)"
             },
             {
               "n": 1,
-              "zh": "免得"
+              "zh": "免得",
+              "en": "or else"
             },
             {
               "n": 1,
-              "zh": "他们"
+              "zh": "他们",
+              "en": "they"
             },
             {
               "n": 1,
-              "zh": "生气"
+              "zh": "生气",
+              "en": "anger"
             },
             {
               "n": 1,
-              "zh": "他们"
+              "zh": "他们",
+              "en": "they"
             },
             {
               "n": 2,
-              "zh": "麻烦"
+              "zh": "找麻烦",
+              "en": "make trouble for"
             },
             {
               "n": 1,
-              "zh": "（加强结果）"
+              "zh": "（加强结果）",
+              "en": "(get)"
             }
           ]
         },
@@ -121034,71 +121757,88 @@
           "words": [
             {
               "n": 1,
-              "zh": "别"
+              "zh": "别",
+              "en": "don't"
             },
             {
               "n": 1,
-              "zh": "（加强语气）"
+              "zh": "（加强语气）",
+              "en": "(get to)"
             },
             {
               "n": 2,
-              "zh": "附身"
+              "zh": "附身",
+              "en": "spirit-possessed"
             },
             {
               "n": 2,
-              "zh": "附身"
+              "zh": "附身",
+              "en": "spirit possession"
             },
             {
               "n": 1,
-              "zh": "什么"
+              "zh": "什么",
+              "en": "what"
             },
             {
               "n": 4,
-              "zh": "姑且听之"
+              "zh": "姑且听之",
+              "en": "listen, let go"
             },
             {
               "n": 1,
-              "zh": "别"
+              "zh": "别",
+              "en": "don't"
             },
             {
               "n": 1,
-              "zh": "去"
+              "zh": "去",
+              "en": "go"
             },
             {
               "n": 1,
-              "zh": "指责"
+              "zh": "指责",
+              "en": "criticize"
             },
             {
               "n": 1,
-              "zh": "他们"
+              "zh": "他们",
+              "en": "they"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "啊",
+              "en": "(particle)"
             },
             {
               "n": 1,
-              "zh": "免得"
+              "zh": "免得",
+              "en": "or else"
             },
             {
               "n": 1,
-              "zh": "他们"
+              "zh": "他们",
+              "en": "they"
             },
             {
               "n": 1,
-              "zh": "生气"
+              "zh": "生气",
+              "en": "anger"
             },
             {
               "n": 1,
-              "zh": "他们"
+              "zh": "他们",
+              "en": "they"
             },
             {
               "n": 2,
-              "zh": "麻烦"
+              "zh": "找麻烦",
+              "en": "make trouble for"
             },
             {
               "n": 1,
-              "zh": "（加强结果）"
+              "zh": "（加强结果）",
+              "en": "(get)"
             }
           ]
         },
@@ -121197,71 +121937,88 @@
           "words": [
             {
               "n": 2,
-              "zh": "但是"
+              "zh": "但是",
+              "en": "but"
             },
             {
               "n": 1,
-              "zh": "问"
+              "zh": "问",
+              "en": "ask"
             },
             {
               "n": 1,
-              "zh": "（引出内容）"
+              "zh": "（引出内容）",
+              "en": "that"
             },
             {
               "n": 1,
-              "zh": "信"
+              "zh": "信",
+              "en": "believe"
             },
             {
               "n": 1,
-              "zh": "吗"
+              "zh": "吗",
+              "en": "(question)"
             },
             {
               "n": 1,
-              "zh": "不"
+              "zh": "不",
+              "en": "not"
             },
             {
               "n": 1,
-              "zh": "信"
+              "zh": "信",
+              "en": "believe"
             },
             {
               "n": 1,
-              "zh": "（加强否定）"
+              "zh": "（加强否定）",
+              "en": "(particle)"
             },
             {
               "n": 1,
-              "zh": "不"
+              "zh": "不",
+              "en": "not"
             },
             {
               "n": 1,
-              "zh": "信"
+              "zh": "信",
+              "en": "believe"
             },
             {
               "n": 1,
-              "zh": "天神"
+              "zh": "天神",
+              "en": "deva"
             },
             {
               "n": 1,
-              "zh": "不"
+              "zh": "不",
+              "en": "not"
             },
             {
               "n": 1,
-              "zh": "来"
+              "zh": "来",
+              "en": "come"
             },
             {
               "n": 1,
-              "zh": "附"
+              "zh": "附",
+              "en": "possess"
             },
             {
               "n": 1,
-              "zh": "人"
+              "zh": "人",
+              "en": "human"
             },
             {
               "n": 1,
-              "zh": "（加强否定）"
+              "zh": "（加强否定）",
+              "en": "(particle)"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             }
           ]
         },
@@ -121369,67 +122126,78 @@
           "words": [
             {
               "n": 2,
-              "zh": "但是"
+              "zh": "但是",
+              "en": "but"
             },
             {
               "n": 1,
-              "zh": "它"
+              "zh": "它",
+              "en": "it"
             },
             {
               "n": 1,
-              "zh": "有"
+              "zh": "有",
+              "en": "have"
             },
             {
               "n": 1,
-              "zh": "另"
+              "zh": "另",
+              "en": "another"
             },
             {
               "n": 1,
-              "zh": "方法"
+              "zh": "方法",
+              "en": "way"
             },
             {
               "n": 1,
-              "zh": "一种"
+              "zh": "一种",
+              "en": "one"
             },
             {
               "n": 1,
-              "zh": "送"
-            },
-            {
-              "n": 1,
-              "zh": "能量"
-            },
-            {
-              "n": 1,
-              "zh": "心"
+              "zh": "送",
+              "en": "send"
             },
             {
               "n": 2,
-              "zh": "这个"
+              "zh": "意念能量",
+              "en": "mental energy"
             },
             {
               "n": 2,
-              "zh": "做得到"
-            },
-            {
-              "n": 1,
-              "zh": "本人"
+              "zh": "这个",
+              "en": "this"
             },
             {
               "n": 2,
-              "zh": "没有"
+              "zh": "做得到",
+              "en": "can do"
             },
             {
               "n": 1,
-              "zh": "来"
+              "zh": "本人",
+              "en": "oneself"
+            },
+            {
+              "n": 2,
+              "zh": "没有",
+              "en": "did not"
             },
             {
               "n": 1,
-              "zh": "（加强否定）"
+              "zh": "来",
+              "en": "come"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（加强否定）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "啊",
+              "en": "(particle)"
             }
           ]
         },
@@ -121537,67 +122305,78 @@
           "words": [
             {
               "n": 2,
-              "zh": "但是"
+              "zh": "但是",
+              "en": "but"
             },
             {
               "n": 1,
-              "zh": "它"
+              "zh": "它",
+              "en": "it"
             },
             {
               "n": 1,
-              "zh": "有"
+              "zh": "有",
+              "en": "have"
             },
             {
               "n": 1,
-              "zh": "另"
+              "zh": "另",
+              "en": "another"
             },
             {
               "n": 1,
-              "zh": "方法"
+              "zh": "方法",
+              "en": "way"
             },
             {
               "n": 1,
-              "zh": "一种"
+              "zh": "一种",
+              "en": "one"
             },
             {
               "n": 1,
-              "zh": "送"
-            },
-            {
-              "n": 1,
-              "zh": "能量"
-            },
-            {
-              "n": 1,
-              "zh": "心"
+              "zh": "送",
+              "en": "send"
             },
             {
               "n": 2,
-              "zh": "这个"
+              "zh": "意念能量",
+              "en": "mental energy"
             },
             {
               "n": 2,
-              "zh": "做得到"
-            },
-            {
-              "n": 1,
-              "zh": "本人"
+              "zh": "这个",
+              "en": "this"
             },
             {
               "n": 2,
-              "zh": "没有"
+              "zh": "做得到",
+              "en": "can do"
             },
             {
               "n": 1,
-              "zh": "来"
+              "zh": "本人",
+              "en": "oneself"
+            },
+            {
+              "n": 2,
+              "zh": "没有",
+              "en": "did not"
             },
             {
               "n": 1,
-              "zh": "（加强否定）"
+              "zh": "来",
+              "en": "come"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（加强否定）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "啊",
+              "en": "(particle)"
             }
           ]
         },
@@ -121667,39 +122446,48 @@
           "words": [
             {
               "n": 2,
-              "zh": "类似"
+              "zh": "类似",
+              "en": "similar"
             },
             {
               "n": 1,
-              "zh": "会议"
+              "zh": "会议",
+              "en": "conference"
             },
             {
               "n": 1,
-              "zh": "送"
+              "zh": "送",
+              "en": "send"
             },
             {
               "n": 1,
-              "zh": "来"
+              "zh": "来",
+              "en": "come"
             },
             {
               "n": 2,
-              "zh": "远程"
+              "zh": "远程",
+              "en": "far away"
             },
             {
               "n": 2,
-              "zh": "沟通"
+              "zh": "沟通",
+              "en": "talk together"
             },
             {
               "n": 1,
-              "zh": "可以"
+              "zh": "可以",
+              "en": "can"
             },
             {
               "n": 2,
-              "zh": "之类的"
+              "zh": "之类的",
+              "en": "something like that"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             }
           ]
         }
@@ -121809,63 +122597,78 @@
           "words": [
             {
               "n": 1,
-              "zh": "修行"
+              "zh": "修行",
+              "en": "practice"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             },
             {
               "n": 2,
-              "zh": "很有趣"
+              "zh": "很有趣",
+              "en": "fun"
             },
             {
               "n": 1,
-              "zh": "有"
+              "zh": "有",
+              "en": "have"
             },
             {
               "n": 1,
-              "zh": "现象"
+              "zh": "现象",
+              "en": "what"
             },
             {
               "n": 1,
-              "zh": "让"
+              "zh": "让",
+              "en": "let"
             },
             {
               "n": 1,
-              "zh": "知道"
+              "zh": "知道",
+              "en": "know · be aware"
             },
             {
               "n": 1,
-              "zh": "让"
+              "zh": "让",
+              "en": "let"
             },
             {
               "n": 1,
-              "zh": "看到"
+              "zh": "看到",
+              "en": "see"
             },
             {
               "n": 2,
-              "zh": "很多"
+              "zh": "很多",
+              "en": "plenty"
             },
             {
               "n": 1,
-              "zh": "（加强语气）"
+              "zh": "（加强语气）",
+              "en": "(emphasis)"
             },
             {
               "n": 2,
-              "zh": "甚至"
+              "zh": "甚至",
+              "en": "until"
             },
             {
               "n": 1,
-              "zh": "迷失"
+              "zh": "迷失",
+              "en": "lost"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(emphasis)"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             }
           ]
         },
@@ -121964,63 +122767,78 @@
           "words": [
             {
               "n": 1,
-              "zh": "修行"
+              "zh": "修行",
+              "en": "practice"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             },
             {
               "n": 2,
-              "zh": "很有趣"
+              "zh": "很有趣",
+              "en": "fun"
             },
             {
               "n": 1,
-              "zh": "有"
+              "zh": "有",
+              "en": "have"
             },
             {
               "n": 1,
-              "zh": "现象"
+              "zh": "现象",
+              "en": "what"
             },
             {
               "n": 1,
-              "zh": "让"
+              "zh": "让",
+              "en": "let"
             },
             {
               "n": 1,
-              "zh": "知道"
+              "zh": "知道",
+              "en": "know · be aware"
             },
             {
               "n": 1,
-              "zh": "让"
+              "zh": "让",
+              "en": "let"
             },
             {
               "n": 1,
-              "zh": "看到"
+              "zh": "看到",
+              "en": "see"
             },
             {
               "n": 2,
-              "zh": "很多"
+              "zh": "很多",
+              "en": "plenty"
             },
             {
               "n": 1,
-              "zh": "（加强语气）"
+              "zh": "（加强语气）",
+              "en": "(emphasis)"
             },
             {
               "n": 2,
-              "zh": "甚至"
+              "zh": "甚至",
+              "en": "until"
             },
             {
               "n": 1,
-              "zh": "迷失"
+              "zh": "迷失",
+              "en": "lost"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(emphasis)"
             },
             {
               "n": 1,
-              "zh": "（语气）"
+              "zh": "（语气）",
+              "en": "(particle)"
             }
           ]
         },
@@ -122069,15 +122887,18 @@
           "words": [
             {
               "n": 4,
-              "zh": "没得好处"
+              "zh": "没得好处",
+              "en": "gain nothing good"
             },
             {
               "n": 1,
-              "zh": "迷失"
+              "zh": "迷失",
+              "en": "lost"
             },
             {
               "n": 2,
-              "zh": "只"
+              "zh": "只",
+              "en": "only"
             }
           ]
         },
@@ -124431,6 +125252,3035 @@
       ],
       "splitChecked": true,
       "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 30:57–31:21"
+    },
+    "107": {
+      "v": 1,
+      "no": 107,
+      "audio": "原话/107.mp3",
+      "length": 33.46,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 31:21–31:55",
+      "lines": [
+        {
+          "text": "我们看见我们坐在这儿听法的画面，喏，",
+          "from": 0.0,
+          "to": 4.92,
+          "thai": "เรา เห็น ภาพ พวก เรา มา นั่ง ฟัง เทศน์ เงี้ย เนี่ย ถ้า เรา จิต ก่อน ตาย เรา เป็น อย่าง นี้ นะ",
+          "beats": [
+            {
+              "text": "เรา",
+              "at": 0.0,
+              "zh": "我们"
+            },
+            {
+              "text": "เห็น",
+              "at": 0.18,
+              "zh": "看见"
+            },
+            {
+              "text": "ภาพ",
+              "at": 0.5,
+              "zh": "画面"
+            },
+            {
+              "text": "พวก",
+              "at": 0.78
+            },
+            {
+              "text": "เรา",
+              "at": 0.98,
+              "zh": "我们"
+            },
+            {
+              "text": "มา",
+              "at": 1.14
+            },
+            {
+              "text": "นั่ง",
+              "at": 1.28,
+              "zh": "坐"
+            },
+            {
+              "text": "ฟัง",
+              "at": 1.52,
+              "zh": "听"
+            },
+            {
+              "text": "เทศน์",
+              "at": 1.82,
+              "zh": "法"
+            },
+            {
+              "text": "เงี้ย",
+              "at": 1.99
+            },
+            {
+              "text": "เนี่ย",
+              "at": 2.16,
+              "zh": "喏"
+            },
+            {
+              "text": "ถ้า",
+              "at": 3.86,
+              "zh": "如果"
+            },
+            {
+              "text": "เรา",
+              "at": 4.3,
+              "zh": "我们"
+            },
+            {
+              "text": "จิต",
+              "at": 4.42,
+              "zh": "心"
+            },
+            {
+              "text": "ก่อน",
+              "at": 5.82,
+              "zh": "前"
+            },
+            {
+              "text": "ตาย",
+              "at": 6.42,
+              "zh": "死"
+            },
+            {
+              "text": "เรา",
+              "at": 6.63
+            },
+            {
+              "text": "เป็น",
+              "at": 6.84,
+              "zh": "是"
+            },
+            {
+              "text": "อย่าง",
+              "at": 7.08,
+              "zh": "这样"
+            },
+            {
+              "text": "นี้",
+              "at": 7.26,
+              "zh": "这样"
+            },
+            {
+              "text": "นะ",
+              "at": 7.87
+            }
+          ],
+          "en": "Picture us sitting here, listening to the Dhamma, right?",
+          "words": [
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "看见",
+              "en": "see"
+            },
+            {
+              "n": 1,
+              "zh": "画面",
+              "en": "picture"
+            },
+            {
+              "n": 2,
+              "zh": "我们",
+              "en": "we (plural)"
+            },
+            {
+              "n": 1,
+              "zh": "来",
+              "en": "come"
+            },
+            {
+              "n": 1,
+              "zh": "坐",
+              "en": "sit"
+            },
+            {
+              "n": 1,
+              "zh": "听",
+              "en": "listen"
+            },
+            {
+              "n": 1,
+              "zh": "法",
+              "en": "teach Dhamma"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "like this"
+            },
+            {
+              "n": 1,
+              "zh": "喏",
+              "en": "this (particle)"
+            },
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 2,
+              "zh": "死前",
+              "en": "before death"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 2,
+              "zh": "这样",
+              "en": "like this"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "如果我们死前的心是这样的，",
+          "from": 4.92,
+          "to": 8.48,
+          "thai": "เรา เห็น ภาพ พวก เรา มา นั่ง ฟัง เทศน์ เงี้ย เนี่ย ถ้า เรา จิต ก่อน ตาย เรา เป็น อย่าง นี้ นะ",
+          "beats": [
+            {
+              "text": "เรา",
+              "at": 0.0,
+              "zh": "我们"
+            },
+            {
+              "text": "เห็น",
+              "at": 0.18,
+              "zh": "看见"
+            },
+            {
+              "text": "ภาพ",
+              "at": 0.5,
+              "zh": "画面"
+            },
+            {
+              "text": "พวก",
+              "at": 0.78
+            },
+            {
+              "text": "เรา",
+              "at": 0.98,
+              "zh": "我们"
+            },
+            {
+              "text": "มา",
+              "at": 1.14
+            },
+            {
+              "text": "นั่ง",
+              "at": 1.28,
+              "zh": "坐"
+            },
+            {
+              "text": "ฟัง",
+              "at": 1.52,
+              "zh": "听"
+            },
+            {
+              "text": "เทศน์",
+              "at": 1.82,
+              "zh": "法"
+            },
+            {
+              "text": "เงี้ย",
+              "at": 1.99
+            },
+            {
+              "text": "เนี่ย",
+              "at": 2.16,
+              "zh": "喏"
+            },
+            {
+              "text": "ถ้า",
+              "at": 3.86,
+              "zh": "如果"
+            },
+            {
+              "text": "เรา",
+              "at": 4.3,
+              "zh": "我们"
+            },
+            {
+              "text": "จิต",
+              "at": 4.42,
+              "zh": "心"
+            },
+            {
+              "text": "ก่อน",
+              "at": 5.82,
+              "zh": "前"
+            },
+            {
+              "text": "ตาย",
+              "at": 6.42,
+              "zh": "死"
+            },
+            {
+              "text": "เรา",
+              "at": 6.63
+            },
+            {
+              "text": "เป็น",
+              "at": 6.84,
+              "zh": "是"
+            },
+            {
+              "text": "อย่าง",
+              "at": 7.08,
+              "zh": "这样"
+            },
+            {
+              "text": "นี้",
+              "at": 7.26,
+              "zh": "这样"
+            },
+            {
+              "text": "นะ",
+              "at": 7.87
+            }
+          ],
+          "en": "If this is the state of our mind before we die,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "看见",
+              "en": "see"
+            },
+            {
+              "n": 1,
+              "zh": "画面",
+              "en": "picture"
+            },
+            {
+              "n": 2,
+              "zh": "我们",
+              "en": "we (plural)"
+            },
+            {
+              "n": 1,
+              "zh": "来",
+              "en": "come"
+            },
+            {
+              "n": 1,
+              "zh": "坐",
+              "en": "sit"
+            },
+            {
+              "n": 1,
+              "zh": "听",
+              "en": "listen"
+            },
+            {
+              "n": 1,
+              "zh": "法",
+              "en": "teach Dhamma"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "like this"
+            },
+            {
+              "n": 1,
+              "zh": "喏",
+              "en": "this (particle)"
+            },
+            {
+              "n": 1,
+              "zh": "如果",
+              "en": "if"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 2,
+              "zh": "死前",
+              "en": "before death"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 2,
+              "zh": "这样",
+              "en": "like this"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "当投生心生起时，",
+          "from": 8.48,
+          "to": 11.23,
+          "thai": "แล้ว ตอน ที่ จุติ จิต เกิด กำลัง ของ กรรม ที่ มัน มี นิมิต ขึ้น มา มัน ให้ ผล น่ะ",
+          "beats": [
+            {
+              "text": "แล้ว",
+              "at": 8.48
+            },
+            {
+              "text": "ตอน",
+              "at": 8.48,
+              "zh": "当"
+            },
+            {
+              "text": "ที่",
+              "at": 8.57
+            },
+            {
+              "text": "จุติ",
+              "at": 8.86,
+              "zh": "投生"
+            },
+            {
+              "text": "จิต",
+              "at": 9.42,
+              "zh": "心"
+            },
+            {
+              "text": "เกิด",
+              "at": 9.68,
+              "zh": "生起"
+            },
+            {
+              "text": "กำลัง",
+              "at": 10.0,
+              "zh": "力量"
+            },
+            {
+              "text": "ของ",
+              "at": 11.8,
+              "zh": "的"
+            },
+            {
+              "text": "กรรม",
+              "at": 12.66,
+              "zh": "业"
+            },
+            {
+              "text": "ที่",
+              "at": 13.52
+            },
+            {
+              "text": "มัน",
+              "at": 14.06
+            },
+            {
+              "text": "มี",
+              "at": 14.28,
+              "zh": "带有"
+            },
+            {
+              "text": "นิมิต",
+              "at": 14.34,
+              "zh": "禅相"
+            },
+            {
+              "text": "ขึ้น",
+              "at": 14.72
+            },
+            {
+              "text": "มา",
+              "at": 15.08
+            },
+            {
+              "text": "มัน",
+              "at": 15.11
+            },
+            {
+              "text": "ให้",
+              "at": 15.14,
+              "zh": "产生"
+            },
+            {
+              "text": "ผล",
+              "at": 15.48,
+              "zh": "果报"
+            },
+            {
+              "text": "น่ะ",
+              "at": 16.11
+            }
+          ],
+          "en": "then when the rebirth-linking mind arises,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "然后",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "时候",
+              "en": "time"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "临终心",
+              "en": "death-consciousness"
+            },
+            {
+              "n": 1,
+              "zh": "生起",
+              "en": "arise"
+            },
+            {
+              "n": 1,
+              "zh": "力量",
+              "en": "power"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "of"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 1,
+              "zh": "禅相",
+              "en": "sign"
+            },
+            {
+              "n": 2,
+              "zh": "浮现",
+              "en": "appear"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give result"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "那个带有禅相的业的力量产生果报，",
+          "from": 11.23,
+          "to": 16.74,
+          "thai": "แล้ว ตอน ที่ จุติ จิต เกิด กำลัง ของ กรรม ที่ มัน มี นิมิต ขึ้น มา มัน ให้ ผล น่ะ",
+          "beats": [
+            {
+              "text": "แล้ว",
+              "at": 8.48
+            },
+            {
+              "text": "ตอน",
+              "at": 8.48,
+              "zh": "当"
+            },
+            {
+              "text": "ที่",
+              "at": 8.57
+            },
+            {
+              "text": "จุติ",
+              "at": 8.86,
+              "zh": "投生"
+            },
+            {
+              "text": "จิต",
+              "at": 9.42,
+              "zh": "心"
+            },
+            {
+              "text": "เกิด",
+              "at": 9.68,
+              "zh": "生起"
+            },
+            {
+              "text": "กำลัง",
+              "at": 10.0,
+              "zh": "力量"
+            },
+            {
+              "text": "ของ",
+              "at": 11.8,
+              "zh": "的"
+            },
+            {
+              "text": "กรรม",
+              "at": 12.66,
+              "zh": "业"
+            },
+            {
+              "text": "ที่",
+              "at": 13.52
+            },
+            {
+              "text": "มัน",
+              "at": 14.06
+            },
+            {
+              "text": "มี",
+              "at": 14.28,
+              "zh": "带有"
+            },
+            {
+              "text": "นิมิต",
+              "at": 14.34,
+              "zh": "禅相"
+            },
+            {
+              "text": "ขึ้น",
+              "at": 14.72
+            },
+            {
+              "text": "มา",
+              "at": 15.08
+            },
+            {
+              "text": "มัน",
+              "at": 15.11
+            },
+            {
+              "text": "ให้",
+              "at": 15.14,
+              "zh": "产生"
+            },
+            {
+              "text": "ผล",
+              "at": 15.48,
+              "zh": "果报"
+            },
+            {
+              "text": "น่ะ",
+              "at": 16.11
+            }
+          ],
+          "en": "the power of the kamma that shows a sign gives its result.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "然后",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "时候",
+              "en": "time"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 2,
+              "zh": "临终心",
+              "en": "death-consciousness"
+            },
+            {
+              "n": 1,
+              "zh": "生起",
+              "en": "arise"
+            },
+            {
+              "n": 1,
+              "zh": "力量",
+              "en": "power"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "of"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "有",
+              "en": "have"
+            },
+            {
+              "n": 1,
+              "zh": "禅相",
+              "en": "sign"
+            },
+            {
+              "n": 2,
+              "zh": "浮现",
+              "en": "appear"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give result"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "当死亡心灭去的一瞬间，投生心生起，",
+          "from": 16.8,
+          "to": 21.96,
+          "thai": "ตอน จิต เกิด ดับ ลง ไป ปุ๊บ ปฏิสนธิ จิต เกิด ก็ จะ เกิด ใน สุคติ นะ",
+          "beats": [
+            {
+              "text": "ตอน",
+              "at": 16.8,
+              "zh": "当"
+            },
+            {
+              "text": "จิต",
+              "at": 17.08,
+              "zh": "心"
+            },
+            {
+              "text": "เกิด",
+              "at": 17.42
+            },
+            {
+              "text": "ดับ",
+              "at": 18.18,
+              "zh": "灭"
+            },
+            {
+              "text": "ลง",
+              "at": 18.86
+            },
+            {
+              "text": "ไป",
+              "at": 19.1,
+              "zh": "去"
+            },
+            {
+              "text": "ปุ๊บ",
+              "at": 19.26,
+              "zh": "一瞬间"
+            },
+            {
+              "text": "ปฏิสนธิ",
+              "at": 19.68,
+              "zh": "投生"
+            },
+            {
+              "text": "จิต",
+              "at": 21.0,
+              "zh": "心"
+            },
+            {
+              "text": "เกิด",
+              "at": 21.3,
+              "zh": "生起"
+            },
+            {
+              "text": "ก็",
+              "at": 21.7,
+              "zh": "就"
+            },
+            {
+              "text": "จะ",
+              "at": 22.88,
+              "zh": "会"
+            },
+            {
+              "text": "เกิด",
+              "at": 22.96,
+              "zh": "出生"
+            },
+            {
+              "text": "ใน",
+              "at": 23.38,
+              "zh": "在"
+            },
+            {
+              "text": "สุคติ",
+              "at": 23.56,
+              "zh": "善道"
+            },
+            {
+              "text": "นะ",
+              "at": 23.82
+            }
+          ],
+          "en": "The moment the dying mind ceases, the rebirth mind arises,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "时候",
+              "en": "time"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 4,
+              "zh": "灭去",
+              "en": "cease"
+            },
+            {
+              "n": 1,
+              "zh": "一瞬间",
+              "en": "instantly"
+            },
+            {
+              "n": 1,
+              "zh": "投生",
+              "en": "rebirth-linking"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 1,
+              "zh": "生起",
+              "en": "arise"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "出生",
+              "en": "be born"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "in"
+            },
+            {
+              "n": 1,
+              "zh": "善道",
+              "en": "happy realms"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "就会出生在善道",
+          "from": 21.96,
+          "to": 24.08,
+          "thai": "ตอน จิต เกิด ดับ ลง ไป ปุ๊บ ปฏิสนธิ จิต เกิด ก็ จะ เกิด ใน สุคติ นะ",
+          "beats": [
+            {
+              "text": "ตอน",
+              "at": 16.8,
+              "zh": "当"
+            },
+            {
+              "text": "จิต",
+              "at": 17.08,
+              "zh": "心"
+            },
+            {
+              "text": "เกิด",
+              "at": 17.42
+            },
+            {
+              "text": "ดับ",
+              "at": 18.18,
+              "zh": "灭"
+            },
+            {
+              "text": "ลง",
+              "at": 18.86
+            },
+            {
+              "text": "ไป",
+              "at": 19.1,
+              "zh": "去"
+            },
+            {
+              "text": "ปุ๊บ",
+              "at": 19.26,
+              "zh": "一瞬间"
+            },
+            {
+              "text": "ปฏิสนธิ",
+              "at": 19.68,
+              "zh": "投生"
+            },
+            {
+              "text": "จิต",
+              "at": 21.0,
+              "zh": "心"
+            },
+            {
+              "text": "เกิด",
+              "at": 21.3,
+              "zh": "生起"
+            },
+            {
+              "text": "ก็",
+              "at": 21.7,
+              "zh": "就"
+            },
+            {
+              "text": "จะ",
+              "at": 22.88,
+              "zh": "会"
+            },
+            {
+              "text": "เกิด",
+              "at": 22.96,
+              "zh": "出生"
+            },
+            {
+              "text": "ใน",
+              "at": 23.38,
+              "zh": "在"
+            },
+            {
+              "text": "สุคติ",
+              "at": 23.56,
+              "zh": "善道"
+            },
+            {
+              "text": "นะ",
+              "at": 23.82
+            }
+          ],
+          "en": "and you will be born in a happy realm.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "时候",
+              "en": "time"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 4,
+              "zh": "灭去",
+              "en": "cease"
+            },
+            {
+              "n": 1,
+              "zh": "一瞬间",
+              "en": "instantly"
+            },
+            {
+              "n": 1,
+              "zh": "投生",
+              "en": "rebirth-linking"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 1,
+              "zh": "生起",
+              "en": "arise"
+            },
+            {
+              "n": 1,
+              "zh": "就",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "出生",
+              "en": "be born"
+            },
+            {
+              "n": 1,
+              "zh": "在",
+              "en": "in"
+            },
+            {
+              "n": 1,
+              "zh": "善道",
+              "en": "happy realms"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "关于心的事是非常微细、灵敏的",
+          "from": 29.0,
+          "to": 32.32,
+          "thai": "เรื่อง ของ จิต เป็น เรื่อง ละเอียด อ่อน",
+          "beats": [
+            {
+              "text": "เรื่อง",
+              "at": 29.0,
+              "zh": "事"
+            },
+            {
+              "text": "ของ",
+              "at": 29.36,
+              "zh": "的"
+            },
+            {
+              "text": "จิต",
+              "at": 29.6,
+              "zh": "心"
+            },
+            {
+              "text": "เป็น",
+              "at": 29.96
+            },
+            {
+              "text": "เรื่อง",
+              "at": 31.42
+            },
+            {
+              "text": "ละเอียด",
+              "at": 31.56,
+              "zh": "微细"
+            },
+            {
+              "text": "อ่อน",
+              "at": 31.92,
+              "zh": "灵敏"
+            }
+          ],
+          "en": "The matter of the mind is very subtle and delicate.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "事",
+              "en": "matter"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "of"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "事",
+              "en": "matter"
+            },
+            {
+              "n": 2,
+              "zh": "微细灵敏",
+              "en": "subtle"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 31:21–31:55"
+    },
+    "108": {
+      "v": 1,
+      "no": 108,
+      "audio": "原话/108.mp3",
+      "length": 23.95,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 31:56–32:20",
+      "lines": [
+        {
+          "text": "我们造的业，有的人善业、恶业都造了，",
+          "from": 0.14,
+          "to": 3.84,
+          "thai": "กรรม ที่ เรา ทำ เนี่ย บาง คน ก็ ทำ ทั้ง กรรม ดี กรรม ชั่ว นะ",
+          "beats": [
+            {
+              "text": "กรรม",
+              "at": 0.14,
+              "zh": "业"
+            },
+            {
+              "text": "ที่",
+              "at": 0.38
+            },
+            {
+              "text": "เรา",
+              "at": 0.64,
+              "zh": "我们"
+            },
+            {
+              "text": "ทำ",
+              "at": 0.76,
+              "zh": "造"
+            },
+            {
+              "text": "เนี่ย",
+              "at": 0.97
+            },
+            {
+              "text": "บาง",
+              "at": 1.18,
+              "zh": "有的"
+            },
+            {
+              "text": "คน",
+              "at": 1.84,
+              "zh": "人"
+            },
+            {
+              "text": "ก็",
+              "at": 2.08
+            },
+            {
+              "text": "ทำ",
+              "at": 2.28,
+              "zh": "造"
+            },
+            {
+              "text": "ทั้ง",
+              "at": 2.44,
+              "zh": "都"
+            },
+            {
+              "text": "กรรม",
+              "at": 2.7,
+              "zh": "业"
+            },
+            {
+              "text": "ดี",
+              "at": 2.96,
+              "zh": "善业"
+            },
+            {
+              "text": "กรรม",
+              "at": 3.12,
+              "zh": "业"
+            },
+            {
+              "text": "ชั่ว",
+              "at": 3.34,
+              "zh": "恶业"
+            },
+            {
+              "text": "นะ",
+              "at": 3.59
+            }
+          ],
+          "en": "Some people create both good kamma and bad kamma.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 1,
+              "zh": "的",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "造",
+              "en": "do"
+            },
+            {
+              "n": 1,
+              "zh": "（语气，这个呀）",
+              "en": "this"
+            },
+            {
+              "n": 2,
+              "zh": "有的人",
+              "en": "some people"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "造",
+              "en": "do"
+            },
+            {
+              "n": 1,
+              "zh": "既",
+              "en": "both"
+            },
+            {
+              "n": 2,
+              "zh": "善业",
+              "en": "good kamma"
+            },
+            {
+              "n": 2,
+              "zh": "恶业",
+              "en": "bad kamma"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "有时一辈子都行善，",
+          "from": 3.84,
+          "to": 6.33,
+          "thai": "บาง ที ทำ ดี มา ตลอด เลย นะ ไอ ตอน ตาย เศร้า หมอง นิด เดียว แล้ว ไอ้ ตัว เนี้ย มัน ให้ ผล น่ะ",
+          "beats": [
+            {
+              "text": "บาง",
+              "at": 3.84,
+              "zh": "有时"
+            },
+            {
+              "text": "ที",
+              "at": 5.92
+            },
+            {
+              "text": "ทำ",
+              "at": 6.1,
+              "zh": "行善"
+            },
+            {
+              "text": "ดี",
+              "at": 6.24,
+              "zh": "善"
+            },
+            {
+              "text": "มา",
+              "at": 6.52
+            },
+            {
+              "text": "ตลอด",
+              "at": 6.6,
+              "zh": "一辈子"
+            },
+            {
+              "text": "เลย",
+              "at": 7.06,
+              "zh": "都"
+            },
+            {
+              "text": "นะ",
+              "at": 7.12
+            },
+            {
+              "text": "ไอ",
+              "at": 7.18
+            },
+            {
+              "text": "ตอน",
+              "at": 7.24,
+              "zh": "死的那一刻"
+            },
+            {
+              "text": "ตาย",
+              "at": 8.44,
+              "zh": "死"
+            },
+            {
+              "text": "เศร้า",
+              "at": 8.72,
+              "zh": "郁闷"
+            },
+            {
+              "text": "หมอง",
+              "at": 9.04
+            },
+            {
+              "text": "นิด",
+              "at": 9.28,
+              "zh": "一点点"
+            },
+            {
+              "text": "เดียว",
+              "at": 9.46
+            },
+            {
+              "text": "แล้ว",
+              "at": 10.64,
+              "zh": "然后"
+            },
+            {
+              "text": "ไอ้",
+              "at": 10.84
+            },
+            {
+              "text": "ตัว",
+              "at": 11.04,
+              "zh": "这一个"
+            },
+            {
+              "text": "เนี้ย",
+              "at": 11.36
+            },
+            {
+              "text": "มัน",
+              "at": 11.58
+            },
+            {
+              "text": "ให้",
+              "at": 11.86,
+              "zh": "产生"
+            },
+            {
+              "text": "ผล",
+              "at": 12.06,
+              "zh": "果报"
+            },
+            {
+              "text": "น่ะ",
+              "at": 12.79
+            }
+          ],
+          "en": "Sometimes you do good all your life,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "有时",
+              "en": "sometimes"
+            },
+            {
+              "n": 1,
+              "zh": "做",
+              "en": "do"
+            },
+            {
+              "n": 1,
+              "zh": "善",
+              "en": "good"
+            },
+            {
+              "n": 1,
+              "zh": "来",
+              "en": "come"
+            },
+            {
+              "n": 1,
+              "zh": "一辈子",
+              "en": "throughout"
+            },
+            {
+              "n": 1,
+              "zh": "（加强语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（口语小词）",
+              "en": "(prefix)"
+            },
+            {
+              "n": 1,
+              "zh": "时候",
+              "en": "time"
+            },
+            {
+              "n": 1,
+              "zh": "死",
+              "en": "die"
+            },
+            {
+              "n": 2,
+              "zh": "郁闷",
+              "en": "gloomy"
+            },
+            {
+              "n": 2,
+              "zh": "一点点",
+              "en": "a little"
+            },
+            {
+              "n": 1,
+              "zh": "然后",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "（口语小词）",
+              "en": "(prefix)"
+            },
+            {
+              "n": 1,
+              "zh": "个",
+              "en": "oneself"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give result"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "可在死的那一刻郁闷了一点点，",
+          "from": 6.33,
+          "to": 10.2,
+          "thai": "บาง ที ทำ ดี มา ตลอด เลย นะ ไอ ตอน ตาย เศร้า หมอง นิด เดียว แล้ว ไอ้ ตัว เนี้ย มัน ให้ ผล น่ะ",
+          "beats": [
+            {
+              "text": "บาง",
+              "at": 3.84,
+              "zh": "有时"
+            },
+            {
+              "text": "ที",
+              "at": 5.92
+            },
+            {
+              "text": "ทำ",
+              "at": 6.1,
+              "zh": "行善"
+            },
+            {
+              "text": "ดี",
+              "at": 6.24,
+              "zh": "善"
+            },
+            {
+              "text": "มา",
+              "at": 6.52
+            },
+            {
+              "text": "ตลอด",
+              "at": 6.6,
+              "zh": "一辈子"
+            },
+            {
+              "text": "เลย",
+              "at": 7.06,
+              "zh": "都"
+            },
+            {
+              "text": "นะ",
+              "at": 7.12
+            },
+            {
+              "text": "ไอ",
+              "at": 7.18
+            },
+            {
+              "text": "ตอน",
+              "at": 7.24,
+              "zh": "死的那一刻"
+            },
+            {
+              "text": "ตาย",
+              "at": 8.44,
+              "zh": "死"
+            },
+            {
+              "text": "เศร้า",
+              "at": 8.72,
+              "zh": "郁闷"
+            },
+            {
+              "text": "หมอง",
+              "at": 9.04
+            },
+            {
+              "text": "นิด",
+              "at": 9.28,
+              "zh": "一点点"
+            },
+            {
+              "text": "เดียว",
+              "at": 9.46
+            },
+            {
+              "text": "แล้ว",
+              "at": 10.64,
+              "zh": "然后"
+            },
+            {
+              "text": "ไอ้",
+              "at": 10.84
+            },
+            {
+              "text": "ตัว",
+              "at": 11.04,
+              "zh": "这一个"
+            },
+            {
+              "text": "เนี้ย",
+              "at": 11.36
+            },
+            {
+              "text": "มัน",
+              "at": 11.58
+            },
+            {
+              "text": "ให้",
+              "at": 11.86,
+              "zh": "产生"
+            },
+            {
+              "text": "ผล",
+              "at": 12.06,
+              "zh": "果报"
+            },
+            {
+              "text": "น่ะ",
+              "at": 12.79
+            }
+          ],
+          "en": "but at the moment of death you feel a little gloomy,",
+          "words": [
+            {
+              "n": 2,
+              "zh": "有时",
+              "en": "sometimes"
+            },
+            {
+              "n": 1,
+              "zh": "做",
+              "en": "do"
+            },
+            {
+              "n": 1,
+              "zh": "善",
+              "en": "good"
+            },
+            {
+              "n": 1,
+              "zh": "来",
+              "en": "come"
+            },
+            {
+              "n": 1,
+              "zh": "一辈子",
+              "en": "throughout"
+            },
+            {
+              "n": 1,
+              "zh": "（加强语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（口语小词）",
+              "en": "(prefix)"
+            },
+            {
+              "n": 1,
+              "zh": "时候",
+              "en": "time"
+            },
+            {
+              "n": 1,
+              "zh": "死",
+              "en": "die"
+            },
+            {
+              "n": 2,
+              "zh": "郁闷",
+              "en": "gloomy"
+            },
+            {
+              "n": 2,
+              "zh": "一点点",
+              "en": "a little"
+            },
+            {
+              "n": 1,
+              "zh": "然后",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "（口语小词）",
+              "en": "(prefix)"
+            },
+            {
+              "n": 1,
+              "zh": "个",
+              "en": "oneself"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give result"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "然后就是这一个产生了果报",
+          "from": 10.2,
+          "to": 13.52,
+          "thai": "บาง ที ทำ ดี มา ตลอด เลย นะ ไอ ตอน ตาย เศร้า หมอง นิด เดียว แล้ว ไอ้ ตัว เนี้ย มัน ให้ ผล น่ะ",
+          "beats": [
+            {
+              "text": "บาง",
+              "at": 3.84,
+              "zh": "有时"
+            },
+            {
+              "text": "ที",
+              "at": 5.92
+            },
+            {
+              "text": "ทำ",
+              "at": 6.1,
+              "zh": "行善"
+            },
+            {
+              "text": "ดี",
+              "at": 6.24,
+              "zh": "善"
+            },
+            {
+              "text": "มา",
+              "at": 6.52
+            },
+            {
+              "text": "ตลอด",
+              "at": 6.6,
+              "zh": "一辈子"
+            },
+            {
+              "text": "เลย",
+              "at": 7.06,
+              "zh": "都"
+            },
+            {
+              "text": "นะ",
+              "at": 7.12
+            },
+            {
+              "text": "ไอ",
+              "at": 7.18
+            },
+            {
+              "text": "ตอน",
+              "at": 7.24,
+              "zh": "死的那一刻"
+            },
+            {
+              "text": "ตาย",
+              "at": 8.44,
+              "zh": "死"
+            },
+            {
+              "text": "เศร้า",
+              "at": 8.72,
+              "zh": "郁闷"
+            },
+            {
+              "text": "หมอง",
+              "at": 9.04
+            },
+            {
+              "text": "นิด",
+              "at": 9.28,
+              "zh": "一点点"
+            },
+            {
+              "text": "เดียว",
+              "at": 9.46
+            },
+            {
+              "text": "แล้ว",
+              "at": 10.64,
+              "zh": "然后"
+            },
+            {
+              "text": "ไอ้",
+              "at": 10.84
+            },
+            {
+              "text": "ตัว",
+              "at": 11.04,
+              "zh": "这一个"
+            },
+            {
+              "text": "เนี้ย",
+              "at": 11.36
+            },
+            {
+              "text": "มัน",
+              "at": 11.58
+            },
+            {
+              "text": "ให้",
+              "at": 11.86,
+              "zh": "产生"
+            },
+            {
+              "text": "ผล",
+              "at": 12.06,
+              "zh": "果报"
+            },
+            {
+              "text": "น่ะ",
+              "at": 12.79
+            }
+          ],
+          "en": "and that is what gives the result.",
+          "words": [
+            {
+              "n": 2,
+              "zh": "有时",
+              "en": "sometimes"
+            },
+            {
+              "n": 1,
+              "zh": "做",
+              "en": "do"
+            },
+            {
+              "n": 1,
+              "zh": "善",
+              "en": "good"
+            },
+            {
+              "n": 1,
+              "zh": "来",
+              "en": "come"
+            },
+            {
+              "n": 1,
+              "zh": "一辈子",
+              "en": "throughout"
+            },
+            {
+              "n": 1,
+              "zh": "（加强语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "（口语小词）",
+              "en": "(prefix)"
+            },
+            {
+              "n": 1,
+              "zh": "时候",
+              "en": "time"
+            },
+            {
+              "n": 1,
+              "zh": "死",
+              "en": "die"
+            },
+            {
+              "n": 2,
+              "zh": "郁闷",
+              "en": "gloomy"
+            },
+            {
+              "n": 2,
+              "zh": "一点点",
+              "en": "a little"
+            },
+            {
+              "n": 1,
+              "zh": "然后",
+              "en": "then"
+            },
+            {
+              "n": 1,
+              "zh": "（口语小词）",
+              "en": "(prefix)"
+            },
+            {
+              "n": 1,
+              "zh": "个",
+              "en": "oneself"
+            },
+            {
+              "n": 1,
+              "zh": "这",
+              "en": "this"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give result"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "它生起在结生心之前，即临终最后一念心生起，",
+          "from": 13.52,
+          "to": 21.07,
+          "thai": "มัน เกิด ขึ้น ก่อน ที่ จุติ จิต คือ จิต ดวง สุด ท้าย จะ เกิด นะ เสร็จ แล้ว มัน จะ ให้ ผล นะ",
+          "beats": [
+            {
+              "text": "มัน",
+              "at": 13.52,
+              "zh": "它"
+            },
+            {
+              "text": "เกิด",
+              "at": 13.52,
+              "zh": "生起"
+            },
+            {
+              "text": "ขึ้น",
+              "at": 13.84,
+              "zh": "生起"
+            },
+            {
+              "text": "ก่อน",
+              "at": 14.3,
+              "zh": "之前"
+            },
+            {
+              "text": "ที่",
+              "at": 14.96
+            },
+            {
+              "text": "จุติ",
+              "at": 15.2,
+              "zh": "结生心"
+            },
+            {
+              "text": "จิต",
+              "at": 15.62,
+              "zh": "心"
+            },
+            {
+              "text": "คือ",
+              "at": 16.0,
+              "zh": "即"
+            },
+            {
+              "text": "จิต",
+              "at": 16.54,
+              "zh": "心"
+            },
+            {
+              "text": "ดวง",
+              "at": 16.9
+            },
+            {
+              "text": "สุด",
+              "at": 16.94,
+              "zh": "最后"
+            },
+            {
+              "text": "ท้าย",
+              "at": 17.14
+            },
+            {
+              "text": "จะ",
+              "at": 17.52
+            },
+            {
+              "text": "เกิด",
+              "at": 17.88,
+              "zh": "生起"
+            },
+            {
+              "text": "นะ",
+              "at": 19.34
+            },
+            {
+              "text": "เสร็จ",
+              "at": 20.8
+            },
+            {
+              "text": "แล้ว",
+              "at": 21.26,
+              "zh": "然后"
+            },
+            {
+              "text": "มัน",
+              "at": 21.56,
+              "zh": "它"
+            },
+            {
+              "text": "จะ",
+              "at": 22.18,
+              "zh": "会"
+            },
+            {
+              "text": "ให้",
+              "at": 22.26,
+              "zh": "产生"
+            },
+            {
+              "text": "ผล",
+              "at": 22.48,
+              "zh": "果报"
+            },
+            {
+              "text": "นะ",
+              "at": 23.21
+            }
+          ],
+          "en": "It arises just before the death consciousness, the very last moment of mind,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "生起",
+              "en": "arise"
+            },
+            {
+              "n": 2,
+              "zh": "在…之前",
+              "en": "before"
+            },
+            {
+              "n": 2,
+              "zh": "临终心",
+              "en": "death-consciousness"
+            },
+            {
+              "n": 1,
+              "zh": "即是",
+              "en": "is"
+            },
+            {
+              "n": 4,
+              "zh": "最后一念心",
+              "en": "last moment of mind"
+            },
+            {
+              "n": 1,
+              "zh": "将",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "生起",
+              "en": "arise"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "之后",
+              "en": "after that"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give result"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "然后它会产生果报",
+          "from": 21.07,
+          "to": 23.95,
+          "thai": "มัน เกิด ขึ้น ก่อน ที่ จุติ จิต คือ จิต ดวง สุด ท้าย จะ เกิด นะ เสร็จ แล้ว มัน จะ ให้ ผล นะ",
+          "beats": [
+            {
+              "text": "มัน",
+              "at": 13.52,
+              "zh": "它"
+            },
+            {
+              "text": "เกิด",
+              "at": 13.52,
+              "zh": "生起"
+            },
+            {
+              "text": "ขึ้น",
+              "at": 13.84,
+              "zh": "生起"
+            },
+            {
+              "text": "ก่อน",
+              "at": 14.3,
+              "zh": "之前"
+            },
+            {
+              "text": "ที่",
+              "at": 14.96
+            },
+            {
+              "text": "จุติ",
+              "at": 15.2,
+              "zh": "结生心"
+            },
+            {
+              "text": "จิต",
+              "at": 15.62,
+              "zh": "心"
+            },
+            {
+              "text": "คือ",
+              "at": 16.0,
+              "zh": "即"
+            },
+            {
+              "text": "จิต",
+              "at": 16.54,
+              "zh": "心"
+            },
+            {
+              "text": "ดวง",
+              "at": 16.9
+            },
+            {
+              "text": "สุด",
+              "at": 16.94,
+              "zh": "最后"
+            },
+            {
+              "text": "ท้าย",
+              "at": 17.14
+            },
+            {
+              "text": "จะ",
+              "at": 17.52
+            },
+            {
+              "text": "เกิด",
+              "at": 17.88,
+              "zh": "生起"
+            },
+            {
+              "text": "นะ",
+              "at": 19.34
+            },
+            {
+              "text": "เสร็จ",
+              "at": 20.8
+            },
+            {
+              "text": "แล้ว",
+              "at": 21.26,
+              "zh": "然后"
+            },
+            {
+              "text": "มัน",
+              "at": 21.56,
+              "zh": "它"
+            },
+            {
+              "text": "จะ",
+              "at": 22.18,
+              "zh": "会"
+            },
+            {
+              "text": "ให้",
+              "at": 22.26,
+              "zh": "产生"
+            },
+            {
+              "text": "ผล",
+              "at": 22.48,
+              "zh": "果报"
+            },
+            {
+              "text": "นะ",
+              "at": 23.21
+            }
+          ],
+          "en": "and then it gives its result.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 2,
+              "zh": "生起",
+              "en": "arise"
+            },
+            {
+              "n": 2,
+              "zh": "在…之前",
+              "en": "before"
+            },
+            {
+              "n": 2,
+              "zh": "临终心",
+              "en": "death-consciousness"
+            },
+            {
+              "n": 1,
+              "zh": "即是",
+              "en": "is"
+            },
+            {
+              "n": 4,
+              "zh": "最后一念心",
+              "en": "last moment of mind"
+            },
+            {
+              "n": 1,
+              "zh": "将",
+              "en": "will"
+            },
+            {
+              "n": 1,
+              "zh": "生起",
+              "en": "arise"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 2,
+              "zh": "之后",
+              "en": "after that"
+            },
+            {
+              "n": 1,
+              "zh": "它",
+              "en": "it"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give result"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 31:56–32:20"
+    },
+    "109": {
+      "v": 1,
+      "no": 109,
+      "audio": "原话/109.mp3",
+      "length": 22.31,
+      "source": "隆波帕默尊者 2026.07.12 直播开示 · 泰语原声 32:20–32:42",
+      "lines": [
+        {
+          "text": "我们没法选择哪一个业会对我们产生果报",
+          "from": 0.0,
+          "to": 4.23,
+          "thai": "เรา เลือก ไม่ ได้ ว่า กรรม ตัว ไหน จะ ให้ ผล เรา",
+          "beats": [
+            {
+              "text": "เรา",
+              "at": 0.28,
+              "zh": "我们"
+            },
+            {
+              "text": "เลือก",
+              "at": 0.55,
+              "zh": "选择"
+            },
+            {
+              "text": "ไม่",
+              "at": 0.97,
+              "zh": "没法"
+            },
+            {
+              "text": "ได้",
+              "at": 1.21
+            },
+            {
+              "text": "ว่า",
+              "at": 1.53
+            },
+            {
+              "text": "กรรม",
+              "at": 2.81,
+              "zh": "业"
+            },
+            {
+              "text": "ตัว",
+              "at": 3.09
+            },
+            {
+              "text": "ไหน",
+              "at": 3.25,
+              "zh": "哪一个"
+            },
+            {
+              "text": "จะ",
+              "at": 3.41,
+              "zh": "会"
+            },
+            {
+              "text": "ให้",
+              "at": 3.55
+            },
+            {
+              "text": "ผล",
+              "at": 3.79,
+              "zh": "果报"
+            },
+            {
+              "text": "เรา",
+              "at": 4.03
+            }
+          ],
+          "en": "You can't choose which kamma will give you its result.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 3,
+              "zh": "没法选择",
+              "en": "cannot choose"
+            },
+            {
+              "n": 1,
+              "zh": "（引出所说内容）",
+              "en": "that"
+            },
+            {
+              "n": 1,
+              "zh": "业",
+              "en": "kamma"
+            },
+            {
+              "n": 2,
+              "zh": "哪一个",
+              "en": "which one"
+            },
+            {
+              "n": 1,
+              "zh": "会",
+              "en": "will"
+            },
+            {
+              "n": 2,
+              "zh": "产生果报",
+              "en": "give result"
+            },
+            {
+              "n": 1,
+              "zh": "对我们",
+              "en": "to us"
+            }
+          ]
+        },
+        {
+          "text": "所以，我们要努力训练心，让心去习惯那些善法",
+          "from": 6.39,
+          "to": 10.07,
+          "thai": "งั้น เรา พยายาม ฝึก จิต ให้ คุ้น เคย กับ กุศล เอา ไว้",
+          "beats": [
+            {
+              "text": "งั้น",
+              "at": 6.41,
+              "zh": "所以"
+            },
+            {
+              "text": "เรา",
+              "at": 6.42,
+              "zh": "我们"
+            },
+            {
+              "text": "พยายาม",
+              "at": 6.43,
+              "zh": "努力"
+            },
+            {
+              "text": "ฝึก",
+              "at": 6.43,
+              "zh": "训练"
+            },
+            {
+              "text": "จิต",
+              "at": 6.69,
+              "zh": "心"
+            },
+            {
+              "text": "ให้",
+              "at": 7.09,
+              "zh": "让"
+            },
+            {
+              "text": "คุ้น",
+              "at": 7.55,
+              "zh": "习惯"
+            },
+            {
+              "text": "เคย",
+              "at": 7.83
+            },
+            {
+              "text": "กับ",
+              "at": 8.23
+            },
+            {
+              "text": "กุศล",
+              "at": 8.61,
+              "zh": "善法"
+            },
+            {
+              "text": "เอา",
+              "at": 8.99
+            },
+            {
+              "text": "ไว้",
+              "at": 9.23
+            }
+          ],
+          "en": "So try to train your mind to be familiar with wholesome states.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "所以",
+              "en": "so"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 1,
+              "zh": "努力",
+              "en": "try"
+            },
+            {
+              "n": 1,
+              "zh": "训练",
+              "en": "train"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 1,
+              "zh": "让",
+              "en": "to cause"
+            },
+            {
+              "n": 2,
+              "zh": "习惯",
+              "en": "familiar"
+            },
+            {
+              "n": 1,
+              "zh": "对",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "善法",
+              "en": "wholesome state"
+            },
+            {
+              "n": 2,
+              "zh": "（事先做好）",
+              "en": "keep (completive)"
+            }
+          ]
+        },
+        {
+          "text": "如果我们的心习惯于善法，想也往善处想，",
+          "from": 10.07,
+          "to": 15.32,
+          "thai": "ให้ จิต เรา คุ้น เคย กับ กุศล นะ คิด ก็ คิด เป็น กุศล พูด ก็ พูด เป็น กุศล นะ",
+          "beats": [
+            {
+              "text": "ให้",
+              "at": 10.75
+            },
+            {
+              "text": "จิต",
+              "at": 11.43,
+              "zh": "心"
+            },
+            {
+              "text": "เรา",
+              "at": 11.63,
+              "zh": "我们"
+            },
+            {
+              "text": "คุ้น",
+              "at": 11.67,
+              "zh": "习惯"
+            },
+            {
+              "text": "เคย",
+              "at": 12.01
+            },
+            {
+              "text": "กับ",
+              "at": 12.25
+            },
+            {
+              "text": "กุศล",
+              "at": 12.49,
+              "zh": "善法"
+            },
+            {
+              "text": "นะ",
+              "at": 12.73
+            },
+            {
+              "text": "คิด",
+              "at": 12.97,
+              "zh": "想"
+            },
+            {
+              "text": "ก็",
+              "at": 14.51
+            },
+            {
+              "text": "คิด",
+              "at": 14.61,
+              "zh": "想"
+            },
+            {
+              "text": "เป็น",
+              "at": 14.93
+            },
+            {
+              "text": "กุศล",
+              "at": 15.33,
+              "zh": "善"
+            },
+            {
+              "text": "พูด",
+              "at": 15.73,
+              "zh": "说"
+            },
+            {
+              "text": "ก็",
+              "at": 16.07
+            },
+            {
+              "text": "พูด",
+              "at": 16.25,
+              "zh": "说"
+            },
+            {
+              "text": "เป็น",
+              "at": 16.49
+            },
+            {
+              "text": "กุศล",
+              "at": 16.75,
+              "zh": "善"
+            },
+            {
+              "text": "นะ",
+              "at": 17.0
+            }
+          ],
+          "en": "If your mind is used to the wholesome, you think wholesome thoughts,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "让",
+              "en": "to cause"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 2,
+              "zh": "习惯",
+              "en": "familiar"
+            },
+            {
+              "n": 1,
+              "zh": "对",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "善法",
+              "en": "wholesome state"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "想",
+              "en": "think"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "想",
+              "en": "think"
+            },
+            {
+              "n": 1,
+              "zh": "成",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "善法",
+              "en": "wholesome"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "speak"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "speak"
+            },
+            {
+              "n": 1,
+              "zh": "成",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "善法",
+              "en": "wholesome"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "说也往善处说，",
+          "from": 15.32,
+          "to": 17.25,
+          "thai": "ให้ จิต เรา คุ้น เคย กับ กุศล นะ คิด ก็ คิด เป็น กุศล พูด ก็ พูด เป็น กุศล นะ",
+          "beats": [
+            {
+              "text": "ให้",
+              "at": 10.75
+            },
+            {
+              "text": "จิต",
+              "at": 11.43,
+              "zh": "心"
+            },
+            {
+              "text": "เรา",
+              "at": 11.63,
+              "zh": "我们"
+            },
+            {
+              "text": "คุ้น",
+              "at": 11.67,
+              "zh": "习惯"
+            },
+            {
+              "text": "เคย",
+              "at": 12.01
+            },
+            {
+              "text": "กับ",
+              "at": 12.25
+            },
+            {
+              "text": "กุศล",
+              "at": 12.49,
+              "zh": "善法"
+            },
+            {
+              "text": "นะ",
+              "at": 12.73
+            },
+            {
+              "text": "คิด",
+              "at": 12.97,
+              "zh": "想"
+            },
+            {
+              "text": "ก็",
+              "at": 14.51
+            },
+            {
+              "text": "คิด",
+              "at": 14.61,
+              "zh": "想"
+            },
+            {
+              "text": "เป็น",
+              "at": 14.93
+            },
+            {
+              "text": "กุศล",
+              "at": 15.33,
+              "zh": "善"
+            },
+            {
+              "text": "พูด",
+              "at": 15.73,
+              "zh": "说"
+            },
+            {
+              "text": "ก็",
+              "at": 16.07
+            },
+            {
+              "text": "พูด",
+              "at": 16.25,
+              "zh": "说"
+            },
+            {
+              "text": "เป็น",
+              "at": 16.49
+            },
+            {
+              "text": "กุศล",
+              "at": 16.75,
+              "zh": "善"
+            },
+            {
+              "text": "นะ",
+              "at": 17.0
+            }
+          ],
+          "en": "you speak wholesome words,",
+          "words": [
+            {
+              "n": 1,
+              "zh": "让",
+              "en": "to cause"
+            },
+            {
+              "n": 1,
+              "zh": "心",
+              "en": "mind"
+            },
+            {
+              "n": 1,
+              "zh": "我们",
+              "en": "we"
+            },
+            {
+              "n": 2,
+              "zh": "习惯",
+              "en": "familiar"
+            },
+            {
+              "n": 1,
+              "zh": "对",
+              "en": "with"
+            },
+            {
+              "n": 1,
+              "zh": "善法",
+              "en": "wholesome state"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            },
+            {
+              "n": 1,
+              "zh": "想",
+              "en": "think"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "想",
+              "en": "think"
+            },
+            {
+              "n": 1,
+              "zh": "成",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "善法",
+              "en": "wholesome"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "speak"
+            },
+            {
+              "n": 1,
+              "zh": "也",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "说",
+              "en": "speak"
+            },
+            {
+              "n": 1,
+              "zh": "成",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "善法",
+              "en": "wholesome"
+            },
+            {
+              "n": 1,
+              "zh": "（语气）",
+              "en": "(particle)"
+            }
+          ]
+        },
+        {
+          "text": "是美德善行，做什么都是功德、是善法",
+          "from": 17.69,
+          "to": 21.83,
+          "thai": "เป็น คุณ งาม ความ ดี ทำ อะไร ก็ เป็น บุญ เป็น กุศล",
+          "beats": [
+            {
+              "text": "เป็น",
+              "at": 17.69
+            },
+            {
+              "text": "คุณ",
+              "at": 18.02,
+              "zh": "美德"
+            },
+            {
+              "text": "งาม",
+              "at": 18.35
+            },
+            {
+              "text": "ความ",
+              "at": 18.57
+            },
+            {
+              "text": "ดี",
+              "at": 18.87,
+              "zh": "善行"
+            },
+            {
+              "text": "ทำ",
+              "at": 19.23,
+              "zh": "做"
+            },
+            {
+              "text": "อะไร",
+              "at": 20.13,
+              "zh": "什么"
+            },
+            {
+              "text": "ก็",
+              "at": 20.41,
+              "zh": "都"
+            },
+            {
+              "text": "เป็น",
+              "at": 20.63,
+              "zh": "是"
+            },
+            {
+              "text": "บุญ",
+              "at": 20.91,
+              "zh": "功德"
+            },
+            {
+              "text": "เป็น",
+              "at": 21.07,
+              "zh": "是"
+            },
+            {
+              "text": "กุศล",
+              "at": 21.33,
+              "zh": "善法"
+            }
+          ],
+          "en": "it's virtue and goodness; whatever you do becomes merit, becomes wholesome.",
+          "words": [
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 2,
+              "zh": "美德",
+              "en": "virtue"
+            },
+            {
+              "n": 2,
+              "zh": "善行",
+              "en": "goodness"
+            },
+            {
+              "n": 1,
+              "zh": "做",
+              "en": "do"
+            },
+            {
+              "n": 1,
+              "zh": "什么",
+              "en": "what"
+            },
+            {
+              "n": 1,
+              "zh": "都",
+              "en": "also"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "功德",
+              "en": "merit"
+            },
+            {
+              "n": 1,
+              "zh": "是",
+              "en": "be"
+            },
+            {
+              "n": 1,
+              "zh": "善法",
+              "en": "wholesome"
+            }
+          ]
+        }
+      ],
+      "splitChecked": true,
+      "sourceEn": "Luangpu Pramote Pamojjo · live Dhamma talk 2026.07.12 · Thai audio 32:20–32:42"
     }
   },
   "spans": [
@@ -129314,7 +133164,7 @@
       "roman": "fang",
       "zh": "听",
       "en": "listen",
-      "count": 6,
+      "count": 8,
       "examples": [
         {
           "clip": "57",
@@ -133924,75 +137774,6 @@
       }
     },
     {
-      "thai": "เลือก",
-      "roman": "lûueak",
-      "zh": "选择",
-      "en": "choose",
-      "count": 1,
-      "examples": [
-        {
-          "clip": "67",
-          "line": 2
-        }
-      ],
-      "parts": [
-        {
-          "thai": "เลือก",
-          "say": "เลือก",
-          "roman": "lûeak",
-          "initial": "ล",
-          "vowel": "เ◌ือ",
-          "final": "ก",
-          "note": "เ 写在前面却在后面读；ก 尾音读 k",
-          "sound": {
-            "initial": "l",
-            "vowel": "uea",
-            "final": "k",
-            "tone": 3
-          },
-          "noteEn": "เ is written before the consonant but read after it; ก as a final reads k",
-          "vowelKey": "uea"
-        }
-      ],
-      "daily": {
-        "cells": [
-          {
-            "thai": "แม่",
-            "roman": "mâe",
-            "zh": "妈妈",
-            "say": true
-          },
-          {
-            "thai": "เลือก",
-            "roman": "lûueak",
-            "zh": "挑",
-            "say": true
-          },
-          {
-            "thai": "ผัก",
-            "roman": "phàk",
-            "zh": "菜",
-            "say": true
-          },
-          {
-            "thai": "ที่",
-            "roman": "thîi",
-            "zh": "（在）",
-            "say": true
-          },
-          {
-            "thai": "ตลาด",
-            "roman": "tà-làat",
-            "zh": "市场",
-            "say": true
-          }
-        ],
-        "zh": "妈妈在市场挑菜。",
-        "en": "Mom is picking out vegetables at the market.",
-        "audio": "828e4dbc301d"
-      }
-    },
-    {
       "thai": "คนยาก",
       "roman": "khon-yâak",
       "zh": "苦人",
@@ -134556,7 +138337,7 @@
       "roman": "hâi-phǒn",
       "zh": "现果",
       "en": "give result",
-      "count": 20,
+      "count": 28,
       "examples": [
         {
           "clip": "68",
@@ -136663,11 +140444,15 @@
       "roman": "ao-wái",
       "zh": "（预先做好）",
       "en": "in advance",
-      "count": 1,
+      "count": 2,
       "examples": [
         {
           "clip": "72",
           "line": 2
+        },
+        {
+          "clip": "109",
+          "line": 1
         }
       ],
       "parts": [
@@ -139348,7 +143133,7 @@
       "roman": "tawn",
       "zh": "时候",
       "en": "time",
-      "count": 3,
+      "count": 10,
       "examples": [
         {
           "clip": "79",
@@ -142025,11 +145810,15 @@
       "roman": "kam-chûa",
       "zh": "恶业",
       "en": "bad kamma",
-      "count": 1,
+      "count": 2,
       "examples": [
         {
           "clip": "86",
           "line": 1
+        },
+        {
+          "clip": "108",
+          "line": 0
         }
       ],
       "daily": {
@@ -143589,7 +147378,7 @@
       "roman": "phûut",
       "zh": "说",
       "en": "talk",
-      "count": 2,
+      "count": 6,
       "examples": [
         {
           "clip": "92",
@@ -143798,7 +147587,7 @@
       "roman": "khwaam-dii",
       "zh": "美好",
       "en": "goodness",
-      "count": 4,
+      "count": 5,
       "examples": [
         {
           "clip": "92",
@@ -144836,6 +148625,7 @@
             "final": "n",
             "tone": 1
           },
+          "noteEn": "รร reads an; it works like ั plus a final น",
           "vowelKey": "a"
         },
         {
@@ -147870,7 +151660,7 @@
       "thai": "หลุมส้วม",
       "roman": "lǔm-sûam",
       "zh": "茅坑",
-      "en": "",
+      "en": "latrine pit",
       "count": 2,
       "examples": [
         {
@@ -147924,7 +151714,7 @@
       "thai": "แช่",
       "roman": "châe",
       "zh": "泡着",
-      "en": "",
+      "en": "soak",
       "count": 4,
       "examples": [
         {
@@ -147985,7 +151775,7 @@
       "thai": "ในนั้น",
       "roman": "nai-nán",
       "zh": "里面",
-      "en": "",
+      "en": "in there",
       "count": 2,
       "examples": [
         {
@@ -148061,7 +151851,7 @@
       "thai": "เจ้าปู่",
       "roman": "jâo-pùu",
       "zh": "祖公",
-      "en": "",
+      "en": "grandfather spirit",
       "count": 1,
       "examples": [
         {
@@ -148074,7 +151864,7 @@
       "thai": "เจ้าพ่อ",
       "roman": "jâo-phâw",
       "zh": "大爷",
-      "en": "",
+      "en": "lord",
       "count": 1,
       "examples": [
         {
@@ -148087,7 +151877,7 @@
       "thai": "ฟังหูไว้หู",
       "roman": "fang-hǔu-wái-hǔu",
       "zh": "姑且听之",
-      "en": "",
+      "en": "listen, let go",
       "count": 2,
       "examples": [
         {
@@ -148203,7 +151993,7 @@
       "thai": "เดี๋ยว",
       "roman": "dǐao",
       "zh": "免得",
-      "en": "",
+      "en": "or else",
       "count": 2,
       "examples": [
         {
@@ -148271,7 +152061,7 @@
       "thai": "สิง",
       "roman": "sǐng",
       "zh": "附",
-      "en": "",
+      "en": "possess",
       "count": 1,
       "examples": [
         {
@@ -148301,7 +152091,7 @@
       "thai": "ส่ง",
       "roman": "sòng",
       "zh": "送",
-      "en": "",
+      "en": "send",
       "count": 3,
       "examples": [
         {
@@ -148365,10 +152155,76 @@
       }
     },
     {
+      "thai": "พลังจิต",
+      "roman": "phá-lang-jìt",
+      "zh": "意念能量",
+      "en": "mental energy",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "103",
+          "line": 3
+        },
+        {
+          "clip": "103",
+          "line": 4
+        }
+      ],
+      "parts": [
+        {
+          "thai": "พ",
+          "say": "พะ",
+          "roman": "phá",
+          "initial": "พ",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "ph",
+            "vowel": "a",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ลัง",
+          "say": "ลัง",
+          "roman": "lang",
+          "initial": "ล",
+          "vowel": "◌ั◌",
+          "final": "ง",
+          "sound": {
+            "initial": "l",
+            "vowel": "a",
+            "final": "ng",
+            "tone": 1
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "จิต",
+          "say": "จิต",
+          "roman": "jìt",
+          "initial": "จ",
+          "vowel": "◌ิ",
+          "final": "ต",
+          "note": "ต 作尾音读 t",
+          "sound": {
+            "initial": "j",
+            "vowel": "i",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "ต as a final reads t",
+          "vowelKey": "i"
+        }
+      ]
+    },
+    {
       "thai": "อันนี้",
       "roman": "an-níi",
       "zh": "这个",
-      "en": "",
+      "en": "this",
       "count": 2,
       "examples": [
         {
@@ -148444,7 +152300,7 @@
       "thai": "ทำได้",
       "roman": "tham-dâai",
       "zh": "做得到",
-      "en": "",
+      "en": "can do",
       "count": 2,
       "examples": [
         {
@@ -148496,7 +152352,7 @@
       "thai": "ไกลคุย",
       "roman": "klai-khui",
       "zh": "远程",
-      "en": "",
+      "en": "far away",
       "count": 1,
       "examples": [
         {
@@ -148581,7 +152437,7 @@
       "thai": "กันได้",
       "roman": "kan-dâi",
       "zh": "沟通",
-      "en": "",
+      "en": "talk together",
       "count": 1,
       "examples": [
         {
@@ -148625,7 +152481,7 @@
       "thai": "เงี้ยนะ",
       "roman": "ngíia-ná",
       "zh": "之类的",
-      "en": "",
+      "en": "something like that",
       "count": 1,
       "examples": [
         {
@@ -148663,7 +152519,7 @@
       "thai": "สนุกสนุก",
       "roman": "sà-nùk-sà-nùk",
       "zh": "很有趣",
-      "en": "",
+      "en": "fun",
       "count": 2,
       "examples": [
         {
@@ -148746,7 +152602,7 @@
       "thai": "จนกระทั่ง",
       "roman": "jon-krà-thâng",
       "zh": "甚至",
-      "en": "",
+      "en": "until",
       "count": 2,
       "examples": [
         {
@@ -148811,7 +152667,7 @@
       "thai": "เอาดีไม่ได้",
       "roman": "ao-dii-mâi-dâai",
       "zh": "没得好处",
-      "en": "",
+      "en": "gain nothing good",
       "count": 1,
       "examples": [
         {
@@ -148890,7 +152746,7 @@
       "thai": "อย่างเดียว",
       "roman": "yàang-diao",
       "zh": "只",
-      "en": "",
+      "en": "only",
       "count": 1,
       "examples": [
         {
@@ -149090,7 +152946,7 @@
       "roman": "níia",
       "zh": "（语气）",
       "en": "(particle)",
-      "count": 2,
+      "count": 5,
       "examples": [
         {
           "clip": "105",
@@ -149235,7 +153091,7 @@
       "roman": "kàwn-thîi",
       "zh": "之前",
       "en": "before",
-      "count": 3,
+      "count": 5,
       "examples": [
         {
           "clip": "106",
@@ -149328,7 +153184,7 @@
       "roman": "tua nǎi",
       "zh": "哪一个",
       "en": "which one",
-      "count": 3,
+      "count": 4,
       "examples": [
         {
           "clip": "106",
@@ -149477,6 +153333,949 @@
         "en": "On Buddhist holy days I go to the temple to listen to the Dhamma.",
         "audio": "fac157289874"
       }
+    },
+    {
+      "thai": "ภาพ",
+      "roman": "phâap",
+      "zh": "画面",
+      "en": "picture",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "107",
+          "line": 0
+        },
+        {
+          "clip": "107",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ภาพ",
+          "say": "ภาพ",
+          "roman": "phâap",
+          "initial": "ภ",
+          "vowel": "◌า",
+          "final": "พ",
+          "note": "พ 作尾音读 p",
+          "sound": {
+            "initial": "ph",
+            "vowel": "aa",
+            "final": "p",
+            "tone": 3
+          },
+          "noteEn": "พ as a final reads p",
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "เทศน์",
+      "roman": "thêet",
+      "zh": "法",
+      "en": "teach Dhamma",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "107",
+          "line": 0
+        },
+        {
+          "clip": "107",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เทศน์",
+          "say": "เทศ",
+          "roman": "thêet",
+          "initial": "ท",
+          "vowel": "เ◌",
+          "final": "ศ",
+          "silent": "น์",
+          "note": "เ 写在前面却在后面读；ศ 作尾音读 t；น์ 不发音",
+          "sound": {
+            "initial": "th",
+            "vowel": "ee",
+            "final": "t",
+            "tone": 3
+          },
+          "noteEn": "เ is written first but read after the consonant. ศ as a final reads t. น์ is silent.",
+          "vowelKey": "ee"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ไป",
+            "roman": "pai",
+            "zh": "去",
+            "say": true
+          },
+          {
+            "thai": "ฟัง",
+            "roman": "fang",
+            "zh": "听",
+            "say": true
+          },
+          {
+            "thai": "เทศน์",
+            "roman": "thêet",
+            "zh": "开示",
+            "say": true
+          },
+          {
+            "thai": "กัน",
+            "roman": "kan",
+            "zh": "一起（吧）",
+            "say": true
+          }
+        ],
+        "zh": "明天一起去听开示吧。",
+        "en": "Let's go listen to the sermon tomorrow.",
+        "audio": "89640defc56a"
+      }
+    },
+    {
+      "thai": "เงี้ย",
+      "roman": "ngía",
+      "zh": "（语气）",
+      "en": "like this",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "107",
+          "line": 0
+        },
+        {
+          "clip": "107",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เงี้ย",
+          "say": "เงี้ย",
+          "roman": "ngía",
+          "initial": "ง",
+          "vowel": "เ◌ีย",
+          "mark": "้",
+          "note": "เ写在前面却在后面读；ย是元音的一部分",
+          "sound": {
+            "initial": "ng",
+            "vowel": "ia",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "เ is written before the consonant but read after it; ย is part of the vowel",
+          "vowelKey": "ia"
+        }
+      ]
+    },
+    {
+      "thai": "ก่อนตาย",
+      "roman": "kàwn-taai",
+      "zh": "死前",
+      "en": "before death",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "107",
+          "line": 0
+        },
+        {
+          "clip": "107",
+          "line": 1
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ก่อน",
+          "say": "ก่อน",
+          "roman": "kàwn",
+          "initial": "ก",
+          "vowel": "◌อ",
+          "final": "น",
+          "mark": "่",
+          "sound": {
+            "initial": "k",
+            "vowel": "aaw",
+            "final": "n",
+            "tone": 2
+          },
+          "vowelKey": "aaw"
+        },
+        {
+          "thai": "ตาย",
+          "say": "ตาย",
+          "roman": "taai",
+          "initial": "ต",
+          "vowel": "◌า",
+          "final": "ย",
+          "note": "尾音ย读成 i",
+          "sound": {
+            "initial": "t",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "The final ย reads i",
+          "vowelKey": "aa"
+        }
+      ]
+    },
+    {
+      "thai": "จุติจิต",
+      "roman": "jù-tì-jìt",
+      "zh": "临终心",
+      "en": "death-consciousness",
+      "count": 4,
+      "examples": [
+        {
+          "clip": "107",
+          "line": 2
+        },
+        {
+          "clip": "107",
+          "line": 3
+        }
+      ],
+      "parts": [
+        {
+          "thai": "จุ",
+          "say": "จุ",
+          "roman": "jù",
+          "initial": "จ",
+          "vowel": "◌ุ",
+          "sound": {
+            "initial": "j",
+            "vowel": "u",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "u"
+        },
+        {
+          "thai": "ติ",
+          "say": "ติ",
+          "roman": "tì",
+          "initial": "ต",
+          "vowel": "◌ิ",
+          "sound": {
+            "initial": "t",
+            "vowel": "i",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "i"
+        },
+        {
+          "thai": "จิต",
+          "say": "จิต",
+          "roman": "jìt",
+          "initial": "จ",
+          "vowel": "◌ิ",
+          "final": "ต",
+          "sound": {
+            "initial": "j",
+            "vowel": "i",
+            "final": "t",
+            "tone": 2
+          },
+          "vowelKey": "i"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "อยาก",
+            "roman": "yàak",
+            "zh": "想",
+            "say": true
+          },
+          {
+            "thai": "ฟัง",
+            "roman": "fang",
+            "zh": "听",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "关于",
+            "say": true
+          },
+          {
+            "thai": "จุติจิต",
+            "roman": "jù-tì-jìt",
+            "zh": "临终心",
+            "say": true
+          }
+        ],
+        "zh": "想听听临终心的事。",
+        "en": "I'd like to hear about the last moment of mind at death (cuti-citta).",
+        "audio": "0256c797109c"
+      }
+    },
+    {
+      "thai": "เกิดดับลงไป",
+      "roman": "kòet-dàp-long-pai",
+      "zh": "灭去",
+      "en": "cease",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "107",
+          "line": 4
+        },
+        {
+          "clip": "107",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เกิด",
+          "say": "เกิด",
+          "roman": "kòet",
+          "initial": "ก",
+          "vowel": "เ◌ิ",
+          "final": "ด",
+          "note": "เ写在前面却在后面读",
+          "sound": {
+            "initial": "k",
+            "vowel": "ooe",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "เ is written first but read after the consonant.",
+          "vowelKey": "ooe"
+        },
+        {
+          "thai": "ดับ",
+          "say": "ดับ",
+          "roman": "dàp",
+          "initial": "ด",
+          "vowel": "◌ั",
+          "final": "บ",
+          "sound": {
+            "initial": "d",
+            "vowel": "a",
+            "final": "p",
+            "tone": 2
+          },
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ลง",
+          "say": "ลง",
+          "roman": "long",
+          "initial": "ล",
+          "final": "ง",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "l",
+            "vowel": "o",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "ไป",
+          "say": "ไป",
+          "roman": "pai",
+          "initial": "ป",
+          "vowel": "ไ◌",
+          "note": "ไ写在前面却在后面读",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ]
+    },
+    {
+      "thai": "ปฏิสนธิ",
+      "roman": "pà-tì-sǒn-thí",
+      "zh": "投生",
+      "en": "rebirth-linking",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "107",
+          "line": 4
+        },
+        {
+          "clip": "107",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ป",
+          "say": "ปะ",
+          "roman": "pà",
+          "initial": "ป",
+          "note": "隐藏元音 a",
+          "sound": {
+            "initial": "p",
+            "vowel": "a",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "Hidden vowel a.",
+          "vowelKey": "a"
+        },
+        {
+          "thai": "ฏิ",
+          "say": "ติ",
+          "roman": "tì",
+          "initial": "ฏ",
+          "vowel": "◌ิ",
+          "note": "ฏ读 t",
+          "sound": {
+            "initial": "t",
+            "vowel": "i",
+            "final": "",
+            "tone": 2
+          },
+          "noteEn": "ฏ reads t",
+          "vowelKey": "i"
+        },
+        {
+          "thai": "สน",
+          "say": "สน",
+          "roman": "sǒn",
+          "initial": "ส",
+          "final": "น",
+          "note": "隐藏元音 o",
+          "sound": {
+            "initial": "s",
+            "vowel": "o",
+            "final": "n",
+            "tone": 5
+          },
+          "noteEn": "Hidden vowel o.",
+          "vowelKey": "o"
+        },
+        {
+          "thai": "ธิ",
+          "say": "ทิ",
+          "roman": "thí",
+          "initial": "ธ",
+          "vowel": "◌ิ",
+          "note": "ธ读 th",
+          "sound": {
+            "initial": "th",
+            "vowel": "i",
+            "final": "",
+            "tone": 4
+          },
+          "noteEn": "ธ reads th",
+          "vowelKey": "i"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พระ",
+            "roman": "phrá",
+            "zh": "师父",
+            "say": true
+          },
+          {
+            "thai": "เทศน์",
+            "roman": "thêet",
+            "zh": "讲开示",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "关于",
+            "say": true
+          },
+          {
+            "thai": "ปฏิสนธิ",
+            "roman": "pà-tì-sǒn-thí",
+            "zh": "投生",
+            "say": true
+          }
+        ],
+        "zh": "师父讲投生的事。",
+        "en": "The monk gives a talk about rebirth (patisandhi).",
+        "audio": "2590a74de090"
+      }
+    },
+    {
+      "thai": "กรรมดี",
+      "roman": "kam-dii",
+      "zh": "善业",
+      "en": "good kamma",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "108",
+          "line": 0
+        }
+      ]
+    },
+    {
+      "thai": "ไอ",
+      "roman": "ai",
+      "zh": "（口语小词）",
+      "en": "(prefix)",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "108",
+          "line": 1
+        },
+        {
+          "clip": "108",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "ไอ",
+          "say": "ไอ",
+          "roman": "ai",
+          "initial": "อ",
+          "vowel": "ไ◌",
+          "note": "ไ写在前面却在后面读",
+          "sound": {
+            "initial": "",
+            "vowel": "a",
+            "final": "y",
+            "tone": 1
+          },
+          "noteEn": "ไ is written before the consonant but read after it.",
+          "vowelKey": "ai"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ไอ",
+            "roman": "ai",
+            "zh": "咳嗽",
+            "say": true
+          },
+          {
+            "thai": "มา",
+            "roman": "maa",
+            "zh": "（一直到现在）",
+            "say": true
+          },
+          {
+            "thai": "สาม",
+            "roman": "sǎam",
+            "zh": "三",
+            "say": true
+          },
+          {
+            "thai": "วัน",
+            "roman": "wan",
+            "zh": "天",
+            "say": true
+          },
+          {
+            "thai": "แล้ว",
+            "roman": "láeo",
+            "zh": "（已经了）",
+            "say": true
+          }
+        ],
+        "zh": "咳嗽三天了。",
+        "en": "I've had a cough for three days.",
+        "audio": "1bd6d1c54406"
+      }
+    },
+    {
+      "thai": "นิดเดียว",
+      "roman": "nít-diao",
+      "zh": "一点点",
+      "en": "a little",
+      "count": 3,
+      "examples": [
+        {
+          "clip": "108",
+          "line": 1
+        },
+        {
+          "clip": "108",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "นิด",
+          "say": "นิด",
+          "roman": "nít",
+          "initial": "น",
+          "vowel": "◌ิ",
+          "final": "ด",
+          "sound": {
+            "initial": "n",
+            "vowel": "i",
+            "final": "t",
+            "tone": 4
+          },
+          "vowelKey": "i"
+        },
+        {
+          "thai": "เดียว",
+          "say": "เดียว",
+          "roman": "diao",
+          "initial": "ด",
+          "vowel": "เ◌ียว",
+          "note": "เ写在前面却在后面读；ย、ว是元音的一部分",
+          "sound": {
+            "initial": "d",
+            "vowel": "ia",
+            "final": "w",
+            "tone": 1
+          },
+          "noteEn": "เ is written before the consonant but read after it; ย and ว are part of the vowel",
+          "vowelKey": "ia"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ขอ",
+            "roman": "khǎw",
+            "zh": "请给我",
+            "say": true
+          },
+          {
+            "thai": "ข้าว",
+            "roman": "khâao",
+            "zh": "饭",
+            "say": true
+          },
+          {
+            "thai": "นิดเดียว",
+            "roman": "nít-diao",
+            "zh": "一点点",
+            "say": true
+          }
+        ],
+        "zh": "饭只要一点点。",
+        "en": "Just a little rice, please.",
+        "audio": "e77eefbb1d57"
+      }
+    },
+    {
+      "thai": "จิตดวงสุดท้าย",
+      "roman": "jìt-duang-sùt-tháai",
+      "zh": "最后一念心",
+      "en": "last moment of mind",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "108",
+          "line": 4
+        },
+        {
+          "clip": "108",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "จิต",
+          "say": "จิต",
+          "roman": "jìt",
+          "initial": "จ",
+          "vowel": "◌ิ",
+          "final": "ต",
+          "sound": {
+            "initial": "j",
+            "vowel": "i",
+            "final": "t",
+            "tone": 2
+          },
+          "vowelKey": "i"
+        },
+        {
+          "thai": "ดวง",
+          "say": "ดวง",
+          "roman": "duang",
+          "initial": "ด",
+          "vowel": "◌ว◌",
+          "final": "ง",
+          "note": "ว在这里是元音 ua",
+          "sound": {
+            "initial": "d",
+            "vowel": "ua",
+            "final": "ng",
+            "tone": 1
+          },
+          "noteEn": "ว here is the vowel ua",
+          "vowelKey": "ua"
+        },
+        {
+          "thai": "สุด",
+          "say": "สุด",
+          "roman": "sùt",
+          "initial": "ส",
+          "vowel": "◌ุ",
+          "final": "ด",
+          "note": "尾音ด读 t",
+          "sound": {
+            "initial": "s",
+            "vowel": "u",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "The final ด reads t",
+          "vowelKey": "u"
+        },
+        {
+          "thai": "ท้าย",
+          "say": "ท้าย",
+          "roman": "tháai",
+          "initial": "ท",
+          "vowel": "◌า",
+          "final": "ย",
+          "mark": "้",
+          "note": "尾音ย读 i",
+          "sound": {
+            "initial": "th",
+            "vowel": "aa",
+            "final": "y",
+            "tone": 4
+          },
+          "noteEn": "Final ย reads i",
+          "vowelKey": "aa"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "พรุ่งนี้",
+            "roman": "phrûng-níi",
+            "zh": "明天",
+            "say": true
+          },
+          {
+            "thai": "ฟังธรรม",
+            "roman": "fang-tham",
+            "zh": "听法",
+            "say": true
+          },
+          {
+            "thai": "เรื่อง",
+            "roman": "rûeang",
+            "zh": "关于",
+            "say": true
+          },
+          {
+            "thai": "จิตดวงสุดท้าย",
+            "roman": "jìt-duang-sùt-tháai",
+            "zh": "最后一念心",
+            "say": true
+          }
+        ],
+        "zh": "明天去听讲最后一念心的开示。",
+        "en": "Tomorrow we'll listen to a Dhamma talk about the last moment of mind.",
+        "audio": "7fd761937400"
+      }
+    },
+    {
+      "thai": "เสร็จแล้ว",
+      "roman": "sèt-láeo",
+      "zh": "之后",
+      "en": "after that",
+      "count": 2,
+      "examples": [
+        {
+          "clip": "108",
+          "line": 4
+        },
+        {
+          "clip": "108",
+          "line": 5
+        }
+      ],
+      "parts": [
+        {
+          "thai": "เสร็จ",
+          "say": "เสร็จ",
+          "roman": "sèt",
+          "initial": "ส",
+          "vowel": "เ◌็",
+          "final": "จ",
+          "silent": "ร",
+          "note": "เ写在前面却在后面读；ร不发音；尾音จ读 t",
+          "sound": {
+            "initial": "s",
+            "vowel": "e",
+            "final": "t",
+            "tone": 2
+          },
+          "noteEn": "เ is written before the consonant but read after it; ร is silent; the final จ reads t",
+          "vowelKey": "e"
+        },
+        {
+          "thai": "แล้ว",
+          "say": "แล้ว",
+          "roman": "láeo",
+          "initial": "ล",
+          "vowel": "แ◌",
+          "final": "ว",
+          "mark": "้",
+          "note": "แ写在前面却在后面读；尾音ว读 o",
+          "sound": {
+            "initial": "l",
+            "vowel": "aae",
+            "final": "w",
+            "tone": 4
+          },
+          "noteEn": "แ is written before the consonant but read after it; the final ว reads o",
+          "vowelKey": "aae"
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "ไหว้พระ",
+            "roman": "wâi-phrá",
+            "zh": "礼佛",
+            "say": true
+          },
+          {
+            "thai": "เสร็จแล้ว",
+            "roman": "sèt-láeo",
+            "zh": "完了以后",
+            "say": true
+          },
+          {
+            "thai": "กลับ",
+            "roman": "klàp",
+            "zh": "回",
+            "say": true
+          },
+          {
+            "thai": "บ้าน",
+            "roman": "bâan",
+            "zh": "家",
+            "say": true
+          }
+        ],
+        "zh": "礼完佛就回家。",
+        "en": "After paying respects to the Buddha, we go home.",
+        "audio": "5f361b576c40"
+      }
+    },
+    {
+      "thai": "เลือกไม่ได้",
+      "roman": "lûueak-mâi-dâai",
+      "zh": "没法选择",
+      "en": "cannot choose",
+      "count": 1,
+      "examples": [
+        {
+          "clip": "109",
+          "line": 0
+        }
+      ],
+      "daily": {
+        "cells": [
+          {
+            "thai": "เสื้อ",
+            "roman": "sûea",
+            "zh": "衣服",
+            "say": true
+          },
+          {
+            "thai": "สองตัว",
+            "roman": "sǒong-tua",
+            "zh": "两件",
+            "say": true
+          },
+          {
+            "thai": "นี้",
+            "roman": "níi",
+            "zh": "这",
+            "say": true
+          },
+          {
+            "thai": "เลือกไม่ได้",
+            "roman": "lûueak-mâi-dâai",
+            "zh": "选不出来",
+            "say": true
+          }
+        ],
+        "zh": "这两件衣服，我选不出来。",
+        "en": "I can't choose between these two shirts.",
+        "audio": "95b47cab5fd8"
+      }
+    },
+    {
+      "thai": "กุศล",
+      "roman": "kù-sǒn",
+      "zh": "善法",
+      "en": "wholesome state",
+      "count": 8,
+      "examples": [
+        {
+          "clip": "109",
+          "line": 1
+        },
+        {
+          "clip": "109",
+          "line": 2
+        }
+      ],
+      "parts": [
+        {
+          "thai": "กุ",
+          "say": "กุ",
+          "roman": "kù",
+          "initial": "ก",
+          "vowel": "◌ุ",
+          "sound": {
+            "initial": "k",
+            "vowel": "u",
+            "final": "",
+            "tone": 2
+          },
+          "vowelKey": "u"
+        },
+        {
+          "thai": "ศล",
+          "say": "ศล",
+          "roman": "sǒn",
+          "initial": "ศ",
+          "final": "ล",
+          "note": "隐藏元音 o；尾音ล读 n",
+          "sound": {
+            "initial": "s",
+            "vowel": "o",
+            "final": "n",
+            "tone": 5
+          },
+          "noteEn": "Hidden vowel o; the final ล reads n",
+          "vowelKey": "o"
+        }
+      ]
     }
   ],
   "files": [
@@ -149825,6 +154624,18 @@
       220136
     ],
     [
+      "原话/107.mp3",
+      297776
+    ],
+    [
+      "原话/108.mp3",
+      220238
+    ],
+    [
+      "原话/109.mp3",
+      200121
+    ],
+    [
       "读音/กฎ.mp3",
       1292
     ],
@@ -149843,6 +154654,10 @@
     [
       "读音/กรรมชั่ว.mp3",
       5324
+    ],
+    [
+      "读音/กรรมดี.mp3",
+      5132
     ],
     [
       "读音/กระทั่ง.mp3",
@@ -150067,6 +154882,10 @@
     [
       "读音/ก่อน.mp3",
       2732
+    ],
+    [
+      "读音/ก่อนตาย.mp3",
+      2924
     ],
     [
       "读音/ก่อนที่.mp3",
@@ -150505,6 +155324,10 @@
       2156
     ],
     [
+      "读音/คัด.mp3",
+      1580
+    ],
+    [
       "读音/คันนี้.mp3",
       3500
     ],
@@ -150577,6 +155400,10 @@
       4076
     ],
     [
+      "读音/คุณ งาม.mp3",
+      3116
+    ],
+    [
       "读音/คุณ.mp3",
       2636
     ],
@@ -150587,6 +155414,10 @@
     [
       "读音/คุณค่าทางอาหาร.mp3",
       6764
+    ],
+    [
+      "读音/คุณงาม.mp3",
+      3980
     ],
     [
       "读音/คุณตา.mp3",
@@ -150607,6 +155438,14 @@
     [
       "读音/คุย.mp3",
       2636
+    ],
+    [
+      "读音/คุ้น เคย.mp3",
+      3884
+    ],
+    [
+      "读音/คุ้นเคย.mp3",
+      3980
     ],
     [
       "读音/คุ้ม ครอง.mp3",
@@ -150765,6 +155604,10 @@
       1196
     ],
     [
+      "读音/จิตดวงสุดท้าย.mp3",
+      5804
+    ],
+    [
       "读音/จิตหลง.mp3",
       4076
     ],
@@ -150803,6 +155646,10 @@
     [
       "读音/จุติ.mp3",
       1772
+    ],
+    [
+      "读音/จุติจิต.mp3",
+      3404
     ],
     [
       "读音/จุฬา.mp3",
@@ -151091,6 +155938,10 @@
     [
       "读音/ตรัสรู้.mp3",
       3500
+    ],
+    [
+      "读音/ตลอด.mp3",
+      2732
     ],
     [
       "读音/ตลาด.mp3",
@@ -151769,6 +156620,10 @@
       2444
     ],
     [
+      "读音/ธรรมดา.mp3",
+      4076
+    ],
+    [
       "读音/ธรรมะ.mp3",
       2444
     ],
@@ -152095,6 +156950,10 @@
     [
       "读音/ปฏิบัติธรรม.mp3",
       5036
+    ],
+    [
+      "读音/ปฏิสนธิ.mp3",
+      4172
     ],
     [
       "读音/ประจำ.mp3",
@@ -152433,6 +157292,10 @@
       2156
     ],
     [
+      "读音/พลังจิต.mp3",
+      3116
+    ],
+    [
       "读音/พลาด.mp3",
       2732
     ],
@@ -152575,6 +157438,10 @@
     [
       "读音/ภพหน้า.mp3",
       3788
+    ],
+    [
+      "读音/ภาพ.mp3",
+      2444
     ],
     [
       "读音/ภาพลวงตา.mp3",
@@ -153461,6 +158328,10 @@
       3308
     ],
     [
+      "读音/สองตัว.mp3",
+      3308
+    ],
+    [
       "读音/สองร้อย.mp3",
       4364
     ],
@@ -153543,6 +158414,10 @@
     [
       "读音/สัตว์เลี้ยง.mp3",
       4172
+    ],
+    [
+      "读音/สาม.mp3",
+      3404
     ],
     [
       "读音/สามวัน.mp3",
@@ -154349,6 +159224,10 @@
       4844
     ],
     [
+      "读音/เกิดดับลงไป.mp3",
+      5804
+    ],
+    [
       "读音/เกิดมา.mp3",
       4172
     ],
@@ -154391,6 +159270,10 @@
     [
       "读音/เขียน.mp3",
       3116
+    ],
+    [
+      "读音/เข้ม แข็ง.mp3",
+      3500
     ],
     [
       "读音/เข้า ถึง.mp3",
@@ -154495,6 +159378,10 @@
     [
       "读音/เงียบ.mp3",
       2252
+    ],
+    [
+      "读音/เงี้ย.mp3",
+      1964
     ],
     [
       "读音/เงี้ยนะ.mp3",
@@ -155025,6 +159912,10 @@
       2252
     ],
     [
+      "读音/เลือกไม่ได้.mp3",
+      4460
+    ],
+    [
       "读音/เล่น งาน.mp3",
       4076
     ],
@@ -155083,6 +159974,10 @@
     [
       "读音/เสร็จ.mp3",
       1676
+    ],
+    [
+      "读音/เสร็จแล้ว.mp3",
+      3884
     ],
     [
       "读音/เสาร์นี้.mp3",
@@ -155263,6 +160158,10 @@
     [
       "读音/แก่ กล้า.mp3",
       2540
+    ],
+    [
+      "读音/แก้ แค้น.mp3",
+      3884
     ],
     [
       "读音/แก้ว.mp3",
@@ -156031,6 +160930,10 @@
     [
       "读音/ไหว้พระ.mp3",
       3404
+    ],
+    [
+      "读音/ไอ.mp3",
+      2444
     ],
     [
       "读音/ไอ้.mp3",
@@ -156889,6 +161792,14 @@
       4124
     ],
     [
+      "读音/意思中文/คุณ งาม.mp3",
+      3836
+    ],
+    [
+      "读音/意思中文/คุ้น เคย.mp3",
+      3980
+    ],
+    [
       "读音/意思中文/คุ้ม ครอง.mp3",
       3548
     ],
@@ -157027,6 +161938,10 @@
     [
       "读音/意思中文/ตก นรก.mp3",
       5276
+    ],
+    [
+      "读音/意思中文/ตลอด.mp3",
+      4556
     ],
     [
       "读音/意思中文/ตัด.mp3",
@@ -158329,6 +163244,10 @@
       2396
     ],
     [
+      "读音/意思中文/เลือก.mp3",
+      4124
+    ],
+    [
       "读音/意思中文/เล่น งาน.mp3",
       3692
     ],
@@ -158682,7 +163601,7 @@
     ],
     [
       "读音/意思英文/กำลัง.mp3",
-      5708
+      3116
     ],
     [
       "读音/意思英文/กิน.mp3",
@@ -158865,6 +163784,14 @@
       3692
     ],
     [
+      "读音/意思英文/คุณ งาม.mp3",
+      3836
+    ],
+    [
+      "读音/意思英文/คุ้น เคย.mp3",
+      5132
+    ],
+    [
       "读音/意思英文/คุ้ม ครอง.mp3",
       4412
     ],
@@ -159003,6 +163930,10 @@
     [
       "读音/意思英文/ตก นรก.mp3",
       5564
+    ],
+    [
+      "读音/意思英文/ตลอด.mp3",
+      4556
     ],
     [
       "读音/意思英文/ตัด.mp3",
@@ -159355,6 +164286,10 @@
     [
       "读音/意思英文/ปีตี.mp3",
       3260
+    ],
+    [
+      "读音/意思英文/ปุ๊บ.mp3",
+      4124
     ],
     [
       "读音/意思英文/ป่า.mp3",
@@ -160301,6 +165236,10 @@
       3404
     ],
     [
+      "读音/意思英文/เลือก.mp3",
+      3548
+    ],
+    [
       "读音/意思英文/เล่น งาน.mp3",
       4844
     ],
@@ -160713,6 +165652,10 @@
       2636
     ],
     [
+      "读音/拆读/กุ.mp3",
+      1388
+    ],
+    [
       "读音/拆读/กู.mp3",
       2540
     ],
@@ -160851,6 +165794,10 @@
     [
       "读音/拆读/คุย.mp3",
       2540
+    ],
+    [
+      "读音/拆读/คุ้น.mp3",
+      2636
     ],
     [
       "读音/拆读/คุ้ม.mp3",
@@ -161945,6 +166892,10 @@
       1676
     ],
     [
+      "读音/拆读/ศล.mp3",
+      2444
+    ],
+    [
       "读音/拆读/ศัย.mp3",
       3020
     ],
@@ -162969,6 +167920,10 @@
       3116
     ],
     [
+      "读音/拆读/ไอ.mp3",
+      2444
+    ],
+    [
       "读音/拆读/ไอ้.mp3",
       2540
     ],
@@ -163015,6 +167970,10 @@
     [
       "读音/日常/024b88cb2b96.mp3",
       6668
+    ],
+    [
+      "读音/日常/0256c797109c.mp3",
+      5420
     ],
     [
       "读音/日常/026b0cfbb2a3.mp3",
@@ -163329,6 +168288,10 @@
       5516
     ],
     [
+      "读音/日常/1bd6d1c54406.mp3",
+      5900
+    ],
+    [
       "读音/日常/1c04d7c359d3.mp3",
       8492
     ],
@@ -163493,6 +168456,10 @@
       5612
     ],
     [
+      "读音/日常/2590a74de090.mp3",
+      6188
+    ],
+    [
       "读音/日常/25f89b6cf7a9.mp3",
       7436
     ],
@@ -163535,6 +168502,10 @@
     [
       "读音/日常/27e9fe6af8e3.mp3",
       4172
+    ],
+    [
+      "读音/日常/294cefbc82e4.mp3",
+      6284
     ],
     [
       "读音/日常/2a1463ce3dcf.mp3",
@@ -163587,6 +168558,14 @@
     [
       "读音/日常/2bc35c114fe9.mp3",
       6668
+    ],
+    [
+      "读音/日常/2bd12ca73f48.mp3",
+      7148
+    ],
+    [
+      "读音/日常/2c6adec822ee.mp3",
+      7820
     ],
     [
       "读音/日常/2c723eef3737.mp3",
@@ -164257,6 +169236,10 @@
       5900
     ],
     [
+      "读音/日常/5f361b576c40.mp3",
+      7820
+    ],
+    [
       "读音/日常/5fa67708f989.mp3",
       5324
     ],
@@ -164673,6 +169656,10 @@
       7244
     ],
     [
+      "读音/日常/7fd761937400.mp3",
+      10220
+    ],
+    [
       "读音/日常/8017fd756253.mp3",
       5612
     ],
@@ -164819,6 +169806,10 @@
     [
       "读音/日常/890b1a812ac5.mp3",
       5420
+    ],
+    [
+      "读音/日常/89640defc56a.mp3",
+      6380
     ],
     [
       "读音/日常/89eac75d2a13.mp3",
@@ -164999,6 +169990,10 @@
     [
       "读音/日常/95838c34e053.mp3",
       7148
+    ],
+    [
+      "读音/日常/95b47cab5fd8.mp3",
+      8108
     ],
     [
       "读音/日常/9603a2f1ad60.mp3",
@@ -166125,6 +171120,10 @@
       5996
     ],
     [
+      "读音/日常/e77eefbb1d57.mp3",
+      5804
+    ],
+    [
       "读音/日常/e7c588f59d71.mp3",
       11852
     ],
@@ -166159,6 +171158,10 @@
     [
       "读音/日常/eadbb74dd0cb.mp3",
       4460
+    ],
+    [
+      "读音/日常/eb1847290230.mp3",
+      7052
     ],
     [
       "读音/日常/eb39e27a7fbf.mp3",
