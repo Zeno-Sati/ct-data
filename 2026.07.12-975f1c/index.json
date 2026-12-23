@@ -12530,6 +12530,12 @@
             "say": true
           }
         ],
+        "senses": [
+          {
+            "zh": "偏心",
+            "use": "对人不公平、偏向一方，如 ไม่ได้ลำเอียง"
+          }
+        ],
         "en": {
           "meaning": "Treating people unequally because you lean toward one side, so some people are favored and others are neglected. It is an everyday spoken word for unfairness. It is often used in the negative, ไม่ลำเอียง, meaning 'impartial' or 'treating everyone the same'.",
           "senses": [
@@ -12881,6 +12887,12 @@
             "say": true
           }
         ],
+        "senses": [
+          {
+            "zh": "供养",
+            "use": "把食物放进僧人的钵里供养僧人"
+          }
+        ],
         "en": {
           "meaning": "To put food into a monk's alms bowl, usually in the morning when monks go on alms round. It is a specific, practical way of giving to monks. It can also be used loosely for making offerings to monks.",
           "senses": [
@@ -13004,6 +13016,12 @@
             "say": true
           }
         ],
+        "senses": [
+          {
+            "zh": "阿罗汉",
+            "use": "指断尽烦恼、证得最高果位的圣者"
+          }
+        ],
         "en": {
           "meaning": "A noble person who has ended all defilements and completed the path, the highest of the four stages of noble attainment. Thai puts พระ in front as a mark of respect.",
           "senses": [
@@ -13078,6 +13096,12 @@
             "zh": "种旱地",
             "diff": "ทำนา是种有水的稻田；ทำไร่是种旱地作物，没有水田。",
             "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "种田",
+            "use": "耕种稻田，如 รับจ้างทำนา"
           }
         ],
         "en": {
@@ -13392,6 +13416,12 @@
             "zh": "这一世、今生",
             "diff": "ชาตินี้指现在这一生，ชาติต่อไป指之后的那一生。",
             "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "下一世",
+            "use": "指死后再出生的下一个生命，如 ชาติต่อไปก็ฝึกง่าย"
           }
         ],
         "en": {
@@ -13812,6 +13842,12 @@
             "say": true
           }
         ],
+        "senses": [
+          {
+            "zh": "冤亲债主",
+            "use": "指过去结过怨、被伤害而可能来讨报的对方"
+          }
+        ],
         "en": {
           "meaning": "A popular expression for beings you harmed in the past and who are believed to come back to collect the debt. It is built from กรรม (kamma) and เวร (enmity or grudge). In the talk it is used for this popular belief, often in a skeptical tone.",
           "senses": [
@@ -13899,6 +13935,12 @@
             "zh": "请求放下冤结",
             "diff": "ขออโหสิ是请对方不再计较、放下冤仇；ขอขมา是先认错、赔不是。",
             "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "求忏悔",
+            "use": "做错事后请求对方原谅，如 ขอขมา ขออโหสิ"
           }
         ],
         "en": {
@@ -14604,6 +14646,12 @@
             "say": true
           }
         ],
+        "senses": [
+          {
+            "zh": "可怕的",
+            "use": "让人感到害怕、恐惧的"
+          }
+        ],
         "en": {
           "meaning": "Frightening, something that makes people afraid when they see it or think of it. น่า before a verb means 'worth' or 'inviting a reaction', and กลัว means 'to fear'. It describes the thing that causes fear.",
           "senses": [
@@ -15056,6 +15104,12 @@
             "say": true
           }
         ],
+        "senses": [
+          {
+            "zh": "蛇鬼",
+            "use": "指一种以蛇形出现的饿鬼，因死前执着财产而生"
+          }
+        ],
         "en": {
           "meaning": "A kind of hungry ghost (peta) that appears in the form of a snake. เปรต means 'hungry ghost' and งู means 'snake'. It is used for the idea of someone clinging to wealth after death and being reborn as a snake.",
           "senses": [
@@ -15139,6 +15193,16 @@
             "zh": "穿着（衣物，书面）",
             "diff": "นุ่งห่ม是较书面的说法，多用于僧人和衣服；แต่งตัว是日常口语。",
             "say": true
+          }
+        ],
+        "senses": [
+          {
+            "zh": "僧服",
+            "use": "指穿戴成某种身份的装扮，如 แต่งตัวเป็นพระ（穿着僧服）"
+          },
+          {
+            "zh": "打扮",
+            "use": "穿衣修饰自己，如 แต่งตัวสวย"
           }
         ],
         "en": {
