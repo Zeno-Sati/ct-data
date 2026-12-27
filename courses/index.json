@@ -1,0 +1,160 @@
+{
+ "version": 1,
+ "source": "https://www.ganluyu.net/",
+ "checked_at": "2026-12-27T16:27:05+00:00",
+ "items": [
+  {
+   "id": "guidance-2026-12",
+   "kind": "guidance",
+   "title": "2026年12月线上禅修指导",
+   "title_en": "December 2026 Meditation Guidance",
+   "source_url": "https://www.ganluyu.net/2026%e5%b9%b412%e6%9c%88%e7%a6%85%e4%bf%ae%e6%8c%87%e5%af%bc%e6%8a%a5%e5%90%8d-december-2026-meditation-guidance/",
+   "posters": [
+    "https://www.ganluyu.net/wp-content/uploads/2026/11/12hudong.jpg",
+    "https://www.ganluyu.net/wp-content/uploads/2026/11/12hudong-Song.jpg"
+   ],
+   "register_url": "https://hk.mikecrm.com/1yHFtpZ",
+   "register_open": "2026-11-22T00:00:00+07:00",
+   "register_close": "2026-11-25T23:59:00+07:00",
+   "notice_at": "2026-11-22T02:07:42+00:00",
+   "sessions": [
+    {
+     "start": "2026-12-08T19:00:00+07:00",
+     "end": "2026-12-08T21:30:00+07:00",
+     "teacher": "阿姜松",
+     "teacher_en": "Ajahn Song"
+    }
+   ],
+   "start_date": "2026-12-08",
+   "end_date": "2026-12-08",
+   "place": "线上",
+   "place_en": "Online",
+   "online": true,
+   "note": null
+  },
+  {
+   "id": "guidance-2027-01",
+   "kind": "guidance",
+   "title": "2027年1月线上禅修指导",
+   "title_en": "January 2027 Online Meditation Guidance",
+   "source_url": "https://www.ganluyu.net/2027%e5%b9%b41%e6%9c%88%e7%ba%bf%e4%b8%8a%e7%a6%85%e4%bf%ae%e6%8c%87%e5%af%bcjanuary-2027-online-meditation-guidance/",
+   "posters": [
+    "https://www.ganluyu.net/wp-content/uploads/2026/12/202701%E4%BA%92%E5%8A%A8.png"
+   ],
+   "register_url": "https://hk.mikecrm.com/1yHFtpZ",
+   "register_open": "2026-12-22T00:00:00+07:00",
+   "register_close": "2026-12-25T23:59:00+07:00",
+   "notice_at": "2026-12-22T04:49:28+00:00",
+   "sessions": [
+    {
+     "start": "2027-01-04T19:00:00+07:00",
+     "end": "2027-01-04T21:30:00+07:00",
+     "teacher": "阿姜纳",
+     "teacher_en": "Ajahn Nat"
+    },
+    {
+     "start": "2027-01-16T14:30:00+07:00",
+     "end": "2027-01-16T17:00:00+07:00",
+     "teacher": "阿姜沃伊",
+     "teacher_en": "Ajahn Oy"
+    },
+    {
+     "start": "2027-01-24T14:30:00+07:00",
+     "end": "2027-01-24T17:00:00+07:00",
+     "teacher": "阿姜妮",
+     "teacher_en": "Ajahn Nitiya"
+    }
+   ],
+   "start_date": "2027-01-04",
+   "end_date": "2027-01-24",
+   "place": "线上",
+   "place_en": "Online",
+   "online": true,
+   "note": null
+  },
+  {
+   "id": "retreat-2027-03-09",
+   "kind": "retreat",
+   "title": "第五届马来西亚四念处中文课程",
+   "title_en": "5th Malaysia Satipatthana Retreat (in Chinese)",
+   "source_url": "https://www.ganluyu.net/%e5%a4%a7%e9%a6%ac%e7%ac%ac%e4%ba%94%e5%b1%86-%e5%9b%9b%e5%bf%b5%e8%99%95-%e7%a6%aa%e4%bf%ae%e8%aa%b2%e7%a8%8b%e8%b3%87%e8%a8%8a/",
+   "posters": [
+    "https://www.ganluyu.net/wp-content/uploads/2026/11/The-Depths-of-the-Ordinary_zh_Vertical.png"
+   ],
+   "register_url": "https://www.shineling.org/retreat/",
+   "register_open": "2026-12-15T00:00:00+08:00",
+   "register_close": "2026-12-21T23:59:00+08:00",
+   "notice_at": "2026-12-15T02:03:19+00:00",
+   "sessions": null,
+   "start_date": "2027-03-09",
+   "end_date": "2027-03-14",
+   "place": "马来西亚线下、线上",
+   "place_en": "Malaysia · Online",
+   "online": true,
+   "note": "（同期举办第十六届远程四念处中文课程）"
+  },
+  {
+   "id": "retreat-2027-04-29",
+   "kind": "retreat",
+   "title": "第十七届远程四念处中文课程",
+   "title_en": "17th Online Satipatthana Retreat (in Chinese)",
+   "source_url": "https://www.ganluyu.net/#kecheng",
+   "posters": [
+    "https://www.ganluyu.net/wp-content/uploads/2026/10/2027%E5%9B%9B%E5%BF%B5%E5%A4%84%E7%A6%85%E4%BF%AE%E8%AF%BE%E7%A8%8B%E6%B5%B7%E6%8A%A5.png"
+   ],
+   "register_url": null,
+   "register_open": null,
+   "register_close": null,
+   "notice_at": null,
+   "sessions": null,
+   "start_date": "2027-04-29",
+   "end_date": "2027-05-05",
+   "place": "线上",
+   "place_en": "Online",
+   "online": true,
+   "note": null
+  },
+  {
+   "id": "retreat-2027-06-03",
+   "kind": "retreat",
+   "title": "第十八届泰国四念处中文课程（旧生）",
+   "title_en": "18th Thailand Satipatthana Retreat (in Chinese) · returning students",
+   "source_url": "https://www.ganluyu.net/#kecheng",
+   "posters": [
+    "https://www.ganluyu.net/wp-content/uploads/2026/10/2027%E5%9B%9B%E5%BF%B5%E5%A4%84%E7%A6%85%E4%BF%AE%E8%AF%BE%E7%A8%8B%E6%B5%B7%E6%8A%A5.png"
+   ],
+   "register_url": null,
+   "register_open": null,
+   "register_close": null,
+   "notice_at": null,
+   "sessions": null,
+   "start_date": "2027-06-03",
+   "end_date": "2027-06-13",
+   "place": "泰国线下",
+   "place_en": "Thailand",
+   "online": false,
+   "note": "名额：124 人 参课要求： a. 总参课数至少5次，其中线下3次以上； b. 自发布日起至课程开始前每日三个小时。"
+  },
+  {
+   "id": "retreat-2027-10-01",
+   "kind": "retreat",
+   "title": "第十九届泰国四念处中文课程",
+   "title_en": "19th Thailand Satipatthana Retreat (in Chinese)",
+   "source_url": "https://www.ganluyu.net/#kecheng",
+   "posters": [
+    "https://www.ganluyu.net/wp-content/uploads/2026/10/2027%E5%9B%9B%E5%BF%B5%E5%A4%84%E7%A6%85%E4%BF%AE%E8%AF%BE%E7%A8%8B%E6%B5%B7%E6%8A%A5.png"
+   ],
+   "register_url": null,
+   "register_open": null,
+   "register_close": null,
+   "notice_at": null,
+   "sessions": null,
+   "start_date": "2027-10-01",
+   "end_date": "2027-10-07",
+   "place": "泰国线下、线上",
+   "place_en": "Thailand · Online",
+   "online": true,
+   "note": "（同期举办第十八届远程四念处中文课程） 名额：500 人"
+  }
+ ]
+}
