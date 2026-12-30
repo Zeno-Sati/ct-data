@@ -1,0 +1,40 @@
+# 每 3 小时读一次甘露雨的课程与互动；有变化（或满 20 小时）才更新 courses/index.json。
+name: courses
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [courses-reader/**, .github/workflows/courses.yml]
+permissions:
+  contents: write
+concurrency:
+  group: courses
+jobs:
+  read:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            courses
+            courses-reader
+      # 读过的海报不重读；GitHub 存一阵没用到会清掉，那时重新读一次就好
+      - uses: actions/cache@v5
+        with:
+          path: courses-reader/.posters-cache.json
+          key: posters-${{ github.run_id }}
+          restore-keys: posters-
+      - run: python3 courses-reader/test_courses.py
+      - run: python3 courses-reader/courses.py
+      - name: 有变化就提交
+        run: |
+          git add --sparse courses/index.json
+          git diff --cached --quiet && exit 0
+          git config user.name Sati
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "更新课程与互动"
+          git pull --rebase origin main
+          git push origin HEAD:main
