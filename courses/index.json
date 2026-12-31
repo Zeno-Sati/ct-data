@@ -1,37 +1,8 @@
 {
  "version": 1,
  "source": "https://www.ganluyu.net/",
- "checked_at": "2026-12-31T04:13:33+00:00",
+ "checked_at": "2026-12-31T19:48:34+00:00",
  "items": [
-  {
-   "id": "guidance-2026-12",
-   "kind": "guidance",
-   "title": "2026年12月线上禅修指导",
-   "title_en": "December 2026 Meditation Guidance",
-   "source_url": "https://www.ganluyu.net/2026%e5%b9%b412%e6%9c%88%e7%a6%85%e4%bf%ae%e6%8c%87%e5%af%bc%e6%8a%a5%e5%90%8d-december-2026-meditation-guidance/",
-   "posters": [
-    "https://www.ganluyu.net/wp-content/uploads/2026/11/12hudong.jpg",
-    "https://www.ganluyu.net/wp-content/uploads/2026/11/12hudong-Song.jpg"
-   ],
-   "register_url": "https://hk.mikecrm.com/1yHFtpZ",
-   "register_open": "2026-11-22T00:00:00+07:00",
-   "register_close": "2026-11-25T23:59:00+07:00",
-   "notice_at": "2026-11-22T02:07:42+00:00",
-   "sessions": [
-    {
-     "start": "2026-12-08T19:00:00+07:00",
-     "end": "2026-12-08T21:30:00+07:00",
-     "teacher": "阿姜松",
-     "teacher_en": "Ajahn Song"
-    }
-   ],
-   "start_date": "2026-12-08",
-   "end_date": "2026-12-08",
-   "place": "线上",
-   "place_en": "Online",
-   "online": true,
-   "note": null
-  },
   {
    "id": "guidance-2027-01",
    "kind": "guidance",
