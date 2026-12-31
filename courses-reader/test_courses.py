@@ -110,9 +110,10 @@ class CoursesTest(unittest.TestCase):
                              ["已更新", "没有变化", "已更新", "没有变化", "已更新"])
 
     def test_unread_poster_keeps_last_reading(self):
-        good = {"id": "a", "posters": ["一", "二"], "sessions": [1]}
-        blank = {"id": "a", "posters": ["二", "一"], "sessions": None}
+        good = {"id": "a", "posters": ["一", "二"], "register_url": "网页", "sessions": [1]}
+        blank = {"id": "a", "posters": ["二", "一"], "register_url": "网页", "sessions": None}
         self.assertEqual(courses.keep_read([blank], [good], {"一"}), [good])
+        self.assertEqual(courses.keep_read([blank], [good], {"网页"}), [good])
         self.assertEqual(courses.keep_read([blank], [good], set()), [blank])
         changed = blank | {"posters": ["三"]}
         self.assertEqual(courses.keep_read([changed], [good], {"三"}), [changed])

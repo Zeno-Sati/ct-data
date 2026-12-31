@@ -18,6 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
+          ref: main  # 排队久了也拿最新的
           sparse-checkout: |
             courses
             courses-reader

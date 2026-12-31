@@ -377,9 +377,9 @@ def build(posts: list[dict], home: str, read, page, today: dt.date) -> list[dict
 
 
 def keep_read(items: list[dict], old: list[dict], failed: set[str]) -> list[dict]:
-    """这次有海报没读成、而海报还是那几张：用上次读好的，不拿空的盖掉。"""
+    """这次有海报或报名网页没读成、而海报还是那几张：用上次读好的，不拿空的盖掉。"""
     before = {item["id"]: item for item in old}
-    return [before[item["id"]] if failed & set(item["posters"]) and item["id"] in before
+    return [before[item["id"]] if failed & {*item["posters"], item["register_url"]} and item["id"] in before
             and set(before[item["id"]]["posters"]) == set(item["posters"]) else item for item in items]
 
 
@@ -404,8 +404,15 @@ def main() -> None:
     query = "per_page=50&categories=1&_fields=id,date_gmt,link,title,content"
     posts = load_posts(fetch(f"{SITE}/wp-json/wp/v2/posts?{query}"))
     failed: set[str] = set()
-    items = build(posts, fetch(SITE + "/").decode("utf-8", "replace"), poster_reader(failed),
-                  lambda url: fetch(url).decode("utf-8", "replace"), now.astimezone(dt.timezone(dt.timedelta(hours=7))).date())
+
+    def page(url: str) -> str:
+        try:
+            return fetch(url).decode("utf-8", "replace")
+        except Exception:
+            failed.add(url)
+            raise
+    items = build(posts, fetch(SITE + "/").decode("utf-8", "replace"), poster_reader(failed), page,
+                  now.astimezone(dt.timezone(dt.timedelta(hours=7))).date())
     if failed and TARGET.is_file():
         items = keep_read(items, json.loads(TARGET.read_text()).get("items", []), failed)
     notices = recent_notices(posts, now)
