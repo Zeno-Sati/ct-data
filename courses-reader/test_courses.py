@@ -27,7 +27,7 @@ DETAIL = "報名開放：2026年12月15日 上午12:00AM 報名截止：2026年1
 
 
 def build(posts, read=POSTERS.get, page=lambda url: DETAIL, today=TODAY):
-    return {item["id"]: item for item in courses.build(posts, HOME, read, page, today)}
+    return {item["id"]: item for item in courses.build(posts, courses.parse_retreats(HOME), read, page, today)}
 
 
 class CoursesTest(unittest.TestCase):
@@ -97,9 +97,13 @@ class CoursesTest(unittest.TestCase):
         now = dt.datetime(2026, 12, 30, tzinfo=dt.timezone.utc)
         cancelled = post(11, "2026-12-29T02:00:00", "佛法开示活动取消通知")
         old = post(12, "2026-12-15T23:59:00", "两周前的")
-        self.assertEqual(courses.recent_notices([cancelled, JANUARY, old], now), [
+        self.assertEqual(courses.recent_notices([cancelled, JANUARY, old], [], now), [
             {"id": 11, "title": "佛法开示活动取消通知", "at": "2026-12-29T02:00:00+00:00", "url": "https://www.ganluyu.net/11/"},
             {"id": 1, "title": JANUARY["title"], "at": "2026-12-22T04:49:28+00:00", "url": "https://www.ganluyu.net/1/"}])
+        january = {"source_url": JANUARY["link"], "start_date": "2027-01-04"}
+        titles = lambda items: [n["id"] for n in courses.recent_notices([cancelled, JANUARY], items, now)]
+        self.assertEqual(titles([january]), [11])  # 课程里已经有了，不说第二遍；取消通知还在
+        self.assertEqual(titles([january | {"start_date": None}]), [11, 1])  # 日期没读出来，照样放
 
     def test_save_only_when_changed_or_daily(self):
         now = dt.datetime(2026, 12, 30, tzinfo=dt.timezone.utc)
@@ -120,6 +124,29 @@ class CoursesTest(unittest.TestCase):
 
     def test_ocr_result_skips_system_messages(self):
         self.assertEqual(courses.ocr_result('E5RT encountered an STL exception. gpu.\n{"lines": [], "codes": ["a"]}\n'), {"lines": [], "codes": ["a"]})
+
+    def test_line_breaks_inside_tags(self):
+        self.assertEqual(courses.parse_retreats(HOME.replace(" class=", "\nclass=").replace("<a href", "<a\nhref")), courses.parse_retreats(HOME))
+
+    def test_home_unreadable_keeps_retreats_and_updates_the_rest(self):
+        before = list(build([JANUARY, MALAYSIA, YEARLY]).values())
+        kept, complete = courses.home_retreats(lambda: "<html>维护中</html>", before)
+        self.assertFalse(complete)
+        february = post(20, "2027-01-02T02:00:00", "2027年2月线上禅修指导", "", [])
+        after = {item["id"]: item for item in courses.build([february, JANUARY, MALAYSIA, YEARLY], kept, POSTERS.get, lambda url: DETAIL, TODAY)}
+        self.assertEqual([after[item["id"]] for item in before], before)
+        self.assertIn("guidance-2027-02", after)
+        with self.assertRaises(ValueError):
+            courses.home_retreats(lambda: "", [])
+
+    def test_unreadable_home_does_not_move_the_time(self):
+        now = dt.datetime(2026, 12, 30, tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp) / "index.json"
+            courses.save([], [], now, target)
+            courses.save([{"id": "新"}], [], now + dt.timedelta(hours=30), target, complete=False)
+            data = json.loads(target.read_text())
+            self.assertEqual((data["checked_at"], data["items"]), (now.isoformat(), [{"id": "新"}]))
 
     def test_page_changed(self):
         with self.assertRaises(ValueError):

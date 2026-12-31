@@ -207,6 +207,7 @@ def english_name(title: str, place: tuple[str, str, str] | None) -> str | None:
 
 def parse_retreats(page: str) -> list[dict]:
     """首页「本年课程」。"""
+    page = re.sub(r"\s+", " ", page)  # 网站的压缩方式会变，标签里有时换行（2026-12-31）
     year = re.search(r'medi-ret-header-prefix">\s*(20\d\d)年', page)
     cards = re.split(r'<div class="medi-ret-card[^"]*">', page.split("<style", 1)[0] if 'medi-ret-card' in page.split("<style", 1)[0] else page)[1:]
     if not year or not cards:
@@ -371,8 +372,20 @@ def poster_reader(failed: set[str]):
     return read
 
 
-def build(posts: list[dict], home: str, read, page, today: dt.date) -> list[dict]:
-    items = guidance_items(posts, read, today) + join_notices(parse_retreats(home), posts, read, page, today)
+def home_retreats(load, old: list[dict]) -> tuple[list[dict], bool]:
+    """首页读不到、读不懂：本年课程先用上次的，每月互动和通知照常更新。第二个值：首页这次读成了没有。"""
+    try:
+        return parse_retreats(load()), True
+    except Exception as error:
+        kept = [{**item, "_link": None} for item in old if item["id"].startswith("retreat-")]
+        if not kept:
+            raise
+        print("首页没读成，本年课程用上次的：", error, file=sys.stderr)
+        return kept, False
+
+
+def build(posts: list[dict], retreats: list[dict], read, page, today: dt.date) -> list[dict]:
+    items = guidance_items(posts, read, today) + join_notices(retreats, posts, read, page, today)
     return sorted(items, key=lambda item: item["start_date"] or (item["notice_at"] or "9")[:10])
 
 
@@ -383,18 +396,22 @@ def keep_read(items: list[dict], old: list[dict], failed: set[str]) -> list[dict
             and set(before[item["id"]]["posters"]) == set(item["posters"]) else item for item in items]
 
 
-def recent_notices(posts: list[dict], now: dt.datetime) -> list[dict]:
-    """最近两周的通知：只给标题和原文网址，不解读。临时取消、改期、加场都在这里看得到。"""
+def recent_notices(posts: list[dict], items: list[dict], now: dt.datetime) -> list[dict]:
+    """最近两周、课程里没有的通知：只给标题和原文网址，不解读。临时取消、改期、加场都在这里看得到。
+    已经读成课程（有日期）的那篇不再说一遍；没读出日期的照样放，免得漏掉。"""
+    listed = {item["source_url"] for item in items if item["start_date"]}
     return [{"id": post["id"], "title": post["title"], "at": post["at"], "url": post["link"]} for post in posts
-            if post["title"] and post["link"] and now - dt.datetime.fromisoformat(post["at"]) <= dt.timedelta(days=14)]
+            if post["title"] and post["link"] and post["link"] not in listed and now - dt.datetime.fromisoformat(post["at"]) <= dt.timedelta(days=14)]
 
 
-def save(items: list[dict], notices: list[dict], now: dt.datetime, target: Path = TARGET) -> str:
-    """有变化才写；没变化也每天写一次，网站靠这个时间知道这里还在读。"""
+def save(items: list[dict], notices: list[dict], now: dt.datetime, target: Path = TARGET, complete: bool = True) -> str:
+    """有变化才写；没变化也每天写一次，网站靠这个时间知道这里还在读。
+    首页没读成时时间不动：三天还没好，App 就请大家去甘露雨看。"""
     old = json.loads(target.read_text()) if target.is_file() else {}
     if old.get("items") == items and old.get("notices") == notices and now - dt.datetime.fromisoformat(old["checked_at"]) < dt.timedelta(hours=20):
         return "没有变化"
-    data = {"version": 1, "source": SITE + "/", "checked_at": now.isoformat(timespec="seconds"), "items": items, "notices": notices}
+    checked = now.isoformat(timespec="seconds") if complete else old["checked_at"]
+    data = {"version": 1, "source": SITE + "/", "checked_at": checked, "items": items, "notices": notices}
     target.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     return "已更新"
 
@@ -411,15 +428,16 @@ def main() -> None:
         except Exception:
             failed.add(url)
             raise
-    items = build(posts, fetch(SITE + "/").decode("utf-8", "replace"), poster_reader(failed), page,
-                  now.astimezone(dt.timezone(dt.timedelta(hours=7))).date())
-    if failed and TARGET.is_file():
-        items = keep_read(items, json.loads(TARGET.read_text()).get("items", []), failed)
-    notices = recent_notices(posts, now)
+    old = json.loads(TARGET.read_text()).get("items", []) if TARGET.is_file() else []
+    retreats, complete = home_retreats(lambda: fetch(SITE + "/").decode("utf-8", "replace"), old)
+    items = build(posts, retreats, poster_reader(failed), page, now.astimezone(dt.timezone(dt.timedelta(hours=7))).date())
+    if failed:
+        items = keep_read(items, old, failed)
+    notices = recent_notices(posts, items, now)
     if "--dry" in sys.argv:
         print(json.dumps({"items": items, "notices": notices}, ensure_ascii=False, indent=1))
         return
-    print(now.isoformat(timespec="minutes"), len(items), "项", save(items, notices, now))
+    print(now.isoformat(timespec="minutes"), len(items), "项", save(items, notices, now, complete=complete))
 
 
 if __name__ == "__main__":
