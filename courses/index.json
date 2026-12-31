@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "https://www.ganluyu.net/",
- "checked_at": "2026-12-30T20:45:25+00:00",
+ "checked_at": "2026-12-31T04:13:33+00:00",
  "items": [
   {
    "id": "guidance-2026-12",
@@ -157,12 +157,5 @@
    "note": "（同期举办第十八届远程四念处中文课程） 名额：500 人"
   }
  ],
- "notices": [
-  {
-   "id": 16402,
-   "title": "2027年1月线上禅修指导January 2027 Online Meditation Guidance",
-   "at": "2026-12-22T04:49:28+00:00",
-   "url": "https://www.ganluyu.net/2027%e5%b9%b41%e6%9c%88%e7%ba%bf%e4%b8%8a%e7%a6%85%e4%bf%ae%e6%8c%87%e5%af%bcjanuary-2027-online-meditation-guidance/"
-  }
- ]
+ "notices": []
 }
